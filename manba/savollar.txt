@@ -1,0 +1,241 @@
+@ 1
+What is your name? = Ismingiz nima? | My name is Aziz. = Ismim Aziz.
+What is this? = Bu nima? | This is a book. = Bu kitob.
+How do you spell your name? = Ismingiz qanday yoziladi? | A, Z, I, Z. = A, Z, I, Z.
+What is that? = Anavi nima? | That is a window. = Anavi deraza.
+@ 2
+How are you? = Qalaysiz? | I'm fine, thank you. = Yaxshiman, rahmat.
+Are you a student? = Siz talabamisiz? | Yes, I am. I'm an English student. = Ha. Men ingliz tili o'rganuvchisiman.
+Are you tired? = Charchadingizmi? | No, I'm not tired. I'm happy. = Yo'q, charchamadim. Xursandman.
+Who are you? = Siz kimsiz? | I'm Aziz. I'm a driver. = Men Azizman. Haydovchiman.
+@ 3
+Where are you from? = Qayerdansiz? | I'm from Uzbekistan. = O'zbekistondanman.
+What is your job? = Kasbingiz nima? | I'm an engineer. = Men muhandisman.
+Are you married? = Oilalimisiz? | Yes, I am married. = Ha, oilaliman.
+Where is your best friend from? = Eng yaxshi do'stingiz qayerdan? | He is from Bukhara. = U Buxorodan.
+Is your city big? = Shahringiz kattami? | Yes, it is very big. = Ha, u juda katta.
+@ 4
+What is in your bag? = Sumkangizda nima bor? | A phone, a key and two books. = Telefon, kalit va ikkita kitob.
+Is your phone new or old? = Telefoningiz yangimi yoki eskimi? | It is old, but it is good. = Eski, lekin yaxshi.
+What is on your table? = Stolingizda nima bor? | A lamp and three pens. = Chiroq va uchta ruchka.
+Are your keys in your bag? = Kalitlaringiz sumkangizdami? | Yes, they are in my bag. = Ha, ular sumkamda.
+@ 5
+How much is a coffee in your city? = Shahringizda kofe qancha turadi? | It is about two dollars. = Ikki dollarcha.
+Are these shoes expensive? = Bu tufli qimmatmi? | No, they are cheap. = Yo'q, arzon.
+How old are you? = Yoshingiz nechada? | I am thirty years old. = O'ttiz yoshdaman.
+What is your phone number? = Telefon raqamingiz qanday? | It is five, five, five, one, two, three. = Besh, besh, besh, bir, ikki, uch.
+@ 6
+Do you have a big family? = Oilangiz kattami? | Yes, I have two brothers and a sister. = Ha, ikkita akam va bitta singlim bor.
+What is your mother's name? = Onangizning ismi nima? | Her name is Nodira. = Uning ismi Nodira.
+How old is your brother? = Akangiz necha yoshda? | He is thirty-five. = U o'ttiz besh yoshda.
+Does your friend have children? = Do'stingizning bolalari bormi? | Yes, he has two sons. = Ha, ikkita o'g'li bor.
+@ 7
+How many rooms are there in your home? = Uyingizda nechta xona bor? | There are four rooms. = To'rtta xona bor.
+What is there in your kitchen? = Oshxonangizda nima bor? | There is a table and a big fridge. = Stol va katta muzlatgich bor.
+Where is your phone now? = Telefoningiz hozir qayerda? | It is on the table, next to the lamp. = Stol ustida, chiroq yonida.
+Is there a park near your home? = Uyingiz yaqinida bog' bormi? | Yes, there is a small park. = Ha, kichik bog' bor.
+Describe your bedroom. = Yotoqxonangizni tasvirlang. | There is a bed, a lamp and two windows. = Karavot, chiroq va ikkita deraza bor.
+@ 8
+What time do you get up? = Soat nechada turasiz? | I get up at six o'clock. = Soat oltida turaman.
+What do you have for breakfast? = Nonushtaga nima yeysiz? | I have bread, eggs and tea. = Non, tuxum va choy.
+What do you do in the evening? = Kechqurun nima qilasiz? | I come home, have dinner and study English. = Uyga kelaman, kechki ovqat yeyman va ingliz tili o'rganaman.
+When do you go to bed? = Qachon yotasiz? | I go to bed at eleven. = O'n birda yotaman.
+What don't you do every day? = Har kuni nima qilmaysiz? | I don't cook every day. = Har kuni ovqat pishirmayman.
+@ 9
+What does your friend do? = Do'stingiz nima ish qiladi? | He works in a hospital. = U kasalxonada ishlaydi.
+Where does your mother live? = Onangiz qayerda yashaydi? | She lives in Fergana. = U Farg'onada yashaydi.
+What time does the shop open? = Do'kon soat nechada ochiladi? | It opens at nine. = To'qqizda ochiladi.
+Does your father speak English? = Otangiz inglizcha gapiradimi? | No, he doesn't. He speaks Russian. = Yo'q. U ruscha gapiradi.
+@ 10
+How often do you study English? = Ingliz tilini qanchalik tez-tez o'rganasiz? | I study every day for thirty minutes. = Har kuni o'ttiz daqiqa o'rganaman.
+Why do you learn English? = Nega ingliz tilini o'rganyapsiz? | Because I want a better job. = Chunki yaxshiroq ish istayman.
+What do you usually do at the weekend? = Dam olish kunlari odatda nima qilasiz? | I usually visit my parents. = Odatda ota-onamni ko'rgani boraman.
+Do you ever drink coffee at night? = Kechasi kofe ichasizmi? | No, I never drink coffee at night. = Yo'q, kechasi hech qachon kofe ichmayman.
+Who do you talk to every day? = Har kuni kim bilan gaplashasiz? | I talk to my wife and my friends. = Xotinim va do'stlarim bilan gaplashaman.
+@ 11
+What can you cook? = Nima pishira olasiz? | I can cook plov very well. = Palovni juda yaxshi pishira olaman.
+Can you drive? = Mashina hayday olasizmi? | Yes, I can, but not very fast. = Ha, lekin unchalik tez emas.
+What can't you do? = Nima qila olmaysiz? | I can't swim. = Suza olmayman.
+Can you help me, please? = Menga yordam bera olasizmi? | Of course. What can I do for you? = Albatta. Nima yordam kerak?
+How many languages can you speak? = Nechta tilda gapira olasiz? | I can speak three languages. = Uch tilda gapira olaman.
+@ 12
+What would you like to drink? = Nima ichasiz? | I'd like some green tea, please. = Ko'k choy bersangiz.
+Are you ready to order? = Buyurtma berishga tayyormisiz? | Yes. I'd like some soup and a salad. = Ha. Sho'rva va salat olaman.
+Is there any milk in your fridge? = Muzlatgichingizda sut bormi? | Yes, there is some milk. = Ha, ozgina sut bor.
+Would you like anything else? = Yana nimadir olasizmi? | No, thank you. Can I have the bill, please? = Yo'q, rahmat. Hisobni bersangiz.
+@ 13
+What are you doing now? = Hozir nima qilyapsiz? | I'm practising my English. = Ingliz tilimni mashq qilyapman.
+What are you wearing today? = Bugun nima kiygansiz? | I'm wearing a white shirt and jeans. = Oq ko'ylak va jinsi kiyganman.
+Is it raining? = Yomg'ir yog'yaptimi? | No, it isn't. The sun is shining. = Yo'q. Quyosh charaqlayapti.
+What is your family doing at the moment? = Oilangiz hozir nima qilyapti? | They are having dinner. = Ular kechki ovqat yeyishyapti.
+@ 14
+Excuse me, where is the bank? = Kechirasiz, bank qayerda? | Go straight and turn right. It's next to the park. = To'g'ri yurib, o'ngga buriling. Bog'ning yonida.
+How far is the station from here? = Vokzal bu yerdan qancha uzoq? | It's about ten minutes on foot. = Piyoda o'n daqiqacha.
+How do I get to your home? = Uyingizga qanday boraman? | Take bus number five and call me. = Beshinchi avtobusga o'tiring va menga qo'ng'iroq qiling.
+Can you give me some advice about your city? = Shahringiz haqida maslahat bera olasizmi? | Yes. Don't miss the old market! = Ha. Eski bozorni albatta ko'ring!
+@ 15
+What do you like doing in your free time? = Bo'sh vaqtingizda nima qilishni yoqtirasiz? | I like reading and playing football. = Kitob o'qish va futbol o'ynashni yoqtiraman.
+What do you hate doing? = Nima qilishni yomon ko'rasiz? | I hate waiting. = Kutishni yomon ko'raman.
+What is your favourite film? = Sevimli filmingiz qaysi? | My favourite film is Titanic. = Sevimli filmim Titanik.
+What shall we do tonight? = Bugun kechqurun nima qilamiz? | Let's go for a walk. = Keling, sayr qilamiz.
+@ 16
+Where were you yesterday evening? = Kecha kechqurun qayerda edingiz? | I was at home with my family. = Uyda, oilam bilan edim.
+How was your day? = Kuningiz qanday o'tdi? | It was busy but good. = Band, lekin yaxshi o'tdi.
+Where were you born? = Qayerda tug'ilgansiz? | I was born in Tashkent. = Toshkentda tug'ilganman.
+What was the weather like last week? = O'tgan hafta havo qanday edi? | It was cold and rainy. = Sovuq va yomg'irli edi.
+@ 17
+What did you do yesterday? = Kecha nima qildingiz? | I worked, cooked dinner and watched a film. = Ishladim, ovqat pishirdim va kino ko'rdim.
+When did you start learning English? = Ingliz tilini qachon boshladingiz? | I started two months ago. = Ikki oy oldin boshladim.
+Who did you talk to yesterday? = Kecha kim bilan gaplashdingiz? | I talked to my sister on the phone. = Singlim bilan telefonda gaplashdim.
+What did you enjoy last week? = O'tgan hafta nima yoqdi? | I enjoyed a walk in the park. = Bog'dagi sayr yoqdi.
+@ 18
+Where did you go last summer? = O'tgan yoz qayerga bordingiz? | I went to the mountains with my friends. = Do'stlarim bilan toqqa bordim.
+What did you eat this morning? = Bugun ertalab nima yedingiz? | I ate bread and cheese and drank tea. = Non-pishloq yedim, choy ichdim.
+What did you buy last week? = O'tgan hafta nima sotib oldingiz? | I bought a new shirt. = Yangi ko'ylak sotib oldim.
+Tell me about the last film you saw. = Oxirgi ko'rgan filmingiz haqida gapiring. | I saw a film about space. It was very interesting. = Koinot haqida film ko'rdim. Juda qiziqarli edi.
+@ 19
+Did you sleep well last night? = Kecha yaxshi uxladingizmi? | No, I didn't. I went to bed too late. = Yo'q. Juda kech yotdim.
+What did you forget to do last week? = O'tgan hafta nimani unutdingiz? | I forgot to call my friend. = Do'stimga qo'ng'iroq qilishni unutdim.
+How did you travel to work today? = Bugun ishga qanday bordingiz? | I took the bus. = Avtobusda bordim.
+Did you meet anyone interesting this month? = Bu oy qiziqarli odam bilan tanishdingizmi? | Yes, I met an engineer from Germany. = Ha, germaniyalik muhandis bilan tanishdim.
+@ 20
+What are you going to do tomorrow? = Ertaga nima qilmoqchisiz? | I'm going to visit my parents. = Ota-onamni ko'rgani bormoqchiman.
+What are you going to learn this year? = Bu yil nimani o'rganmoqchisiz? | I'm going to learn to swim. = Suzishni o'rganmoqchiman.
+Are you going to move house soon? = Yaqinda ko'chmoqchimisiz? | No, I'm not. I love my flat. = Yo'q. Kvartiramni yaxshi ko'raman.
+What aren't you going to do anymore? = Endi nima qilmaysiz? | I'm not going to eat so much sugar. = Endi buncha ko'p shakar yemayman.
+@ 21
+What will you do if you finish early today? = Bugun erta tugatsangiz, nima qilasiz? | I'll go for a walk. = Sayrga chiqaman.
+Will it rain tomorrow? = Ertaga yomg'ir yog'adimi? | I don't think it will. = Yog'masa kerak.
+The phone is ringing! = Telefon jiringlayapti! | I'll answer it. = Men javob beraman.
+What will your life be like in five years? = Besh yildan keyin hayotingiz qanday bo'ladi? | I think I'll have my own business. = O'z biznesim bo'ladi deb o'ylayman.
+@ 22
+Which is better, tea or coffee? = Qaysi yaxshiroq, choymi yoki kofe? | I think tea is better, because it's healthier. = Menimcha choy yaxshiroq, chunki foydaliroq.
+Is your city bigger than Samarkand? = Shahringiz Samarqanddan kattaroqmi? | No, it's smaller, but it's quieter. = Yo'q, kichikroq, lekin tinchroq.
+Is English more difficult than Russian? = Ingliz tili rus tilidan qiyinroqmi? | I think English is easier. = Menimcha ingliz tili osonroq.
+Compare summer and winter. = Yoz va qishni taqqoslang. | Summer is hotter, and the days are longer. = Yoz issiqroq, kunlari uzunroq.
+@ 23
+What is the most beautiful place in your country? = Mamlakatingizdagi eng chiroyli joy qaysi? | I think it's Registan Square. = Menimcha Registon maydoni.
+Who is the kindest person you know? = Siz bilgan eng mehribon odam kim? | My grandmother is the kindest person I know. = Buvim men bilgan eng mehribon odam.
+What was the best day of last year? = O'tgan yilning eng yaxshi kuni qaysi edi? | The best day was my sister's wedding. = Eng yaxshi kun singlimning to'yi edi.
+What is the most difficult thing about English? = Ingliz tilining eng qiyin joyi nima? | The most difficult thing is listening. = Eng qiyini tinglash.
+@ 24
+How much water do you drink a day? = Kuniga qancha suv ichasiz? | I drink about two litres. = Ikki litrcha ichaman.
+How many friends do you have? = Nechta do'stingiz bor? | I have a lot of friends, but only a few close ones. = Do'stim ko'p, lekin yaqinlari sanoqli.
+Do you spend too much money? = Pulni juda ko'p sarflaysizmi? | Yes, I spend too much on clothes. = Ha, kiyimga juda ko'p sarflayman.
+Do you have enough free time? = Bo'sh vaqtingiz yetarlimi? | No, I have very little free time. = Yo'q, bo'sh vaqtim juda kam.
+@ 25
+I have a headache. What should I do? = Boshim og'riyapti. Nima qilay? | You should drink some water and rest. = Suv ichib, dam olishingiz kerak.
+What do you have to do at work? = Ishda nima qilishingiz kerak? | I have to write reports and answer emails. = Hisobot yozishim va xatlarga javob berishim kerak.
+What must drivers do? = Haydovchilar nima qilishi shart? | They must stop at a red light. = Qizil chiroqda to'xtashlari shart.
+What shouldn't people do before bed? = Odamlar uyqudan oldin nima qilmasligi kerak? | They shouldn't look at their phones. = Telefonga qaramasliklari kerak.
+@ 26
+What were you doing at eight yesterday evening? = Kecha soat sakkizda nima qilayotgan edingiz? | I was having dinner with my family. = Oilam bilan ovqatlanayotgan edim.
+What was happening when you got home? = Uyga kelganingizda nima bo'layotgan edi? | The children were playing, and my wife was reading. = Bolalar o'ynayotgan, xotinim kitob o'qiyotgan edi.
+Have you ever had an accident? What were you doing? = Baxtsiz hodisa bo'lganmi? Nima qilayotgan edingiz? | Yes. I was riding a bike when I fell. = Ha. Velosiped haydayotganimda yiqilganman.
+@ 27
+Have you ever been abroad? = Hech chet elda bo'lganmisiz? | Yes, I've been to Turkey twice. = Ha, Turkiyada ikki marta bo'lganman.
+What is the strangest food you have ever eaten? = Yegan eng g'alati taomingiz nima? | I've eaten very spicy soup in Korea. = Koreyada juda achchiq sho'rva yeganman.
+Have you ever met a famous person? = Hech mashhur odam bilan uchrashganmisiz? | No, I haven't, but I've seen one. = Yo'q, lekin bittasini ko'rganman.
+What have you never tried? = Nimani hech sinab ko'rmagansiz? | I've never tried skiing. = Chang'i uchishni hech sinab ko'rmaganman.
+@ 28
+Have you had lunch yet? = Tushlik qildingizmi? | Yes, I've already had lunch. = Ha, tushlik qilib bo'ldim.
+How long have you known your best friend? = Eng yaqin do'stingizni qachondan beri bilasiz? | I've known him for fifteen years. = Uni o'n besh yildan beri bilaman.
+What have you just done? = Hozirgina nima qildingiz? | I've just finished an exercise. = Hozirgina mashqni tugatdim.
+What haven't you done yet today? = Bugun hali nima qilmadingiz? | I haven't done the shopping yet. = Hali xarid qilmadim.
+@ 29
+How long have you worked in your job? = Ishingizda qachondan beri ishlaysiz? | I've worked here since 2020. = Bu yerda 2020-yildan beri ishlayman.
+What was your first job? = Birinchi ishingiz qanday edi? | I was a waiter when I was eighteen. = O'n sakkiz yoshimda ofitsiant edim.
+What skills do you have? = Qanday ko'nikmalaringiz bor? | I'm good at solving problems and working in a team. = Muammo yechish va jamoada ishlashni yaxshi bilaman.
+What have you achieved this year? = Bu yil nimaga erishdingiz? | I've learned a thousand English words. = Mingta inglizcha so'z o'rgandim.
+@ 30
+How long have you been learning English? = Ingliz tilini qachondan beri o'rganyapsiz? | I've been learning it for six months. = Olti oydan beri o'rganyapman.
+You look tired. What have you been doing? = Charchagan ko'rinasiz. Nima qilayotgan edingiz? | I've been working all day. = Kun bo'yi ishladim.
+What have you been watching recently? = Oxirgi paytda nima ko'ryapsiz? | I've been watching English videos on YouTube. = YouTube'da inglizcha videolar ko'ryapman.
+How has your English improved? = Ingliz tilingiz qanday yaxshilandi? | I understand more, and I speak without translating. = Ko'proq tushunaman, tarjima qilmay gapiraman.
+@ 31
+What will you do if it rains at the weekend? = Dam olish kuni yomg'ir yog'sa, nima qilasiz? | If it rains, I'll stay at home and read. = Yomg'ir yog'sa, uyda qolib kitob o'qiyman.
+What happens if you heat ice? = Muzni isitsangiz, nima bo'ladi? | If you heat ice, it melts. = Muzni isitsangiz, u eriydi.
+What will happen if you practise every day? = Har kuni mashq qilsangiz, nima bo'ladi? | If I practise every day, I'll speak fluently. = Har kuni mashq qilsam, ravon gapiraman.
+What will you do as soon as you finish this lesson? = Darsni tugatishingiz bilan nima qilasiz? | As soon as I finish, I'll make some tea. = Tugatishim bilan choy damlayman.
+@ 32
+What would you do if you won a million dollars? = Million dollar yutsangiz, nima qilardingiz? | I'd buy a house for my parents. = Ota-onamga uy olib berardim.
+If you could live anywhere, where would you live? = Istagan joyda yashay olsangiz, qayerda yashardingiz? | I would live by the sea. = Dengiz bo'yida yashardim.
+What would you do if you were president? = Prezident bo'lsangiz, nima qilardingiz? | I would build more schools. = Ko'proq maktab qurardim.
+What would you change about your life? = Hayotingizda nimani o'zgartirardingiz? | I'd spend more time with my family. = Oilam bilan ko'proq vaqt o'tkazardim.
+@ 33
+Describe a person who helped you. = Sizga yordam bergan odamni tasvirlang. | My uncle is the person who taught me to drive. = Menga haydashni o'rgatgan odam amakim.
+What is a phone? Explain it to a child. = Telefon nima? Bolaga tushuntiring. | It's a thing that you use to talk to people. = Bu odamlar bilan gaplashish uchun ishlatiladigan narsa.
+Tell me about a place where you feel happy. = O'zingizni baxtli his qiladigan joy haqida gapiring. | The village where I grew up makes me happy. = Men o'sgan qishloq menga baxt beradi.
+What kind of friends do you like? = Qanday do'stlarni yoqtirasiz? | I like friends who are honest. = Halol do'stlarni yoqtiraman.
+@ 34
+Where was your phone made? = Telefoningiz qayerda ishlab chiqarilgan? | It was made in China. = Xitoyda ishlab chiqarilgan.
+What is produced in your city? = Shahringizda nima ishlab chiqariladi? | Cars and clothes are produced here. = Bu yerda mashina va kiyim ishlab chiqariladi.
+How is tea made? = Choy qanday tayyorlanadi? | Water is boiled and poured over the leaves. = Suv qaynatilib, choy ustiga quyiladi.
+When was your house built? = Uyingiz qachon qurilgan? | It was built in 1990. = 1990-yilda qurilgan.
+@ 35
+What do you enjoy doing with your family? = Oilangiz bilan nima qilish yoqadi? | I enjoy cooking and travelling with them. = Ular bilan ovqat pishirish va sayohat qilish yoqadi.
+What do you want to give up? = Nimani tashlamoqchisiz? | I want to give up smoking. = Chekishni tashlamoqchiman.
+What have you decided to do this year? = Bu yil nima qilishga qaror qildingiz? | I've decided to get fit. = Sog'lom bo'lishga qaror qildim.
+What are you looking forward to? = Nimani intiqlik bilan kutyapsiz? | I'm looking forward to seeing my old friends. = Eski do'stlarim bilan ko'rishishni kutyapman.
+@ 36
+What did your friend tell you last time? = O'tgan safar do'stingiz sizga nima dedi? | He told me that he had found a new job. = Yangi ish topganini aytdi.
+What did your teacher ask you to do? = Ustozingiz nima qilishingizni so'radi? | She asked me to speak more. = Ko'proq gapirishimni so'radi.
+What did your parents always tell you? = Ota-onangiz sizga doim nima deyishardi? | They told me to be honest. = Halol bo'l, deyishardi.
+Have you ever kept a secret? = Hech sir saqlaganmisiz? | Yes. My friend asked me not to tell anyone. = Ha. Do'stim hech kimga aytmasligimni so'ragan.
+@ 37
+What did you use to do as a child? = Bolaligingizda nima qilardingiz? | I used to play football in the street. = Ko'chada futbol o'ynardim.
+What didn't you use to like? = Avval nimani yoqtirmasdingiz? | I didn't use to like vegetables. = Avval sabzavotni yoqtirmasdim.
+What are you used to now? = Hozir nimaga o'rgangansiz? | I'm used to getting up early. = Erta turishga o'rganganman.
+How was life different in the past? = Avval hayot qanday farq qilardi? | People used to write letters instead of messages. = Odamlar xabar o'rniga xat yozishardi.
+@ 38
+Your friend isn't answering the phone. Why? = Do'stingiz telefonga javob bermayapti. Nega? | He might be asleep, or he may be at work. = Uxlayotgan yoki ishda bo'lishi mumkin.
+The lights are off next door. What do you think? = Qo'shnining chirog'i o'chiq. Nima deysiz? | They must be out. = Uyda bo'lishmasa kerak.
+Who took your pen? = Ruchkangizni kim oldi? | It can't be my brother. It must be my son. = Akam bo'lishi mumkin emas. O'g'lim bo'lsa kerak.
+What could happen in the next ten years? = Keyingi o'n yilda nima bo'lishi mumkin? | We might travel in electric planes. = Elektr samolyotlarda uchishimiz mumkin.
+@ 39
+Do you prefer the sea or the mountains? = Dengizni afzal ko'rasizmi yoki tog'nimi? | I prefer the mountains because the air is fresh. = Tog'ni, chunki havosi toza.
+Is money important for happiness? = Baxt uchun pul muhimmi? | Money is important, but health is more important. = Pul muhim, lekin sog'liq muhimroq.
+What do you think of the internet? = Internet haqida nima deysiz? | The internet is useful, but it can waste your time. = Internet foydali, lekin vaqtingizni olishi mumkin.
+What is the capital of your country like? = Mamlakatingiz poytaxti qanday? | The capital is modern, green and busy. = Poytaxt zamonaviy, yam-yashil va gavjum.
+@ 40
+What do you do when you run out of money? = Pulingiz tugab qolganda nima qilasiz? | I stop going out and cook at home. = Ko'chaga chiqmay, uyda ovqat pishiraman.
+Who do you get on with best? = Kim bilan eng yaxshi til topishasiz? | I get on best with my cousin. = Amakivachcham bilan.
+What have you put off for a long time? = Nimani uzoq vaqt keyinga surgansiz? | I've put off going to the dentist. = Tish shifokoriga borishni keyinga surganman.
+Who looked after you when you were ill? = Kasal bo'lganingizda sizga kim qaradi? | My mother looked after me. = Onam qaradi.
+@ 41
+Tell me about a day when you were late. = Kechikkan kuningiz haqida gapiring. | By the time I arrived, the bus had already left. = Yetib kelgunimcha avtobus ketib bo'lgan edi.
+Why were you so nervous on your first day? = Birinchi kuni nega bunchalik hayajonlandingiz? | I had never worked in an office before. = Avval hech ofisda ishlamagan edim.
+What had you learned before you started this course? = Bu kursdan oldin nimani o'rgangan edingiz? | I had learned the alphabet and a few words. = Alifbo va bir nechta so'zni o'rgangan edim.
+@ 42
+What do you regret? = Nimadan afsuslanasiz? | I wish I had started learning English earlier. = Qaniydi ingliz tilini ertaroq boshlagan bo'lsam.
+What would you have done if you had missed the exam? = Imtihonni o'tkazib yuborganingizda nima qilardingiz? | I would have asked for another chance. = Yana bir imkoniyat so'ragan bo'lardim.
+What should you have done differently? = Nimani boshqacha qilishingiz kerak edi? | I should have listened to my father. = Otamning gapiga quloq solishim kerak edi.
+What do you wish you could do? = Nima qila olishni istardingiz? | I wish I could play the piano. = Pianino chala olsam edi.
+@ 43
+Do you repair things yourself or have them repaired? = Narsalarni o'zingiz tuzatasizmi yoki tuzattirasizmi? | I have my car repaired, but I fix small things myself. = Mashinamni tuzattiraman, mayda narsalarni o'zim tuzataman.
+How often do you have your hair cut? = Sochingizni qanchada oldirasiz? | I have it cut once a month. = Oyiga bir marta oldiraman.
+What is your country said to be famous for? = Mamlakatingiz nimasi bilan mashhur deyiladi? | It is said to have the best melons in the world. = Dunyodagi eng yaxshi qovunlar bizda deyishadi.
+@ 44
+What are the advantages of living in a city? = Shaharda yashashning afzalliklari nimada? | There are more jobs. However, life is more stressful. = Ish ko'proq. Lekin hayot asabiyroq.
+Would you work abroad? = Chet elda ishlarmidingiz? | Although it would be hard, I'd like to try. = Qiyin bo'lsa ham, sinab ko'rmoqchiman.
+Why do people learn languages? = Odamlar nega til o'rganishadi? | They learn them in order to travel and find better jobs. = Sayohat qilish va yaxshiroq ish topish uchun.
+Is online learning better than school? = Onlayn o'qish maktabdan yaxshiroqmi? | It's cheaper. On the other hand, you need more discipline. = U arzonroq. Boshqa tomondan, ko'proq intizom kerak.
+@ 45
+What will you be doing this time tomorrow? = Ertaga shu payt nima qilayotgan bo'lasiz? | I'll be driving to work. = Ishga ketayotgan bo'laman.
+What will you have done by the end of this year? = Yil oxirigacha nima qilib bo'lasiz? | I'll have finished this course. = Bu kursni tugatgan bo'laman.
+How will people be living in fifty years? = Ellik yildan keyin odamlar qanday yashayotgan bo'ladi? | They will be working less and living longer. = Kamroq ishlab, uzoqroq umr ko'rayotgan bo'ladi.
+@ 46
+Could you tell me what you do? = Nima ish qilishingizni ayta olasizmi? | Sure. I run a small company. = Albatta. Kichik kompaniya yuritaman.
+Do you mind if I ask you a personal question? = Shaxsiy savol bersam, qarshi emasmisiz? | Not at all. Go ahead. = Mutlaqo. Marhamat.
+You're from Uzbekistan, aren't you? = Siz O'zbekistondansiz, shunday emasmi? | Yes, I am. How did you know? = Ha. Qayerdan bildingiz?
+Ask politely for a refund. = Pulni qaytarishni muloyim so'rang. | I was wondering if I could get a refund for this. = Buning pulini qaytarib olsam bo'larmidi?
+@ 47
+How do you keep in touch with old friends? = Eski do'stlar bilan qanday aloqa qilib turasiz? | We call each other and meet up once a month. = Qo'ng'iroqlashamiz va oyda bir uchrashamiz.
+What was the hardest decision you've ever made? = Eng qiyin qaroringiz qaysi edi? | Leaving my job was the hardest decision. = Ishdan ketish eng qiyin qaror edi.
+Is English a piece of cake for you now? = Ingliz tili siz uchun endi osonmi? | Not yet, but I'm getting there. = Hali emas, lekin yaqinlashyapman.
+What do you do when you feel under the weather? = O'zingizni lohas his qilsangiz, nima qilasiz? | I drink hot tea and take it easy. = Issiq choy ichib, dam olaman.
+@ 48
+What makes a good life, in your opinion? = Sizningcha, yaxshi hayot nimadan iborat? | In my opinion, it's good health, close friends and useful work. = Menimcha, sog'liq, yaqin do'stlar va foydali ish.
+Should children learn a foreign language early? = Bolalar chet tilini erta o'rganishi kerakmi? | Yes, I think so, as long as it's fun. = Ha, qiziqarli bo'lsa, albatta.
+Convince me to visit your country. = Mamlakatingizga borishga meni ko'ndiring. | You'll find ancient cities, delicious food and very warm people. = Qadimiy shaharlar, mazali taomlar va juda samimiy odamlarni topasiz.
+What advice would you give to a beginner? = Yangi boshlovchiga qanday maslahat berasiz? | Speak from the first day, and don't be afraid of mistakes. = Birinchi kundan gapiring, xatodan qo'rqmang.

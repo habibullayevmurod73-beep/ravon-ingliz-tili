@@ -30,6 +30,15 @@
       return w ? [IMLO[w] || w] : [];
     });
   }
+  // Bir xil ma'noli so'zlar: tarjimada ikkalasi ham to'g'ri (birinchisi – umumiy ko'rinishi)
+  const SINONIM = [['big', 'large'], ['begin', 'start'], ['began', 'started'], ['shop', 'store'], ['film', 'movie'], ['ill', 'sick'], ['quickly', 'fast'], ['difficult', 'hard'], ['maybe', 'perhaps'], ['many', 'lots'], ['flat', 'apartment'], ['bike', 'bicycle'], ['photo', 'picture'], ['phone', 'telephone'], ['holiday', 'vacation'], ['autumn', 'fall'], ['autumn', 'fall'], ['like', 'enjoy'], ['repair', 'fix'], ['repaired', 'fixed'], ['speak', 'talk'], ['speaking', 'talking'], ['spoke', 'talked'], ['near', 'close'], ['buy', 'purchase'], ['finish', 'end'], ['finished', 'ended'], ['help', 'assist'], ['truck', 'lorry'], ['cinema', 'theater'], ['pupil', 'student'], ['physician', 'doctor'], ['everyone', 'everybody'], ['someone', 'somebody'], ['nobody', 'none'], ['also', 'too'], ['learn', 'study'], ['learning', 'studying'], ['job', 'work'], ['answer', 'reply'], ['small', 'little'], ['beautiful', 'pretty'], ['happy', 'glad'], ['kids', 'children'], ['kid', 'child'], ['listening', 'hearing'], ['shall', 'will'], ['town', 'city'], ['road', 'street'], ['rubbish', 'trash'], ['petrol', 'gas'], ['car', 'automobile']];
+  const sinonim = (a, b) => SINONIM.some(([x, y]) => (x === a && y === b) || (x === b && y === a));
+  const PAYT = /^(?:every (?:day|morning|evening|week|month|year)|yesterday|today|tomorrow|tonight|now|last (?:night|week|month|year|summer|sunday)|next (?:week|month|year|summer)|in the (?:morning|evening|afternoon)|at the moment|at the weekend|on (?:monday|tuesday|wednesday|thursday|friday|saturday|sunday))$/;
+  /** Payt so'zi gap boshida ham, oxirida ham to'g'ri: bir xil tartibga keltiramiz */
+  function paytSur(w) {
+    for (const n of [3, 2, 1]) { if (w.length > n + 2 && PAYT.test(w.slice(0, n).join(' '))) return [...w.slice(n), ...w.slice(0, n)]; }
+    return w;
+  }
   function lev(a, b) {
     const m = a.length, n = b.length; let p = Array.from({ length: n + 1 }, (_, i) => i);
     for (let i = 1; i <= m; i++) { const c = [i]; for (let j = 1; j <= n; j++) c[j] = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); p = c; }
@@ -53,7 +62,7 @@
     const q = m => s.replace(/\b(he|she|his|her|him|hers)\b/gi, w => { const r = m[w.toLowerCase()] || w; return /^[A-Z]/.test(w) ? r[0].toUpperCase() + r.slice(1) : r; });
     return [q({ he: 'she', his: 'her', him: 'her', she: 'he', her: 'his' }), q({ he: 'she', his: 'her', him: 'her', she: 'he', her: 'him' })];
   }
-  function sabablar(farq, u, t, lugat) {
+  function sabablar(farq, u, t, lugat, fel) {
     const r = [], qosh = (k, m) => { if (!r.some(x => x.m === m)) r.push({ k, m }); };
     if (u.length === t.length && [...u].sort().join() === [...t].sort().join())
       return [{ k: 'tartib', m: "Soʻzlar toʻgʻri, lekin tartibi boshqacha. Inglizchada: ega + feʼl + toʻldiruvchi + vaqt." }];
@@ -77,6 +86,7 @@
         const a = f.u, b = f.t;
         if (ART.includes(a) && ART.includes(b)) qosh('artikl', b === 'an' ? "Unli tovush oldidan «an» keladi." : b === 'a' ? "Undosh tovush oldidan yoki birinchi marta aytilganda «a» keladi." : "Bu yerda aniq narsa haqida gap ketyapti: «the».");
         else if (BE.includes(a) && BE.includes(b)) qosh('tobe', `Bu ega va zamon bilan «${b}» ishlatiladi, «${a}» emas.`);
+        else if (fel && felSabab(a, b, fel)) qosh('zamon', felSabab(a, b, fel));
         else if (YORDAM.includes(a) && YORDAM.includes(b)) qosh('yordam', `«${a}» emas, «${b}» kerak: ega va zamonga qarang.`);
         else if (PRED.includes(a) && PRED.includes(b)) qosh('predlog', `Bu yerda «${a}» emas, «${b}» ishlatiladi.`);
         else if (OLM.includes(a) && OLM.includes(b)) qosh('olmosh', `Olmosh shakli: «${a}» emas, «${b}».`);
@@ -91,7 +101,16 @@
     }
     return r.slice(0, 4);
   }
-  /** javob, to'g'ri variantlar, {uz, lugat} → {ok, deyarli, farq, sabab, togri} */
+  /** Noto'g'ri fe'l shakllari adashtirilganmi: go / goed / gone o'rniga went */
+  function felSabab(a, b, fel) {
+    for (const f of fel) {
+      const s = f.slice(0, 3).map(x => x.split('/')), i = s.findIndex(x => x.includes(b)); if (i < 0 || f[0] === 'be') continue;
+      const boshqa = s.some((x, j) => j !== i && x.includes(a)), soxta = a === f[0] + 'ed' || a === f[0] + 'd' || a === f[0] + f[0].slice(-1) + 'ed';
+      if (boshqa || soxta) return `Notoʻgʻri feʼl: ${f.slice(0, 3).join(' – ')}. Bu yerda ${['1', '2', '3'][i]}-shakl kerak: «${b}».`;
+    }
+    return '';
+  }
+  /** javob, to'g'ri variantlar, {uz, lugat, fel} → {ok, deyarli, farq, sabab, togri} */
   function tekshir(javob, togri, q = {}) {
     let v = (Array.isArray(togri) ? togri : [togri]).flatMap(x => x.split(' / '));
     const asl = v[0];
@@ -107,10 +126,19 @@
     // o'zbekcha gap artiklni bildirmaydi: tarjimada a/an o'rniga the ham mumkin
     if (q.uz && !q.qattiq && xt.every(f => f.k === 'x' && f.u === 'the' && (f.t === 'a' || f.t === 'an')))
       return { ok: true, deyarli: true, farq: eng.farq, sabab: [{ k: 'artikl', m: `«the» ham mumkin, agar aniq narsa haqida gapirsangiz. Darsdagi variant: «${xt[0].t}».` }], togri: eng.togri };
-    const sabab = sabablar(eng.farq, eng.u, eng.t, q.lugat);
+    if (q.uz && !q.qattiq) {
+      // payt so'zining o'rni
+      if (paytSur(eng.u).join(' ') === paytSur(eng.t).join(' ')) return { ok: true, deyarli: true, farq: eng.farq, sabab: [{ k: 'artikl', m: 'Payt soʻzi gap boshida ham, oxirida ham kelishi mumkin.' }], togri: eng.togri };
+      // tushirib qoldirsa bo'ladigan «that»
+      if (xt.every(f => (f.k === '-' && f.t === 'that') || (f.k === '+' && f.u === 'that')) && eng.t.some(w => /^(think|thought|know|knew|said|say|hope|told|believe|sure|glad|sorry|afraid|person|man|film|book|thing)$/.test(w))) return { ok: true, deyarli: true, farq: eng.farq, sabab: [{ k: 'artikl', m: 'Bu yerda «that» ni qoʻysa ham, qoʻymasa ham boʻladi.' }], togri: eng.togri };
+      const sn = xt.filter(f => f.k === 'x' && sinonim(f.u, f.t));
+      if (sn.length && sn.length === xt.length) return { ok: true, deyarli: true, farq: eng.farq, sabab: [{ k: 'artikl', m: `Maʼnosi toʻgʻri. Darsdagi soʻz: «${sn[0].t}», siz «${sn[0].u}» yozdingiz.` }], togri: eng.togri };
+    }
+    const uzoq = eng.t.length > 2 && eng.farq.filter(f => f.k === '=').length / eng.t.length < 0.4;
+    const sabab = uzoq ? [{ k: 'soz', m: 'Javobingiz namunadan ancha farq qiladi. Namunani tinglab, ovoz chiqarib takrorlang.' }] : sabablar(eng.farq, eng.u, eng.t, q.lugat, q.fel);
     const xato = eng.farq.filter(f => f.k !== '=');
     const deyarli = !q.qattiq && xato.length === 1 && xato[0].k === 'x' && xato[0].t.length >= 4 && lev(xato[0].u, xato[0].t) === 1 && sabab.length > 0 && sabab.every(s => s.k === 'imlo');
-    return { ok: deyarli, deyarli, farq: eng.farq, sabab, togri: eng.togri };
+    return { ok: deyarli, deyarli, farq: eng.farq, sabab, togri: eng.togri, narx: eng.narx, uzoq };
   }
   /** Og'zaki nutq: qancha so'z to'g'ri aytilgan */
   function nutq(eshitilgan, togri) {

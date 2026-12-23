@@ -1,0 +1,81 @@
+# th (think) | Tilning uchini old tishlar orasiga qo'ying va havo puflang. Ovoz qo'shilmaydi. *s* yoki *t* emas.
+j think sink; three tree; thin tin; thank tank; path pass; mouth mouse; thick sick; both boat
+g I think it's the third of the month. = Menimcha, bugun oyning uchinchisi.
+g Thank you for the three things. = Uch narsa uchun rahmat.
+# th (this) | Til xuddi shu joyda, lekin endi ovoz qo'shiladi: tomog'ingiz titraydi. *z* yoki *d* emas.
+j they day; then den; those doze; breathe breeze; there dare; though dough
+g This is my mother, and that is my brother. = Bu onam, anavi esa akam.
+g They live there with their father. = Ular u yerda otasi bilan yashaydi.
+# w va v | *w* da lablar yumaloq, tishga tegmaydi. *v* da yuqori tishlar pastki labga tegadi.
+j west vest; wine vine; wet vet; worse verse; while vile; wheel veal
+g We went west in a very warm van. = Biz juda issiq furgonda g'arbga ketdik.
+g What a wonderful view! = Qanday ajoyib manzara!
+# i qisqa va ee cho'ziq | *ship* da tovush qisqa va bo'sh. *sheep* da lablar kulgandek cho'ziladi va tovush uzun.
+j ship sheep; live leave; sit seat; fill feel; bit beat; chip cheap; hit heat; rich reach
+g Please sit in this seat. = Iltimos, bu o'rindiqqa o'tiring.
+g I live here, but I'll leave in a week. = Shu yerda yashayman, lekin bir haftadan keyin ketaman.
+# a (cat) va e (bed) | *cat* da og'iz keng ochiladi, o'zbekcha a va e orasida. *bed* da og'iz kamroq ochiladi.
+j bad bed; man men; sad said; pan pen; bag beg; had head; sat set; land lend
+g The man had a bad bag in his hand. = Odamning qo'lida yomon sumka bor edi.
+g Ten men said the bed was red. = O'nta odam karavot qizil ekanini aytdi.
+# u (cup) va a (cat) | *cup* da og'iz ozgina ochiladi, tovush qisqa, o'zbekcha a ga yaqin. *cap* da og'iz keng.
+j cup cap; cut cat; run ran; fun fan; hut hat; much match; but bat; sung sang
+g My brother has run enough for one month. = Akam bir oyga yetarlicha yugurdi.
+g Come and have some lunch on Sunday. = Yakshanba kuni kelib tushlik qiling.
+# oo qisqa va uzun | *book* da tovush qisqa. *food* da lablar oldinga cho'ziladi va tovush uzun.
+j full fool; pull pool; look Luke; could cooed; wood wooed
+g Look at this good book. = Bu yaxshi kitobga qarang.
+g The food at school was too good. = Maktabdagi ovqat juda zo'r edi.
+# er (work) | Til og'iz o'rtasida, hech qayerga tegmaydi, lablar bo'sh. O'zbekcha o' ga o'xshaydi, lekin uzunroq.
+j work walk; bird bored; first forced; shirt short; hurt heart; word ward; burn born
+g The first word was the worst. = Birinchi so'z eng yomoni edi.
+g I heard her work on Thursday. = Payshanba kuni uning ishini eshitdim.
+# r va l | Amerikacha *r* da til hech qayerga tegmaydi va titramaydi. *l* da til uchi yuqori tishlar orqasiga tegadi.
+j right light; road load; rice lice; read lead; wrong long; correct collect; pray play
+g Turn right at the red light. = Qizil chiroqda o'ngga buriling.
+g Larry really likes long roads. = Larriga uzun yo'llar rostdan yoqadi.
+# ng (sing) | Tilning orqa qismi tanglayga tegadi, havo burundan chiqadi. Oxirida *g* yoki *k* aytilmaydi.
+j sing sin; thing thin; wing win; ring rink; bang ban; long lawn; sung sun
+g I'm looking for something interesting. = Qiziqarli narsa qidiryapman.
+g She is singing a long song. = U uzun qo'shiq kuylayapti.
+# So'z oxiridagi jarangli undosh | *bag* oxirini *k* qilib aytmang. Jarangli undoshdan oldin unli uzunroq cho'ziladi.
+j bag back; bed bet; rode wrote; eyes ice; leave leaf; had hat; prize price; dog dock
+g I had a big red bag. = Menda katta qizil sumka bor edi.
+g He said his job was hard. = U ishi qiyinligini aytdi.
+# -ed qo'shimchasi | *worked* oxiri *t*, *played* oxiri *d*, *wanted* oxiri *id* deb o'qiladi. Faqat t va d dan keyin alohida bo'g'in bo'ladi.
+j work worked; play played; want wanted; stop stopped; need needed; watch watched; call called; decide decided
+g I worked, cooked and watched TV. = Ishladim, ovqat qildim va televizor ko'rdim.
+g She wanted to stay, but she needed to go. = U qolmoqchi edi, lekin ketishi kerak edi.
+# -s qo'shimchasi | *books* oxiri *s*, *pens* oxiri *z*, *watches* oxiri *iz*. Bu tovushni tashlab ketmang: ma'no o'zgaradi.
+j book books; pen pens; watch watches; box boxes; work works; go goes; change changes; bag bags
+g He watches films and reads books. = U film ko'radi va kitob o'qiydi.
+g She goes to the shops on Tuesdays. = U seshanba kunlari do'konlarga boradi.
+# Bo'sh unli (schwa) | Urg'usiz bo'g'inlar juda qisqa va noaniq aytiladi: *about, banana, teacher*. Bu ingliz tilida eng ko'p uchraydigan tovush.
+j about bout; ago go; away way; along long; alone loan; awake wake
+g A cup of tea and a piece of bread. = Bir piyola choy va bir bo'lak non.
+g The teacher was at a party for an hour. = O'qituvchi bir soat bayramda bo'ldi.
+# So'z urg'usi | Har so'zda bitta bo'g'in kuchliroq va uzunroq aytiladi. Urg'u xato bo'lsa, sizni tushunmasliklari mumkin.
+j desert dessert; photograph photographer; economy economic; present presentation; thirteen thirty; industry industrial
+g The photographer took a photograph of the desert. = Fotograf cho'lni suratga oldi.
+g He's thirteen, and his mother is thirty. = U o'n uch yoshda, onasi esa o'ttizda.
+# Gap urg'usi | Ma'noli so'zlar (ot, fe'l, sifat) kuchli, yordamchi so'zlar (*a, to, of, can*) tez va kuchsiz aytiladi.
+g I can swim, but I can't dive. = Suza olaman, lekin sho'ng'iy olmayman.
+g I want to go to the shop for some milk. = Sut olgani do'konga bormoqchiman.
+# So'zlarni ulab aytish | Undosh bilan tugagan so'z unli bilan boshlangan keyingi so'zga ulanadi: *pick it up* → *pi-ki-tup*.
+g Turn it off and pick it up. = Uni o'chiring va ko'taring.
+g Not at all. Come in and have a look around. = Arzimaydi. Kiring, bir ko'rib chiqing.
+# Tez nutq: gonna, wanna | Jonli nutqda *going to* → *gonna*, *want to* → *wanna*, *got to* → *gotta*. Tinglab tushunish uchun kerak, yozuvda ishlatmang.
+g I'm going to call you later. = Senga keyinroq qo'ng'iroq qilaman.
+g Do you want to get something to eat? = Biror narsa yeyishni xohlaysizmi?
+g What are you going to do about it? = Bu borada nima qilmoqchisiz?
+g I don't know what you're talking about. = Nima haqida gapirayotganingizni bilmayman.
+# Savol ohangi | *Yes/No* savollarda ovoz oxirida ko'tariladi. *What, where, why* bilan boshlangan savollarda pasayadi.
+g Are you coming with us? = Biz bilan borasizmi?
+g Where are you going? = Qayerga ketyapsiz?
+g Do you like it? = Yoqdimi?
+g What do you think? = Nima deb o'ylaysiz?
+# Ohang va his | Bir xil gap ohangga qarab boshqa ma'no beradi. Diktorning ohangini xuddi aktyordek takrorlang.
+g Oh really? That's amazing! = Rostdanmi? Zo'r-ku!
+g Well, I'm not so sure about that. = Bilmadim, bunga unchalik ishonmayman.
+g I'm so sorry to hear that. = Buni eshitib juda afsusdaman.
+g You did it! Congratulations! = Uddaladingiz! Tabriklayman!

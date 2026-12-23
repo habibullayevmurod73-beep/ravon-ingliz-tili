@@ -68,8 +68,8 @@ const Ovoz = {
   },
   toxta() { this.joriy++; this.el.pause(); if (window.speechSynthesis) speechSynthesis.cancel(); this.tugat?.(); this.tugat = null; }
 };
-const ovozManba = id => (id[0] === 'd' ? KURS.darslar : KURS.mavzular)[+id.slice(1) - 1];
-const ovozManzil = id => id[0] === 'v' ? `audio/${id}.mp3?v=${KURS.darslar[+id.slice(1) - 1].vv}` : `audio/${id}.mp3?v=${ovozManba(id).av}`;
+const ovozManba = id => ({ d: KURS.darslar, m: KURS.mavzular, h: KURS.hikoyalar, q: KURS.savollar, t: KURS.talaffuz, z: KURS.vaziyatlar }[id[0]])[+id.slice(1) - 1];
+const ovozManzil = id => id[0] === 'v' ? `audio/${id}.mp3?v=${KURS.darslar[+id.slice(1) - 1].vv}` : id[0] === 'f' ? `audio/${id}.mp3?v=${KURS.hikoyalar[+id.slice(1) - 1].vv}` : `audio/${id}.mp3?v=${ovozManba(id).av}`;
 const dId = n => 'd' + String(n).padStart(2, '0');
 const ovozT = (matn, id, sekin) => `<button class="ovoz" data-ayt="${h(matn)}" data-id="${id || ''}" aria-label="Eshitish">${ik('ovoz')}</button>${sekin ? `<button class="ovoz sek" data-ayt="${h(matn)}" data-id="${id || ''}" data-tez=".7" aria-label="Sekin eshitish">${ik('sekin')}<i>0.7×</i></button>` : ''}`;
 document.addEventListener('click', e => { const b = e.target.closest('[data-ayt]'); if (b) { e.stopPropagation(); b.classList.add('chal'); Ovoz.ayt(b.dataset.ayt, b.dataset.id, +b.dataset.tez || 1).finally(() => b.classList.remove('chal')); } }, true);

@@ -12,6 +12,12 @@ as.equal(k(T("She walk home yesterday","She walked home yesterday")),'zamon'); a
 let r=T("It is beautifull","It is beautiful"); as(r.ok&&r.deyarli); as(!T("I like the bag","I like the big").ok); as(!T("","Hello").ok);
 as(T('He works in the factory','He works in a factory.',{uz:'U zavodda ishlaydi.'}).ok); as(!T('A sun is hot','The sun is hot.',{uz:'Quyosh issiq.'}).ok); as(!T('He works in the factory','He works in a factory.').ok);
 as(T("I wake up at 7 oclock","I wake up at seven o'clock.").ok); as(T("twenty five","25").ok);
+// yangi: ma'nodosh so'z, payt o'rni, that, noto'g'ri fe'llar
+as(T('I like large cities','I like big cities.',{uz:'Katta shaharlarni yoqtiraman.'}).ok); as(!T('I like large cities','I like big cities.').ok);
+as(T('Yesterday I went home','I went home yesterday.',{uz:'Kecha uyga ketdim.'}).ok); as(T('I think he is right','I think that he is right.',{uz:'Menimcha u haq.'}).ok);
+as(!T('Yesterday I home went','I went home yesterday.',{uz:'Kecha uyga ketdim.'}).ok);
+{const fel=[['go','went','gone','bormoq'],['buy','bought','bought','olmoq']];const r=T('I goed home','I went home',{fel});as.equal(k(r),'zamon');as(/go – went – gone/.test(r.sabab[0].m));as(/1-shakl/.test(T("I didn't bought it","I didn't buy it",{fel}).sabab[0].m));}
+as.equal(T('I goes home yesterday','English is easier than Chinese.').sabab.length,1);
 as(nutq(["I am a student","I'm the student"],"I am a student.").ball===1); as(nutq("hello","I am a student").ball===0);
 const f=require('fs'),p=__dirname+'/../data/kurs.json';
 if(f.existsSync(p)){const K=JSON.parse(f.readFileSync(p));let n=0;for(const d of K.darslar){for(const s of d.s){as(T(s.en,s.en,{uz:s.uz}).ok,s.en);as(s.en.includes(s.g));n++}
