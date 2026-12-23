@@ -1,0 +1,319 @@
+@ A2 | A day at the paper factory | Qog'oz zavodida bir kun
+t Rustam works in a paper factory near the city. He is an electrician, and he starts work at eight o'clock in the morning. First, he changes his clothes and puts on his helmet and his work shoes. Then he talks to the people from the night shift. They tell him about the problems of the night.
+t The factory is very big and very noisy. A long machine makes paper all day and all night. It is over a hundred metres long. At one end there is water and wood fibre, and at the other end there is a huge roll of dry paper. One roll is heavier than a truck.
+t Today there is a small problem. A motor is too hot. Rustam stops the motor, opens the box and checks the cables. One cable is loose. He fixes it in twenty minutes, and the motor starts again. His manager is happy because the machine did not stop for long.
+t At noon Rustam has lunch with his friends. They eat soup, bread and salad, and they drink green tea. After lunch he checks the lamps and writes a short report. He goes home at five. He is tired, but he likes his job because every day is different.
+q What does Rustam do first at work? ; +He changes his clothes. ; He has tea. ; He writes a report. = *First, he changes his clothes…*
+q What was wrong with the motor? ; It was old. ; It was too slow. ; +One cable was loose. = *One cable is loose.*
+q How long did the repair take? ; +Twenty minutes ; One hour ; All morning = *He fixes it in twenty minutes.*
+q Why does he like his job? ; The salary is high. ; +Every day is different. ; It is quiet. = *…because every day is different.*
+
+@ A2 | The lost phone | Yo'qolgan telefon
+t Last Friday I lost my phone. I was on the bus, and I was very tired after work. I sat near the window and listened to music. When I got off the bus, I put my hand in my pocket. The phone was not there!
+t I ran after the bus, but it was too fast. I felt terrible. All my photos and phone numbers were in that phone. I went home and told my wife. She was calm. "Don't worry," she said. "Let's call your number."
+t She called my number three times, but nobody answered. The fourth time, a woman answered. "Hello," she said. "I found this phone under a seat. I am at the last stop now. My son and I can wait for you here for half an hour."
+t We drove to the last stop quickly. An old woman and a young boy were sitting on a bench. The boy smiled and gave me the phone. I wanted to give them some money, but the woman said no. "One day somebody will help me too," she said.
+t The next day I bought a big cake and took it to their house. Now we are friends, and I always check my pockets before I get off the bus.
+q Where did the writer lose the phone? ; At work ; +On the bus ; In a shop = *I was on the bus…*
+q How many times did his wife call before someone answered? ; Once ; Twice ; +Three times = To'rtinchi marta javob berishdi, demak uch marta javobsiz qoldi.
+q Did the woman take the money? ; Yes, she did. ; +No, she didn't. ; The text doesn't say. = *…but the woman said no.*
+q What does the writer do now? ; He takes a taxi. ; He never listens to music. ; +He checks his pockets. = *I always check my pockets…*
+
+@ A2 | Two kinds of tea | Ikki xil choy
+t People drink tea in almost every country, but they drink it in different ways. In Britain, many people drink black tea with a little milk. They often have a cup in the morning and another cup in the afternoon, sometimes with a biscuit. When there is a problem, British people often say, "Let's have a cup of tea."
+t In Uzbekistan, green tea is more popular in Tashkent, and in some other cities people prefer black tea. Uzbek people do not put milk in green tea. They drink it from a small bowl without a handle. The bowl is called a piyola. The host pours the tea, but he does not fill the piyola to the top. He fills only half of it. This is a sign of respect: the guest can ask for more again and again.
+t In Japan, making tea can be an art. A traditional tea ceremony can take several hours. People sit quietly, and every movement is important.
+t So, tea is not only a drink. It is a way to say "Welcome" and "I have time for you". If you visit somebody's home in any of these countries, do not say no to the first cup.
+q What do many British people put in black tea? ; Salt ; +Milk ; Lemon = *…black tea with a little milk.*
+q Why is the piyola only half full? ; Tea is expensive. ; The bowl is very big. ; +It is a sign of respect. = *This is a sign of respect.*
+q How long can a Japanese tea ceremony take? ; Ten minutes ; +Several hours ; Two days = *…can take several hours.*
+q What is the main idea of the text? ; Green tea is healthier. ; +Tea is a way to welcome people. ; Tea came from Japan. = Oxirgi xatboshi: *a way to say "Welcome"*.
+
+@ A2 | How to sleep better | Yaxshiroq uxlash yo'llari
+t Many people feel tired in the morning because they sleep badly. Adults usually need between seven and nine hours of sleep. Here are some simple ways to sleep better.
+t First, go to bed and get up at the same time every day, even at the weekend. Your body likes a plan. Second, don't drink coffee in the evening. Coffee can stay in your body for many hours. Third, turn off your phone and computer one hour before bed. The light from the screen tells your brain that it is still day.
+t Your bedroom is important too. It should be dark, quiet and a little cool. If your room is noisy, close the window or use earplugs. A good bed is not cheap, but you spend a third of your life in it!
+t Exercise helps a lot. People who walk for thirty minutes every day often fall asleep faster. But don't run or play football just before bed, because your heart will be too fast.
+t What if you can't sleep? Don't look at the clock. Get up, go to another room and read something boring. Go back to bed when you are sleepy. If you have this problem for many weeks, you should see a doctor.
+q How much sleep do adults usually need? ; Five or six hours ; +Seven to nine hours ; Ten hours = *between seven and nine hours*
+q Why should you turn off your phone before bed? ; It is too loud. ; It is expensive. ; +Its light tells the brain it is day. = *The light from the screen tells your brain…*
+q What kind of bedroom is best? ; +Dark, quiet and cool ; Warm and light ; Big and new = *It should be dark, quiet and a little cool.*
+q What should you do if you can't sleep? ; Look at the clock ; +Read something boring ; Go for a run = *…read something boring.*
+
+@ A2 | My first trip abroad | Birinchi chet el safarim
+t I went abroad for the first time when I was thirty-two. I flew from Tashkent to Istanbul with my brother. I was excited, but I was also afraid. I had never been on a plane before.
+t At the airport, a man looked at my passport and asked me a question in English. I didn't understand him, so he asked again slowly: "Do you have any bags?" I said, "Yes, one bag." He smiled. That was my first conversation in English with a stranger.
+t The flight took about five hours. I sat by the window and looked at the clouds and the mountains. When we landed, the weather was warm and windy. The city was full of people, cats and boats.
+t We stayed in a small hotel near the sea. On the first day we visited an old mosque and a big covered market with thousands of shops. I wanted to buy a present for my mother. The seller said, "Fifty dollars." I said, "Too expensive!" In the end I paid thirty.
+t On the last evening we took a boat and watched the sun go down between two continents. I decided two things that evening: I will travel every year, and I will learn English well. I have kept both promises.
+q How did the writer feel before the trip? ; Only happy ; +Excited and afraid ; Bored = *I was excited, but I was also afraid.*
+q How long was the flight? ; +About five hours ; Two hours ; All day = *The flight took about five hours.*
+q How much did he pay for the present? ; Fifty dollars ; Twenty dollars ; +Thirty dollars = *In the end I paid thirty.*
+q What does he do every year now? ; He buys a carpet. ; +He travels. ; He works abroad. = *I will travel every year… I have kept both promises.*
+
+@ A2 | The baker's secret | Nonvoyning siri
+t There is a small bakery at the end of our street. The baker's name is Hoji-aka, and he is seventy years old. Every morning at four o'clock he lights the fire in his clay oven. By six o'clock there is already a line of people at his door.
+t His bread is round and golden, and it smells wonderful. People come from other parts of the city to buy it. Some say he uses special flour. Others say there is something in the water.
+t One day a young man asked him, "Hoji-aka, what is your secret? I want to open a bakery too." The old man laughed. "Come tomorrow at four," he said, "and I will show you."
+t The young man came the next day at four, and the next day, and the next. He carried flour and water. He washed the tables. After a month he was angry. "You haven't told me the secret!" he said.
+t Hoji-aka gave him a piece of hot bread. "I have been doing this for fifty years," he said. "I have never come late, and I have never sold bread that I would not give to my own children. That is the secret. The flour is from the same shop where everybody buys it."
+t The young man has his own bakery now. He gets up at half past three.
+q What time does Hoji-aka start work? ; Three o'clock ; +Four o'clock ; Six o'clock = *Every morning at four o'clock…*
+q Why was the young man angry? ; The work was dirty. ; He was not paid. ; +He thought the baker had not told him the secret. = *You haven't told me the secret!*
+q Where does the flour come from? ; A special farm ; +An ordinary shop ; Another country = *…from the same shop where everybody buys it.*
+q What is the real secret? ; The water ; +Hard work and honesty ; The clay oven = Hech qachon kechikmaslik va halol non sotish.
+
+@ A2 | City or village? | Shaharmi yoki qishloq?
+t My sister and I live very different lives. I live in the capital, and she lives in the village where we were born. We often argue about which is better.
+t I like the city because everything is near. There are good hospitals, cinemas and cafés, and it is easier to find a job. The buses run until late at night. If I want to eat pizza at eleven o'clock, no problem. But the city is noisy, and the air is not clean. My flat is small, and I don't know my neighbours. Sometimes I spend two hours a day in traffic.
+t My sister has a big house and a garden with apple and cherry trees. She knows everyone in the village. If she is ill, her neighbours bring her soup. Her children play outside all day, and they are healthier than mine. But the nearest hospital is forty kilometres away, and in winter the road is sometimes closed. There are not many jobs, so her husband works in another town during the week.
+t Last summer my children spent two months with her. When they came home, they asked me, "Dad, why don't we live there?" I didn't have a good answer. Maybe the best life is somewhere in the middle: a small town with a hospital, a school and a lot of trees.
+q What does the writer NOT like about the city? ; The cinemas ; +The traffic ; The late buses = *I spend two hours a day in traffic.*
+q Who brings soup to his sister when she is ill? ; Her husband ; Her children ; +Her neighbours = *…her neighbours bring her soup.*
+q Why does her husband work in another town? ; +There are not many jobs in the village. ; He doesn't like the village. ; He is a doctor. = *There are not many jobs, so…*
+q What does the writer think at the end? ; The city is best. ; The village is best. ; +A small town may be best. = *Maybe the best life is somewhere in the middle.*
+
+@ A2 | Water in our lives | Hayotimizdagi suv
+t Water is everywhere, but most of it is not for us. About 97 percent of the water on Earth is salt water in the seas and oceans. We cannot drink it. Only about three percent is fresh water, and most of that is ice. So we use only a very small part of all the water in the world.
+t We need water every day. We drink it, we cook with it and we wash with it. But we use much more water than we see. Farmers need water for plants and animals. Factories need water to make things. For example, a lot of water is needed to make one pair of jeans, because cotton is a thirsty plant.
+t In many countries, people do not have clean water at home. Women and children walk for hours to bring water from a river or a well. This water is often dirty, and people become ill.
+t What can we do? We can turn off the tap when we brush our teeth. We can have a short shower and not a bath. We can repair old pipes. We can also buy fewer clothes and wear them longer. These are small things, but if millions of people do them, the result is big.
+q How much of the Earth's water is fresh? ; +About three percent ; About half ; 97 percent = *Only about three percent is fresh water.*
+q Why do jeans need a lot of water? ; They are blue. ; +Cotton needs a lot of water. ; People wash them often. = *…cotton is a thirsty plant.*
+q What happens when people drink dirty water? ; Nothing ; +They become ill. ; They walk for hours. = *…and people become ill.*
+q Which advice is NOT in the text? ; Repair old pipes ; Have a short shower ; +Drink less water = Matnda kamroq suv ichish haqida gap yo'q.
+
+@ B1 | Why we forget words | Nega so'zlarni unutamiz
+t You learn ten new words on Monday. On Tuesday you remember seven of them. By Friday you remember only two or three. Does this mean that you have a bad memory? Not at all. Forgetting is what a healthy brain does.
+t In the 1880s a German scientist, Hermann Ebbinghaus, tested his own memory. He learned lists of meaningless syllables and checked how many he could remember after an hour, a day and a month. He found that we forget very quickly at first and then more and more slowly. This line is now called the "forgetting curve".
+t His work also showed something hopeful. Every time you review something, you forget it more slowly. So it is much better to look at a word for ten seconds on five different days than for a whole minute on one day. Teachers call this method "spaced repetition".
+t There is another trick: don't just read the word, try to remember it. Cover the translation and ask yourself what it means. This feels harder, and you will make mistakes, but the effort is exactly what makes the memory stronger.
+t Finally, give the word some company. A single word is easy to lose. A word in a sentence, with a picture, a sound or a funny story, has many roads leading back to it. If you want to remember "umbrella", think of the day when you left yours on the bus.
+q What did Ebbinghaus study? ; Foreign languages ; +His own memory ; Children's brains = *…tested his own memory.*
+q When do we forget most quickly? ; +At first ; After a month ; At the same speed all the time = *we forget very quickly at first*
+q Which way of learning is better, according to the text? ; One minute on one day ; +Ten seconds on five days ; Ten minutes every month = *…on five different days*
+q Why is trying to remember better than reading? ; It is easier. ; It is faster. ; +The effort makes memory stronger. = *the effort is exactly what makes the memory stronger*
+
+@ B1 | The machine that stopped | To'xtab qolgan dastgoh
+t A large factory had a serious problem. Its most important machine had stopped, and nobody could start it. The engineers had checked everything twice. Every hour cost the company thousands of dollars.
+t Finally, the manager called an old engineer who had retired two years earlier. He came with a small bag. For twenty minutes he said nothing. He walked around the machine, listened to it, touched the pipes and read the numbers on the screens. Then he took a piece of chalk from his pocket and drew a cross on one metal cover.
+t "Open it here," he said. "Behind this cover there is a small part that is broken. Replace it."
+t They opened the cover, found the broken part and replaced it. The machine started at once. Everybody was delighted, until the bill arrived. It was for ten thousand dollars.
+t The manager was shocked. "You were here for less than half an hour, and you used one piece of chalk!" he said. "Please send me a more detailed bill."
+t The next day a new bill arrived. It said: "Chalk: one dollar. Knowing where to put the cross: nine thousand nine hundred and ninety-nine dollars."
+t This story has been told about several different engineers, and probably it never happened exactly like this. But people who repair machines love it, because it is true in another way: we do not pay experts for their minutes, but for their years.
+q Why was the problem serious? ; The machine was new. ; +Every hour cost a lot of money. ; Someone was hurt. = *Every hour cost the company thousands of dollars.*
+q What did the old engineer do for twenty minutes? ; He asked questions. ; He repaired the pipes. ; +He looked and listened. = *He walked around the machine, listened to it…*
+q What did the new bill show? ; A lower price ; +What the money was really for ; The price of the broken part = Bilim uchun to'lov.
+q According to the writer, the story ___ ; is certainly true. ; is about one famous man. ; +probably did not happen exactly like this. = *probably it never happened exactly like this*
+
+@ B1 | Working from home | Uydan ishlash
+t Before 2020, only a small number of people worked from home regularly. Then, almost overnight, millions of office workers were sent home with a laptop. Some companies thought it would be a disaster. It wasn't. Many people have never gone back to the office for five days a week.
+t The advantages are easy to see. You don't waste time and money travelling. You can have lunch with your family. If you live in a small town, you can work for a company in the capital, or even in another country. Many people say that they can concentrate better at home, because nobody interrupts them every ten minutes.
+t However, there is another side. When your bedroom is also your office, it is difficult to stop working. People answer emails at ten in the evening and feel that they are never really free. Young employees learn more slowly, because they cannot watch and listen to their experienced colleagues. And some people simply feel lonely.
+t Of course, this choice does not exist for everybody. A nurse, a driver or an operator in a factory cannot do the job from a kitchen table. Some of them feel that this is unfair.
+t Today many companies have found a middle way: two or three days in the office and the rest at home. It isn't perfect, but it gives people something that they value more than free coffee: control over their own time.
+q What happened in 2020? ; Laptops became cheaper. ; +Many office workers started working at home. ; Offices closed forever. = *millions of office workers were sent home*
+q Why do young employees learn more slowly at home? ; They are lazy. ; They have old laptops. ; +They can't watch experienced colleagues. = *they cannot watch and listen to…*
+q Who can't choose to work from home? ; Managers ; +Factory operators ; Programmers = *an operator in a factory cannot…*
+q What do people value more than free coffee? ; Higher salaries ; +Control of their time ; Bigger offices = Oxirgi gap.
+
+@ B1 | The Silk Road | Buyuk Ipak yo'li
+t When we hear the name "Silk Road", we imagine one long road from China to Europe. In fact, it was a network of many roads across mountains, deserts and cities. Very few people travelled the whole way. Goods passed from one trader to another, and at every stop they became more expensive.
+t Silk was only one of the products. Traders also carried paper, spices, glass, horses, tea and precious stones. But perhaps the most important things that travelled along the road could not be put on a camel: ideas. Religions, languages, music, medicine and mathematics moved from place to place together with the traders.
+t Cities such as Samarkand and Bukhara grew rich because they stood in the middle of these routes. Travellers rested there, exchanged money and told stories. In the eighth century, papermaking came to Samarkand from China, and the paper made there became famous in the whole region.
+t Life on the road was not romantic. The journey was slow and dangerous. There were storms, thirst and robbers. That is why traders travelled in large groups, called caravans, and stayed at night in strong buildings, called caravanserais.
+t From about the fifteenth century, sea routes became more important, because ships could carry more goods than camels. Many cities along the old road became quiet. Today visitors come from all over the world to see what is left, and the road is alive again in a different way.
+q What was the Silk Road? ; One long road ; +A network of roads ; A sea route = *it was a network of many roads*
+q Why did goods become more expensive? ; They were rare. ; +They passed through many traders. ; Kings took them. = *Goods passed from one trader to another…*
+q What came to Samarkand from China in the eighth century? ; Silk ; Glass ; +Papermaking = *papermaking came to Samarkand from China*
+q Why did the road lose its importance? ; There were too many robbers. ; The cities were destroyed. ; +Ships could carry more. = *ships could carry more goods than camels*
+
+@ B1 | Learning to say no | Yo'q deyishni o'rganish
+t Dilnoza was the most popular person in her office, and also the most tired. If a colleague needed help, she helped. If her boss wanted a report on Friday evening, she wrote it. If a cousin needed money, she lent it. She thought that this was what kind people did.
+t One evening her daughter showed her a picture that she had drawn at school. The title was "My family". Her father was cooking, her brother was playing, and her mother was a small person behind a very big computer. Dilnoza looked at the picture for a long time.
+t The next morning a colleague asked, "Could you finish this for me? I'm in a hurry." Dilnoza felt her face go red. "I'm sorry," she said, "I can't today." She expected him to be angry. He only said, "OK, no problem," and walked away.
+t It wasn't always so easy. One friend stopped calling her when she stopped lending money. But most people respected her more. She also learned a few useful sentences. "Let me check and tell you tomorrow" gives you time to think. "I can't do it today, but I can do it on Wednesday" is an honest offer. And sometimes a simple "No, thank you" is enough.
+t A year later there was a new drawing on the fridge. This time all four people were sitting at the table, and nobody was behind a computer.
+q Why was Dilnoza always tired? ; She had two jobs. ; +She said yes to everybody. ; She was ill. = U hech kimga yo'q demasdi.
+q What made her change? ; Her boss's words ; A long holiday ; +Her daughter's drawing = *Dilnoza looked at the picture for a long time.*
+q How did her colleague react to her first "no"? ; He was angry. ; +He accepted it easily. ; He told the boss. = *He only said, "OK, no problem"*
+q Which sentence gives you time to think? ; "No, thank you." ; "I'm in a hurry." ; +"Let me check and tell you tomorrow." = *…gives you time to think.*
+
+@ B1 | Electric cars | Elektromobillar
+t Electric cars are not a new idea. In fact, around 1900 they were quite popular in some cities, because they were quiet and easy to start. Then petrol became cheap, roads became longer, and electric cars almost disappeared for a hundred years.
+t Now they are back. The main reason is the battery. Modern batteries are lighter, cheaper and stronger than the old ones, so a car can travel hundreds of kilometres before it needs to be charged. An electric motor is also much simpler than a petrol engine. It has fewer moving parts, so there is less to repair.
+t People often ask whether electric cars are really clean. The car itself produces no smoke, which is good news for city air. But the electricity has to come from somewhere. If it comes from the sun, wind or water, the car is very clean. If it comes from coal, the advantage is smaller. Making the battery also needs energy and metals which are taken from the ground.
+t There are practical questions too. Where can you charge the car if you live on the ninth floor? How long will you have to wait on a long journey? What will happen to millions of old batteries?
+t Engineers are working on these problems. Nobody knows exactly how fast the change will be, but most car companies have already decided that the future is electric.
+q Why were early electric cars popular? ; They were cheap. ; +They were quiet and easy to start. ; They could go far. = *because they were quiet and easy to start*
+q Why is an electric car easier to repair? ; +It has fewer moving parts. ; It is smaller. ; It has no motor. = *It has fewer moving parts.*
+q When is an electric car less clean? ; When it is old ; When it is fast ; +When the electricity comes from coal = *If it comes from coal, the advantage is smaller.*
+q What is NOT mentioned as a problem? ; Charging on the ninth floor ; Old batteries ; +The price of the car = Mashina narxi haqida gap yo'q.
+
+@ B1 | A letter to my younger self | Yosh paytimdagi o'zimga xat
+t Dear me at eighteen,
+t I am writing to you from the future. You will be surprised to hear that you are now forty-three, you live in a different city, and you like vegetables.
+t I know that you are worried about your exams. You think that one bad mark will destroy your life. It won't. You will fail an important exam next summer, and you will cry for two days. But because of that failure you will take a different course, and there you will meet the person who will become your best friend. So please don't be so hard on yourself.
+t Try to talk to Grandfather more often. Ask him about his childhood and write down the answers. You think that there will always be time. There won't.
+t Start learning English now, not when you are forty. You don't need talent. You need twenty minutes a day. If you start today, in two years you will be reading books and watching films without subtitles. If you wait for the perfect moment, you will wait for twenty years. I know, because I did.
+t Don't spend so much time thinking about what other people think of you. They are not thinking about you. They are worrying about themselves, just like you.
+t Finally, learn to cook at least three dishes, look after your teeth, and call Mum.
+t With love,
+t You
+q What happened after the failed exam? ; He stopped studying. ; +He met his best friend. ; He moved abroad. = *there you will meet the person who will become your best friend*
+q What does he regret about his grandfather? ; +He didn't talk to him enough. ; He argued with him. ; He lost his photos. = *Try to talk to Grandfather more often.*
+q What does he say about learning English? ; Talent is necessary. ; You should wait for the right moment. ; +Twenty minutes a day is enough to start. = *You need twenty minutes a day.*
+q Why shouldn't he worry about other people's opinions? ; They are not kind. ; +They think about themselves. ; They are always wrong. = *They are worrying about themselves*
+
+@ B1 | Can plants talk? | O'simliklar gaplasha oladimi?
+t If you cut the grass on a summer day, you notice a fresh, green smell. We enjoy it, but for the grass it is something like a cry. When a plant is damaged, it sends chemicals into the air. Other plants nearby can notice these chemicals and prepare to defend themselves, for example by making their leaves taste bad.
+t Some plants even call for help. When certain caterpillars start to eat maize, the plant produces a smell that attracts small wasps. The wasps attack the caterpillars. In other words, the plant's enemy meets an enemy of its own.
+t Underground there is another kind of contact. The roots of many trees are connected with very thin threads of fungi. The fungi bring water and minerals to the tree, and the tree gives them sugar. Some scientists believe that trees can use these threads to share food with their neighbours. Others say that we still don't have enough evidence and that we should be careful with beautiful stories.
+t Of course, plants don't have a brain, and they don't "talk" as we do. They don't plan a sentence and wait for an answer. But they do receive information, and they react to it. Perhaps the problem is not that plants are silent. Perhaps we have simply been listening in the wrong way.
+q What is the smell of cut grass? ; A kind of food ; +A signal of damage ; A sign of good weather = *When a plant is damaged, it sends chemicals into the air.*
+q How does maize protect itself from caterpillars? ; It becomes hard. ; It poisons them. ; +It attracts wasps. = *…a smell that attracts small wasps*
+q What do trees give to the fungi? ; +Sugar ; Water ; Minerals = *the tree gives them sugar*
+q Do all scientists agree that trees share food? ; Yes ; +No ; The text doesn't say = *Others say that we still don't have enough evidence*
+
+@ B1 | The interview | Ish suhbati
+t Jasur had prepared for the interview for two weeks. He had read everything about the company, ironed his shirt and practised his answers in front of the mirror. On the day itself, his bus broke down, and he had to run the last kilometre in the rain.
+t He arrived at one minute to ten, wet and out of breath. Three people were sitting behind a long table. "Tell us about yourself," said the woman in the middle. Jasur opened his mouth and forgot everything that he had learned.
+t There was a terrible silence. Then he decided to tell the truth. "I had a perfect answer," he said, "but I think I left it somewhere on the road, with my bus." The three people laughed, and suddenly the room felt warmer.
+t After that, he simply talked. He told them about a pump that had stopped at two in the morning, and how he had found the problem with an old lamp and a piece of wire. He explained what he didn't know, and what he wanted to learn. When they asked about his weak side, he said that he sometimes worked too long before asking for help.
+t The next day his phone rang. "We interviewed nine people," the woman said. "Eight of them gave us perfect answers. You gave us real ones. When can you start?"
+q Why did Jasur arrive wet? ; He fell in the river. ; He forgot his umbrella at home. ; +His bus broke down and he ran in the rain. = *his bus broke down, and he had to run…*
+q What did he do when he forgot his answers? ; He left the room. ; +He told the truth with a joke. ; He read from a paper. = *Then he decided to tell the truth.*
+q What was his weak side? ; +He asks for help too late. ; He is often late. ; He talks too much. = *worked too long before asking for help*
+q Why did he get the job? ; He had the best diploma. ; He was the only one who came. ; +His answers were honest. = *You gave us real ones.*
+
+@ B1 | Money and happiness | Pul va baxt
+t "Money can't buy happiness," people say. Is it true? The honest answer is: partly.
+t When people are poor, more money really does make life better. It pays for food, medicine and a warm home, and it takes away a lot of fear. Studies in many countries show that people with higher incomes are, on average, more satisfied with their lives. But the difference between having little and having enough is much greater than the difference between having enough and having a lot.
+t One reason is that we get used to things. A new car makes you happy for a few weeks. Then it becomes just "the car". Another reason is that we compare ourselves with others. If your salary goes up, but your neighbour's goes up twice as much, you may feel poorer than before.
+t How you spend money is also important. Many people get more lasting happiness from experiences, such as a trip or a dinner with friends, than from things. Things get old, but a good memory often gets better with time. In several experiments, people who spent a small amount of money on somebody else felt happier than those who spent it on themselves.
+t So money can buy some happiness, if you have enough of it to feel safe, if you don't count your neighbour's, and if you spend part of it on people you love.
+q When does more money help most? ; +When people are poor ; When people are rich ; When people are old = *the difference between having little and having enough is much greater*
+q Why does a new car stop making us happy? ; It breaks down. ; +We get used to it. ; It costs too much. = *we get used to things*
+q What gives more lasting happiness, according to the text? ; Expensive clothes ; Saving money ; +Experiences = *more lasting happiness from experiences*
+q What did the experiments show? ; People like saving. ; +Giving to others makes people happier. ; Rich people are kinder. = *people who spent … on somebody else felt happier*
+
+@ B2 | The hidden life of paper | Qog'ozning yashirin hayoti
+t Hold a sheet of paper up to the light and you will see a cloud of tiny fibres. That sheet, which costs almost nothing, is the result of one of the most demanding processes in modern industry.
+t Paper begins as pulp, a mixture that is about ninety-nine percent water and only one percent fibre. This thin soup is sprayed onto a moving wire screen, where the water starts to drain away and the fibres lock together. Vacuum boxes underneath pull out more water, and heavy rollers press the wet sheet. By the time it reaches the drying section, it still holds roughly its own weight in water, which has to be removed with steam-heated cylinders. All of this happens at a speed that would earn a driver a fine in most cities.
+t The margin for error is small. If one side of the sheet is slightly wetter than the other, the paper will curl. If a drop of dirt falls onto the web, it may tear, and hundreds of metres of paper pile up in seconds. For this reason, sensors travel back and forth across the sheet, measuring its weight, moisture and thickness, while computers adjust hundreds of small valves.
+t Predictions that the digital age would kill paper have proved only half right. The demand for newspapers has indeed collapsed, but the boxes in which our online shopping arrives have more than filled the gap. It seems we have not stopped using paper; we have simply stopped reading it.
+q What is pulp mostly made of? ; Wood ; +Water ; Chemicals = *about ninety-nine percent water*
+q What can happen if the sheet is not equally wet? ; It changes colour. ; It burns. ; +It curls. = *the paper will curl*
+q What do the sensors do? ; They stop the machine. ; +They measure the paper as it moves. ; They clean the sheet. = *measuring its weight, moisture and thickness*
+q What does the last sentence mean? ; People read more than before. ; Paper is disappearing. ; +We now use paper mainly for packaging. = Gazeta kamaydi, quti ko'paydi.
+
+@ B2 | The problem with multitasking | Bir vaqtda ko'p ish qilish muammosi
+t Many job advertisements ask for people who can "multitask". Research suggests that, strictly speaking, such people do not exist. When we believe we are doing two demanding things at once, the brain is in fact switching rapidly between them, and every switch has a price.
+t The cost may be only a fraction of a second, but it adds up. After an interruption, it can take many minutes before we are fully concentrated on the original task again. We also make more mistakes, and we tend not to notice them. In one well-known study, people who regularly used several screens at the same time performed worse, not better, on tests of attention than those who rarely did so. The heavy multitaskers were more easily distracted by things that had nothing to do with the task.
+t There are exceptions. We can combine an automatic activity with one that requires thought: most people can walk and talk, or iron and listen to the radio. Problems begin when both activities compete for the same mental resources. That is why talking on the phone while driving is dangerous even when both hands are on the wheel.
+t What, then, should we do? The advice is unfashionably simple. Do one thing at a time. Turn off notifications for an hour. Group small jobs, such as answering messages, and deal with them together. You may feel less busy than before, but you will probably get more done.
+q What really happens when we "multitask"? ; We do two things equally well. ; +The brain switches between tasks. ; The brain works faster. = *the brain is in fact switching rapidly between them*
+q How did heavy multitaskers perform in the study? ; Better than others ; The same ; +Worse than others = *performed worse, not better*
+q Which combination is NOT a problem, according to the text? ; +Ironing and listening to the radio ; Driving and phoning ; Writing and answering messages = *iron and listen to the radio*
+q The writer's advice is ___ ; to buy a better phone. ; +to do one thing at a time. ; to work longer hours. = *Do one thing at a time.*
+
+@ B2 | The bridge that danced | Raqsga tushgan ko'prik
+t On the morning of 7 November 1940, a bridge in the American state of Washington tore itself to pieces. The Tacoma Narrows Bridge had been open for only four months. It was elegant, slender and cheap, and even before it was finished, the workers had noticed that the road moved up and down in the wind. Local people gave it a nickname, "Galloping Gertie", and some drove across it just for fun.
+t That morning the wind was blowing at about sixty-five kilometres an hour, which was strong but not extraordinary. Suddenly the movement changed. Instead of rising and falling, the road began to twist, one side going up while the other went down. The twisting grew until steel cables snapped and a huge section fell into the water. No human life was lost. The only victim was a dog that had been left in a car.
+t For years, textbooks explained the collapse as a simple case of resonance, like pushing a child on a swing at exactly the right moment. Engineers now consider this explanation incomplete. The wind did not push the bridge in a steady rhythm. Rather, the bridge's own movement changed the flow of air around it, and that flow, in turn, increased the movement.
+t The disaster was filmed, and the film is still shown to students. Since then, models of large bridges have been tested in wind tunnels before they are built. Failure, it turned out, was an excellent teacher.
+q What had the workers noticed before the opening? ; The steel was weak. ; +The road moved in the wind. ; The cables were too short. = *the road moved up and down in the wind*
+q What was different on the last morning? ; There was a storm of record strength. ; Too many cars were on the bridge. ; +The road began to twist. = *the road began to twist*
+q What do engineers think about the "swing" explanation? ; It is correct. ; +It is not complete. ; It was a joke. = *Engineers now consider this explanation incomplete.*
+q What changed after the disaster? ; Bridges became shorter. ; Dogs were banned from bridges. ; +Models are tested in wind tunnels. = *models of large bridges have been tested in wind tunnels*
+
+@ B2 | Is there life in the soil? | Tuproqda hayot bormi?
+t We tend to treat soil as dirt: something to be washed off our hands and shoes. Yet a single teaspoon of healthy soil may contain more living organisms than there are people on the planet. Most of them are bacteria, invisible to the naked eye, but there are also fungi, tiny worms and insects, all of them busy.
+t Their work is anything but dirty. They break down dead leaves and animals, returning nutrients to plants. They create small spaces through which air and water can move. They also store enormous amounts of carbon that would otherwise be in the atmosphere. In fact, the world's soils hold more carbon than the air and all plants together.
+t Making soil is slow. Depending on the climate, it can take centuries to form a layer just a few centimetres thick. Losing it is quick. When land is left bare after harvest, wind and rain carry the top layer away. Heavy machines press it until nothing can breathe, and too much irrigation can leave salt behind, a problem which farmers in Central Asia know only too well.
+t The good news is that soil can recover if it is given a chance. Some farmers now leave the remains of the previous crop on the field, plough less, and plant so-called cover crops in winter. Their fields may look untidy, but beneath the surface the workers are returning.
+q What is most of the life in soil? ; Worms ; Insects ; +Bacteria = *Most of them are bacteria*
+q What does the text say about carbon? ; Soil has none. ; +Soils hold more of it than air and plants together. ; It kills plants. = *the world's soils hold more carbon than…*
+q What can too much irrigation cause? ; +Salt in the soil ; More worms ; Faster growth of soil = *too much irrigation can leave salt behind*
+q Who are "the workers" in the last sentence? ; Farmers ; Engineers ; +The organisms in the soil = Tuproqdagi mayda jonzotlar.
+
+@ B2 | Why small talk matters | Mayda suhbat nega muhim
+t "Nice weather, isn't it?" Few sentences carry less information, and few are more useful. Many learners of English find small talk pointless, even slightly dishonest. Why ask "How are you?" if you are not interested in the answer?
+t The answer is that small talk is not about its topic. It is a way of testing the water. In a minute or two, both people find out whether the other is friendly, whether they are in a hurry, and what kind of language they use. Only then does it feel safe to move on to business, a problem or a joke. Skipping this stage may seem efficient, but in many English-speaking cultures it can come across as cold.
+t The rules are fairly simple. Choose something you both share: the place, the journey, the event, the queue. Ask open questions rather than ones which can be answered with "yes" or "no". When you are asked something, give a little more than necessary, so that the other person has something to hold on to. "Where are you from?" — "Bukhara. It's an old city, about four hours from the capital by fast train." Avoid salaries, age, religion and politics with people you hardly know.
+t Research also suggests that we underestimate how much we will enjoy it. Commuters who were asked to talk to a stranger expected an awkward journey, yet most of them reported a more pleasant trip than those who sat in silence.
+q What is the real purpose of small talk? ; To exchange information ; +To find out if it is safe to go further ; To pass exams = *It is a way of testing the water.*
+q How can skipping small talk seem? ; Efficient and polite ; Funny ; +Cold = *it can come across as cold*
+q Which question follows the writer's advice? ; "Are you tired?" ; "How much do you earn?" ; +"How was your journey?" = Ochiq savol va umumiy mavzu.
+q What did the commuters discover? ; Strangers are dangerous. ; +Talking was more pleasant than they expected. ; Silence is better. = *most of them reported a more pleasant trip*
+
+@ B2 | Desalination: drinking the sea | Dengiz suvini ichish
+t It is one of the great ironies of our planet that a sailor can die of thirst surrounded by water. Turning seawater into drinking water is an ancient dream, and for a long time it could be done only by boiling the water and collecting the steam, which is simple but requires enormous amounts of energy.
+t Today most new plants use a different method. Seawater is forced under high pressure through a membrane with holes so small that water molecules can pass, but most of the salt cannot. The process, known as reverse osmosis, still needs a lot of power, although modern plants use far less than those of forty years ago. Some countries in the Middle East now obtain most of their drinking water in this way.
+t There are drawbacks. For every litre of fresh water, a plant typically produces more than a litre of very salty liquid called brine. If it is simply poured back into the sea, it sinks to the bottom and can harm the plants and animals living there. The cost, too, remains higher than that of taking water from a river, which makes the technology difficult to afford for poorer regions.
+t Engineers are therefore looking for ways to run plants on solar energy and to extract useful minerals from the brine. Yet many experts point out that the cheapest new source of water is not the sea at all. It is the water we already have but lose through leaking pipes and careless use.
+q What was the problem with the old method? ; It was dangerous. ; +It used a lot of energy. ; The water tasted bad. = *requires enormous amounts of energy*
+q What does the membrane stop? ; Water ; Steam ; +Most of the salt = *water molecules can pass, but most of the salt cannot*
+q Why is brine a problem? ; It is expensive to buy. ; +It can harm sea life. ; It damages the membrane. = *can harm the plants and animals living there*
+q According to many experts, the cheapest new water comes from ___ ; the sea. ; deep wells. ; +wasting less. = *the water we already have but lose*
+
+@ B2 | The art of the apology | Kechirim so'rash san'ati
+t "I'm sorry if anyone was offended." Politicians and celebrities use this sentence so often that it has a name: the non-apology. It contains the word "sorry", but it quietly moves the blame to the listener, who is presented as someone who is too easily hurt.
+t Psychologists who have studied real apologies agree on what makes them work. First, say clearly what you did, without the word "but". "I'm sorry I shouted at you, but you were late" is not an apology; it is an accusation in disguise. Second, accept responsibility. Third, show that you understand the effect of your actions on the other person. Finally, offer to put things right, and say what you will do differently. Of these, accepting responsibility appears to matter most, while asking for forgiveness matters least.
+t Timing is also important. An apology that comes too quickly may sound automatic, as if the speaker only wants the conversation to end. People like to feel that they have been heard before they are asked to forgive.
+t Culture plays a part as well. In some countries a manager who apologises is seen as weak; in others, refusing to do so may cost him his job. In British English "sorry" is used so freely that people may say it when someone else steps on their foot. A learner must therefore listen not only to the word, but also to the music behind it.
+q What is wrong with "I'm sorry if anyone was offended"? ; It is too short. ; +It moves the blame to others. ; It is bad grammar. = *it quietly moves the blame to the listener*
+q Which part of an apology matters most? ; Asking for forgiveness ; +Accepting responsibility ; Speaking quickly = *accepting responsibility appears to matter most*
+q Why can a very quick apology fail? ; People don't hear it. ; It is impolite in Britain. ; +It sounds automatic. = *may sound automatic*
+q What does the example about the foot show? ; The British are rude. ; +"Sorry" does not always mean guilt. ; Feet are important. = Britaniyada *sorry* juda erkin ishlatiladi.
+
+@ B2 | Automation and jobs | Avtomatlashtirish va ish o'rinlari
+t Whenever a new machine enters a factory, the same question follows it through the door: whose job will it take? The fear is old. In the early nineteenth century, English textile workers broke the machines which they believed were destroying their trade. Two centuries later, there are more jobs than ever, but they are not the same jobs, and that is precisely the point.
+t Automation rarely replaces a whole occupation at once. It replaces tasks. When a paper mill installs a modern control system, nobody has to walk along the line opening valves by hand. Someone, however, must understand what the screens are saying, find out why a sensor is lying, and decide what to do at three in the morning when something happens that no programmer imagined. The work moves from the arms to the head.
+t This is good news for those who can make the move and bad news for those who cannot. A fifty-year-old operator may have knowledge which no computer possesses, yet lose his position because nobody has taught him to use one. Studies regularly find that the gains from new technology are shared unequally unless companies and governments invest in training.
+t Perhaps the most useful question, then, is not "Will a machine take my job?" but "Which part of my job could a machine do, and what could I do with the time that is left?" Those who ask it early tend to be the ones who are asked to teach the others.
+q What did some English textile workers do? ; They built machines. ; +They broke machines. ; They moved abroad. = *broke the machines*
+q What does automation usually replace? ; Whole occupations ; Managers ; +Tasks = *It replaces tasks.*
+q Why might an experienced operator lose his position? ; He is lazy. ; +He hasn't been trained to use new technology. ; He costs too little. = *nobody has taught him to use one*
+q The writer thinks that workers should ___ ; refuse new machines. ; change jobs every year. ; +think about which tasks a machine could do. = Oxirgi xatboshi.
+
+@ B2 | The memory of places | Joylar xotirasi
+t Close your eyes and walk through the home in which you grew up. Most people find that they can do this easily, even decades later. They remember which stair creaked, where the matches were kept and how the kitchen smelled in winter. The same people may struggle to recall a telephone number they heard five minutes ago.
+t Our memory for places is exceptionally strong, and people have been taking advantage of it for more than two thousand years. Greek and Roman speakers, who had no slides to read from, used a technique now called the "memory palace". They imagined a familiar building and placed one idea in each room, often in the form of a strange or funny picture. While speaking, they simply walked through the building in their mind and found each idea waiting for them.
+t Modern memory champions use exactly the same method to learn the order of a pack of cards in less than a minute. Brain scans suggest that most of them do not have unusual brains. They have unusual habits. In one study, ordinary people who practised the technique for six weeks improved dramatically, and much of the improvement was still there months later.
+t You can try it with your next shopping list. Put a talking fish on your sofa, pour rice into your shoes and let eggs roll down the stairs. The more ridiculous the picture, the harder it is to forget. Just be careful when you describe your method to other customers.
+q What do most people remember easily? ; Telephone numbers ; +Their childhood home ; Shopping lists = *they can do this easily, even decades later*
+q Why did ancient speakers need the technique? ; +They had no slides. ; They couldn't read. ; They had bad memories. = *who had no slides to read from*
+q What is special about memory champions? ; Their brains ; Their age ; +Their habits = *They have unusual habits.*
+q What kind of picture works best? ; A beautiful one ; +A ridiculous one ; A small one = *The more ridiculous the picture, the harder it is to forget.*
+
+@ B2 | Reading the weather | Ob-havoni o'qish
+t In 1961 a scientist named Edward Lorenz was running a simple model of the weather on an early computer. Wanting to look at one result again, he typed in a number from a printout and went for a cup of coffee. When he came back, the forecast was completely different from the first one. The machine was not broken. The printout had shown the number as 0.506, while the computer had been using 0.506127.
+t A difference that small should not have mattered, but it did. Lorenz had discovered that in some systems tiny changes at the beginning lead to huge differences later. He later asked, half seriously, whether the flap of a butterfly's wings in Brazil could set off a tornado in Texas. The phrase "the butterfly effect" was born.
+t This is the reason why forecasts become less reliable with every day. We can never measure the air at every point on Earth, so there is always a small error at the start, and it grows. A forecast for tomorrow is now right most of the time, and a five-day forecast is about as good as a three-day one was a few decades ago. Beyond roughly two weeks, however, a detailed daily forecast is impossible, no matter how powerful the computer is.
+t Meteorologists have turned this weakness into a tool. They run the model many times with slightly different starting numbers. If most of the results agree, they can be confident. If the results go in all directions, they honestly tell us that the future is uncertain. It is a habit from which other experts might learn.
+q Why were the two forecasts different? ; The computer was broken. ; +The starting numbers were slightly different. ; The weather changed. = *0.506 … 0.506127*
+q What does the "butterfly effect" mean? ; Butterflies cause storms. ; +Small changes can have huge results. ; Forecasts are always wrong. = *tiny changes at the beginning lead to huge differences later*
+q What is impossible, according to the text? ; +A detailed daily forecast for next month ; A forecast for tomorrow ; A five-day forecast = *Beyond roughly two weeks … impossible*
+q Why do meteorologists run the model many times? ; To save money ; To test the computer ; +To see how certain the forecast is = *If most of the results agree, they can be confident.*
+
+@ B2 | Languages that are disappearing | Yo'qolib borayotgan tillar
+t There are roughly seven thousand languages in the world today, and linguists fear that around half of them could fall silent by the end of this century. A language rarely dies because its speakers do. It dies because parents, wishing the best for their children, stop using it at home and choose a language that promises school, work and money.
+t Does it matter? Some would argue that it doesn't: the fewer languages there are, the easier it is for people to understand each other. But a language is more than a set of labels for things. The names which a small community gives to plants, winds or kinds of snow often contain knowledge that has been collected over centuries and has never been written down. When the last speaker dies, a library burns.
+t There are also reasons for hope. Hebrew, which for many centuries had been used mainly for prayer and writing, became an everyday language again. In New Zealand, Maori grandparents began to teach small children in special nurseries called "language nests", and the idea has since spread to other countries. Smartphones, often blamed for killing small languages, are now used to record them.
+t What seems to make the difference is not the number of speakers but their attitude. A language with a few thousand proud speakers may be safer than one with a hundred thousand who are ashamed of it. Nor does learning a big language mean giving up a small one. Children are perfectly able to grow up with two, or even three.
+q Why do languages usually die? ; Their speakers die. ; Governments ban them. ; +Parents stop using them with children. = *parents … stop using it at home*
+q What does "a library burns" mean? ; Books are destroyed. ; +A lot of knowledge is lost. ; Schools are closed. = Og'zaki bilim yo'qoladi.
+q What are "language nests"? ; Apps ; +Nurseries where grandparents teach children ; Libraries = *special nurseries*
+q What matters most for the future of a language? ; The number of speakers ; The number of books ; +The attitude of its speakers = *not the number of speakers but their attitude*
+
+@ B2 | The price of free | Bepulning narxi
+t The word "free" does something strange to us. In a well-known experiment, researchers offered people two kinds of chocolate: an excellent one for fifteen cents and an ordinary one for one cent. Most people chose the better chocolate. Then both prices were reduced by a single cent, so that the excellent one cost fourteen cents and the ordinary one nothing. The difference between them was exactly the same as before, yet this time most people took the free one.
+t Shops have understood this for a long time. "Buy two, get one free" sells far better than "33 percent off", although the arithmetic is identical. Customers will add a pair of socks they do not need to their basket in order to get free delivery, and pay more for the socks than the delivery would have cost.
+t Online, the word deserves even more attention. Many of the services we use every day charge us nothing, but running them costs a fortune. Somebody has to pay, and usually it is the advertisers. What they are buying is our time and information about what we like, where we go and what worries us at night.
+t None of this means that free things are bad. A library is free, and so is good advice from a friend. It only means that when a price disappears, we should ask one extra question before saying yes: if I am not paying with money, what am I paying with?
+q What happened when the ordinary chocolate became free? ; Nobody wanted it. ; +Most people chose it. ; People bought both. = *this time most people took the free one*
+q Why do some customers buy socks they don't need? ; +To get free delivery ; Because they are cheap ; As a present = *in order to get free delivery*
+q Who usually pays for free online services? ; The government ; Nobody ; +Advertisers = *usually it is the advertisers*
+q What is the writer's advice? ; Never take free things. ; +Ask what you are really paying with. ; Always pay with money. = Oxirgi gap.

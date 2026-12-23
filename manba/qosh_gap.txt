@@ -1,0 +1,432 @@
+@ 1
+s This is a {pen}. = Bu ruchka.
+s This is my {window}. = Bu mening derazam.
+s The water is {very} good. = Suv juda yaxshi.
+s This {word} is new. = Bu so'z yangi.
+s My name is {Sarah}. = Mening ismim Sara.
+s I think this is a {letter}. = Menimcha, bu harf.
+s {Three} books and a pen. = Uchta kitob va bitta ruchka.
+s Please {spell} the word. = Iltimos, so'zni harflab ayting.
+@ 2
+s Hello, I {am} Bobur. = Salom, men Boburman.
+s You {are} a good student. = Siz yaxshi talabasiz.
+s We {are} tired today. = Biz bugun charchaganmiz.
+s I am {not} a teacher. = Men o'qituvchi emasman.
+s {Are} you happy? = Xursandmisiz?
+s {Sorry}, I am tired. = Kechirasiz, men charchaganman.
+s Yes, I {am}. = Ha, shunday.
+s Goodbye and {thank} you! = Xayr va rahmat!
+@ 3
+s She {is} my friend. = U mening dugonam.
+s Ali {is} a driver. = Ali haydovchi.
+s {Is} he from Samarkand? = U Samarqanddanmi?
+s They {are} from this country. = Ular shu mamlakatdan.
+s It {is} a big city. = Bu katta shahar.
+s He {isn't} married. = U uylanmagan.
+s Where {is} your doctor from? = Shifokoringiz qayerdan?
+s {Are} they engineers? = Ular muhandismi?
+@ 4
+s It is {an} umbrella. = Bu soyabon.
+s These {are} my keys. = Bular mening kalitlarim.
+s He is {a} doctor. = U shifokor.
+s The {watches} are new. = Qo'l soatlari yangi.
+s It is a big {box}. = Bu katta quti.
+s Two {children} and three chairs. = Ikkita bola va uchta stul.
+s She is {an} engineer. = U muhandis.
+s The {tables} are old. = Stollar eski.
+@ 5
+s {These} are my books. = Bular mening kitoblarim.
+s How much {is} that bag? = Anavi sumka qancha turadi?
+s {Those} shirts are very expensive. = Anavi ko'ylaklar juda qimmat.
+s The price {is} fifty dollars. = Narxi ellik dollar.
+s This shop {is} cheap. = Bu do'kon arzon.
+s {That} is not my phone. = Anavi mening telefonim emas.
+s How much {are} those bags? = Anavi sumkalar qancha turadi?
+s I am here to {buy} shoes. = Men poyabzal sotib olgani keldim.
+@ 6
+s My father {has} a car. = Otamning mashinasi bor.
+s We {have} two children. = Bizning ikkita farzandimiz bor.
+s {Her} husband is an engineer. = Uning eri muhandis.
+s My {brother's} wife is young. = Akamning xotini yosh.
+s {Their} house is very old. = Ularning uyi juda eski.
+s My sister {has} three daughters. = Opamning uchta qizi bor.
+s {Our} grandmother is seventy. = Buvimiz yetmish yoshda.
+s What is {his} job? = Uning ishi nima?
+@ 7
+s There {are} two bedrooms. = Ikkita yotoqxona bor.
+s There {is} a table in the kitchen. = Oshxonada stol bor.
+s {Is} there a lamp on the wall? = Devorda chiroq bormi?
+s The keys are {on} the fridge. = Kalitlar muzlatgich ustida.
+s There {aren't} any chairs in this room. = Bu xonada stul yo'q.
+s My shoes are {under} the bed. = Poyabzalim karavot tagida.
+s The bathroom is {next} to the bedroom. = Hammom yotoqxona yonida.
+s There is a big window {in} our house. = Uyimizda katta deraza bor.
+@ 8
+s I {get} up early every day. = Men har kuni erta turaman.
+s We {go} to work by bus. = Biz ishga avtobusda boramiz.
+s They {have} lunch at one o'clock. = Ular soat birda tushlik qilishadi.
+s I {don't} work in the evening. = Men kechqurun ishlamayman.
+s You {sleep} very late. = Siz juda kech uxlaysiz.
+s I {have} tea every morning. = Men har kuni ertalab choy ichaman.
+s We {don't} have breakfast at home. = Biz uyda nonushta qilmaymiz.
+s My parents {come} here every week. = Ota-onam har hafta shu yerga kelishadi.
+@ 9
+s My wife {works} at a school. = Xotinim maktabda ishlaydi.
+s He {finishes} work at five. = U ishni beshda tugatadi.
+s She {doesn't} live in Tashkent. = U Toshkentda yashamaydi.
+s My son {reads} every evening. = O'g'lim har kuni kechqurun kitob o'qiydi.
+s The office {opens} at nine. = Ofis to'qqizda ochiladi.
+s He {has} a good job. = Uning ishi yaxshi.
+s My mother {helps} me every week. = Onam menga har hafta yordam beradi.
+s Sardor {doesn't} teach English. = Sardor ingliz tilidan dars bermaydi.
+@ 10
+s {Do} you have a question? = Savolingiz bormi?
+s What time {does} he get up? = U soat nechada turadi?
+s How often {do} you read? = Siz qanchalik tez-tez kitob o'qiysiz?
+s I {never} work at the weekend. = Men dam olish kunlari hech qachon ishlamayman.
+s She is {always} busy. = U har doim band.
+s Where {do} your parents live? = Ota-onangiz qayerda yashaydi?
+s {Does} she have free time? = Uning bo'sh vaqti bormi?
+s We {usually} have dinner at seven. = Biz odatda yettida kechki ovqat qilamiz.
+@ 11
+s My son {can} swim. = O'g'lim suza oladi.
+s I can't {open} this door. = Men bu eshikni ocha olmayapman.
+s {Can} she drive? = U mashina hayday oladimi?
+s He can {write} in English. = U inglizcha yoza oladi.
+s You sing very {well}. = Siz juda yaxshi kuylaysiz.
+s She can speak three {languages}. = U uchta tilda gapira oladi.
+s Can you {cook} plov? = Palov pishira olasizmi?
+s I {can} understand you now. = Endi sizni tushuna olaman.
+@ 12
+s Would you {like} some tea? = Choy ichasizmi?
+s We don't have {any} bread. = Bizda non yo'q.
+s There are {some} eggs in the fridge. = Muzlatgichda tuxum bor.
+s I would like {some} fruit, please. = Menga meva bering, iltimos.
+s Can we have the {menu}, please? = Menyuni bersangiz, iltimos.
+s Do you want {any} sugar? = Shakar kerakmi?
+s This {soup} needs salt. = Bu sho'rvaga tuz kerak.
+s Two {cups} of coffee, please. = Ikki piyola qahva bering, iltimos.
+@ 13
+s What {is} he doing? = U nima qilyapti?
+s My children {are} playing outside. = Bolalarim tashqarida o'ynayapti.
+s She is {wearing} a new shirt. = U yangi ko'ylak kiyib olgan.
+s I {am} not listening to music. = Men musiqa tinglamayapman.
+s Are you {waiting} for me? = Meni kutyapsizmi?
+s We are {having} lunch at the moment. = Biz hozir tushlik qilyapmiz.
+s The bus {is} coming. = Avtobus kelyapti.
+s Why {are} you running? = Nega yuguryapsiz?
+@ 14
+s Go {straight} for two minutes. = Ikki daqiqa to'g'ri yuring.
+s Please help {her}. = Iltimos, unga yordam bering.
+s The station is on the {left}. = Vokzal chap tomonda.
+s I see {them} every day. = Men ularni har kuni ko'raman.
+s {Don't} turn left here. = Bu yerda chapga burilmang.
+s Is the bank {far} from here? = Bank bu yerdan uzoqmi?
+s Look at the {map}, please. = Iltimos, xaritaga qarang.
+s Can you tell {me} the way? = Menga yo'lni aytib bera olasizmi?
+@ 15
+s I love {walking} in the evening. = Men kechqurun sayr qilishni yaxshi ko'raman.
+s Do you like {cooking}? = Ovqat pishirishni yoqtirasizmi?
+s {Let's} go to the cinema. = Keling, kinoga boramiz.
+s My brother hates {getting} up early. = Akam erta turishni yomon ko'radi.
+s Let's play {together}. = Keling, birga o'ynaymiz.
+s This game is {boring}. = Bu o'yin zerikarli.
+s What is your {favourite} film? = Eng sevimli filmingiz qaysi?
+s We like {listening} to music. = Biz musiqa tinglashni yoqtiramiz.
+@ 16
+s It {was} very cold last night. = Kecha tunda juda sovuq edi.
+s We {were} tired after the party. = Bazmdan keyin charchagan edik.
+s {Was} he at work yesterday? = U kecha ishda edimi?
+s My father {was} a driver. = Otam haydovchi bo'lgan.
+s The children {weren't} at school. = Bolalar maktabda emas edi.
+s Where {were} you last week? = O'tgan hafta qayerda edingiz?
+s My birthday {was} three days ago. = Tug'ilgan kunim uch kun oldin edi.
+s The holiday {wasn't} long. = Ta'til uzoq emas edi.
+@ 17
+s We {visited} our grandmother last week. = Biz o'tgan hafta buvimizni ko'rgani bordik.
+s He {worked} until ten o'clock. = U soat o'ngacha ishladi.
+s I {watched} a film last night. = Men kecha tunda film ko'rdim.
+s The rain {stopped} suddenly. = Yomg'ir birdan to'xtadi.
+s She {tried} to help me. = U menga yordam berishga harakat qildi.
+s They {played} football after school. = Ular maktabdan keyin futbol o'ynashdi.
+s I {studied} English for two hours. = Men ikki soat ingliz tilini o'rgandim.
+s We {walked} in the park. = Biz bog'da sayr qildik.
+@ 18
+s I {ate} breakfast at seven. = Men yettida nonushta qildim.
+s He {took} my umbrella. = U mening soyabonimni oldi.
+s We {left} the house early. = Biz uydan erta chiqdik.
+s She {made} a cake for the party. = U bazm uchun tort tayyorladi.
+s I {knew} the answer. = Men javobni bilardim.
+s They {got} married last year. = Ular o'tgan yili turmush qurishdi.
+s My son {came} home at three. = O'g'lim uchda uyga keldi.
+s I {lost} my keys yesterday. = Men kecha kalitlarimni yo'qotdim.
+@ 19
+s {Did} you see my phone? = Telefonimni ko'rdingizmi?
+s I didn't {buy} the tickets. = Men chiptalarni sotib olmadim.
+s What {did} they say? = Ular nima deyishdi?
+s She didn't {come} to work yesterday. = U kecha ishga kelmadi.
+s Did you {sleep} well? = Yaxshi uxladingizmi?
+s Why {did} he leave early? = U nega erta ketdi?
+s We {didn't} have a problem. = Bizda muammo bo'lmadi.
+s How {did} you find this place? = Bu joyni qanday topdingiz?
+@ 20
+s He is {going} to change his job. = U ishini o'zgartirmoqchi.
+s We are going to {build} a new house. = Biz yangi uy qurmoqchimiz.
+s I'm not going to {sell} my car. = Men mashinamni sotmoqchi emasman.
+s Are they {going} to move abroad? = Ular chet elga ko'chishmoqchimi?
+s She is going to {start} a new course. = U yangi kursni boshlamoqchi.
+s When are you going to {call} him? = Unga qachon qo'ng'iroq qilmoqchisiz?
+s Look! The bus is going to {stop}. = Qarang! Avtobus to'xtamoqchi.
+s We are going to {save} some money. = Biz ozgina pul yig'moqchimiz.
+@ 21
+s Don't worry, I {will} carry it. = Xavotir olmang, uni men ko'taraman.
+s It {won't} be easy. = Bu oson bo'lmaydi.
+s Maybe we will {see} them later. = Balki ularni keyinroq ko'rarmiz.
+s I'll {open} the window for you. = Sizga derazani ochib beraman.
+s Will he {be} ready by six? = U oltigacha tayyor bo'ladimi?
+s I hope the weather will {be} good. = Umid qilamanki, ob-havo yaxshi bo'ladi.
+s She {will} never forget this day. = U bu kunni hech qachon unutmaydi.
+s Who {will} help us? = Bizga kim yordam beradi?
+@ 22
+s My bag is {heavier} than yours. = Mening sumkam siznikidan og'irroq.
+s This road is {safer} at night. = Bu yo'l kechasi xavfsizroq.
+s Your English is {better} than mine. = Ingliz tilingiz menikidan yaxshiroq.
+s Is your new job {easier}? = Yangi ishingiz osonroqmi?
+s The bus is {slower} than the train. = Avtobus poyezddan sekinroq.
+s My room is {smaller} than my brother's. = Mening xonam akamnikidan kichikroq.
+s This film is {worse} than the book. = Bu film kitobidan yomonroq.
+s She isn't as tall {as} her sister. = U opasichalik baland emas.
+@ 23
+s This is the {cheapest} shop in the city. = Bu shahardagi eng arzon do'kon.
+s Who is the {youngest} in your family? = Oilangizda eng yoshi kim?
+s It was the {best} film of the year. = Bu yilning eng yaxshi filmi edi.
+s What is the {most} difficult language? = Eng qiyin til qaysi?
+s He is one of the {strongest} men here. = U bu yerdagi eng kuchli erkaklardan biri.
+s January is the {coldest} month. = Yanvar eng sovuq oy.
+s That was the {happiest} day of my life. = Bu hayotimning eng baxtli kuni edi.
+s This is the {worst} coffee in town. = Bu shahardagi eng yomon qahva.
+@ 24
+s There are too {many} people here. = Bu yerda odam haddan tashqari ko'p.
+s I only have a {little} time. = Vaqtim ozgina, xolos.
+s How {much} sugar do you want? = Qancha shakar xohlaysiz?
+s She bought a {few} apples. = U bir nechta olma sotib oldi.
+s We need a lot {of} water. = Bizga ko'p suv kerak.
+s This shirt isn't big {enough}. = Bu ko'ylak yetarlicha katta emas.
+s Do you have this in a bigger {size}? = Bundan kattaroq o'lchami bormi?
+s He sells {fruit} at the market. = U bozorda meva sotadi.
+@ 25
+s You {should} drink more water. = Ko'proq suv ichishingiz kerak.
+s I {have} to get up early tomorrow. = Ertaga erta turishim shart.
+s He {shouldn't} work so late. = U bunchalik kech ishlamasligi kerak.
+s You {must} wear a helmet here. = Bu yerda kaska kiyish shart.
+s Do I {have} to come on Saturday? = Shanba kuni kelishim shartmi?
+s You {mustn't} smoke in the hospital. = Kasalxonada chekish mumkin emas.
+s We {should} rest for an hour. = Bir soat dam olishimiz kerak.
+s She {doesn't} have to cook today. = U bugun ovqat pishirishi shart emas.
+@ 26
+s We were {having} dinner when the lights went off. = Chiroq o'chganda biz kechki ovqat qilayotgan edik.
+s What {were} they talking about? = Ular nima haqida gaplashishayotgan edi?
+s I {was} driving home at that time. = O'sha paytda men uyga haydab ketayotgan edim.
+s It {wasn't} raining in the morning. = Ertalab yomg'ir yog'mayotgan edi.
+s The phone {rang} while I was sleeping. = Men uxlayotganimda telefon jiringladi.
+s She was {reading} when I came in. = Men kirganimda u kitob o'qiyotgan edi.
+s They were {working} all night. = Ular tun bo'yi ishlayotgan edi.
+s He hurt his back while he was {moving} a table. = U stol ko'chirayotganda belini og'ritib oldi.
+@ 27
+s I have {been} here many times. = Men bu yerda ko'p marta bo'lganman.
+s She has never {driven} a car. = U hech qachon mashina haydamagan.
+s Have you ever {met} a famous person? = Hech mashhur odamni uchratganmisiz?
+s We have {tried} this food before. = Biz bu taomni avval tatib ko'rganmiz.
+s He has {read} this book twice. = U bu kitobni ikki marta o'qigan.
+s I have never {seen} the sea. = Men hech qachon dengizni ko'rmaganman.
+s Has she ever {worked} abroad? = U hech chet elda ishlaganmi?
+s It is the best film I have {ever} seen. = Bu men ko'rgan eng zo'r film.
+@ 28
+s The train has {just} left. = Poyezd hozirgina ketdi.
+s I haven't {finished} my report yet. = Men hisobotimni hali tugatmadim.
+s He has {already} paid the bill. = U hisobni allaqachon to'ladi.
+s We have been married {for} twelve years. = Turmush qurganimizga o'n ikki yil bo'ldi.
+s She has lived here {since} April. = U apreldan beri shu yerda yashaydi.
+s Has the news {arrived} yet? = Xabar yetib keldimi?
+s I {haven't} seen my neighbour today. = Men bugun qo'shnimni ko'rmadim.
+s They are {still} waiting for an answer. = Ular hali ham javob kutishyapti.
+@ 29
+s I {started} this job in 2020. = Men bu ishni 2020-yilda boshlaganman.
+s She {has} worked here since March. = U martdan beri shu yerda ishlaydi.
+s We {had} an interview last Monday. = O'tgan dushanba kuni suhbatimiz bo'ldi.
+s The manager has {changed} the plan twice. = Menejer rejani ikki marta o'zgartirdi.
+s He {quit} his job two months ago. = U ikki oy oldin ishidan bo'shadi.
+s Have you ever {hired} a new employee? = Hech yangi xodim yollaganmisiz?
+s My skills have {improved} a lot this year. = Bu yil malakam ancha oshdi.
+s When did she {become} a manager? = U qachon menejer bo'ldi?
+@ 30
+s I have been {learning} to drive since May. = Men maydan beri mashina haydashni o'rganyapman.
+s What have you been {doing} all day? = Kun bo'yi nima qilyapsiz?
+s She is tired because she has been {painting} the walls. = U devorlarni bo'yayotgani uchun charchagan.
+s They have {been} waiting for you for two hours. = Ular sizni ikki soatdan beri kutishyapti.
+s He hasn't been {sleeping} well recently. = U so'nggi paytlarda yaxshi uxlamayapti.
+s How long has it {been} snowing? = Qor qachondan beri yog'yapti?
+s We have been {working} on this project for a month. = Biz bu loyiha ustida bir oydan beri ishlayapmiz.
+s I have been {searching} for my passport all morning. = Ertalabdan beri pasportimni qidiryapman.
+@ 31
+s If you {are} late, we will start without you. = Kechiksangiz, sizsiz boshlaymiz.
+s I will buy it if they {give} a discount. = Chegirma berishsa, uni sotib olaman.
+s Call me as soon {as} you get home. = Uyga yetishingiz bilan menga qo'ng'iroq qiling.
+s If I {drink} coffee at night, I can't sleep. = Kechasi qahva ichsam, uxlay olmayman.
+s We {won't} finish unless we hurry. = Shoshilmasak, tugata olmaymiz.
+s If the machine {stops}, press this button. = Dastgoh to'xtasa, bu tugmani bosing.
+s You can stay here until the rain {stops}. = Yomg'ir to'xtaguncha shu yerda turishingiz mumkin.
+s What will happen if we {waste} water? = Suvni isrof qilsak, nima bo'ladi?
+@ 32
+s If I {won} the lottery, I would build a school. = Lotereyada yutsam, maktab qurdirardim.
+s If she {lived} here, we would meet every day. = U shu yerda yashasa, har kuni uchrashardik.
+s I {would} travel more if I had more money. = Pulim ko'proq bo'lsa, ko'proq sayohat qilardim.
+s If I {were} the president, I would build more roads. = Prezident bo'lsam, ko'proq yo'l qurardim.
+s What {would} you buy if you were rich? = Boy bo'lsangiz, nima sotib olardingiz?
+s If it {weren't} so cold, we could walk. = Bunchalik sovuq bo'lmasa, piyoda yurardik.
+s He would {help} you if you were honest with him. = Unga rostini aytsangiz, yordam berardi.
+s I wouldn't {lend} him any money. = Men unga pul qarz bermasdim.
+@ 33
+s The woman {who} lives next door is a nurse. = Qo'shni uyda yashaydigan ayol hamshira.
+s This is the phone {that} I bought yesterday. = Bu men kecha sotib olgan telefon.
+s I know a man {whose} brother is a pilot. = Men akasi uchuvchi bo'lgan odamni bilaman.
+s That is the factory {where} my father worked. = Bu otam ishlagan zavod.
+s A map is a thing {that} helps you find the way. = Xarita yo'l topishga yordam beradigan narsa.
+s The film {which} we saw was boring. = Biz ko'rgan film zerikarli edi.
+s People {who} travel a lot learn quickly. = Ko'p sayohat qiladigan odamlar tez o'rganadi.
+s Do you remember the day {when} we met? = Uchrashgan kunimizni eslaysizmi?
+@ 34
+s This bridge {was} designed by a young engineer. = Bu ko'prikni yosh muhandis loyihalagan.
+s Glass is {made} from sand. = Shisha qumdan yasaladi.
+s The machines {are} checked every day. = Dastgohlar har kuni tekshiriladi.
+s My car was {stolen} last night. = Kecha tunda mashinam o'g'irlandi.
+s The results will be {sent} by email. = Natijalar elektron pochta orqali yuboriladi.
+s The office is {cleaned} every evening. = Ofis har kuni kechqurun tozalanadi.
+s Gold was {discovered} here a century ago. = Bu yerda bir asr oldin oltin topilgan.
+s The door must be {closed} at night. = Kechasi eshik yopilgan bo'lishi shart.
+@ 35
+s She suggested {taking} a taxi. = U taksi olishni taklif qildi.
+s I forgot {to} lock the door. = Eshikni qulflashni unutibman.
+s He refused {to} answer my question. = U savolimga javob berishdan bosh tortdi.
+s Would you mind {waiting} a minute? = Bir daqiqa kutib tursangiz maylimi?
+s We managed {to} finish on time. = Biz o'z vaqtida tugatishga ulgurdik.
+s You should avoid {driving} at night. = Kechasi mashina haydashdan saqlanishingiz kerak.
+s My goal is {to} speak fluently. = Maqsadim ravon gapirish.
+s Thank you for {helping} me with the move. = Ko'chishda yordam berganingiz uchun rahmat.
+@ 36
+s He {said} that he had lost his keys. = U kalitlarini yo'qotganini aytdi.
+s She {told} me not to worry. = U menga xavotir olmaslikni aytdi.
+s I asked him where he {was} going. = Men undan qayerga ketayotganini so'radim.
+s They said they {would} come the following day. = Ular ertasi kuni kelishlarini aytishdi.
+s He admitted that he {had} made a mistake. = U xato qilganini tan oldi.
+s The police {warned} us about the road. = Politsiya bizni yo'l haqida ogohlantirdi.
+s She asked {whether} the shop was open. = U do'kon ochiq yoki yo'qligini so'radi.
+s My boss told me {to} finish the report. = Boshlig'im hisobotni tugatishimni aytdi.
+@ 37
+s There {used} to be a cinema here. = Bu yerda avvallari kinoteatr bor edi.
+s I didn't {use} to like coffee. = Avvallari qahvani yoqtirmasdim.
+s She is used to {getting} up early. = U erta turishga o'rganib qolgan.
+s It took me a year to get used to {living} here. = Bu yerda yashashga ko'nikishim bir yil oldi.
+s My father used {to} tell us stories. = Otam bizga avvallari ertak aytib berardi.
+s Where did you {use} to live? = Avvallari qayerda yashardingiz?
+s We are not used to this {weather}. = Biz bunday ob-havoga o'rganmaganmiz.
+s I used to {play} here in my childhood. = Bolaligimda shu yerda o'ynardim.
+@ 38
+s You {must} be hungry after the journey. = Yo'ldan keyin qorningiz och bo'lsa kerak.
+s They {might} not come tonight. = Ular bugun kechqurun kelmasligi mumkin.
+s He {can't} be at home, the lights are off. = U uyda bo'lishi mumkin emas, chiroqlar o'chiq.
+s Someone {must} have taken my bag. = Kimdir sumkamni olib ketgan bo'lsa kerak.
+s She {could} be right about this. = U bu borada haq bo'lishi mumkin.
+s I {may} have left my phone in the taxi. = Telefonimni taksida qoldirgan bo'lishim mumkin.
+s There {must} be a mistake here. = Bu yerda xato bo'lsa kerak.
+s It {can't} have been easy for you. = Bu sizga oson bo'lmagan bo'lsa kerak.
+@ 39
+s He plays {the} piano very well. = U pianinoni juda yaxshi chaladi.
+s She goes to {school} by bus. = U maktabga avtobusda boradi.
+s {The} book you gave me is great. = Menga bergan kitobingiz zo'r ekan.
+s We live near {the} river. = Biz daryo yaqinida yashaymiz.
+s {Children} need love and time. = Bolalarga mehr va vaqt kerak.
+s My brother is in {hospital}. = Akam kasalxonada yotibdi.
+s It is {an} hour from here to the airport. = Bu yerdan aeroportgacha bir soatlik yo'l.
+s {The} rich should help the poor. = Boylar kambag'allarga yordam berishi kerak.
+@ 40
+s Can you turn {on} the light, please? = Iltimos, chiroqni yoqib bera olasizmi?
+s I need to find {out} the price. = Narxini bilishim kerak.
+s Carry {on}, I am listening. = Davom eting, eshityapman.
+s He set {up} his own company. = U o'z kompaniyasini ochdi.
+s We ran {out} of petrol on the road. = Yo'lda benzinimiz tugab qoldi.
+s Don't put it {off} until tomorrow. = Buni ertaga qoldirmang.
+s She {picked} up English in a year. = U ingliz tilini bir yilda o'rganib oldi.
+s I gave {up} sugar last month. = O'tgan oy shakardan voz kechdim.
+@ 41
+s I {had} never seen snow before that day. = O'sha kungacha hech qachon qor ko'rmagan edim.
+s When we got there, the shop had already {closed}. = Biz yetib borganimizda do'kon allaqachon yopilgan edi.
+s She had {locked} the door before she left. = U ketishidan oldin eshikni qulflagan edi.
+s He told us that he had {lost} his luggage. = U yukini yo'qotganini aytdi.
+s We were late because we had {missed} the train. = Poyezdga ulgurmaganimiz uchun kechikdik.
+s I {had} been driving for six hours when I stopped. = To'xtaganimda olti soatdan beri haydayotgan edim.
+s Meanwhile, my wife had {called} the police. = Bu orada xotinim politsiyaga qo'ng'iroq qilgan ekan.
+s By the time I {arrived}, everyone had gone. = Men yetib borguncha hamma ketib bo'lgan edi.
+@ 42
+s I wish I {could} speak English fluently. = Qaniydi, ingliz tilida ravon gapira olsam.
+s If you had asked, I would {have} helped you. = So'raganingizda, yordam bergan bo'lardim.
+s We should have {taken} a taxi. = Taksi olishimiz kerak edi.
+s I wish I had {listened} to your advice. = Qaniydi, maslahatingizga quloq solgan bo'lsam.
+s If he {had} driven carefully, he wouldn't have had an accident. = Ehtiyot bo'lib haydaganida, avariyaga uchramasdi.
+s You {shouldn't} have told him the secret. = Sirni unga aytmasligingiz kerak edi.
+s I wish it {weren't} so expensive. = Qaniydi, bunchalik qimmat bo'lmasa.
+s They would have {won} if they had tried harder. = Ko'proq harakat qilishganida, yutishardi.
+@ 43
+s I need to have my hair {cut}. = Sochimni oldirishim kerak.
+s We had the roof {repaired} last summer. = O'tgan yozda tomni ta'mirlatdik.
+s She got her husband {to} paint the kitchen. = U eriga oshxonani bo'yatdi.
+s The road is {expected} to open in June. = Yo'l iyunda ochilishi kutilmoqda.
+s He is {considered} the best doctor in the city. = U shahardagi eng yaxshi shifokor hisoblanadi.
+s My boss made me {work} on Saturday. = Boshlig'im meni shanba kuni ishlatdi.
+s How often do you have your car {serviced}? = Mashinangizga qanchalik tez-tez texnik xizmat ko'rsattirasiz?
+s Ten people were {reported} missing. = O'n kishi bedarak yo'qolgani xabar qilindi.
+@ 44
+s {Although} it was late, nobody wanted to go home. = Kech bo'lsa ham, hech kim uyga ketishni xohlamasdi.
+s He was ill. {Therefore}, he couldn't come. = U kasal edi. Shuning uchun kela olmadi.
+s We were late {because} of the traffic. = Tirbandlik tufayli kechikdik.
+s She works hard, {whereas} her brother is lazy. = U tirishqoq, akasi esa dangasa.
+s {Despite} his age, he runs every day. = Yoshiga qaramay, u har kuni yuguradi.
+s The job is interesting. {Moreover}, it is well paid. = Ish qiziqarli. Buning ustiga, maoshi yaxshi.
+s I took notes in {order} to remember everything. = Hammasini eslab qolish uchun yozib oldim.
+s The phone is cheap. {However}, the camera is bad. = Telefon arzon. Biroq kamerasi yomon.
+@ 45
+s I will be {working} when you arrive. = Siz kelganingizda men ishlayotgan bo'laman.
+s They will have {built} the bridge by 2030. = Ular ko'prikni 2030-yilgacha qurib bo'lishadi.
+s Will you have {finished} by five o'clock? = Soat beshgacha tugatib bo'lasizmi?
+s My father will {retire} next year. = Otam kelasi yili nafaqaga chiqadi.
+s Prices are {likely} to increase this winter. = Bu qish narxlar oshishi mumkin.
+s In ten years, we will be {using} more solar energy. = O'n yildan keyin ko'proq quyosh energiyasidan foydalanayotgan bo'lamiz.
+s The deadline is {on} Friday, not Monday. = Oxirgi muddat dushanba emas, juma.
+s She won't have {read} the whole report by then. = U o'sha paytgacha butun hisobotni o'qib bo'lmaydi.
+@ 46
+s Can you tell me how much this {costs}? = Bu qancha turishini ayta olasizmi?
+s I wonder {if} this seat is free. = Bu joy bo'shmikan?
+s It's a lovely day, {isn't} it? = Ajoyib kun, shunday emasmi?
+s You have met my wife, {haven't} you? = Xotinim bilan tanishsiz, to'g'rimi?
+s I would {like} to make a complaint. = Men shikoyat qilmoqchiman.
+s Would it be possible to {change} my reservation? = Bron qilganimni o'zgartirsa bo'ladimi?
+s Do you know where the manager {is}? = Menejer qayerdaligini bilasizmi?
+s By the {way}, how is your mother? = Aytgancha, onangiz qalay?
+@ 47
+s She {takes} part in every competition. = U har bir musobaqada qatnashadi.
+s Don't worry, {take} your time. = Xavotir olmang, shoshilmang.
+s He {did} his best, but he failed. = U qo'lidan kelganini qildi, lekin uddalay olmadi.
+s I feel a bit {under} the weather today. = Bugun sal tobim yo'q.
+s We eat out once in a blue {moon}. = Biz tashqarida juda kam ovqatlanamiz.
+s His success was {unbelievable}. = Uning muvaffaqiyati aql bovar qilmas edi.
+s That was a {careless} mistake. = Bu e'tiborsizlik tufayli qilingan xato edi.
+s Can you {do} me a favour? = Menga bir yaxshilik qila olasizmi?
+@ 48
+s From my point of {view}, the plan is fair. = Mening nuqtai nazarimcha, reja adolatli.
+s I couldn't {agree} more. = To'liq qo'shilaman.
+s I'm afraid I {disagree} with you. = Afsuski, siz bilan qo'shila olmayman.
+s You will gain {confidence} if you keep speaking. = Gapirishda davom etsangiz, ishonchingiz ortadi.
+s It {depends} on how much time we have. = Bu qancha vaqtimiz borligiga bog'liq.
+s What I {mean} is that we need more time. = Aytmoqchimanki, bizga ko'proq vaqt kerak.
+s You {convinced} me to try again. = Siz meni yana urinib ko'rishga ko'ndirdingiz.
+s Mistakes are normal, so {keep} going. = Xato qilish tabiiy, shuning uchun davom eting.

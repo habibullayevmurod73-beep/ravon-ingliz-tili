@@ -12,6 +12,15 @@ function lugatTuz() {
 const sozTop = en => SOZLAR.find(w => w.en === en) || (S.mening?.[en] ? { en, uz: S.mening[en], em: '', id: '' } : undefined);
 
 /* ---- savol yasovchilar ---- */
+/** Noto'g'ri variantlar tasodifiy emas: mavzusi, turkumi yoki yozilishi o'xshash so'zlar */
+function chalgit(w, R, en) {
+  const T = window.TURKUM || TURKUM, olmosh = /^(i|you|he|she|it|we|they|me|him|her|us|them|my|your|his|our|their|this|that|these|those|who|what|where|when|why|how|which|whose|yes|no|not|hello|hi|please|sorry|thanks?|and|but|or|because|so|if|the|an?|in|on|at|to|from|of|with|for|by|always|usually|often|sometimes|never|rarely|here|there|now|then|very|too|also|today|tomorrow|yesterday)\b/i;
+  const tur = x => { const e = x.en.toLowerCase(); return /moq$/.test(x.uz) ? 'fel' : /^(one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|\w+teen|(twen|thir|for|fif|six|seven|eigh|nine)ty|hundred|thousand|million)\b/.test(e) ? 'son' : /^(red|blue|green|yellow|black|white|brown|grey|gray|pink|orange|purple)$/.test(e) ? 'rang' : /^(in|on|at|under|behind|between|near|next to|opposite|above|below|over|from|to|into|out of|through|across|along|before|after|during|with|without|for|about|by|until|since)$/.test(e) ? 'old' : /(ly)$/.test(e) || olmosh.test(e) ? 'yord' : T.SIFAT.has(e) && !T.OT.has(e) ? 'sifat' : T.OT.has(e) ? 'ot' : T.SIFAT.has(e) ? 'sifat' : 'boshqa'; }, o = tur(w), d = w.dar;
+  const ball = x => (x.id === w.id ? 2 : 0) + (tur(x) === o ? 5 : 0) + (x.dar === d ? 1 : 0) + (x.en.includes(' ') === w.en.includes(' ') ? 1 : 0) + (en && x.en[0] === w.en[0] ? 2 : 0) + (en && Math.abs(x.en.length - w.en.length) < 2 ? 1 : 0) + Math.random() * 2.5;
+  const uz1 = w.uz.split(/[,(]/)[0].trim(), r = [], bor = new Set([w.uz]);
+  for (const [, x] of R.filter(x => x.en !== w.en && x.uz !== w.uz && !x.uz.split(/[,(]/).some(q => q.trim() === uz1)).map(x => [ball(x), x]).sort((a, b) => b[0] - a[0])) { if (bor.has(x.uz)) continue; bor.add(x.uz); r.push(x); if (r.length === 3) break; }
+  return aral(r);
+}
 const TOPLAM = [['am', 'is', 'are'], ['was', 'were', 'is'], ['do', 'does', 'did'], ['have', 'has', 'had'], ["don't", "doesn't", "didn't"], ['a', 'an', 'the'], ['in', 'on', 'at', 'by'], ['some', 'any', 'much'], ['much', 'many', 'few'], ['this', 'these', 'that', 'those'], ['me', 'him', 'them', 'her'], ['my', 'his', 'her', 'their'], ['for', 'since', 'ago'], ['will', 'would', 'have'], ['must', 'might', "can't"], ['who', 'which', 'whose', 'where'], ['than', 'as', 'that'], ['if', 'unless', 'until'], ["isn't", "aren't", "wasn't"], ['already', 'yet', 'just']];
 const Q = {
   test: (q, n) => ({ k: 'tanla', n, savol: q.q, v: q.v, t: q.t, izoh: q.i, tur: 'test' }),
@@ -19,7 +28,7 @@ const Q = {
   tuz: (s, n) => ({ k: 'tuz', n, uz: s.uz, togri: s.en }), yoz: (s, n) => ({ k: 'yoz', n, uz: s.uz, togri: s.en }), eshit: (s, n) => ({ k: 'eshit', n, uz: s.uz, togri: s.en }), gapir: (s, n) => ({ k: 'gapir', n, uz: s.uz, togri: s.en }),
   tuzat: (e, n) => ({ k: 'yoz', n, xatoGap: e.x, uz: '', togri: e.t, izoh: e.i }),
   soz: (w, tomon, hammasi) => { // tomon: 0 en→uz, 1 uz→en, 2 eshitib tanlash
-    const b = aral((hammasi || SOZLAR).filter(x => x.uz !== w.uz && x.en !== w.en)).slice(0, 3), v = aral([w, ...b]);
+    const b = chalgit(w, hammasi || SOZLAR, tomon === 1), v = aral([w, ...b]);
     return { k: 'tanla', soz: w.en, id: w.id, savol: tomon === 1 ? w.uz : tomon === 2 ? null : w.en, em: tomon ? '' : w.em, v: v.map(x => tomon === 1 ? x.en : x.uz), t: v.indexOf(w), izoh: `${w.en} — ${w.uz}`, aytsin: tomon !== 1, karta: w.en, tur: 'soz' };
   },
   sozyoz: w => ({ k: 'sozyoz', soz: w.en, id: w.id, uz: w.uz, togri: w.en, karta: w.en }),
@@ -53,7 +62,7 @@ const Seans = {
     const maydon = (ph, katta) => `<${katta ? 'textarea rows="2"' : 'input'} class="maydon" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" lang="en" placeholder="${ph}">${katta ? '</textarea>' : ''}`;
     if (x.k === 'tanla') {
       const tartib = x.soz ? x.v.map((_, i) => i) : aral(x.v.map((_, i) => i)); t = x.sar ? x.sar : x.savol === null ? 'Eshiting va maʼnosini tanlang' : x.soz ? 'Tarjimasini tanlang' : 'Toʻgʻri javobni tanlang';
-      b = `${x.em ? `<div class="kem">${x.em}</div>` : ''}${x.savol === null ? `<div class="katov">${ovozT(x.soz, id, 1)}</div>` : `<div class="savol">${h(x.savol).replace('___', '<u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u>')}</div>`}${x.uz ? `<div class="uzq">${h(x.uz)}</div>` : ''}<div class="var">${tartib.map(i => `<button data-j="${i}">${h(x.v[i])}</button>`).join('')}</div>`; F.innerHTML = '';
+      b = `${x.matn ? `<details class="mdet" ${x.sar || this.i === 0 ? 'open' : ''}><summary>Matn: ${h(KURS.matnlar[x.matn - 1].en)}</summary>${KURS.matnlar[x.matn - 1].t.map(p => `<p lang="en">${h(p)}</p>`).join('')}</details>` : ''}${x.em ? `<div class="kem">${x.em}</div>` : ''}${x.savol === null ? `<div class="katov">${ovozT(x.soz, id, 1)}</div>` : `<div class="savol">${h(x.savol).replace('___', '<u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u>')}</div>`}${x.uz ? `<div class="uzq">${h(x.uz)}</div>` : ''}<div class="var">${tartib.map(i => `<button data-j="${i}">${h(x.v[i])}</button>`).join('')}</div>`; F.innerHTML = '';
     } else if (x.k === 'bosh') { t = 'Boʻsh joyga kerakli soʻzni yozing'; b = `<div class="savol">${h(x.savol).replace('___', '<u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u>')}</div><div class="uzq">${h(x.uz)}</div>${maydon(`${x.togri[0]}… (${x.togri.length} harf)`)}`; }
     else if (x.k === 'yoz') { t = x.xatoGap ? 'Gapdagi xatoni toping va toʻgʻrilab yozing' : 'Inglizchaga tarjima qiling'; b = `${x.xatoGap ? `<div class="savol xg">${h(x.xatoGap)}</div>` : `<div class="savol">${h(x.uz)}</div>`}${maydon('Inglizcha yozing', 1)}${x.xatoGap ? '' : '<button class="kich" data-s="yordam">Bitta soʻz ochish</button><div class="yord"></div>'}`; }
     else if (x.k === 'eshit') { t = 'Eshitganingizni yozing'; b = `<div class="katov">${ovozT(x.togri, id, 1)}</div>${maydon('Inglizcha yozing', 1)}`; }

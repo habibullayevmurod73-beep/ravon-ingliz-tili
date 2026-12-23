@@ -53,6 +53,67 @@ def savol(s, qayer):
     return {"q": aralash(q[0]), "v": [aralash(v.lstrip("+")) for v in q[1:]], "t": t[0], "i": uz(izoh)}
 
 
+def gap_qosh(d, s, qayer):
+    a, b = juft(s, qayer)
+    m = re.search(r"\{(.+?)\}", a)
+    if not m:
+        xatolar.append(f"{qayer}: {{}} yo'q")
+    d["s"].append({"en": re.sub(r"[{}]", "", a), "uz": uz(b), "g": m.group(1) if m else ""})
+
+
+def yangi_oqi():
+    """Imtihon savollari, Grammatika plus, darajali matnlar."""
+    imt, plus, matn = {}, [], []
+    for n, q in enumerate((BU / "imtihon.txt").read_text("utf-8").splitlines(), 1):
+        if q.startswith("@"):
+            r = imt.setdefault(q[1:].strip(), [])
+        elif q.strip():
+            r.append(savol(q[2:], f"imtihon.txt:{n}"))
+    for n, q in enumerate((BU / "plus.txt").read_text("utf-8").splitlines(), 1):
+        if not q.strip():
+            continue
+        k, s, qayer = q[0], q[2:].strip(), f"plus.txt:{n}"
+        if k == "@":
+            dar, en, nom = [x.strip() for x in s.split(" | ")]
+            d = {"id": len(plus) + 1, "dar": dar, "en": en, "uz": uz(nom), "p": [], "e": [], "s": [], "q": []}
+            plus.append(d)
+        elif k == "~":
+            d["maqsad"] = uz(s)
+        elif k == "p":
+            if s.count("*") % 2:
+                xatolar.append(f"{qayer}: * juft emas")
+            d["p"].append({"t": uz(s), "b": []})
+        elif k == "f":
+            d["p"][-1]["b"].append({"f": [aralash(x.strip()) for x in s.split(" | ")]})
+        elif k == "x":
+            a, b = juft(s, qayer)
+            d["p"][-1]["b"].append({"x": a, "u": uz(b)})
+        elif k == "e":
+            a, b = juft(s, qayer)
+            x, t = a.split(" > ")
+            d["e"].append({"x": x.strip(), "t": t.strip(), "i": uz(b)})
+        elif k == "s":
+            gap_qosh(d, s, qayer)
+        elif k == "q":
+            d["q"].append(savol(s, qayer))
+        else:
+            xatolar.append(f"{qayer}: {k}")
+    for n, q in enumerate((BU / "matnlar.txt").read_text("utf-8").splitlines(), 1):
+        if not q.strip():
+            continue
+        k, s, qayer = q[0], q[2:].strip(), f"matnlar.txt:{n}"
+        if k == "@":
+            dar, en, nom = [x.strip() for x in s.split(" | ")]
+            matn.append({"id": len(matn) + 1, "dar": dar, "en": en, "uz": uz(nom), "t": [], "q": []})
+        elif k == "t":
+            matn[-1]["t"].append(s)
+        elif k == "q":
+            matn[-1]["q"].append(savol(s, qayer))
+        else:
+            xatolar.append(f"{qayer}: {k}")
+    return imt, plus, matn
+
+
 def oqi():
     darslar = []
     for f, dar in DARAJA.items():
@@ -93,17 +154,23 @@ def oqi():
                 a, b = juft(s, qayer)
                 d["d"].append({"k": a[0], "en": a[2:].strip(), "uz": uz(b)})
             elif k == "s":
-                a, b = juft(s, qayer)
-                m = re.search(r"\{(.+?)\}", a)
-                if not m:
-                    xatolar.append(f"{qayer}: {{}} yo'q")
-                d["s"].append({"en": re.sub(r"[{}]", "", a), "uz": uz(b), "g": m.group(1) if m else ""})
+                gap_qosh(d, s, qayer)
             elif k == "t":
                 d["t"] = s
             elif k in "cq":
                 d[k].append(savol(s, qayer))
             else:
                 xatolar.append(f"{qayer}: noma'lum qator {k}")
+    d = None
+    for n, q in enumerate((BU / "qosh_gap.txt").read_text("utf-8").splitlines(), 1):
+        if q.startswith("@"):
+            d = darslar[int(q[1:]) - 1]
+        elif q.strip():
+            gap_qosh(d, q[2:].strip(), f"qosh_gap.txt:{n}")
+    for d in darslar:
+        j = [x["en"] for x in d["s"]]
+        for x in {x for x in j if j.count(x) > 1}:
+            xatolar.append(f"{d['n']}-dars: gap takror: {x}")
     mavzu, bor = [], {w[0].lower() for d in darslar for w in d["w"]}
     for n, q in enumerate(((BU / "mavzular.txt").read_text("utf-8") + "\n" + (BU / "mavzular2.txt").read_text("utf-8")).splitlines(), 1):
         if q.startswith("#"):
@@ -216,6 +283,20 @@ def film(x, quruq):
 
 
 def qosh_klip(tur, x):
+    if tur == "p":
+        k = {}
+        for p in x["p"]:
+            for b in p["b"]:
+                if "x" in b:
+                    k.setdefault(b["x"], (ENA, "-8%"))
+        for e in x["e"]:
+            k.setdefault(e["t"], (ENB, "-8%"))
+        for i, g in enumerate(x["s"]):
+            k.setdefault(g["en"], (ENB if i % 2 else ENA, "-6%"))
+        return k
+    if tur == "r":
+        v = (ENA, GBB, ENB, GBA)[x["id"] % 4]
+        return {p: (v, "-14%" if x["dar"] == "A2" else "-8%" if x["dar"] == "B1" else "-3%") for p in x["t"]}
     if tur == "h":
         return {g[0]: (diktor(x["n"]), "-22%" if x["n"] <= 7 else "-14%" if x["n"] <= 24 else "-8%") for g in x["g"]}
     if tur == "q":
@@ -423,7 +504,8 @@ def sprayt(k, fayl):
 async def asosiy():
     darslar, mavzu = oqi()
     hik, sav, tal, vaz = qoshimcha_oqi()
-    qosh = [("h", hik, "n"), ("q", sav, "n"), ("t", tal, "id"), ("z", vaz, "id")]
+    imt, plus, matn = yangi_oqi()
+    qosh = [("h", hik, "n"), ("q", sav, "n"), ("t", tal, "id"), ("z", vaz, "id"), ("p", plus, "id"), ("r", matn, "id")]
     for d in darslar:
         for k, mn in dict(w=10, p=3, e=2, d=5, s=7, q=5).items():
             if len(d[k]) < mn and not (k == "e" and d["n"] == 1):
@@ -436,6 +518,7 @@ async def asosiy():
     print(f"{len(darslar)} dars, {len(mavzu)} mavzu, {len(soz)} xil so'z/ibora, "
           f"{sum(len(d['s']) for d in darslar)} gap, {sum(len(d['q']) + len(d['c']) for d in darslar)} test savoli")
     print(f"{len(hik)} hikoya ({sum(len(x['g']) for x in hik)} gap), {sum(len(x['s']) for x in sav)} savol-javob, {len(tal)} talaffuz darsi, {len(vaz)} vaziyat")
+    print(f"imtihon savollari {sum(map(len, imt.values()))}, Grammatika plus {len(plus)}, matn {len(matn)} ({sum(len(p.split()) for m in matn for p in m['t'])} so'z)")
     if xatolar:
         print("\n".join(xatolar))
         sys.exit(1)
@@ -497,10 +580,11 @@ async def asosiy():
         for d in darslar:
             if str(d["n"]) in y:
                 d["yt"] = y[str(d["n"])]
-    (ILDIZ / "data" / "kurs.json").write_text(json.dumps({"darslar": darslar, "mavzular": mavzu, "hikoyalar": hik, "savollar": sav, "talaffuz": tal, "vaziyatlar": vaz}, ensure_ascii=False, separators=(",", ":")), "utf-8")
+    (ILDIZ / "data" / "kurs.json").write_text(json.dumps({"darslar": darslar, "mavzular": mavzu, "hikoyalar": hik, "savollar": sav, "talaffuz": tal, "vaziyatlar": vaz, "imtihon": imt, "plus": plus, "matnlar": matn}, ensure_ascii=False, separators=(",", ":")), "utf-8")
     jami = sum(f.stat().st_size for f in (ILDIZ / "audio").glob("*.mp3"))
     print(f"Video darslar jami {sum(d['v']['dav'] for d in darslar) / 60:.0f} daqiqa, ovoz {jami / 1e6:.0f} MB, "
           f"kurs.json {(ILDIZ / 'data' / 'kurs.json').stat().st_size / 1e3:.0f} KB")
 
 
-asyncio.run(asosiy())
+if __name__ == "__main__":
+    asyncio.run(asosiy())

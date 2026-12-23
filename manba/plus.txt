@@ -1,0 +1,425 @@
+@ B1 | Both, either, neither | Ikkalasi ham, birortasi ham
+~ Ikki kishi yoki ikki narsa haqida aniq gapirasiz.
+p *Both* – ikkalasi ham. Undan keyin ko'plik keladi.
+f both + ko'plik | both of us | both A and B
+x Both my brothers live in Tashkent. = Ikkala akam ham Toshkentda yashaydi.
+x Both of us were late. = Ikkalamiz ham kechikdik.
+p *Either* – ikkisidan biri, qaysi biri bo'lsa ham. *Either … or* – yo unisi, yo bunisi.
+x You can take either road. = Istagan yo'lingizdan yuravering.
+x We can meet either today or tomorrow. = Yo bugun, yo ertaga uchrashamiz.
+p *Neither* – ikkalasi ham emas. Fe'l oldida yana *not* qo'yilmaydi.
+f neither + birlik | neither of them + fe'l | neither A nor B
+x Neither answer is correct. = Ikkala javob ham noto'g'ri.
+x She speaks neither English nor Russian. = U na inglizcha, na ruscha gapiradi.
+p Qo'shilish: *Me too, so do I* – men ham. Inkorda: *Me neither, neither do I* – men ham yo'q.
+x I don't like fish. — Neither do I. = Men baliqni yoqtirmayman. — Men ham.
+e Both of my friend are here. > Both of my friends are here. = *Both* dan keyin ko'plik.
+e Neither of them didn't come. > Neither of them came. = *Neither* o'zi inkor, ikkinchi inkor kerak emas.
+s {Both} of my parents are teachers. = Ota-onamning ikkalasi ham o'qituvchi.
+s You can pay {either} by card or in cash. = Yo karta bilan, yo naqd to'lashingiz mumkin.
+s {Neither} of the shops was open. = Ikkala do'kon ham ochiq emas edi.
+s I like {both} tea and coffee. = Men choyni ham, qahvani ham yoqtiraman.
+s He can {neither} read nor write. = U na o'qiy oladi, na yoza oladi.
+s I'm tired. — So {am} I. = Charchadim. — Men ham.
+q ___ of the two hotels is cheap. They are both expensive. ; Both ; Either ; +Neither ; None = Ikkalasi ham emas: *neither*.
+q You can have ___ tea or coffee. ; +either ; neither ; both ; each = *Either … or*.
+q ___ my sister and my brother speak German. ; Either ; Neither ; +Both ; All = *Both … and*.
+q "I can't swim." — "___" ; So can I. ; +Neither can I. ; Neither I can. ; Me too can. = Inkorga qo'shilish: *Neither can I*.
+q Neither Ali nor his friends ___ there. ; was ; +were ; is ; has = Fe'l yaqin turgan egaga moslashadi: *friends were*.
+q Both of the answers ___ right. ; is ; +are ; has ; does = *Both* ko'plik.
+
+@ B1 | So, such, too, enough | Shunchalik, haddan tashqari, yetarli
+~ Darajani kuchli va aniq ifodalaysiz.
+p *So* sifat yoki ravish oldida, *such* ot oldida turadi.
+f so + sifat | such a + sifat + ot | so much / so many + ot
+x The film was so good! = Film shunchalik zo'r ediki!
+x It was such a good film! = Bu shunday zo'r film ediki!
+p Natijasini aytish uchun *that* qo'shiladi.
+x It was so cold that the river froze. = Shunchalik sovuq ediki, daryo muzladi.
+x She had such a headache that she went home. = Boshi shunchalik og'ridiki, uyga ketdi.
+p *Too* – haddan ortiq, natija yomon. *Enough* – yetarli. *Enough* sifatdan keyin, otdan oldin turadi.
+f too + sifat + to | sifat + enough + to | enough + ot
+x The box is too heavy to lift. = Quti ko'tarib bo'lmaydigan darajada og'ir.
+x He is old enough to vote. = U ovoz berish uchun yetarlicha katta.
+x We have enough chairs for everyone. = Hammaga yetarli stul bor.
+e It was so interesting book. > It was such an interesting book. = Ot bor: *such a / an*.
+e She isn't enough strong. > She isn't strong enough. = *Enough* sifatdan keyin.
+s He speaks {so} fast that I can't follow him. = U shunchalik tez gapiradiki, ergasha olmayman.
+s It was {such} a long journey. = Bu shunday uzoq safar ediki.
+s This soup is {too} salty to eat. = Bu sho'rva yeb bo'lmaydigan darajada sho'r.
+s Is the water warm {enough} to swim? = Suv cho'milish uchun yetarlicha iliqmi?
+s There were so {many} people that we left. = Odam shunchalik ko'p ediki, biz ketdik.
+s We didn't have enough {money} for a taxi. = Taksiga yetarli pulimiz yo'q edi.
+q They are ___ nice people. ; so ; +such ; too ; enough = Ot bor (*people*): *such*.
+q The coffee was ___ hot that I burned my tongue. ; such ; too ; +so ; enough = *So + sifat + that*.
+q He is ___ young to drive. ; so ; enough ; such ; +too = *Too … to*.
+q This room isn't ___ for all of us. ; enough big ; +big enough ; too big ; so big = *Big enough*.
+q I had ___ much work that I forgot to eat. ; such ; too ; +so ; very = *So much … that*.
+q It was ___ awful weather that we stayed in. ; so ; such an ; +such ; too = *Weather* sanalmaydi: *such awful weather*.
+
+@ B1 | Would rather, had better, it's time | Afzal, yaxshisi, vaqti keldi
+~ Xohishingizni va qat'iy maslahatni tabiiy aytasiz.
+p *Would rather* – afzal ko'raman. Undan keyin fe'lning o'zi keladi, *to* siz.
+f I'd rather + V1 | I'd rather not + V1 | I'd rather … than …
+x I'd rather stay at home tonight. = Bugun kechqurun uyda qolganim ma'qul.
+x I'd rather walk than drive. = Haydagandan ko'ra yurganim yaxshi.
+p Boshqa odam haqida bo'lsa, o'tgan zamon shakli ishlatiladi.
+x I'd rather you didn't smoke here. = Bu yerda chekmasangiz yaxshi bo'lardi.
+p *Had better* – yaxshisi shunday qiling, aks holda yomon bo'ladi. *Should* dan kuchliroq.
+f You'd better + V1 | You'd better not + V1
+x You'd better take an umbrella. = Yaxshisi soyabon olib oling.
+x We'd better not be late. = Yaxshisi kechikmaylik.
+p *It's time* dan keyin *to + fe'l* yoki o'tgan zamon shakli keladi.
+x It's time to go. = Ketish vaqti bo'ldi.
+x It's time we went home. = Uyga ketishimiz kerak bo'lib qoldi.
+e I'd rather to stay. > I'd rather stay. = *Would rather* dan keyin *to* yo'q.
+e You'd better to go now. > You'd better go now. = *Had better* dan keyin *to* yo'q.
+s I'd {rather} not talk about it. = Bu haqda gapirmaganim ma'qul.
+s You'd {better} call the doctor. = Yaxshisi shifokorga qo'ng'iroq qiling.
+s She'd rather read {than} watch TV. = U televizor ko'rgandan ko'ra kitob o'qishni afzal ko'radi.
+s It's time you {found} a job. = Ish topadigan vaqtingiz keldi.
+s We'd better {not} tell him yet. = Yaxshisi unga hozircha aytmaylik.
+s Would you rather {eat} out or cook at home? = Tashqarida ovqatlanasizmi yoki uyda pishirasizmi?
+q I'd rather ___ by train. ; to go ; going ; +go ; went = *Would rather + V1*.
+q You'd better ___ late again. ; not to be ; don't be ; +not be ; not being = *Had better not + V1*.
+q It's time we ___. ; leave ; +left ; to leave ; will leave = *It's time we + o'tgan shakl*.
+q I'd rather you ___ me the truth. ; tell ; +told ; to tell ; telling = Boshqa odam: o'tgan shakl.
+q ___ better hurry, the bus is coming! ; You'll ; You've ; +You'd ; You're = *You had better*.
+q He'd rather sleep ___ work. ; to ; then ; +than ; that = *Rather … than*.
+
+@ B1 | Supposed to, allowed to, about to | Kerak, ruxsat, endigina
+~ Qoida, reja va hozir bo'ladigan ish haqida gapirasiz.
+p *Be supposed to* – shunday bo'lishi kerak: qoida, kelishuv yoki kutilgan narsa.
+x You are supposed to wear a mask here. = Bu yerda niqob taqish kerak.
+x The train was supposed to arrive at six. = Poyezd oltida kelishi kerak edi.
+p *Be allowed to* – ruxsat berilgan. Inkori – mumkin emas.
+x We aren't allowed to use phones at work. = Ishda telefon ishlatishga ruxsat yo'q.
+p *Be about to* – endigina, hoziroq bo'lay deb turibdi.
+x I was about to call you. = Endigina sizga qo'ng'iroq qilmoqchi edim.
+p *Be likely to* – ehtimoli katta. *Be bound to* – albatta shunday bo'ladi.
+x It is likely to rain. = Yomg'ir yog'ishi mumkin.
+x You are bound to pass. = Siz albatta o'tasiz.
+e You are not suppose to be here. > You are not supposed to be here. = Shakli *supposed*, *-d* bilan.
+e I am about leave. > I am about to leave. = *About to + fe'l*.
+s You are {supposed} to be at work now. = Siz hozir ishda bo'lishingiz kerak edi-ku.
+s Are we {allowed} to take photos here? = Bu yerda rasmga olish mumkinmi?
+s The film is {about} to start. = Film hozir boshlanadi.
+s He was supposed {to} send me the file. = U menga faylni jo'natishi kerak edi.
+s Prices are {likely} to go up. = Narxlar oshishi ehtimoli katta.
+s Children aren't allowed to {swim} alone. = Bolalarga yolg'iz cho'milishga ruxsat yo'q.
+q What am I ___ to do now? ; suppose ; +supposed ; supposing ; supposed for = *Be supposed to*.
+q Quick! The shop is about ___. ; close ; closing ; +to close ; closed = *About to + V1*.
+q Visitors are not ___ to touch the machines. ; let ; +allowed ; permit ; able = *Not allowed to*.
+q It was supposed ___ sunny today, but look! ; be ; being ; +to be ; been = *Supposed to be*.
+q She's ___ to win; she's the best player. ; probably ; +likely ; maybe ; possible = *Be likely to*.
+q You didn't sleep, so you are ___ to be tired. ; +bound ; about ; allowed ; able = Albatta shunday: *bound to*.
+
+@ B1 | In case, as long as, otherwise | Har ehtimolga qarshi, sharti bilan
+~ Shart va ehtiyot chorasini aniq aytasiz.
+p *In case* – har ehtimolga qarshi. Undan keyin *will* emas, hozirgi zamon keladi.
+x Take a coat in case it gets cold. = Sovib qolsa kerak bo'lar, palto olib oling.
+p *As long as / provided that* – … sharti bilan.
+x You can borrow my car as long as you drive carefully. = Ehtiyot haydasangiz, mashinamni olib turishingiz mumkin.
+p *Otherwise* va *or else* – aks holda.
+x Hurry up, otherwise we'll miss the bus. = Shoshiling, aks holda avtobusga ulgurmaymiz.
+p *Even if* – hatto … bo'lsa ham. *Whether … or not* – bo'ladimi, yo'qmi.
+x I'll go even if it rains. = Yomg'ir yog'sa ham boraman.
+x We'll start whether he comes or not. = U keladimi, yo'qmi, boshlaymiz.
+e Take some money in case you will need it. > Take some money in case you need it. = *In case* dan keyin *will* yo'q.
+e I will come as long as you will invite me. > I will come as long as you invite me. = Shart bo'lagida hozirgi zamon.
+s Write it down in {case} you forget. = Unutib qo'ysangiz kerak bo'lar, yozib qo'ying.
+s You can stay as {long} as you are quiet. = Jim o'tirish sharti bilan qolishingiz mumkin.
+s Leave now, {otherwise} you'll be late. = Hozir chiqing, aks holda kechikasiz.
+s I won't tell him even {if} he asks. = So'rasa ham, unga aytmayman.
+s We'll go {whether} you like it or not. = Yoqtirasizmi, yo'qmi, boramiz.
+s I always carry a charger just in {case}. = Har ehtimolga qarshi doim zaryadlagich olib yuraman.
+q I'll give you my number in case you ___ help. ; will need ; +need ; needed to ; needing = *In case* + hozirgi zamon.
+q You can go out ___ you finish your homework first. ; unless ; +as long as ; otherwise ; in case = Sharti bilan: *as long as*.
+q Wear a helmet, ___ you could get hurt. ; unless ; in case ; +otherwise ; even if = Aks holda: *otherwise*.
+q She wouldn't marry him ___ he were rich. ; as long as ; in case ; +even if ; unless = Hatto … bo'lsa ham: *even if*.
+q I don't know ___ to laugh or cry. ; if ; +whether ; either ; that = *Whether to … or*.
+q ___ that you pay on time, there is no problem. ; Unless ; +Provided ; Otherwise ; In case = *Provided that*.
+
+@ B2 | As if, look like, seem | Go'yo, ga o'xshaydi
+~ Taassurotingizni tabiiy ifodalaysiz.
+p Sezgi fe'llari: *look, sound, feel, smell, taste*. Sifat oldida *like* yo'q, ot oldida *like* bor.
+f look + sifat | look like + ot | look as if + gap
+x You look tired. = Charchagan ko'rinasiz.
+x That sounds like a good idea. = Bu yaxshi fikrga o'xshaydi.
+x It looks as if it's going to snow. = Qor yog'adiganga o'xshaydi.
+p *Seem* – tuyulmoq. *Seem to + fe'l*.
+x He seems to know everybody. = U hammani taniydiganga o'xshaydi.
+p Aslida bunday bo'lmasa, *as if* dan keyin o'tgan zamon keladi.
+x He talks as if he were the boss. = U o'zini boshliqdek tutib gapiradi.
+p *Like* – o'xshab, *as* – sifatida (kasb, vazifa).
+x She works as a nurse. = U hamshira bo'lib ishlaydi.
+x She talks like a teacher. = U o'qituvchiga o'xshab gapiradi.
+e You look like tired. > You look tired. = Sifat oldida *like* yo'q.
+e He works like a driver. > He works as a driver. = Kasbi shu bo'lsa: *as*.
+s The soup {smells} delicious. = Sho'rvaning hidi mazali.
+s She looks {like} her mother. = U onasiga o'xshaydi.
+s It {seems} that nobody is home. = Uyda hech kim yo'qqa o'xshaydi.
+s He behaves as {if} he were a child. = U o'zini boladek tutadi.
+s You {sound} worried. What happened? = Ovozingiz xavotirli. Nima bo'ldi?
+s I used the box {as} a table. = Qutini stol sifatida ishlatdim.
+q This cake ___ amazing! ; tastes like ; +tastes ; is tasting ; taste = *Taste + sifat*.
+q It ___ like rain. ; seems to ; +looks ; looks as ; is = *It looks like + ot*.
+q She speaks French ___ she were from Paris. ; like if ; as ; +as if ; how = *As if + o'tgan shakl*.
+q He ___ to be angry with us. ; looks like ; +seems ; sounds like ; feels = *Seem to be*.
+q My uncle works ___ a tour guide. ; like ; +as ; how ; as if = Kasb: *as*.
+q You look ___ you haven't slept for days. ; like as ; +as if ; as ; so = *Look as if + gap*.
+
+@ B2 | The more, the better | Qancha ko'p, shuncha yaxshi
+~ Taqqoslashning kuchli shakllarini ishlatasiz.
+p Ikki narsa birga o'zgarsa: *the + qiyosiy daraja, the + qiyosiy daraja*.
+x The more you read, the more you know. = Qancha ko'p o'qisangiz, shuncha ko'p bilasiz.
+x The sooner, the better. = Qancha tez bo'lsa, shuncha yaxshi.
+p Tobora: *-er and -er* yoki *more and more*.
+x It is getting colder and colder. = Kun tobora sovib boryapti.
+x English is becoming more and more important. = Ingliz tili tobora muhimlashib boryapti.
+p Necha barobar: *twice as … as*, *three times as … as*.
+x This flat is twice as expensive as ours. = Bu kvartira biznikidan ikki barobar qimmat.
+p Farqni kuchaytirish: *much, far, a lot*. Kamaytirish: *a bit, slightly*. *Very* ishlatilmaydi.
+x Today is much warmer than yesterday. = Bugun kechagidan ancha iliq.
+e More I practise, better I speak. > The more I practise, the better I speak. = Ikkala bo'lakda *the* bo'lishi shart.
+e It is very cheaper here. > It is much cheaper here. = Qiyosiy daraja bilan *much*.
+s The {harder} you work, the luckier you get. = Qancha ko'p mehnat qilsangiz, omadingiz shuncha keladi.
+s Life is getting more and {more} expensive. = Hayot tobora qimmatlashyapti.
+s My new phone is three {times} as fast as the old one. = Yangi telefonim eskisidan uch barobar tez.
+s This exercise is {far} easier than that one. = Bu mashq anavisidan ancha oson.
+s The older I get, the {less} I sleep. = Yoshim ulg'aygan sari kamroq uxlayman.
+s She is slightly {taller} than her mother. = U onasidan sal balandroq.
+q The faster you drive, ___ it is. ; more dangerous ; +the more dangerous ; the most dangerous ; dangerous more = *The …, the …*
+q He earns ___ as much as me. ; two ; second ; +twice ; double than = Ikki barobar: *twice as much as*.
+q Her English is getting better and ___. ; good ; best ; +better ; more = *Better and better*.
+q This car is ___ more comfortable. ; very ; +much ; so ; too = *Much more*.
+q ___ people come, the merrier it will be. ; More ; Most ; +The more ; Much = *The more … the merrier*.
+q The exam was ___ easier than I had expected. ; very ; +a lot ; more ; quite = *A lot easier*.
+
+@ A2 | Mine, yours, myself, each other | Meniki, o'zim, bir-birimiz
+~ Egalik va o'zlik olmoshlarini to'g'ri ishlatasiz.
+p *My, your* dan keyin ot keladi. *Mine, yours, his, hers, ours, theirs* o'zi yakka turadi.
+f my book → mine | your car → yours | her bag → hers | our house → ours
+x This is my pen. That one is yours. = Bu mening ruchkam. Anavisi sizniki.
+x Is this phone hers? = Bu telefon unikimi?
+p Do'stlarimdan biri: *a friend of mine*.
+x A friend of mine works there. = Do'stlarimdan biri u yerda ishlaydi.
+p O'zi: *myself, yourself, himself, herself, itself, ourselves, themselves*.
+x I cut myself. = O'zimni kesib oldim.
+x She made it herself. = Buni o'zi tayyorladi.
+p Bir-biriga: *each other*. Yakka o'zi: *by myself*.
+x We help each other. = Biz bir-birimizga yordam beramiz.
+x I live by myself. = Men yolg'iz yashayman.
+e This book is my. > This book is mine. = Otsiz: *mine*.
+e We love ourselves very much, my wife and I. > We love each other very much, my wife and I. = Bir-birini: *each other*.
+s This umbrella isn't {mine}. = Bu soyabon meniki emas.
+s Is that car {yours}? = Anavi mashina siznikimi?
+s He taught {himself} to play the guitar. = U gitara chalishni o'zi o'rgandi.
+s They call each {other} every day. = Ular har kuni bir-biriga qo'ng'iroq qilishadi.
+s Please help {yourself} to some tea. = Marhamat, choydan oling.
+s A cousin of {ours} lives in Canada. = Qarindoshlarimizdan biri Kanadada yashaydi.
+q Your room is bigger than ___. ; my ; me ; +mine ; I = Otsiz: *mine*.
+q The children are old enough to dress ___. ; them ; +themselves ; theirself ; himself = *Themselves*.
+q He is a good friend of ___. ; my ; me ; +mine ; myself = *A friend of mine*.
+q My wife and I met ___ at university. ; us ; ourselves ; +each other ; themselves = Bir-birini: *each other*.
+q Did you paint the house by ___? ; you ; your ; yours ; +yourself = *By yourself*.
+q That isn't our dog. It's ___. ; their ; +theirs ; them ; they = Ularniki: *theirs*.
+
+@ B1 | All, most, none, each, whole | Hammasi, ko'pchiligi, hech biri
+~ Miqdor so'zlarini chalkashtirmaysiz.
+p Umuman: *most people*. Aniq guruhdan: *most of the people*.
+f most + ot | most of the / my + ot | most of them
+x Most people like music. = Ko'pchilik odamlar musiqani yoqtiradi.
+x Most of my friends are married. = Do'stlarimning ko'pchiligi uylangan.
+p *Each* va *every* dan keyin birlik. *Each of* dan keyin ko'plik ot, fe'l birlikda.
+x Every room has a TV. = Har bir xonada televizor bor.
+x Each of the students has a book. = Talabalarning har birida kitob bor.
+p *None of* – hech biri (uch va undan ko'p). Ikkitasi bo'lsa *neither of*.
+x None of us knew the answer. = Hech birimiz javobni bilmas edik.
+p *The whole* – butun (bitta narsa). *All the* – hammasi.
+x I read the whole book in a day. = Butun kitobni bir kunda o'qidim.
+x I read all the books. = Hamma kitoblarni o'qidim.
+e The most people agree. > Most people agree. = Umumiy ma'noda *the* kerak emas.
+e Every students has a book. > Every student has a book. = *Every* dan keyin birlik.
+s {Most} of the shops are closed today. = Do'konlarning ko'pchiligi bugun yopiq.
+s {None} of my colleagues speaks French. = Hamkasblarimning hech biri fransuzcha gapirmaydi.
+s We spent the {whole} day at the beach. = Kun bo'yi sohilda bo'ldik.
+s {Each} of you will get a certificate. = Har biringiz sertifikat olasiz.
+s {All} the lights were on. = Hamma chiroqlar yoqilgan edi.
+s Some {of} the information was wrong. = Ma'lumotlarning bir qismi noto'g'ri edi.
+q ___ people don't like getting up early. ; The most ; +Most ; Most of ; Almost = Umuman: *most people*.
+q ___ of the three brothers is married. ; Neither ; +None ; No ; Any = Uchtadan hech biri: *none*.
+q He ate ___ pizza by himself. ; all ; whole ; +the whole ; every = Butun: *the whole pizza*.
+q Every seat ___ taken. ; are ; +was ; were ; have = *Every* birlik.
+q ___ of them has a different opinion. ; Every ; +Each ; All ; Both = *Each of them has*.
+q Almost ___ the tickets were sold. ; every ; whole ; +all ; each = *Almost all the*.
+
+@ B1 | Question words in depth | Savolni chuqurroq berish
+~ Predlogli va egali savollarni to'g'ri tuzasiz.
+p Savol egaga bo'lsa, *do / did* ishlatilmaydi.
+f Who called you? | Who did you call?
+x Who called you? = Sizga kim qo'ng'iroq qildi?
+x Who did you call? = Siz kimga qo'ng'iroq qildingiz?
+p Predlog odatda savol oxirida qoladi.
+x Who are you waiting for? = Kimni kutyapsiz?
+x What are you talking about? = Nima haqida gapiryapsiz?
+p *What … like?* – qanaqa. *How is …?* – hol-ahvoli qalay.
+x What is your boss like? = Boshlig'ingiz qanaqa odam?
+x How is your boss? = Boshlig'ingiz qalay, sog'mi?
+p *How* + sifat: *how far, how long, how often, how big*.
+x How far is it to the airport? = Aeroportgacha qancha masofa?
+e Who did call you? > Who called you? = Ega haqida savolda *did* yo'q.
+e About what are you thinking? > What are you thinking about? = Predlog oxirida tabiiyroq.
+s Who {told} you that? = Buni sizga kim aytdi?
+s What are you looking {for}? = Nimani qidiryapsiz?
+s What was the weather {like}? = Ob-havo qanaqa edi?
+s Which team {won} the match? = O'yinda qaysi jamoa yutdi?
+s Where are you {from}? = Qayerliksiz?
+s How {often} do you check your email? = Pochtangizni qanchalik tez-tez tekshirasiz?
+q Who ___ this window? ; did break ; +broke ; did broke ; breaks did = Ega savoli: *Who broke*.
+q What ___ to your car? ; did happen ; +happened ; was happened ; has happen = *What happened*.
+q Who does this bag belong ___? ; for ; of ; +to ; at = *Belong to*.
+q What's your new flat ___? — It's small but sunny. ; as ; +like ; about ; look = Qanaqa: *What … like?*
+q How ___ is your office from here? ; long ; many ; +far ; much = Masofa: *how far*.
+q Which of you ___ English? ; do speak ; does speak ; +speaks ; speak do = Ega savoli: *speaks*.
+
+@ B2 | What I need is… | Ta'kidlash usullari
+~ Gapning muhim joyini ajratib ko'rsatasiz.
+p Ta'kid uchun gapni *What* bilan boshlaymiz.
+f What + ega + fe'l + is …
+x What I need is a holiday. = Menga keragi – ta'til.
+x What surprised me was the price. = Meni hayratlantirgani narxi bo'ldi.
+p *It is / was … who / that* – aynan u.
+x It was Karim who found the keys. = Kalitlarni aynan Karim topdi.
+p Tasdiqni kuchaytirish: *do / does / did* + fe'l.
+x I do like your idea! = Fikringiz menga rostdan ham yoqdi!
+x She did call you. = U sizga albatta qo'ng'iroq qilgan.
+p Inkor so'z gap boshida kelsa, tartib savolnikidek bo'ladi.
+x Never have I seen such a storm. = Hech qachon bunday bo'ronni ko'rmaganman.
+x Not only is it cheap, but it is also good. = U nafaqat arzon, balki yaxshi ham.
+e What I need it is a break. > What I need is a break. = Ortiqcha *it* kerak emas.
+e Never I have been so tired. > Never have I been so tired. = Teskari tartib kerak.
+s {What} I like most is the food. = Menga eng yoqadigani – taomi.
+s It was the noise {that} woke me up. = Meni aynan shovqin uyg'otib yubordi.
+s I {do} understand your problem. = Muammoingizni rostdan ham tushunaman.
+s Never {have} I been so happy. = Hech qachon bunchalik baxtli bo'lmaganman.
+s All I want {is} a cup of tea. = Istaganim – bir piyola choy, xolos.
+s The reason I called {is} that I need your advice. = Qo'ng'iroq qilganimning sababi – maslahatingiz kerak.
+q ___ we need is more time. ; That ; +What ; Which ; It = *What we need is…*
+q It was Madina ___ helped me. ; which ; what ; +who ; whose = *It was … who*.
+q He ___ work hard, but he wasn't lucky. ; does ; is ; +did ; has = Ta'kid, o'tgan zamon: *did work*.
+q Rarely ___ such good service. ; we get ; +do we get ; we do get ; get we = Teskari tartib.
+q Not until midnight ___ home. ; he came ; +did he come ; came he ; he did come = *Not until … did he*.
+q ___ surprised everyone was his answer. ; That ; Which ; +What ; It = *What surprised…*
+
+@ B2 | Participle clauses | Sifatdosh bilan gapni ixchamlash
+~ Uzun gapni qisqa va chiroyli qilasiz.
+p *Who / which* bo'lagini qisqartirish mumkin: faol ma'noda *-ing*.
+x The man standing by the door is my uncle. = Eshik yonida turgan odam – amakim.
+p Majhul ma'noda uchinchi shakl.
+x I bought a car made in Korea. = Koreyada ishlab chiqarilgan mashina oldim.
+p Ikki ish birga yoki ketma-ket bo'lsa, birinchisi *-ing* bilan boshlanadi. Ega bitta bo'lishi shart.
+x Walking home, I met an old friend. = Uyga ketayotib, eski do'stimni uchratdim.
+x Having finished the report, she went home. = Hisobotni tugatib, u uyga ketdi.
+p Sababni ham shunday aytsa bo'ladi.
+x Not knowing the way, we asked a policeman. = Yo'lni bilmaganimiz uchun politsiyachidan so'radik.
+e The woman sit there is my boss. > The woman sitting there is my boss. = Faol ma'noda *-ing*.
+e The book writing by him is famous. > The book written by him is famous. = Majhul ma'noda 3-shakl.
+s The people {waiting} outside are cold. = Tashqarida kutayotgan odamlar sovqotdi.
+s The house {built} by my grandfather is still strong. = Buvam qurgan uy hali ham mustahkam.
+s {Having} lost his job, he moved to the capital. = Ishini yo'qotgach, u poytaxtga ko'chdi.
+s Not {feeling} well, she stayed in bed. = O'zini yaxshi his qilmagani uchun u yotib qoldi.
+s He sat in the corner, {reading} a newspaper. = U burchakda gazeta o'qib o'tirardi.
+s Anyone {using} this machine must wear gloves. = Bu dastgohdan foydalanadigan har kim qo'lqop kiyishi shart.
+q The girl ___ to Ali is his sister. ; talks ; +talking ; talked ; is talking = Faol: *talking*.
+q The goods ___ yesterday were damaged. ; delivering ; +delivered ; were delivered ; deliver = Majhul: *delivered*.
+q ___ all his money, he couldn't get home. ; Spend ; Having spend ; +Having spent ; He spent = *Having + V3*.
+q ___ in a small village, she knew all her neighbours. ; Live ; Lived ; +Living ; She lived = *Living …, she knew*.
+q Not ___ what to say, I kept silent. ; know ; known ; +knowing ; to know = *Not + -ing*.
+q The machine ___ in the corner is broken. ; stood ; stands ; +standing ; is standing = Faol: *standing*.
+
+@ B2 | If only, mixed conditionals | Aralash shart gaplar
+~ O'tmish va hozirni bir gapda bog'laysiz.
+p O'tmishdagi sabab, hozirgi natija.
+f If + had + V3, … would + V1
+x If I had studied medicine, I would be a doctor now. = Tibbiyotda o'qiganimda, hozir shifokor bo'lardim.
+p Doimiy holat, o'tmishdagi natija.
+f If + o'tgan shakl, … would have + V3
+x If he were more careful, he wouldn't have crashed. = U ehtiyotkorroq bo'lganida, avariya qilmasdi.
+p *If only* – *I wish* dan kuchliroq afsus.
+x If only I knew her number! = Qaniydi, uning raqamini bilsam!
+x If only we had left earlier! = Qaniydi, ertaroq chiqqan bo'lsak!
+p Birovning odati yoqmasa: *I wish … would*.
+x I wish you would listen to me. = Gapimga quloq solsangiz edi.
+e If I would have known, I would help. > If I had known, I would have helped. = *If* bo'lagida *would* yo'q.
+e If only I can fly! > If only I could fly! = *If only* dan keyin o'tgan shakl.
+s If you {had} saved money, you would have a car now. = Pul yig'ganingizda, hozir mashinangiz bo'lardi.
+s If I {weren't} so busy, I would have called you. = Bunchalik band bo'lmasam, sizga qo'ng'iroq qilgan bo'lardim.
+s If {only} I had more time! = Qaniydi, vaqtim ko'proq bo'lsa!
+s I wish it {would} stop raining. = Yomg'ir to'xtasa edi.
+s If we had taken the train, we would {be} there now. = Poyezdga chiqqanimizda, hozir o'sha yerda bo'lardik.
+s Without your help, I would have {failed}. = Yordamingizsiz uddalay olmasdim.
+q If she had listened to me, she ___ in trouble now. ; wouldn't have been ; +wouldn't be ; won't be ; isn't = Hozirgi natija: *wouldn't be*.
+q If I ___ taller, I would have joined the team. ; am ; had ; +were ; would be = Doimiy holat: *were*.
+q If only he ___ less! ; talks ; will talk ; +talked ; talking = *If only + o'tgan shakl*.
+q I wish my neighbours ___ so much noise. ; don't make ; +wouldn't make ; didn't made ; won't make = Odatdan norozilik: *wouldn't*.
+q If you had slept, you ___ so tired now. ; won't be ; wouldn't have been ; +wouldn't be ; aren't = Hozirgi natija.
+q But for the rain, we ___ a great day. ; had ; will have ; +would have had ; have had = *But for* = agar … bo'lmaganida.
+
+@ B2 | Formal and informal English | Rasmiy va norasmiy uslub
+~ Xat, hisobot va suhbatda mos so'z tanlaysiz.
+p Bir xil fikr ikki uslubda aytiladi. Rasmiy matnda qisqartma va iborali fe'l kam ishlatiladi.
+f ask for → request | get → receive | find out → discover | put off → postpone
+x Can you send me the file? = Faylni jo'natvorasizmi?
+x I would be grateful if you could send me the file. = Faylni yuborsangiz, minnatdor bo'lardim.
+p Rasmiy xat boshlanishi va tugashi.
+f Dear Sir or Madam → Yours faithfully | Dear Mr Smith → Yours sincerely
+x I am writing to enquire about the course. = Kurs haqida so'rash uchun yozyapman.
+x I look forward to hearing from you. = Javobingizni kutib qolaman.
+p Rasmiy matnda fikr yumshoqroq aytiladi: *may, tend to, it seems that*.
+x Children tend to learn faster. = Bolalar odatda tezroq o'rganadi.
+p Fe'lni otga aylantirish matnni jiddiyroq qiladi.
+x The number of cars increased. There was an increase in the number of cars. = Mashinalar soni oshdi. Mashinalar sonida o'sish kuzatildi.
+e I am writing for ask about the job. > I am writing to ask about the job. = Maqsad: *to + fe'l*.
+e I look forward to hear from you. > I look forward to hearing from you. = *To* dan keyin *-ing*.
+s I would be {grateful} for a quick reply. = Tez javob bersangiz, minnatdor bo'lardim.
+s I am writing to {complain} about my order. = Buyurtmam bo'yicha shikoyat qilish uchun yozyapman.
+s Please find the document {attached}. = Hujjat ilova qilingan.
+s We {regret} to inform you that the event is cancelled. = Afsus bilan xabar qilamizki, tadbir bekor qilindi.
+s There has been a sharp {rise} in prices. = Narxlarda keskin o'sish bo'ldi.
+s Could you please {confirm} the date? = Iltimos, sanani tasdiqlab bera olasizmi?
+q "Get" so'zining rasmiyroq varianti qaysi? ; take ; +obtain ; pick up ; grab = *Obtain / receive* – rasmiy.
+q Dear Mr Karimov, … Yours ___, ; faithfully ; +sincerely ; friendly ; lovely = Ismi ma'lum bo'lsa: *Yours sincerely*.
+q I ___ be grateful if you could help. ; will ; +would ; am ; can = Muloyim shakl: *would*.
+q The meeting has been ___. (rasmiy) ; put off ; +postponed ; thrown away ; called up = *Put off* ning rasmiysi.
+q There was a significant ___ in sales. ; increased ; increasing ; +increase ; increases = Ot kerak: *an increase*.
+q Older people ___ to prefer paper books. ; +tend ; are ; must ; use = *Tend to*: yumshoq umumlashtirish.
+
+@ B2 | Small words of natural speech | Tabiiy nutq mayda so'zlari
+~ Robotdek emas, odamdek gapirasiz.
+p Fikrni boshlash va vaqt yutish: *Well, Actually, To be honest, Let me see*.
+x Well, let me think about it. = Xo'sh, o'ylab ko'ray.
+x Actually, I've changed my mind. = Aslida, fikrimni o'zgartirdim.
+p Tushunganini bildirish: *I see. Right. Exactly. Fair enough.*
+x I see what you mean. = Nima demoqchiligingizni tushundim.
+x Fair enough. = Mayli, gapingiz o'rinli.
+p Yumshatish: *kind of, a bit, I'm afraid, I guess*.
+x I'm afraid I can't come. = Afsuski, kela olmayman.
+x It's kind of difficult. = Bu sal qiyinroq.
+p Mavzuni o'zgartirish: *Anyway, By the way, Speaking of…*
+x Anyway, I have to go now. = Xullas, endi ketishim kerak.
+x Speaking of food, are you hungry? = Ovqat haqida gap ketganda, qorningiz ochmi?
+e I am afraid that yes I am ill a little bit. > I'm afraid I'm a bit ill. = Qisqa va tabiiy.
+e How to say it? > How can I put it? = O'ylab turganda shunday deyiladi.
+s {Actually}, I don't agree with that. = Aslida, men bunga qo'shilmayman.
+s Let me {see}, I think it was Tuesday. = Shoshmang-chi, menimcha seshanba edi.
+s It's a {bit} expensive for me. = Bu menga sal qimmat.
+s You know what I {mean}? = Tushunyapsizmi, nima demoqchiligimni?
+s {Anyway}, let's get back to work. = Xullas, ishga qaytaylik.
+s That makes {sense}. = Bu mantiqan to'g'ri.
+q "I can't come on Friday." — "___ How about Saturday?" ; Congratulations. ; +Fair enough. ; Here you are. ; Cheers up. = Tushundim, mayli: *Fair enough*.
+q ___, did you call your mother? (mavzuni o'zgartirish) ; However ; Therefore ; +By the way ; Although = Aytgancha: *By the way*.
+q I'm ___ we don't have any tables left. ; +afraid ; sorry for ; scared ; regret = Yumshoq rad: *I'm afraid*.
+q Let me ___ it another way. ; say to ; +put ; tell ; speak = *Put it another way* – boshqacha aytganda.
+q "It was ___ boring, to be honest." ; kind ; +kind of ; kindly ; a kind = *Kind of* – sal.
+q "So we meet at six?" — "___" ; Exact. ; +Exactly. ; Is exactly. ; Fairly. = Xuddi shunday: *Exactly*.
