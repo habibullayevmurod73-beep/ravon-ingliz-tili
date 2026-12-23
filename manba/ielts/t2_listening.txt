@@ -6,17 +6,24 @@ A: Swift Removals, good afternoon. Tom speaking.
 B: Hi there. I'm moving to a new flat next month and I need someone to help with my furniture. Could you give me a price?
 A: Sure, I just need a few details. What's your name, please?
 B: It's Rachel Pemberton. P E M B E R T O N.
+A: And a phone number, in case we get cut off?
+B: Yes, it's oh double seven one two, three oh six, five nine eight.
 A: Thanks. And when are you planning to move?
 B: I was hoping for Saturday the fifteenth, but I can be flexible.
 A: Let me see. No, I'm sorry, we're fully booked on that Saturday. I could offer you Friday the fourteenth, or Tuesday the eighteenth.
 B: I have to give the keys back on the seventeenth, so it'll have to be the fourteenth.
+A: Morning or afternoon? We've got both free at the moment.
+B: Morning, please. I've taken the whole day off work, and I'd like to have the kitchen ready by the evening.
 A: OK, Friday the fourteenth of March. And where are you moving from?
 B: From 60 Castle Street. It's a flat on the third floor.
 A: Is there a lift?
 B: No, there isn't. The new place has one, though. That's in Harbour Road.
+A: Oh, the new buildings by the water? I know them. We were there twice last month. The entrance is wide, so that part will be easy.
 A: Right. And what do you have to move? Any large items?
 B: Well, there's a double bed, a sofa and a washing machine. The wardrobes belong to the landlord, so they're staying. Oh, and I've got a piano.
 A: Ah. That's important. We'd need to send three men, then, instead of two.
+B: It isn't a big one, but it's terribly heavy. It was my grandmother's, so I'm a little nervous about it.
+A: Don't worry. We move about two a week, and we've got a special trolley for the stairs. I'll make a note of it now.
 % 7-10
 A: So, for the price. We usually charge by the hour. It's sixty-five pounds an hour for two men and a van. With three men it's ninety.
 B: And how long will it take?
@@ -24,9 +31,14 @@ A: For a flat like yours, I'd say about four hours. We start at eight thirty, so
 B: OK. Do you bring boxes, too?
 A: We can. We sell them, but if I were you, I'd ask at your local supermarket. They usually give them away for nothing. What you should get from us is the special paper for plates and glasses. It's four pounds a pack.
 B: Good idea. I'll take two packs. And what about insurance?
+A: Two packs. That's plenty for one kitchen. And a small tip: write the name of the room on every box, not just what's inside. It saves a lot of time at the other end.
+B: I'll do that. My sister forgot when she moved, and she was looking for her kettle for three days.
 A: Basic insurance is included. It covers damage up to ten thousand pounds. The only thing it doesn't cover is jewellery, so please carry that yourself.
+A: And if anything does get broken, take a photograph and let us know within a week. It doesn't happen often.
 B: That's fine. Is there anything I should do before you come?
 A: Yes, two things. Please empty the washing machine, because water can damage other things in the van. And could you talk to your neighbours about parking? The van's quite long, so we need space for two cars in front of the building.
+B: It's usually quiet on weekdays, but there's a school nearby, so it may be difficult at half past eight.
+A: That's exactly why I ask. If there's no space, we have to stop at the corner, and then everything takes twice as long.
 B: I'll put a note on the door. How do I confirm the booking?
 A: I'll send you an email with all the details, and you pay a deposit of fifty pounds. The rest you pay on the day.
 B: Great. Thanks for your help, Tom.
@@ -49,16 +61,23 @@ b Ask neighbours about {parking} = *talk to your neighbours about parking*
 v A en-AU-WilliamNeural
 i You will hear a man talking to volunteers who are going to help at a city marathon.
 A: Evening, everybody, and thanks for coming out in this weather. I'm Greg, and I look after the volunteers for the City Marathon. This year we've got nearly nine hundred of you, which is a record, and I can tell you honestly that without you there'd be no race.
+A: About eleven thousand people are going to run, from the age of eighteen to, I believe, eighty-four. Some of them want to win, but most of them just want to finish, and they'll remember your smile much longer than their time. So please cheer for the last runner as loudly as you cheer for the first.
 A: First, a bit of news. Last year the marathon started in the stadium. It looked great on television, but the runners told us that the first kilometre was too crowded. So this year we're starting on the bridge, where the road is twice as wide. The finish is still in Victoria Park, as it's always been.
 A: The start time has changed as well. It used to be nine thirty, but we've had some very hot days in recent years, so we've brought it forward to eight o'clock. That means that most of you will need to be in your places by seven. I know it's early. There'll be coffee.
+A: When you arrive, go to the blue tent by the river and give your name. You'll get a card with your number and the name of your team leader. Don't lose it, please, because we can't print a new one on the day.
 A: Now, what do you need to bring? We'll give you a T-shirt and a hat, and lunch is provided. What people always forget is sun cream, so put some in your bag now. And please leave your car at home, as all the roads in the centre will be closed. The first trains run at five thirty, and you can travel free if you show your volunteer card.
 A: If you see a runner who doesn't look well, please don't try to treat them yourself, even if you've done a first aid course. Stay with the person, and call the number on the back of your card. A medical team will be there within three minutes.
+A: The same goes for lost children, by the way. It happens every year, and every year we find them all. Stay where you are, call us, and we'll do the rest.
 % 15-20
 A: OK, let me go through the different jobs, so that you know who does what.
 A: The baggage team works near the start. Runners give you their bags, and you put them on the right truck. It's busy for one hour and then it's over, so it's perfect if you can't stay all day.
+A: One thing to remember: check the number on the bag twice. Last year two men went home with each other's trousers.
 A: Water stations. There are twelve of them along the route. It's fun, but you'll get wet, and you'll be on your feet for about six hours, so choose this only if you're fit.
+A: You fill the cups, hold them out, and the runners take them as they go past. Don't be upset if half of it lands on your shoes.
 A: Then there are the route marshals. You stand at a crossing and make sure that nobody walks or drives onto the road. You have to be at least eighteen, because the police ask for that.
+A: You'll get a whistle, a flag and a yellow jacket, and a police officer will show you what to do at seven fifteen.
 A: Information desk. Visitors come from forty countries, so for this job we need people who speak a second language. If that's you, please tell me tonight, because I'm still six people short.
+A: Last year somebody asked us for directions in Portuguese, and we had to phone my dentist, who comes from Brazil.
 A: The finish team gives out the medals. Everybody wants to do it! For that reason, it's only for people who have volunteered with us before.
 A: And finally the clean-up team. You start at two in the afternoon and pick up bottles and rubbish along the route. It's not glamorous, but it's the only job that's paid: you'll get sixty dollars.
 A: Right, any questions?
@@ -91,6 +110,7 @@ B: I was going to say with the Pharos of Alexandria. It's the most famous one, i
 A: True, but everybody starts with that. Professor Gray must have heard it a hundred times. What about beginning with a question? Something like, how did sailors find their way at night before satellites?
 B: Oh, I like that. It gets people thinking. OK, and then we go to the history.
 A: Yes, but not all of it. I made that mistake in my last presentation. I had thirty slides, and I had to rush through the final part. The professor said that the content was excellent, but nobody could follow it.
+B: I remember. You were speaking faster and faster, and people had stopped writing anything down.
 B: Right. So let's choose one lighthouse and tell its story properly. I'd suggest Eddystone, in the south of England. It was built four times!
 A: Four? What happened to the others?
 B: The first one was made of wood, and it was destroyed in the great storm of 1703. The man who had designed it was inside at the time.
@@ -98,6 +118,9 @@ A: That's awful.
 B: The second burned down. The third was the really important one. The engineer, John Smeaton, studied the shape of an oak tree, wide at the bottom and narrow at the top, and he cut the stones so that they locked together like a puzzle. It stood for over a hundred and twenty years.
 A: So why did they replace it?
 B: That's the funny part. The lighthouse itself was fine. It was the rock underneath that was wearing away. Every time a big wave hit it, the whole thing shook.
+B: And the people of the town of Plymouth loved it so much that they didn't want to lose it. They paid to have the upper part taken down, stone by stone, and built again on the land. You can still climb it today. I went there with my parents when I was twelve.
+A: Did you? Have you got any photos?
+B: Somewhere, yes. I'll ask my mum.
 A: That's a brilliant story. That should be the centre of our talk.
 % 26-30
 A: Now, what about sources? I found a book in the library, "Lights of the Coast". Have you seen it?
@@ -105,9 +128,14 @@ B: I've read it. The photographs are beautiful, but it was written for tourists.
 A: OK, only for pictures, then. And the article by Doctor Marsh?
 B: That one's excellent. It's quite hard to read, but her figures are the most recent. She worked with the original documents.
 A: Good. I also watched a television documentary. It was exciting, but I noticed two mistakes in the dates, so I stopped trusting it.
+B: That's a pity. My tutor always says that if you find one mistake, you should look for ten.
 B: And then there's the website of the lighthouse service. It's clear, and it explains the technical side in simple language. I'd use it for the part about lenses.
+A: I'm glad you mentioned lenses, because I don't really understand them. How can one small lamp be seen from thirty kilometres away?
+B: The glass is cut into rings, and each ring bends the light a little, so that it all goes in the same direction. I can bring a small one to show people. My uncle has an old car lamp that works in the same way.
+A: That would be brilliant. People always remember an object better than a slide.
 A: Great. How shall we divide the work? I'm happy to do the slides.
 B: Then I'll write the script. Shall we practise together before the day?
+A: Not too long, though. About a thousand words is enough for ten minutes, if we speak clearly.
 A: Definitely. My flatmate can listen. She studies chemistry, so if she understands it, anybody will.
 B: Ha! Good test. And let's bring a printed copy, in case the computer doesn't work.
 A: Good thinking. When shall we meet? I can't do Monday.
@@ -138,12 +166,16 @@ i You will hear part of a biology lecture about plants that live in deserts.
 A: Welcome back. Last week we talked about rainforests, where plants fight each other for light. Today we go to the opposite extreme. In a desert there's more than enough light. The thing that everybody is fighting for is water.
 A: Let's begin with a definition. A desert isn't necessarily hot. The largest desert on Earth is in fact Antarctica. What makes a desert is a lack of rain: less than two hundred and fifty millimetres a year. And in many deserts that rain doesn't come regularly. There may be nothing for three years, and then a year's rain in a single afternoon.
 A: So how do plants survive? Broadly speaking, there are three strategies, and I'd like you to remember them as storing, reaching and waiting.
+A: Of course, nature is never as tidy as a lecture. Some species use two of these strategies at once, and a few seem to use all three. But for the examination, and for understanding the general idea, three groups will serve us well.
 A: The first strategy, storing, is the one everybody knows from films. After rain, a large cactus can take in hundreds of litres of water. Its stem has folds, rather like an accordion, so it can become fatter without breaking. Cacti have no ordinary leaves, because leaves lose water. Instead they have spines. We used to think that the spines were only for defence against animals, but they also give the plant a little shade, and in some species they collect drops of water from fog.
 A: There's another clever trick. Most plants open the tiny holes in their surface during the day, to take in carbon dioxide. A cactus opens them at night, when the air is cooler, and so it loses far less water. It stores the gas and uses it the next day.
+A: There is a price to pay, however. This way of living is safe, but it's slow. Some large cacti grow only a few centimetres a year when they're young, and they may be fifty years old before they produce their first flower. So when somebody digs one up to put it in a garden, it takes the desert half a century to replace it.
 % 36-40
 A: The second strategy is reaching. Some desert plants look small above the ground, but below it they're giants. The roots of the mesquite tree have been found more than fifty metres down, in a mine. In Central Asia, the saxaul tree does something similar. It has almost no leaves at all, only thin green branches, and its wide roots hold the sand in place. For this reason, people have planted it by the million on the dry bed of the Aral Sea, to stop salt and dust from being carried away by the wind.
+A: It isn't easy work. The young trees are planted by hand in early spring, when the ground is still wet, and in a bad year fewer than half of them stay alive. But the ones that do survive soon drop seeds of their own, and after ten years you can see small birds and foxes returning to places that were completely empty.
 A: The third strategy is, in my opinion, the most elegant. These plants don't fight the drought at all. They simply avoid it. They spend most of their lives as seeds, sleeping under the sand, sometimes for ten years or longer. The seeds have a coat with a chemical in it which stops them from growing. A light shower isn't enough to wash the chemical away. Only heavy rain can do that. In other words, the seed measures the rain, and it wakes up only when there's enough water for its whole life.
 A: And that life is short. In six to eight weeks the plant grows, flowers, makes new seeds and dies. When this happens to millions of plants at the same time, the desert turns yellow, purple and white, and tourists arrive in large numbers. Unfortunately, they're becoming part of the problem. People walk on the flowers in order to take photographs, and the plants die before they've made any seeds.
+A: If you ever have the chance to see this, stay on the marked paths and use the zoom on your camera. It's a small thing, but it makes a real difference.
 A: Why should we care about these plants? One reason is agriculture. As the climate changes, farmers in many regions need crops that can live with less water. Scientists are trying to move the cactus trick, opening at night, into ordinary food plants. If they succeed with rice, for example, it could change the lives of millions of people.
 A: For next time, please read chapter nine, and bring your questions about the diagram on page two hundred and four.
 ? fill | Complete the notes below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.

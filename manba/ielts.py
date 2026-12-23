@@ -212,18 +212,18 @@ def qism_reja(d):
     ikki = d["m"][bo[0]][1].split("-") if bo and d["n"] < 4 else None
     oxir = int(ikki[0]) - 1 if ikki else a + 9
     tez = "-8%" if d["n"] == 1 else "-5%" if d["n"] < 4 else "-3%"
-    R = [(None, DIK, f"Part {SOAT[d['n']]}. {d['kir']}"), 1, (None, DIK, f"First, you have some time to look at questions {a} to {oxir}."), 25,
+    R = [(None, DIK, f"Part {SOAT[d['n']]}. {d['kir']}"), 1, (None, DIK, f"First, you have some time to look at questions {a} to {oxir}."), 30 if ikki else 45,
          (None, DIK, f"Now listen carefully, and answer questions {a} to {oxir}."), 1.5]
     for i, (k, t) in enumerate(d["m"]):
         if k == "%":
             if ikki:
-                R += [1.5, (None, DIK, f"Before you hear the rest, you have some time to look at questions {ikki[0]} to {ikki[1]}."), 20,
+                R += [1.5, (None, DIK, f"Before you hear the rest, you have some time to look at questions {ikki[0]} to {ikki[1]}."), 30,
                       (None, DIK, f"Now listen, and answer questions {ikki[0]} to {ikki[1]}."), 1.5]
             else:
                 R.append(1.5)
         else:
             R += [(i, d["ov"][k], t), .45 if len(d["ov"]) > 1 else .8]
-    R += [1.5, (None, DIK, f"That is the end of part {SOAT[d['n']]}. You now have some time to check your answers."), 15]
+    R += [1.5, (None, DIK, f"That is the end of part {SOAT[d['n']]}. You now have some time to check your answers."), 30]
     return [(x[0], x[1], en_oqish(x[2]), tez if x[0] is not None else "-6%") if isinstance(x, tuple) else x for x in R]
 
 

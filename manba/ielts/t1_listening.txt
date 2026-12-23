@@ -6,17 +6,24 @@ A: Good morning, Riverside Community Centre. Laura speaking. How can I help you?
 B: Oh, hello. I saw a poster about pottery classes for adults, and I'd like to know a bit more.
 A: Of course. Have you done any pottery before?
 B: No, never. I'm a complete beginner.
+A: You're not alone, don't worry. Most people who ring us have never touched clay in their lives.
+B: That's a relief. I tried a painting class once, and everybody there was practically a professional.
 A: That's fine. We have a beginners' course that starts in two weeks. It runs for eight weeks altogether.
 B: Which evening is it?
 A: It used to be on Mondays, but this term we've moved it to Wednesday, because the room is needed for a dance group on Mondays.
 B: Wednesday's perfect. What time?
 A: It starts at a quarter to seven and finishes at a quarter to nine, so it's two hours.
 B: OK. I can just get there after work. And how much does it cost?
+A: Let me just open the price list. We had to change it in January, so I want to give you the right figure.
+B: Sure, take your time.
 A: The full price is one hundred and twelve pounds. If you're a student or you're over sixty, it's eighty-four.
 B: I'm neither, unfortunately. So a hundred and twelve. Does that include everything?
 A: It includes the clay and the use of all the tools. The only thing you have to bring is an apron, because it does get messy.
 B: An apron. Right, I've got one of those at home. And how many people are in the group?
 A: We never take more than ten. There are only ten wheels, you see. At the moment we have seven people, so there are three places left.
+B: And what will I actually make? Is it just bowls?
+A: You'll start with a simple bowl, yes. Then you'll make a mug, and in the last two weeks you can choose your own project. Last term somebody made a teapot, and it was lovely.
+B: That sounds great. I'd like to make something for my mother's birthday.
 % 7-10
 B: Then I'd better book now. Can I do that over the phone?
 A: Certainly. Can I take your name?
@@ -30,8 +37,12 @@ B: That's right, in the library. I go there most Saturdays.
 A: Great, they're always very helpful with our posters. Now, one more thing. Our kiln, that's the big oven for the pots, is on the ground floor, but the classroom is on the second floor, and I'm afraid the lift is out of order until next month. Will the stairs be a problem?
 B: No, not at all. Is there anywhere to park? I may have to come by car.
 A: There's a small car park behind the building, but it fills up quickly. Most people use the one next to the supermarket. It's free after six o'clock.
+B: What about buses? I might leave the car at home if it's raining.
+A: The number nine stops right outside, every twenty minutes or so. The last one leaves at ten past ten, so you'd have plenty of time.
 B: Good to know. And how do I pay?
 A: You can pay by card on the first evening. We don't accept cash any more, I'm afraid.
+B: And if I have to miss a week? I sometimes travel for work.
+A: That's all right. Just ring us before noon on the day. We can't give you any money back, but you're welcome to come to the open workshop on Sunday and catch up.
 B: No problem. Well, thank you very much, Laura.
 A: Thank you, Daniel. We look forward to seeing you in two weeks.
 ? fill | Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.
@@ -53,15 +64,19 @@ v A en-AU-NatashaNeural
 i You will hear a guide welcoming visitors to a museum in an old railway station.
 A: Good morning, everyone, and welcome to the Old Station Museum. My name's Karen, and I'm one of the volunteers here. Before you explore on your own, let me tell you a little about the place and help you find your way around.
 A: The station was opened in 1874, and for almost ninety years it was the busiest stop on the northern line. People often assume that it closed because of the war, or because the tracks were damaged by floods. In fact, the reason was simply that a new road was built through the valley, and fewer and fewer people took the train. The last passengers left in 1963.
+A: If you look at the wall behind me, you'll see a photograph of that final evening. It was raining, as you can tell, but hundreds of local people came to say goodbye. The little girl with the flag, by the way, is now one of our volunteers. She'll be selling tickets this afternoon, so do say hello.
 A: After that the building stood empty for a very long time. The local council wanted to pull it down and build a car park, and a hotel company showed some interest, but in the end it was a group of former railway workers who raised the money to buy it. They spent six years repairing it, mostly at weekends, and the museum opened in 2002.
 A: Most visitors come to see the steam engines, of course, but if you ask me what makes this place special, I'd say it's the sound archive. We've recorded more than two hundred people talking about their lives on the railway, and you can listen to them on headphones. You won't find anything like it anywhere else in the country.
 A: Now, a word about today. Normally we run short train rides every hour, but this morning the engine is being checked, so the first ride will be at two o'clock. Tickets are free, but you do need to collect one from the desk, as there are only forty seats. And please remember that children under eight must be with an adult on the train.
+A: The ride itself takes about fifteen minutes, there and back. The carriages are over a hundred years old, so the seats are rather hard, and the windows don't always close. Bring a jacket if you feel the cold.
 % 15-20
 A: Right, let's look at the map on your leaflet. We're standing at the main entrance, at the bottom of the map. You're facing the platform, which runs from left to right across the middle.
 A: If you want to leave your bags, the lockers are just here on your left, in the corner next to the entrance. Opposite the lockers, on the right-hand side of the entrance hall, is the gift shop.
 A: Go straight ahead through the hall and you'll come out onto the platform. If you turn left and walk to the very end of the platform, you'll see a small round building. That's the old water tower, and the sound archive is inside it.
 A: If you turn right on the platform instead, the first door you come to is the waiting room. We've kept it exactly as it was in 1920. A little further along, at the far right-hand end of the platform, is the café. It does very good soup, by the way.
+A: One small warning about the platform. The edge is quite high and some of the stones are uneven, so please keep behind the yellow line, and don't let children run.
 A: To reach the engine shed, you have to cross the tracks. There's a footbridge in the middle of the platform. When you come down on the other side, the engine shed is the long building directly in front of you.
+A: You're welcome to climb up into the first two engines and take as many photographs as you like. The third one, the green one, is still being repaired, so please don't touch it. The paint may be wet.
 A: And finally, for those of you with children, there's a picnic area. It's also on the other side of the tracks. After you come off the bridge, turn left, and it's just past the trees, opposite the water tower.
 A: Well, that's all from me. Enjoy your visit, and if you have any questions, just look for someone in a green jacket.
 ? mc | Choose the correct letter, A, B or C.
@@ -89,22 +104,30 @@ C: Remind me why you chose the canteen. I thought you were going to look at supe
 B: We were, but the supermarket managers didn't want to share their figures. The canteen manager was really open, and she actually asked for our results.
 A: To be honest, I was a bit disappointed at first. I'd done a lot of reading about supermarkets. But now I think it's better, because we could see everything with our own eyes.
 C: And how did you measure the waste? Did you ask students to fill in a questionnaire?
+A: That was our first plan, actually. We even wrote the questions, about twenty of them.
 B: We thought about it. But people don't really know how much they throw away, or they don't want to admit it. So we just stood by the bins and weighed everything, for two weeks.
 A: It wasn't the most glamorous work!
+B: No. We had to wear gloves, and by the second day everybody in the canteen knew our names. But it was simple, and it gave us real numbers. In total we weighed food from more than four thousand meals.
 C: I can imagine. So what surprised you most?
 A: I expected that the biggest problem would be meat, or perhaps vegetables that people didn't like. But almost a third of the waste was bread. It's free, you see, so people take two pieces and eat half of one.
 B: What surprised me was the time of day. We threw away nearly twice as much at dinner as at lunch. I still can't explain it.
+A: We had a few ideas. People may be more tired in the evening, or perhaps they eat with friends and talk more. But we haven't got any evidence for that.
 C: Interesting. You should say so honestly in your report. An open question is not a weakness. Now, what about your recommendations?
 % 25-30
 A: Well, we've looked at several ideas that other universities have tried. I'll start with smaller plates. There was a study in Denmark where they made the plates just a little smaller, and waste went down by about a quarter. It costs money at first, but we both think the canteen should definitely do it.
 B: Then there's charging for bread. It would work, no doubt, but the students' union has already said that they would protest, so we've decided not to recommend it.
 C: Fair enough. What about posters? Everyone suggests posters.
 B: They're cheap, but the evidence is weak. The effect disappears after a week or two. We think they might help, but only together with something else.
+C: I'm glad you looked at the evidence. Most groups just say that posters are a good idea because everybody has seen one.
+A: We nearly did the same. Then we found a paper that followed the same canteen for six months, and the numbers were very clear.
 A: And then there's letting people taste the food before they choose. I love that idea, but Mark wasn't sure.
 B: I was worried about queues. But the manager said that she could try it at quiet times, so now I agree with Emma. We're going to recommend it.
 C: And what happens to the food that is still left at the end of the day?
 A: At the moment it's thrown away. We wanted to suggest giving it to a charity, but there are strict rules about hot food, and the canteen has no fridge that's big enough. So we'll mention it as something to study in the future.
+B: The manager did tell us that she's asked for a new fridge twice, so perhaps our report will help her a little.
 C: Good. That sounds balanced. Now, your presentation is on the fourteenth. What still needs to be done?
+A: Can I ask how long the presentation should be? Some people say ten minutes, and others say twenty.
+C: Fifteen, and then five minutes for questions. And please don't read from your slides. I'd rather hear you make a few mistakes than listen to someone reading.
 B: I'm making the charts this weekend. And Emma's writing the introduction.
 C: My advice would be to write the introduction last. You'll know by then what you're introducing. What I'd like to see first is the section on methods, because that's where most students lose marks.
 A: OK, I'll start with that. Could we send you a draft?
@@ -131,14 +154,18 @@ v A en-GB-RyanNeural
 i You will hear part of a lecture about the design of concert halls.
 A: Good afternoon. Today I want to look at a building in which the most important material is one you can't see: sound. For most of history, concert halls were designed by luck. An architect copied a hall that people liked, and hoped for the best.
 A: That changed in 1895. Harvard University had just opened a new lecture room, and it was a disaster. Nobody could understand the speaker. The problem was given to a young physics professor called Wallace Sabine, who had no experience in the field at all.
+A: I should say that nobody else wanted the job. His older colleagues believed that the question had no scientific answer. The behaviour of sound in a room was thought to be a kind of mystery, something for musicians perhaps, but certainly not for a laboratory.
 A: Sabine noticed that when he spoke, the sound didn't stop at once. It continued to travel around the room for more than five seconds, so each word was covered by the words before it. He called this reverberation. Working at night, when the building was quiet, he borrowed hundreds of seat cushions from a nearby theatre and carried them into the room. With each row of cushions, the sound died away more quickly. He measured the time with nothing more than an organ pipe, a stopwatch and his own ears.
+A: It was slow work, and he was extremely careful. Before the theatre opened each morning, everything had to be carried back again. He even found that his own clothes changed the results, so he wore exactly the same jacket and trousers every time. He repeated some measurements hundreds of times over a period of three years.
 A: From these experiments he discovered a simple relationship. The bigger the room, the longer the sound lasts. The more soft material there is, the shorter it lasts. In 1900 his formula was used for the first time to design a new hall in Boston, and that hall is still considered one of the best in the world.
 A: So what is the ideal time? It depends on the purpose. For speech, you want the sound to disappear in about one second, so that every word is clear. For a symphony orchestra, about two seconds is best, because the notes should melt together. And for organ music, which was written for large churches, it may be four seconds or even more.
 % 36-40
 A: Now let's think about what can go wrong. First, there's the audience itself. People are excellent at absorbing sound, mainly because of their clothes. A hall that sounds wonderful in an empty rehearsal may sound dry when it's full, especially in winter, when everyone is wearing wool. That's why modern seats are designed to absorb the same amount of sound whether somebody is sitting in them or not.
 A: Second, there's the shape. Many of the best old halls are long, narrow and high, like a shoebox. In a hall like this, sound reaches you not only from the stage but also from the side walls, a few thousandths of a second later. Our brains don't hear these reflections as an echo. Instead, we feel that we are surrounded by the music. When architects in the nineteen sixties began to build very wide halls, shaped like a fan, so that more tickets could be sold, listeners complained that the sound seemed distant.
+A: Interestingly, when people are asked to describe a good hall, they rarely talk about loudness. They use words such as warm, clear or close. One of the jobs of an engineer is to turn those words into numbers, and that's still surprisingly difficult.
 A: Curved walls are another danger. A curved wall works like a mirror that collects light: it sends all the sound to one point. People sitting there hear too much, and their neighbours hear too little. The solution is to break up the surface. In old theatres, the statues and decorations did this by accident. Today designers use wooden panels with thousands of small cuts, and no two panels are the same.
 A: Finally, a hall must keep unwanted sound out. Some modern halls stand on rubber blocks or steel springs, so that you can't feel the trains passing underneath. The air conditioning must move large amounts of air very slowly, so that it makes no noise. A good engineer will tell you that silence is the most expensive part of the building.
+A: Before a hall is built today, engineers usually make a small model of it, about ten times smaller than the real thing, or they create one on a computer. You can put on a pair of headphones and hear how a violin would sound from row twenty, even though row twenty doesn't exist yet. It's a wonderful tool, but it isn't perfect, and most new halls still need a year or two of small changes after they open.
 A: Next week we'll look at how the same ideas are used in schools and hospitals, where good sound isn't a luxury, but a question of health.
 ? fill | Complete the notes below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.
 h Wallace Sabine
