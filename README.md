@@ -1,4 +1,4 @@
-# Ravon — ingliz tili
+# Tilmoch — ingliz tili
 
 Oʻzbek tilida tushuntirilgan ingliz tili kursi: noldan B2 darajasigacha. Telefonga dastur kabi oʻrnatiladi, internetsiz ham ishlaydi.
 
@@ -12,6 +12,7 @@ Oʻzbek tilida tushuntirilgan ingliz tili kursi: noldan B2 darajasigacha. Telefo
 - Lugʻat: 37 600 dan ortiq soʻz va ibora, ikki tomonlama qidiruv (inglizcha–oʻzbekcha), oʻz soʻzlaringiz roʻyxati
 - Darajali 30 ta oʻqish matni va «Grammatika plus» (15 mavzu)
 - IELTS boʻlimi: imtihon qoidalari, 28 ta strategiya darsi, 2 ta toʻliq Listening va Reading testi, General Training Reading, 19 ta Writing topshirigʻi, 8 ta Speaking toʻplami, 12 haftalik reja va ball hisoblagich
+- Writing va Speaking uchun taxminiy ball: 4 mezon, sababi va keyingi qadam bilan. Hammasi telefonning oʻzida hisoblanadi
 
 Ogʻzaki va insho xatolarini qoidalar asosida topadi: koʻp uchraydigan xatolarni taniydi, hammasini emas.
 
@@ -42,6 +43,22 @@ node manba/sinov3.js
 node manba/sinov4.js
 node manba/sinov_lugat.js
 node manba/sinov_lugat2.js
+node manba/sinov_ball.js
+```
+
+Belgi: `python manba/belgi.py`. Brauzerdagi sinovlar: `manba/ui_ielts.js`, `manba/ui_ball.js`, `manba/ui_sinov.js`.
+
+## Ball qanday chiqadi
+
+**Writing.** `js/ball.js` matndan 50 ga yaqin belgini oʻlchaydi (hajm, xatolar, imlo, soʻz darajasi, gap tuzilishi, bogʻlovchilar). Vaznlar (`data/ball.json`) insonlar baholagan ochiq toʻplamlarda topilgan: ELLIPSE (3 911 insho) va IELTS insholari toʻplami (1 056 ta). Insholarning oʻzi bu yerga qoʻyilmagan. Oʻqitishda koʻrilmagan 113 ta IELTS inshosida: farq 0,5 balldan oshmagani 55%, 1 balldan oshmagani 80%. Task 2 da 65% va 79%, Task 1 da 37% va 80%. Xatlar toʻplamda boʻlmagan. Mazmun va dalil mantiqi baholanmaydi.
+
+**Speaking.** Brauzer nutqni matnga aylantiradi, dastur tezlik, pauza, hajm, soʻz xilma-xilligi, xato va gap tuzilishini oʻlchaydi. Chegaralar IELTS tadqiqotlaridagi (Seedhouse 2014, Kang 2023) raqamlarga tayanadi. Haqiqiy imtihon yozuvlarida sinalmagan.
+
+Vaznlarni qayta topish uchun CSV fayllarni `manba/_kesh/insho_ielts/` va `manba/_kesh/insho_ellipse/` ga qoʻying, keyin:
+
+```
+node manba/ball/belgilar.js
+python manba/ball/ornat.py
 ```
 
 ## Manbalar
@@ -54,5 +71,7 @@ node manba/sinov_lugat2.js
 - FrequencyWords (hermitdave), CC BY-SA 4.0
 
 Ochiq lugʻatdan olingan tarjimalar bittalab tekshirilmagan, dasturda ular belgilab koʻrsatiladi.
+
+Ball vaznlari quyidagi toʻplamlarda oʻrgatilgan: [ELLIPSE Corpus](https://github.com/scrosseye/ELLIPSE-Corpus) va [IELTS Writing Scored Essays](https://huggingface.co/datasets/nlpatunt/D_Ielts_Writing_Dataset).
 
 Ovozlar Microsoft Edge matnni oʻqish xizmati bilan yaratilgan. YouTube videolari oʻz egalariga tegishli va YouTube orqali koʻrsatiladi.

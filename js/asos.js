@@ -84,9 +84,9 @@ const Nutq = {
   tingla(jonli, uzoq) {
     Ovoz.toxta(); this.bekor();
     return new Promise(hal => {
-      const R = window.SpeechRecognition || window.webkitSpeechRecognition, r = new R(); this.r = r; let m = [], tayyor = '', xato = '';
+      const R = window.SpeechRecognition || window.webkitSpeechRecognition, r = new R(); this.r = r; let m = [], xato = '';
       r.lang = 'en-US'; r.interimResults = true; r.maxAlternatives = 5; r.continuous = !!uzoq;
-      r.onresult = e => { let t = ''; tayyor = ''; for (const x of e.results) { if (x.isFinal) tayyor += x[0].transcript + ' '; else t += x[0].transcript; } const s = e.results[e.results.length - 1]; m = uzoq ? [tayyor + t] : [...s].map(a => a.transcript); jonli?.(uzoq ? tayyor + t : s[0].transcript); };
+      r.onresult = e => { const R = [...e.results], s = R[R.length - 1]; let t = ''; if (uzoq) { t = BALL.nutqYig([...R.filter(x => x.isFinal).map(x => x[0].transcript), R.filter(x => !x.isFinal).map(x => x[0].transcript).join('')]); m = [t]; } else { m = [...s].map(a => a.transcript); t = m[0]; } jonli?.(t); };
       r.onerror = e => { xato = e.error; };
       r.onend = () => { if (this.r === r) this.r = null; hal(m.length && m[0].trim() ? { matnlar: m } : { xato: xato || 'no-speech' }); };
       try { r.start(); } catch (e) { hal({ xato: 'start' }); }

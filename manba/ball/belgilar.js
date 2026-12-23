@@ -1,0 +1,13 @@
+// CSV insholardan o'lchovlar: node belgilar.js  →  manba/_kesh/ball/*.json  (bir necha jarayonda)
+const { Worker, isMainThread, workerData, parentPort } = require('worker_threads'), fs = require('fs'), { P, Lugat, BALL, ERKIN, FELLAR } = require('./muhit.js');
+if (!isMainThread) {
+  const dr = BALL.darajaOl(Lugat), D = { daraja: dr, xato: g => ERKIN.tahlil(g.replace(/[.!?"”]+$/, ''), 0, FELLAR).xatolar };
+  parentPort.postMessage(workerData.map(r => { const b = BALL.belgi(r.m, r.y, D), f = {}; for (const k in b) if (k[0] !== '_') f[k] = +b[k].toFixed(5); return { ...r.q, n: b._n, f, b: [...BALL.birik(r.m)] }; }));
+} else {
+  const csv = t => { const R = []; let r = [''], q = false; for (let i = 0; i < t.length; i++) { const c = t[i]; if (q) { if (c === '"') { if (t[i + 1] === '"') { r[r.length - 1] += '"'; i++; } else q = false; } else r[r.length - 1] += c; } else if (c === '"') q = true; else if (c === ',') r.push(''); else if (c === '\n') { R.push(r); r = ['']; } else if (c !== '\r') r[r.length - 1] += c; } if (r.length > 1) R.push(r); const [b, ...x] = R; return x.filter(y => y.length === b.length).map(y => Object.fromEntries(b.map((k, i) => [k, y[i]]))); };
+  const oqi = f => csv(fs.readFileSync(P + 'manba/_kesh/' + f, 'utf8')); fs.mkdirSync(P + 'manba/_kesh/ball', { recursive: true });
+  const bajar = async (nom, Q) => { const N = 6, B = Array.from({ length: N }, (_, i) => Q.filter((_, j) => j % N === i)); const t = Date.now(); const R = (await Promise.all(B.map(b => new Promise((h, x) => { const w = new Worker(__filename, { workerData: b }); w.on('message', h); w.on('error', x); })))).flat(); fs.writeFileSync(P + `manba/_kesh/ball/${nom}.json`, JSON.stringify(R)); console.log(nom, R.length, ((Date.now() - t) / 1000 | 0) + 's'); };
+  const ie = f => oqi('insho_ielts/' + f).map((r, i) => ({ m: r.Essay, y: { tur: r.Task_Type === '2' ? 't2' : /\b(letter|write to|dear)\b/i.test(r.Question) && !/chart|graph|table|diagram|map/i.test(r.Question) ? 'gt' : 't1', savol: r.Question }, q: { id: r.ID, s: r.Question.toLowerCase().replace(/[^a-z]/g, '').slice(0, 60), e: r.Essay.slice(0, 200), tur: r.Task_Type, ball: +r.Overall_Score } }));
+  (async () => { const a = process.argv[2]; if (a !== 'el') { await bajar('ielts', ie('train.csv')); await bajar('ielts_sinov', ie('validation.csv')); }
+    if (a !== 'ie') await bajar('ellipse', oqi('insho_ellipse/train.csv').map(r => ({ m: r.full_text, y: { tur: 't2', savol: '' }, q: { id: r.text_id_kaggle, s: r.prompt, ball: +r.Overall, o: ['Cohesion', 'Syntax', 'Vocabulary', 'Phraseology', 'Grammar', 'Conventions'].map(k => +r[k]) } }))); })();
+}

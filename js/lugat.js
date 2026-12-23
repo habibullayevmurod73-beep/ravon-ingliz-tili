@@ -1,6 +1,6 @@
 /* Katta lug'at: qidiruv, so'z sahifasi, bosib tarjima qilish, shaxsiy so'zlar */
 'use strict';
-const VER = 5;
+const VER = 6;
 const Lugat = {
   p: null, S: [], M: new Map(), U: null,
   yukla() {

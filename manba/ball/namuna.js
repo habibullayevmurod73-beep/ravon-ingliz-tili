@@ -1,0 +1,6 @@
+// namuna javoblar va yomon matnlar qanday ball olishini ko'rish
+const fs = require('fs'), { P, Lugat, BALL, ERKIN, FELLAR } = require('./muhit.js'), J = JSON.parse(fs.readFileSync(P + 'data/ball.json', 'utf8')), I = JSON.parse(fs.readFileSync(P + 'data/ielts.json', 'utf8'));
+const X = new Map(), D = { daraja: BALL.darajaOl(Lugat), xato: g => { const k = g.replace(/[.!?"”]+$/, ''); if (!X.has(k)) X.set(k, ERKIN.tahlil(k, 0, FELLAR).xatolar); return X.get(k); } }, tur = y => y.t === 't2' ? 't2' : y.t === 'gt' ? 'gt' : 't1', sav = y => [...y.i, ...(y.b || []), y.d ? JSON.stringify([y.d.q, y.d.x, y.d.bosh]) : ''].join(' '), qator = (n, r) => console.log(n.padEnd(34), r.um, r.k.join(' '), 'soz', r.n, 'mos', r.b.mav.toFixed(2), 'T', r.M.T[0].toFixed(2), r.og.join(','));
+const N = I.yozish.filter(y => y.n.length); for (const y of N) qator(y.t + ' ' + y.nom, BALL.yoz(y.n.join('\n'), { tur: tur(y), savol: sav(y) }, D, J));
+console.log('— boshqa mavzuga yozilgan'); N.forEach((y, i) => { const o = N.filter(z => z.t === y.t && z !== y)[i % Math.max(1, N.filter(z => z.t === y.t).length - 1)]; if (o) qator(y.t + ' ' + y.nom, BALL.yoz(o.n.join('\n'), { tur: tur(y), savol: sav(y) }, D, J)); });
+module.exports = { D, J, I, BALL, tur, sav, qator, P };
