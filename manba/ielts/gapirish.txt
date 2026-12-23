@@ -1,0 +1,76 @@
+@ A person who taught you something | O'rgatgan inson
+1 Your work or studies | Do you work, or are you a student? ; What do you like most about it? ; Is there anything you would like to change about it? ; What did you want to be when you were a child?
+1 Tea and coffee | Do you prefer tea or coffee? ; When do you usually drink it? ; Do people in your country drink a lot of tea? ; Have your tastes changed since you were a child?
+2 Describe a person who taught you something useful. | who this person is ; what they taught you ; how they taught it ; and explain why it was useful for you
++ Do you still use this skill today?
+3 What makes a good teacher? ; Is it better to learn from a person or from a video? ; Which skills should parents teach their children? ; Do you think teachers are respected enough in your country? ; Will robots replace teachers one day?
+n1 Do you work, or are you a student? > I work. I'm an electrician in a paper factory, and I've been there for about six years now. I mostly look after the motors and the control systems, so no two days are the same.
+n1 Do you prefer tea or coffee? > Tea, without a doubt. Green tea, to be exact. I grew up with it, and at home a meal doesn't really feel finished until somebody has made a pot. I do have a coffee now and then, but only when I'm working nights.
+n2 I'd like to talk about my uncle Karim, who taught me how to repair things. He's my mother's older brother, and he used to have a tiny workshop behind his house, full of old radios and broken fans.
+n2 I was about twelve when I started going there after school. At first he didn't let me touch anything. He just said, "Watch, and tell me what you see." It was quite annoying, to be honest, because I wanted to use the tools. But after a few weeks he gave me a broken lamp and said, "Now find out why it's sad." He never told me the answer. If I made a mistake, he'd simply ask, "Are you sure?", and I'd have to start again.
+n2 The first thing that I repaired completely on my own was my grandmother's radio. I can still remember the moment when the music came on, and she started clapping.
+n2 It was useful for two reasons. The obvious one is that I now do this for a living: I'm an electrician. But the more important thing is that he taught me not to panic. When a machine stops and ten people are standing behind me, I still hear his voice: watch first, and tell me what you see.
+n3 What makes a good teacher? > I'd say patience, first of all. Plenty of people know their subject well, but they get irritated when somebody doesn't understand it at once. A good teacher can explain the same thing in three different ways. Apart from that, I think they need to be curious about their students, not only about the subject.
+n3 Will robots replace teachers one day? > I doubt it, at least not completely. A computer can already explain grammar or mathematics very well, and it never gets tired. But children don't work hard for a computer; they work hard for a person whose opinion they care about. So I imagine that machines will do the routine part, such as marking tests, and teachers will have more time for the human side.
+
+@ A place you would like to visit again | Yana bormoqchi bo'lgan joy
+1 Your home | Do you live in a house or a flat? ; What can you see from your windows? ; Which room do you like best? ; Would you like to move in the future?
+1 Weather | What is the weather like today? ; Which season do you like best? ; Does the weather affect your mood? ; Would you like to live in a colder country?
+2 Describe a place that you visited and would like to visit again. | where it is ; when you went there ; what you did there ; and explain why you would like to go back
++ Did anyone go with you?
+3 Why do people like to travel? ; How has tourism changed your country? ; Is it better to travel alone or in a group? ; What problems can too many tourists cause? ; Do you think people will travel more or less in the future?
+n1 Which room do you like best? > Probably the kitchen. It isn't big, but it's where everything happens. My wife cooks, the kids do their homework, and I just get in everybody's way.
+n1 Does the weather affect your mood? > It does, actually. On grey days in November I find it hard to get going. When it's sunny, I'm a different person. I even wake up before the alarm.
+n2 The place I'd love to go back to is a small village in the mountains called Sentob. It's in the Nurata region of Uzbekistan, about four hours' drive from Samarkand.
+n2 I went there two years ago, in May, with an old friend from school. We hadn't planned it at all. We'd been driving south, the car started making a strange noise, and somebody told us that there was a mechanic in the next village. The mechanic said that he needed two days for the repair, so we were stuck.
+n2 A family there offered us a room. The houses are built of stone, and a stream runs right through the middle of the village. In the mornings we walked up between the walnut trees, and in the evenings we sat outside with our hosts, eating fresh bread and drinking tea. There was no signal, so nobody looked at a phone for two days. I can't remember when I last slept so well.
+n2 I'd like to go back mainly because of the silence. I live next to a main road, and I'd forgotten what it's like to hear nothing but water. I'd also like to take my children, because they think that milk comes from a supermarket. And this time I'd go on purpose, not because of the car!
+n3 What problems can too many tourists cause? > The biggest one, I suppose, is prices. When a town becomes popular, flats are turned into small hotels, and local people can't afford to live there any more. Then there's the damage to old buildings and nature. I'm not against tourism, of course, because it brings jobs, but I think cities should limit the numbers in the busiest months.
+n3 Is it better to travel alone or in a group? > It depends on what you want. If you're alone, you meet more people, because you have to. In a group it's safer and usually cheaper, but you spend half your time waiting for somebody. Personally, I think two is the perfect number.
+
+@ Something you own that is important to you | Siz uchun qadrli buyum
+1 Mobile phones | How often do you use your phone? ; What do you use it for most? ; Have you ever lost a phone? ; Could you live without it for a week?
+1 Cooking | Can you cook? ; What did you eat for dinner yesterday? ; Who does the cooking in your family? ; Would you like to learn to cook better?
+2 Describe something you own that is important to you. | what it is ; how long you have had it ; how you got it ; and explain why it is important to you
++ Would you ever sell it?
+3 Why do people keep old things? ; Do people today buy more than they need? ; What kinds of things do young people want to own? ; Is it better to repair things or to buy new ones? ; How does advertising influence what we buy?
+n2 I'm going to tell you about a watch. It isn't expensive, and it doesn't even keep perfect time, but it's probably the thing I'd save first if my house were on fire.
+n2 It belonged to my grandfather. He bought it with his first salary in the nineteen sixties, and he wore it every single day until he died. My father gave it to me on the day I finished university, so I've had it for about eight years now.
+n2 It's a simple steel watch with a white face and a brown leather strap, which I've had to replace twice. You have to wind it by hand every morning, and I've come to like that. It takes ten seconds, and it's a sort of quiet moment before the day starts.
+n2 It's important to me because of the stories that belong to it. There's a small scratch on the glass, for instance. My grandfather got it when he was building his house, the same house where my parents still live. When I'm nervous, before an interview or an exam, I look at that scratch and think: well, he managed, so I probably will too. I'm even wearing it today!
+n3 Is it better to repair things or to buy new ones? > In principle, to repair them. It's better for the environment, and in many cases it's cheaper. The trouble is that a lot of modern products are designed in such a way that you can't open them. I think companies should be required by law to sell spare parts for at least ten years.
+
+@ A difficult decision | Qiyin qaror
+1 Mornings and evenings | What time do you usually get up? ; Are you a morning person or an evening person? ; What do you do in the evenings? ; Would you like to change your daily routine?
+1 Sport | Do you do any sport? ; Did you like sport at school? ; Is football popular in your country? ; Do you prefer to play or to watch?
+2 Describe a difficult decision that you made. | what the decision was ; when you made it ; who helped you ; and explain how you feel about it now
++ Would you make the same decision again?
+3 Do young people make decisions differently from older people? ; Is it better to decide quickly or slowly? ; Which decisions should parents make for their children? ; Why do some people find it hard to say no? ; Should important decisions at work be made by one person or by a group?
+
+@ A time when you helped someone | Kimgadir yordam berganingiz
+1 Neighbours | Do you know your neighbours well? ; How often do you talk to them? ; What makes a good neighbour? ; Have you ever had a problem with a neighbour?
+1 Music | What kind of music do you like? ; When do you listen to music? ; Can you play an instrument? ; Has your taste in music changed?
+2 Describe a time when you helped someone. | who you helped ; what the problem was ; how you helped ; and explain how you felt afterwards
++ Did the person thank you?
+3 Why do some people do voluntary work? ; Should schools teach children to help others? ; Do people in cities help each other less than people in villages? ; Should rich countries help poorer ones? ; Can technology make it easier to help people?
+
+@ A skill you want to learn | O'rganmoqchi bo'lgan ko'nikma
+1 Learning English | Why are you learning English? ; How long have you been learning it? ; What do you find most difficult? ; Do you use English outside your lessons?
+1 Shopping | Do you enjoy shopping? ; Do you prefer small shops or big supermarkets? ; Have you ever bought something online and been disappointed? ; What was the last thing you bought?
+2 Describe a skill that you would like to learn. | what the skill is ; why you want to learn it ; how you would learn it ; and explain how it would change your life
++ Is it an expensive skill to learn?
+3 Is it harder to learn new things when you are older? ; Which skills will be most important in twenty years? ; Should practical skills be taught at school? ; Why do people often give up when they learn something new? ; Can everybody become good at something if they practise enough?
+
+@ A change in your town | Shahringizdagi o'zgarish
+1 Your home town | Where are you from? ; What is your town famous for? ; Is it a good place for young people? ; How has it changed since you were a child?
+1 Public transport | How do you usually travel to work or school? ; Is public transport good where you live? ; Do you prefer the bus or the metro? ; What would make transport in your town better?
+2 Describe a change that has happened in your town. | what changed ; when it happened ; why it was done ; and explain whether you think it was a good change
++ Do your friends agree with you?
+3 What makes a city pleasant to live in? ; Should old buildings be kept or replaced? ; Who should decide how a city develops? ; How can cities reduce traffic? ; Will more people live in cities in the future?
+
+@ A piece of news | Eshitgan xabaringiz
+1 News | Do you follow the news? ; Where do you get your news from? ; Do you trust what you read online? ; Do you ever talk about the news with friends?
+1 Photographs | Do you like taking photographs? ; What do you usually photograph? ; Do you print your photos? ; Do you like being in photos yourself?
+2 Describe an interesting piece of news that you heard recently. | what it was about ; where you heard it ; who you told about it ; and explain why you found it interesting
++ Do you often share news with other people?
+3 How has the internet changed the way people get news? ; Why is there more bad news than good news? ; How can people recognise false information? ; Should famous people have a private life? ; Will newspapers disappear?

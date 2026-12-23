@@ -1,0 +1,96 @@
+@ R1 | Everyday texts
+t Section 1. You should spend about 20 minutes on questions 1–14.
+H Text 1. Greenfield Library: information for new members
+P Membership is free for anyone who lives, works or studies in Greenfield. To join, please bring a document with your photograph and something that shows your address, such as a gas bill from the last three months. Children under sixteen need the signature of a parent.
+P You may borrow up to twelve books and four films at a time. Books can be kept for three weeks, films for one. You can renew books twice, online or by phone, unless another reader has asked for them. Films cannot be renewed.
+P If you return a book late, you pay twenty pence a day, up to a maximum of five pounds. There are no charges on children's books. If you lose your card, a new one costs two pounds.
+P Our computers can be used for one hour a day without booking. Printing costs ten pence a page. On Thursday evenings from six to eight, volunteers are here to help you with online forms and job applications. There is no charge for this help, but please arrive before half past seven, because the last person is seen at a quarter to eight. Quiet study rooms on the first floor are open whenever the library is open, and can be used by groups of up to four people.
+H Text 2. Four places to stay near Lake Arden
+A Hill Farm. Three quiet rooms in a family home, two miles from the lake. Breakfast with our own eggs and honey is included. Guests are welcome to help with the animals. No public transport, so a car is necessary. Evening meals can be prepared if you ask in the morning, and there is a pleasant pub at the end of the lane. Closed from November to February.
+B The Lakeside Hotel. Forty rooms, a heated pool and a restaurant that is open to the public. Conference rooms for up to 100 people. Dogs are allowed in some rooms for a small extra charge. Five minutes' walk from the railway station. Every room has a view of either the water or the garden, and the restaurant is popular for weddings, so it is wise to book a table at weekends.
+C Arden Hostel. Beds from £18 in rooms for four, six or eight. Large shared kitchen, laundry and bicycle store. No meals. Reception closes at 10 p.m., but guests receive a code for the front door. Maps and advice for walkers are available at the desk, and there is a drying room for wet clothes and boots. Open all year.
+D Pine Lodge. Wooden houses in the forest for up to six people, each with its own kitchen and fireplace. Minimum stay three nights. Boats can be hired at our private beach. Bed linen and towels are provided, and a small shop near the entrance sells bread, milk and firewood. Sorry, no pets.
+? tf | Do the following statements agree with the information in Text 1? Choose TRUE, FALSE or NOT GIVEN.
+q You must live in Greenfield to join the library. = F | *lives, works or studies in Greenfield* – ishlash yoki o'qish ham yetarli.
+q A gas bill from last year is accepted as proof of address. = F | *from the last three months*
+q You can keep a film for a shorter time than a book. = T | Kitob uch hafta, film bir hafta.
+q Books can be renewed by email. = NG | Faqat *online or by phone* deyilgan, email haqida aniq gap yo'q.
+q Nobody pays more than five pounds for one late book. = T | *up to a maximum of five pounds*
+q There is no fine when a children's book is late. = T | *There are no charges on children's books.*
+q Volunteers help with computers every evening. = F | Faqat payshanba oqshomlari.
+? match | Look at the four places in Text 2, A–D. For which place are the following statements true? You may use any letter more than once.
+o Hill Farm
+o The Lakeside Hotel
+o Arden Hostel
+o Pine Lodge
+q You can bring your pet. = B | *Dogs are allowed in some rooms*
+q You cannot stay here in winter. = A | *Closed from November to February.*
+q You cannot stay for only one night. = D | *Minimum stay three nights.*
+q It is possible to arrive easily by train. = B | *Five minutes' walk from the railway station.*
+q You will share a bedroom with other people. = C | *rooms for four, six or eight*
+q Your first meal of the day is part of the price. = A | *Breakfast… is included.*
+q You can rent a boat. = D | *Boats can be hired at our private beach.*
+
+@ R2 | Texts for work
+t Section 2. You should spend about 20 minutes on questions 15–27.
+H Text 1. Lifting safely: advice for warehouse staff
+P Back injuries are the most common reason for sick leave in our warehouse, and most of them can be avoided. Before you lift anything, ask yourself whether it needs to be lifted at all. Trolleys are kept next to doors 2 and 5, and the forklift driver can be called on extension 14. Waiting for five minutes is always better than spending five weeks at home with a bad back. Plan heavy work for the morning if you can, because most accidents happen in the last two hours of a shift, when people are tired and in a hurry.
+P If you have to lift by hand, first check the weight, which is printed on the label. Boxes over 25 kilograms must be moved by two people. Look at your route and remove anything that you could fall over.
+P Stand close to the box with your feet apart. Bend your knees, not your back. Hold the box firmly at the bottom, and keep it close to your body as you stand up. Never turn your body while you are holding a load; move your feet instead. If you cannot see over the box, do not carry it. When you put the load down, follow the same rules in the opposite order, and be careful not to trap your fingers. Items that are used every day should be stored between the height of your knees and your shoulders, never on the top shelf.
+P Gloves are available from your supervisor and should be worn when boxes have metal bands. If you feel pain, stop at once and tell your supervisor on the same day, even if the pain goes away. An accident form must be completed within 24 hours.
+H Text 2. Applying for holiday: a guide for employees
+P Full-time employees have 25 days of paid holiday a year, in addition to public holidays. Part-time staff receive a share of this which depends on the number of hours in their contract. New employees may take holiday after their first three months. The holiday year runs from 1 April to 31 March. After five years with the company you receive one extra day for each further year, up to a maximum of 30 days.
+P Requests should be made through the staff website. For a holiday of up to three days, please apply at least one week in advance; for anything longer, one month. Your manager will reply within three working days. Please do not buy tickets before your request has been approved, as the company cannot refund them. If your request is refused, your manager must explain the reason in writing and offer you at least one other date. If you are not satisfied with the decision, you can speak to the personnel office on the second floor.
+P During December, our busiest month, no more than two people in each team may be on holiday at the same time. Requests for this period are considered in the order in which they arrive.
+P Up to five unused days may be carried over to the next year, but they must be used by the end of June. We do not normally pay money for unused holiday, except when an employee leaves the company. If you become ill during your holiday, you may claim the days back, provided that you send us a doctor's note.
+? fill | Complete the notes below. Choose ONE WORD AND/OR A NUMBER from Text 1 for each answer.
+h Lifting safely
+b Use a {trolley/trolleys} or call the forklift driver if possible = *Trolleys are kept next to doors 2 and 5*
+b Find the weight on the {label} = *the weight, which is printed on the label*
+b Two people are needed for boxes over {25} kg = *Boxes over 25 kilograms*
+b Bend your {knees} = *Bend your knees, not your back.*
+b To turn, move your {feet} = *move your feet instead*
+b Wear {gloves} for boxes with metal bands = *Gloves… should be worn when boxes have metal bands*
+b Fill in an accident {form} within 24 hours = *An accident form must be completed*
+? short | Answer the questions below. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from Text 2 for each answer.
+b In which month does the holiday year begin? {April/1 April} = *from 1 April to 31 March*
+b What is the largest number of holiday days an employee can have? {30/30 days} = *up to a maximum of 30 days*
+b How early must you apply for a two-week holiday? {one month/1 month} = *for anything longer, one month*
+b How many people in a team can be on holiday together in December? {two/2/two people/2 people} = *no more than two people in each team*
+b By the end of which month must you use days from last year? {June} = *by the end of June*
+b What must you send if you were ill on holiday? {doctor's note/a doctor's note/doctors note} = *a doctor's note*
+
+@ R3 | How the wristwatch won
+t Section 3. You should spend about 20 minutes on questions 28–40.
+A Around 1900, if you had seen a man with a watch on his wrist, you might have smiled. A gentleman carried his watch in a pocket, on a chain. Small watches on bracelets did exist, but they were jewellery, and they were made for women. They were also famous for being inaccurate, since dust, damp and the movement of the arm were bad for the delicate mechanism inside.
+B Soldiers were the first men to see the advantages. An officer who needs one hand for his horse and the other for his weapon cannot search his pocket for a watch. In the colonial wars at the end of the nineteenth century, some officers put their pocket watches into leather cups and tied them to their wrists. It looked strange, but it worked, and a few companies began to advertise watches for military use. Even so, many officers took them off as soon as they returned to their club, because they did not want to be laughed at by people who had never been further than the park.
+C Then came flying. In 1904 the Brazilian pilot Alberto Santos-Dumont complained to his friend Louis Cartier that he could not check the time while he was controlling his aircraft. Cartier designed a flat watch with a leather strap for him. Santos-Dumont was one of the most famous people in Paris, and photographs of him appeared everywhere. Fashionable men began to ask for the same thing. The model was put on general sale a few years later, and it is still produced today with only small changes, which makes it one of the oldest designs in the shops.
+D It was the First World War, however, that changed everything. Attacks had to begin at exactly the same second along a front of many kilometres, and noise made it impossible to hear orders. Watches were set together, and an officer looked at his wrist, not into his pocket. Manufacturers added metal covers to protect the glass, and paint that shone in the dark, so that the time could be read at night. That paint contained radium, and many of the young women who worked with it in the factories later became seriously ill.
+E When the soldiers came home, they kept their watches on. What had been considered unmanly was now a sign of courage. By 1930 wristwatches were selling far better than pocket watches, by about fifty to one according to one estimate, and engineers competed to improve them. In 1926 Rolex introduced a case that kept out water, and a year later a young English swimmer wore one during an attempt to cross the Channel. The watch was still working after ten hours in the sea, and the company bought the front page of a newspaper to tell the world.
+F For the next forty years the Swiss were the masters of the trade. Their watches were small mechanical wonders with more than a hundred parts. Then, on Christmas Day 1969, the Japanese company Seiko put a new type of watch on sale. It was controlled by a tiny crystal of quartz, which shakes 8,192 times a second when electricity passes through it. The first model cost as much as a small car, but it was many times more accurate than any mechanical watch, and prices soon fell. Within fifteen years about two thirds of the jobs in the Swiss watch industry had disappeared. Whole towns in the mountains, where nearly every family had worked for the same factories for generations, suddenly faced an uncertain future.
+G The Swiss found an unexpected answer. In 1983 they presented the Swatch, a plastic quartz watch with only 51 parts, which was cheap, colourful and proudly unserious. People bought three or four of them to match their clothes. At the same time, the makers of traditional watches stopped claiming that their products were the most accurate. Instead they sold them as works of art that a father could one day give to his son.
+H Today a telephone tells the time more exactly than any watch, and yet watches have not disappeared. Some of them count our steps and listen to our hearts, and hardly need to show the time at all. Others do nothing but tell the time, and not even very well, and cost more than a house. It seems that what we carry on our wrists has never been only about the hour.
+? head | The text has eight paragraphs, A–H. Choose the correct heading for paragraphs B–F from the list of headings.
+o A cheap product saves an industry
+o Practical needs in battle on horseback
+o A new technology from Asia
+o Why watches are still worn
+o A famous friend creates a fashion
+o Peace, popularity and publicity
+o War on a larger scale makes watches necessary
+o The dangers of factory work
+q Paragraph B = B | Ot ustidagi ofitserga bir qo'l kerak – amaliy ehtiyoj.
+q Paragraph C = E | Santos-Dumont va Cartier: mashhur do'st moda yaratdi.
+q Paragraph D = G | *It was the First World War, however, that changed everything.*
+q Paragraph E = F | Urushdan keyin mashhurlik va Rolex reklamasi.
+q Paragraph F = C | Yaponiyaning kvars soati.
+? tf | Do the following statements agree with the information in the text? Choose TRUE, FALSE or NOT GIVEN.
+q Around 1900, small watches on bracelets kept time badly. = T | A xatboshi: *famous for being inaccurate*
+q Santos-Dumont paid Cartier a large sum for the watch. = NG | Pul haqida hech narsa aytilmagan.
+q The paint used on military watches was dangerous for factory workers. = T | D xatboshi: *many of the young women… became seriously ill*
+q The swimmer's watch stopped after ten hours in the water. = F | E xatboshi: *The watch was still working after ten hours*
+? fill | Complete the summary below. Choose ONE WORD AND/OR A NUMBER from the text for each answer.
+h From crisis to success
+b The first quartz watch was sold in {1969} and was as expensive as a small {car}. = F xatboshi: *on Christmas Day 1969… cost as much as a small car*
+b The Swiss replied with the Swatch, which was made of {plastic}. = G xatboshi: *a plastic quartz watch*
+b Traditional watches were now sold not as accurate machines, but as works of {art}. = G xatboshi: *works of art that a father could one day give to his son*

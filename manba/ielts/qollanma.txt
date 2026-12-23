@@ -1,0 +1,421 @@
+@ umumiy | IELTS nima? | Tuzilishi va turlari
+p IELTS – ingliz tilini to'rt ko'nikma bo'yicha tekshiradigan xalqaro imtihon: tinglash, o'qish, yozish, gapirish. O'tdi-yiqildi degan natija yo'q, 0 dan 9 gacha ball qo'yiladi. Jami vaqt taxminan 2 soat 45 daqiqa.
+j Qism | Vaqt | Nima bor
+j Listening | ~30 daqiqa | 4 qism, 40 savol, bir marta eshitiladi
+j Reading | 60 daqiqa | 3 bo'lim, 40 savol
+j Writing | 60 daqiqa | 2 ta topshiriq: 150 va 250 so'z
+j Speaking | 11–14 daqiqa | Imtihon oluvchi bilan yuzma-yuz suhbat
+h Ikki xil IELTS bor
+- *Academic* – universitetga kirish va ayrim kasblar (masalan, shifokorlik) uchun.
+- *General Training* – ishlash, ko'chib borish yoki kollej uchun.
+- *Listening* va *Speaking* ikkalasida bir xil. *Reading* matnlari va *Writing Task 1* farq qiladi.
+! Qaysi turi kerakligini o'zingiz taxmin qilmang. Hujjat topshiradigan universitet, ish beruvchi yoki elchixona saytidan aniq bilib oling: noto'g'ri turini topshirsangiz, natija qabul qilinmaydi.
+q Kanadaga ishlash uchun ko'chmoqchi bo'lgan odamga odatda qaysi turi kerak bo'ladi? ; Academic ; +General Training ; Farqi yo'q = Ish va ko'chib borish uchun odatda General Training so'raladi, lekin baribir rasmiy talabni tekshirish kerak.
+q Qaysi qismlar ikkala turda bir xil? ; Reading va Writing ; +Listening va Speaking ; Hammasi = Reading matnlari va Writing Task 1 farq qiladi.
+
+@ umumiy | Ball qanday hisoblanadi? | Band 0–9
+p Har bir qism alohida baholanadi, umumiy ball – to'rttasining o'rtachasi. U eng yaqin yarim ballga yaxlitlanadi: *6.25 → 6.5*, *6.75 → 7*, *6.125 → 6*.
+j Ball | Daraja | Taxminan CEFR
+j 4 | cheklangan | B1
+j 5 | o'rtacha | B1–B2
+j 6 | yetarli (*competent*) | B2
+j 7 | yaxshi (*good*) | C1
+j 8 | juda yaxshi | C1–C2
+j 9 | mukammal | C2
+h To'g'ri javoblar sonidan ballga (40 tadan, o'rtacha)
+j Ball | Listening | Academic Reading | GT Reading
+j 5 | 16 | 15 | 23
+j 6 | 23 | 23 | 30
+j 7 | 30 | 30 | 34–35
+j 8 | 35 | 35 | 38
+p Har bir imtihon varianti biroz boshqacha, shuning uchun chegara 1–2 savolga siljishi mumkin.
+- Noto'g'ri javob uchun ball *ayirilmaydi*. Bo'sh qoldirmang, har doim taxmin qiling.
+- *Writing*da Task 2 Task 1 dan *ikki barobar* og'ir.
+q Listening 6.5, Reading 6.5, Writing 5, Speaking 7. Umumiy ball necha? ; 6 ; +6.5 ; 7 = O'rtachasi 6.25, u 6.5 ga yaxlitlanadi.
+q Bilmagan savolga nima qilgan ma'qul? ; Bo'sh qoldirish ; +Taxmin qilib yozish = Xato javob uchun ball olinmaydi.
+
+@ umumiy | O'zbekistonda topshirish | Joy, narx, natija
+p O'zbekistonda IELTS ni ikki rasmiy tashkilot o'tkazadi: *British Council* va *IDP*. Imtihon, savollar va sertifikat bir xil kuchga ega.
+- *Shaharlar.* IDP: Toshkent, Samarqand, Buxoro, Andijon, Farg'ona, Namangan, Navoiy, Nukus, Termiz, Urganch. British Council sanalari o'z saytida ko'rsatiladi.
+- *Narx.* 2026-yil kuzida taxminan 2,67–2,8 million so'm. Narx tez-tez o'zgaradi.
+- *Natija.* Kompyuterda topshirilsa, odatda 1–5 kunda chiqadi.
+- *Amal qilish muddati.* Ko'pchilik tashkilotlar natijani 2 yil davomida qabul qiladi.
+- *Bitta qismni qayta topshirish* (One Skill Retake): kompyuterda to'liq topshirgan bo'lsangiz, 60 kun ichida bitta qismni bir marta qayta topshirish mumkin.
+- *Qayta tekshirish* (Enquiry on Results): natijaga rozi bo'lmasangiz, pullik ariza berasiz. Ball ko'tarilsa, odatda pul qaytariladi.
+h Ro'yxatdan o'tish
++ Qaysi tur (Academic yoki General Training) va necha ball kerakligini aniqlang.
++ British Council yoki IDP ning rasmiy saytida shahar va sanani tanlang.
++ Pasport ma'lumotlarini xatosiz kiriting. Imtihonga *aynan shu hujjat* bilan borasiz.
++ Onlayn to'lang va tasdiqlash xatini saqlab qo'ying.
+! Narx, sana va shaharlar o'zgarib turadi. Bu yerdagi ma'lumot 2026-yil dekabrida tekshirilgan va bir qismi rasmiy bo'lmagan manbalardan. To'lashdan oldin rasmiy sahifadan qarang. «Savollarini oldindan beraman» yoki «ball sotaman» deganlarga ishonmang: bu firibgarlik.
+
+@ umumiy | Imtihon kuni | Nima olish, nima qilish
+- Ro'yxatdan o'tgan *pasport*ingizni oling. Nusxasi yaramaydi.
+- Yarim soat–bir soat oldin yetib boring, kechikkan odam kiritilmaydi.
+- Telefon, soat va sumka xonaga kiritilmaydi. Suv shaffof idishda, yorliqsiz bo'lsin.
+- Listening, Reading va Writing *tanaffussiz* ketma-ket o'tadi. Oldindan hojatxonaga boring, ovqatlaning.
+- Speaking o'sha kuni yoki yaqin kunlarda, alohida vaqtda bo'ladi.
+h Kompyuterda topshirish
+- Matn va savollar yonma-yon turadi. Matnni belgilash (*highlight*) va izoh yozish mumkin.
+- Listening oxirida javoblarni tekshirishga 2 daqiqa beriladi, ko'chirishga 10 daqiqa *yo'q* – darrov yozib boring.
+- Writing da so'z soni ekranda ko'rinadi. Klaviaturada tez yozishni mashq qiling.
+! Speaking kompyuter bilan emas, haqiqiy odam bilan o'tadi. Suhbat yozib olinadi – bu oddiy tartib.
+q Listening javoblarini kompyuterda qachon kiritish kerak? ; Oxirida, 10 daqiqada ; +Eshitish davomida darrov = 10 daqiqalik ko'chirish vaqti faqat qog'oz varag'ida bo'lgan.
+
+@ umumiy | Qancha vaqt kerak? | Reja va darajangiz
+p IELTS ga *til* bilan kiriladi, faqat hiyla bilan emas. Avval umumiy darajani ko'taring, imtihon texnikasini oxirgi 2–3 oyda mashq qiling.
+j Hozirgi daraja | Maqsad | Taxminiy vaqt
+j A1–A2 | 5.5 | 12–18 oy
+j B1 | 6 | 6–9 oy
+j B2 | 6.5–7 | 3–6 oy
+j C1 | 7.5+ | 1–3 oy
+p Bu kuniga 1–1,5 soat uchun taxminiy hisob. Har yarim ball odatda bir necha oy mehnat talab qiladi.
+h Shu dasturda
++ Asosiy kursning kamida 40-darsigacha boring (B1–B2 darajasi).
++ Shu bo'limdagi strategiya darslarini kuniga bittadan o'ting.
++ 1-sinov testini vaqt bilan topshiring, zaif qismingizni toping.
++ 12 haftalik reja bo'yicha ishlang, oxirida 2-testni topshiring.
+! Bir testni ikki marta topshirsangiz, ikkinchi natija haqiqiy ball emas: javoblar esda qoladi. Rasmiy namunaviy testlar ielts.org, British Council va IDP saytlarida bepul bor.
+
+@ listening | Listening: umumiy strategiya | 4 qism, 40 savol
+j Qism | Nima eshitasiz
+j Part 1 | Kundalik suhbat, ikki kishi (bron qilish, ro'yxatdan o'tish)
+j Part 2 | Bir kishi gapiradi, kundalik mavzu (muzey, tadbir)
+j Part 3 | O'qish haqida suhbat (talabalar va o'qituvchi)
+j Part 4 | Bir kishining ma'ruzasi, tanaffussiz
+p Yozuv *bir marta* qo'yiladi, savollar esa eshitish tartibida keladi. Britaniya, Avstraliya, Yangi Zelandiya va Shimoliy Amerika talaffuzlari uchraydi.
++ Eshitishdan *oldin* savollarni o'qing va kalit so'zlarning ostiga chizing.
++ Javob turini taxmin qiling: son, ism, joy, ot, sifat?
++ Eshitayotganda *boshqacha aytilgan* so'zlarni kuting: savolda *cheap*, yozuvda *it doesn't cost much*.
++ Bitta javobni o'tkazib yuborsangiz, uni tashlab, keyingisiga o'ting.
++ Oxirida imlo va ko'plik qo'shimchasini (-s) tekshiring.
+! Eng ko'p uchraydigan tuzoq – *fikr o'zgarishi*: «It's on Monday… oh no, sorry, it's been moved to *Wednesday*». Birinchi eshitgan so'zni darrov yozib qo'ymang.
+q Savol: «Best time to visit: ___». Yozuv: "Most people come in July, but if I were you, I'd choose May." Javob? ; July ; +May = *but* dan keyingi gap muhim: maslahat – May.
+q Savolda "The room is not expensive" deyilgan. Yozuvda qaysi gapni kutasiz? ; "The room is very expensive." ; +"The room is quite reasonable." ; "The room is big." = *Reasonable* – narxi ma'qul, ya'ni qimmat emas.
+
+@ listening | Anketa va eslatma to'ldirish | Form, note, table completion
+p Part 1 va Part 4 da deyarli har doim uchraydi. Yo'riqnomaga qarang: *ONE WORD AND/OR A NUMBER* bo'lsa, ikki so'z yozilgan javob *xato* hisoblanadi.
+- *Imlo* xatosi – xato javob. Ism harflab aytiladi: *W-H-I-T…*
+- *Sonlar*: *fifteen* va *fifty* farqiga e'tibor bering. Urg'u: fif*TEEN*, *FIF*ty.
+- Telefonda *0* – «oh», *44* – «double four».
+- Sana: *14 March*, *March 14*, *14th March* – hammasi to'g'ri.
+- Vaqt: *quarter to seven* = 6.45, *half past seven* = 7.30.
+- Ko'plik: gapda *boxes* eshitilsa, *box* yozish xato.
+h Alifboni qulog'ingizga o'rgating
+p O'zbeklar ko'p adashadigan harflar: *A* (ey) va *E* (i) va *I* (ay); *G* (ji) va *J* (jey); *V* va *W* (dabl-yu); *Y* (uay).
+q "My number is oh double seven, three one five." Raqam? ; 07 315 ; +077315 ; 0277315 = *Oh double seven* = 0-7-7.
+q "ONE WORD ONLY" deyilgan. Gap: "You need warm clothes." Savol: "Bring ___ clothes." Javob? ; +warm ; warm clothes ; the warm = Faqat bitta so'z, *clothes* esa savolda bor.
+q "a quarter to nine" – bu qaysi vaqt? ; 9.15 ; +8.45 ; 9.45 = To'qqizga o'n besh daqiqa qoldi: 8.45.
+
+@ listening | Variantli savollar | Multiple choice
+p Uchala variant ham yozuvda *tilga olinadi*. Ikkitasi tuzoq, shuning uchun eshitgan so'zingizni topib belgilash yetmaydi – ma'nosini solishtiring.
++ Avval savolning o'zini tushuning, variantlarni qisqa qilib ajrating (narx / vaqt / joy).
++ Rad etuvchi so'zlarni kuting: *but, actually, in fact, unfortunately, instead*.
++ Kim gapirayotganiga qarang: savol *Emma* haqida bo'lsa, Markning fikri javob emas.
+x People often assume that it closed because of the war. In fact, a new road was built. = Odamlar urush tufayli yopilgan deb o'ylaydi. Aslida yangi yo'l qurilgan.
+p Bu yerda *war* – tuzoq, *road* – javob. *In fact* so'zidan keyin javob keldi.
+q "I expected the food to be the problem, but it was the noise that really annoyed us." What annoyed them? ; the food ; +the noise ; both = *but it was the noise* – javob *but* dan keyin.
+q "We could take the bus. The train's faster, though, and it's the same price. Let's do that." They will take ; the bus. ; +the train. = *Let's do that* oxirgi aytilganiga – poyezdga tegishli.
+
+@ listening | Xarita va reja | Map labelling
+p Part 2 da ko'p uchraydi. Harflar qo'yilgan xarita beriladi, siz joy nomlarini topasiz.
++ Avval *boshlang'ich nuqta*ni toping (*You are here, main entrance*).
++ Har bir harfning atrofida nima borligini ko'zdan kechiring.
++ Gapiruvchi bilan birga barmog'ingizni yurgizing.
+x opposite the café = kafening ro'parasida
+x next to the entrance = kirish eshigining yonida
+x at the far end of the corridor = yo'lakning eng oxirida
+x just past the trees = daraxtlardan o'tgan zahoti
+x in the top right-hand corner = yuqori o'ng burchakda
+x go straight ahead = to'g'riga yuring
+x on your left as you go in = kiraverishda chap tomonda
+x between the bank and the library = bank bilan kutubxona orasida
+! *Left* va *right* – yurayotgan odamga nisbatan. U burilsa, chap-o'ng ham o'zgaradi.
+q "The shop is opposite the lockers." Bu qanday? ; Do'kon shkaflarning yonida ; +Do'kon shkaflarning ro'parasida ; Do'kon shkaflarning orqasida = *Opposite* – ro'parasida.
+q "It's the first building past the bridge." Bino qayerda? ; ko'prikdan oldin ; +ko'prikdan keyin ; ko'prik ustida = *Past* – o'tgandan keyin.
+
+@ listening | Moslashtirish | Matching
+p Odamlar, joylar yoki fikrlarni variantlar bilan bog'laysiz. Ko'pincha Part 2 va 3 da. Ortiqcha variantlar bo'ladi.
++ Variantlarni oldindan o'qib, *boshqacha* qanday aytilishini o'ylang: *too expensive* → *I can't afford it, it costs a fortune*.
++ Savollar tartib bilan keladi, variantlar esa aralash.
++ Ikki kishi bahslashsa, *oxirgi qaror*ni kuting: *So we agree… / Let's leave it out.*
+j Fikr | Qanday aytilishi mumkin
+j rozilik | Absolutely. / I suppose you're right. / Good point.
+j norozilik | I'm not so sure. / Do you really think so?
+j qaror | Let's go with that. / We'll leave that one out.
+q "I was against it at first, but the figures convinced me." Bu odam hozir ; qarshi. ; +rozi. ; bilmaydi. = *At first* – avval. Raqamlar uni ishontirgan.
+q "Let's leave that one out." Bu nimani bildiradi? ; Buni qo'shamiz ; +Buni qo'shmaymiz ; Buni keyin ko'ramiz = *Leave out* – tashlab ketmoq, kiritmaslik.
+
+@ reading | Reading: umumiy strategiya | 60 daqiqa, 40 savol
+p *Academic*: kitob va jurnallardan 3 ta uzun matn. *General Training*: 1-bo'lim e'lonlar, 2-bo'lim ish hujjatlari, 3-bo'lim bitta uzun matn. Vaqt hamma narsani to'liq o'qishga yetmaydi.
+j Matn | Vaqt
+j 1-matn | 17 daqiqa
+j 2-matn | 20 daqiqa
+j 3-matn | 23 daqiqa
++ *Skimming* (2 daqiqa): sarlavha, har xatboshining birinchi gapi. Maqsad – matn «xaritasi».
++ Savollarni o'qib, kalit so'zlarni belgilang: ismlar, yillar, raqamlar oson topiladi.
++ *Scanning*: kerakli joyni toping va *faqat o'sha joyni* diqqat bilan o'qing.
++ Bitta savolga 1,5 daqiqadan ko'p ketkazmang.
+! Qo'shimcha ko'chirish vaqti yo'q. Javoblarni darrov yozing.
+h Matn o'sha so'zni ishlatmaydi
+j Savolda | Matnda
+j increase | grow, rise, go up, climb
+j cheap | affordable, low-cost
+j at first | initially, in the beginning
+j people who live there | residents, inhabitants
+q Savolda "The number of residents fell" deyilgan. Matnda qaysi gapni qidirasiz? ; "The village became famous." ; +"Fewer and fewer people lived there." ; "Residents were unhappy." = Ma'no bir xil, so'zlar boshqa.
+q Birinchi bo'lib nima qilasiz? ; Matnni boshidan oxirigacha sekin o'qiyman ; +Matnni tez ko'zdan kechirib, keyin savollarga o'taman = Avval umumiy tasavvur, keyin aniq joy.
+
+@ reading | TRUE, FALSE, NOT GIVEN | Eng ko'p adashtiradigan tur
+j Javob | Qachon
+j TRUE | Matn aynan shuni aytadi (boshqa so'zlar bilan)
+j FALSE | Matn *aksini* aytadi
+j NOT GIVEN | Matnda bu haqda *ma'lumot yo'q*
+p *YES / NO / NOT GIVEN* ham xuddi shunday, faqat u yerda fakt emas, *muallifning fikri* tekshiriladi.
++ Javoblar matn tartibida keladi.
++ O'zingizga savol bering: «Matndan *aksini isbotlay olamanmi*?» Ha bo'lsa – FALSE, yo'q bo'lsa – NOT GIVEN.
++ O'z bilimingizni unuting. Faqat matnda yozilgani hisobga olinadi.
++ *all, only, never, always, most* so'zlariga e'tibor bering: ular ma'noni o'zgartiradi.
+h Mashq uchun matn
+x The museum opened in 2002. It has a small café and a large collection of old trains. Most visitors are families with children. = Muzey 2002-yilda ochilgan. Kichik kafesi va eski poyezdlarning katta to'plami bor. Tashrif buyuruvchilarning ko'pi – bolali oilalar.
+q "The museum has a place where you can eat or drink." ; +TRUE ; FALSE ; NOT GIVEN = *It has a small café.*
+q "Only families visit the museum." ; TRUE ; +FALSE ; NOT GIVEN = *Most* – ko'pchilik, *only* – faqat. Bu aksini bildiradi.
+q "Tickets are free for children." ; TRUE ; FALSE ; +NOT GIVEN = Chipta narxi haqida hech narsa yo'q.
+q "The museum was opened in the 1990s." ; TRUE ; +FALSE ; NOT GIVEN = 2002-yil deyilgan.
+
+@ reading | Sarlavha topish | Matching headings
+p Har bir xatboshiga ro'yxatdan sarlavha tanlaysiz. Ortiqcha sarlavhalar bo'ladi. Bu savol *asosiy fikr*ni tushunishni tekshiradi, bitta so'zni emas.
++ Bu savolni *birinchi* bajaring: matnni ham o'qib chiqasiz.
++ Xatboshining birinchi ikki va oxirgi gapini o'qing.
++ O'zingizga «bu xatboshi nima haqida?» deb savol bering va javobni 3–4 so'z bilan ayting.
++ Keyin sarlavhalarga qarang. Ikkitasi mos kelsa, *hammasini* qamraydiganini tanlang.
+! Sarlavhadagi so'z xatboshida ham bo'lsa, bu ko'pincha tuzoq.
+h Mashq uchun xatboshi
+x Coffee was once a drink for the rich. Then new machines made it cheaper, and trains carried it to every town. By 1900 even poor families drank it every morning. = Qahva bir paytlar boylar ichimligi edi. Keyin mashinalar uni arzonlashtirdi, poyezdlar har shaharga yetkazdi. 1900-yilga kelib kambag'al oilalar ham har tong ichardi.
+q Qaysi sarlavha mos? ; Why coffee is healthy ; The first coffee machines ; +How coffee became a drink for everyone = Mashina – faqat bitta sabab. Asosiy fikr: qahva hamma uchun bo'ldi.
+
+@ reading | Ma'lumot, ism va gap oxirini moslash | Matching information, features, endings
+h Matching information
+p «Qaysi xatboshida … bor?» Javoblar *tartibsiz*, bitta harf ikki marta ishlatilishi mumkin. Eng oxirida bajaring: matnni bilib olgan bo'lasiz. Savoldagi *a reason, an example, a comparison, a definition* so'zlariga qarang.
+h Matching features
+p Odam, joy yoki yilni gap bilan bog'laysiz. Ismlarni matnda topib belgilang, keyin har birining yonini o'qing.
+h Matching sentence endings
+p Gapning boshi beriladi, oxirini tanlaysiz. Tartib bilan keladi. Grammatikaga mos kelmaydigan oxirlarni darrov o'chiring.
+q "…, whereas in Paris the same flat costs twice as much." Bu qaysi turdagi ma'lumot? ; a reason ; +a comparison ; a definition = *Whereas* – solishtirish belgisi.
+q "Shade, that is, the area where direct sunlight is blocked, …" Bu nima? ; +a definition ; an example ; a warning = *That is* – ta'rif belgisi.
+q "Take the bridge at Tacoma, for instance." Bu nima? ; a reason ; +an example ; a result = *For instance* – misol.
+
+@ reading | Bo'sh joyni to'ldirish | Summary, notes, sentences, short answer
+p Yo'riqnomani birinchi o'qing: *ONE WORD ONLY*, *NO MORE THAN TWO WORDS AND/OR A NUMBER*. Javob odatda *matndan aynan* olinadi, shaklini o'zgartirmang.
++ Bo'sh joyga qanday so'z kerak: ot, fe'l, sifat, son? *an ___* bo'lsa, unli bilan boshlanadigan ot.
++ Matnda mos joyni toping: gap boshqa so'zlar bilan aytilgan bo'ladi.
++ Javobni qo'yib, butun gapni o'qing. Grammatik to'g'ri bo'lishi shart.
+h Mashq uchun matn
+x Bees tell each other where flowers are by dancing. The longer the dance, the greater the distance. = Asalarilar gul qayerdaligini raqs bilan aytadi. Raqs qancha uzun bo'lsa, masofa shuncha katta.
+q "The length of the dance shows the ___ to the flowers." (ONE WORD) ; dance ; greater ; +distance = Ot kerak: *the ___*. Matnda: *the greater the distance*.
+q "Bees communicate by ___." (ONE WORD) ; dance ; +dancing ; flowers = *By* dan keyin -ing, matnda ham *by dancing*.
+
+@ reading | Variantli savol va o'zgacha aytish | Multiple choice, paraphrase
+p To'rtta variantdan bittasi to'g'ri. Noto'g'rilari odatda uch xil: matnda *yo'q*, matnning *aksi*, yoki matnda bor-u, *savolga javob emas*.
++ Avval variantlarga qaramay, javobni matndan o'zingiz toping.
++ Keyin eng yaqin variantni tanlang.
++ «Asosiy fikr» yoki «eng yaxshi sarlavha» savolini oxirida bajaring.
+j Aytilishi | Ma'nosi
+j hardly any | deyarli hech qancha
+j far from perfect | mukammal emas
+j no longer | endi … emas
+j rather than | … emas, balki
+j fail to | qila olmaslik
+j due to | tufayli
+q "The new method is far from perfect." Bu ; juda yaxshi degani. ; +kamchiligi bor degani. ; uzoqda degani. = *Far from* – umuman unday emas.
+q "She chose the job for the experience rather than the money." Nega tanladi? ; pul uchun ; +tajriba uchun ; ikkalasi uchun = *A rather than B* – B emas, A.
+q "Hardly any passengers noticed." ; Ko'pchilik sezdi ; +Deyarli hech kim sezmadi ; Hamma sezdi = *Hardly any* – deyarli hech qancha.
+
+@ writing | Writing qanday baholanadi? | 4 mezon
+p Ikkala topshiriqni 60 daqiqada yozasiz: *Task 1* – 20 daqiqa, kamida 150 so'z; *Task 2* – 40 daqiqa, kamida 250 so'z. Task 2 ikki barobar og'ir.
+j Mezon | Nimaga qaraladi
+j Task Achievement / Response | Savolning hamma qismiga javob berdingizmi?
+j Coherence and Cohesion | Fikrlar tartibi, xatboshilar, bog'lovchilar
+j Lexical Resource | So'z boyligi, aniqligi, imlo
+j Grammatical Range and Accuracy | Gap turlari xilma-xil va xatosizmi?
+- To'rttalasi *teng* 25% dan.
+- 150 yoki 250 so'zdan kam yozsangiz, ball tushadi. 170–190 va 260–290 so'z yetarli.
+- Mavzudan chetga chiqish, ro'yxat (•) bilan yozish va *yod olingan insho* bahoni tushiradi.
+! Vaqt tugasa, Task 2 ni tashlab ketmang. Avval Task 2 ni yozish ham mumkin, tartib o'zingizga bog'liq.
+q Qaysi topshiriqqa ko'proq vaqt ajratasiz? ; Task 1 ; +Task 2 ; Teng = Task 2 ikki barobar og'ir, 40 daqiqa tavsiya qilinadi.
+q "Informal" so'zlarni (*kids, a lot of stuff, gonna*) Task 2 da ishlatish mumkinmi? ; Ha ; +Yo'q = Insho rasmiyroq uslubda: *children, many things, going to*.
+
+@ writing | Task 1 Academic: tuzilishi | Grafik, jadval, diagramma
+p Vazifa – *ko'rganingizni tasvirlash*, sababini tushuntirish yoki fikr bildirish emas. To'rt xatboshi yetadi.
++ *Kirish* (1 gap): savolni o'z so'zingiz bilan qayta ayting. *shows* → *illustrates*, *the percentage of* → *the proportion of*.
++ *Umumiy xulosa* (2 gap): *Overall, …* Eng katta 2 ta o'zgarish yoki farq. Raqamsiz.
++ *1-tafsilot*: birinchi guruh, 2–3 raqam bilan.
++ *2-tafsilot*: ikkinchi guruh, solishtirish bilan.
+! *Overall* xatboshisi bo'lmasa, 5 balldan yuqori olish qiyin. Bu eng ko'p uchraydigan xato.
+h Raqam va solishtirish
+x The figure rose from 8% to 26%. = Ko'rsatkich 8 foizdan 26 foizga oshdi.
+x It rose by 18 percentage points. = U 18 foiz bandiga oshdi.
+x Almost twice as many students cycled. = Deyarli ikki barobar ko'p talaba velosiped haydagan.
+x Housing accounted for 34% of spending. = Uy-joy xarajatning 34 foizini tashkil qilgan.
+q "The price rose ___ $5 to $8." ; by ; +from ; at = *From … to …* – dan … gacha.
+q "Sales fell ___ 20%, from 100 to 80." ; to ; +by ; from = *By* – qanchaga, *to* – qanchagacha.
+q Overall xatboshisida nima bo'lishi kerak? ; Hamma raqamlar ; +Eng muhim o'zgarishlar ; Mening fikrim = Umumiy manzara, tafsilotlar keyin.
+
+@ writing | Task 1: o'zgarish, jarayon, xarita | Kerakli grammatika
+h O'zgarish: ikki xil aytish
+j Fe'l + ravish | Sifat + ot
+j rose sharply | a sharp rise
+j fell slightly | a slight fall
+j increased steadily | a steady increase
+j remained stable | no change
+h Zamon
+- Grafikda 1990–2020 bo'lsa: *Past Simple* – *rose, fell*.
+- Yil ko'rsatilmagan bo'lsa: *Present Simple*.
+- 2040-yil bo'lsa: *is expected to rise, will probably reach*.
+h Jarayon (process): majhul nisbat
+x First, the paper is collected and sorted. = Avval qog'oz yig'iladi va saralanadi.
+x After that, it is mixed with water. = Shundan so'ng suv bilan aralashtiriladi.
+x Once the ink has been removed, the sheet is dried. = Siyoh ketkazilgach, varaq quritiladi.
+h Xarita
+x The port has been converted into a marina. = Port qayiqlar bandargohiga aylantirilgan.
+x A car park has been added to the east of the houses. = Uylarning sharqiga avtoturargoh qo'shilgan.
+q "In 2010 the number ___ sharply." ; rises ; +rose ; has risen = Aniq o'tgan yil – Past Simple.
+q "Then the glass ___ into small pieces." (jarayon) ; breaks ; +is broken ; broke = Jarayon tasvirida majhul nisbat: *is broken*.
+q "There was a ___ increase in prices." ; sharply ; +sharp ; sharpness = Ot oldidan sifat: *a sharp increase*.
+
+@ writing | Task 1 General: xat | Letter
+p Vaziyat va 3 ta band beriladi. Har bir bandga *alohida xatboshi* yozing. Birortasi tushib qolsa, ball kamayadi.
+j Kimga | Boshlanishi | Tugashi
+j Notanish odam | Dear Sir or Madam, | Yours faithfully,
+j Ismi ma'lum, rasmiy | Dear Mr Collins, | Yours sincerely,
+j Do'st | Dear Sam, | Best wishes,
++ Birinchi gapda maqsadni ayting: *I am writing to complain about… / to ask whether…*
++ Rasmiy xatda qisqartma ishlatmang: *I am*, *would not*.
++ Do'stga yozganda qisqartma tabiiy: *I'm, can't wait*.
+h Foydali jumlalar
+x I am writing to enquire about the evening course. = Kechki kurs haqida so'rash uchun yozyapman.
+x I would be grateful if you could send me the details. = Tafsilotlarni yuborsangiz, minnatdor bo'lardim.
+x I look forward to hearing from you. = Javobingizni kutib qolaman.
+x Sorry I haven't written for so long! = Uzoq vaqt yozmaganim uchun uzr!
+q "Dear Sir or Madam," bilan boshlangan xat qanday tugaydi? ; Best wishes, ; Love, ; +Yours faithfully, = Ismini bilmasangiz – *Yours faithfully*.
+q Rasmiy xatga qaysi gap mos? ; "I wanna get my money back." ; +"I would like to request a refund." ; "Give me my money." = Muloyim va rasmiy uslub.
+
+@ writing | Task 2: tuzilishi | Insho skeleti
++ *O'ylash* (5 daqiqa): savolni ikki marta o'qing, 2 ta asosiy fikr va misol toping.
++ *Kirish* (2–3 gap): mavzuni o'z so'zingiz bilan + *javobingiz*.
++ *1-asosiy xatboshi*: fikr → tushuntirish → misol → natija.
++ *2-asosiy xatboshi*: xuddi shunday.
++ *Xulosa* (1–2 gap): javobni boshqa so'zlar bilan. Yangi fikr qo'shmang.
++ *Tekshirish* (5 daqiqa): artikl, -s, zamon, imlo.
+h Bitta xatboshi qanday quriladi
+x One major benefit of working from home is that it saves time. = Uydan ishlashning katta foydasi – vaqtni tejashi. (fikr)
+x Employees no longer have to spend hours in traffic every week. = Xodimlar har hafta soatlab tirbandlikda turmaydi. (tushuntirish)
+x My brother, for example, now has breakfast with his children every day. = Masalan, akam endi har kuni bolalari bilan nonushta qiladi. (misol)
+x As a result, he is less tired and works better. = Natijada u kamroq charchaydi va yaxshiroq ishlaydi. (natija)
+! Ikki fikrni *chuqur* yozish beshta fikrni sanab o'tishdan yaxshi.
+q Xulosada nima bo'lmasligi kerak? ; Javobning qisqacha takrori ; +Yangi dalil ; Boshqa so'zlar bilan aytilgan fikr = Yangi dalil uchun joy – asosiy xatboshi.
+q Kirishda nima bo'lishi shart? ; Misol ; +Sizning javobingiz ; Statistika = O'quvchi boshidanoq pozitsiyangizni bilsin.
+
+@ writing | Task 2: savol turlari | 5 xil savol
+j Savol | Reja
+j To what extent do you agree? | Pozitsiya → 1-sabab → 2-sabab (yoki qarshi fikrni rad etish)
+j Discuss both views and give your opinion | 1-fikr → 2-fikr, o'z fikringiz kirish va xulosada
+j Do the advantages outweigh…? | Kamchilik (qisqa) → afzallik (to'liq), qaysi biri og'ir
+j Problems and solutions | Muammolar → mos yechimlar
+j Two questions | 1-savolga javob → 2-savolga javob
+p Avval savol turini aniqlang, keyin yozing. Eng ko'p uchraydigan xato – savolning *bir qismiga* javob bermaslik.
+q "Why is this happening? Is it positive or negative?" – bu qaysi tur? ; Agree or disagree ; +Two questions ; Discuss both views = Ikki alohida savol, ikkalasiga ham javob kerak.
+q "Discuss both views and give your own opinion." Faqat bitta fikrni yozsangiz nima bo'ladi? ; Hech narsa ; +Task Response bali tushadi = Savolning hamma qismi yoritilishi shart.
+
+@ writing | Bog'lovchilar va odatiy xatolar | O'zbek o'quvchilar uchun
+j Vazifa | So'zlar
+j Qo'shish | moreover, in addition, also
+j Qarama-qarshi | however, although, whereas
+j Sabab | because, since, as
+j Natija | therefore, as a result, so
+j Misol | for example, for instance, such as
+! Har gapni bog'lovchi bilan boshlamang. Ortiqcha bog'lovchi ham bahoni tushiradi.
+h O'zbek tilidan kelib chiqadigan xatolar
+- *Artikl*: ~~Government should help~~ → *The government* should help.
+- *Ko'plik*: ~~many problem~~ → *many problems*.
+- *-s*: ~~it cause~~ → *it causes*.
+- *Although … but*: ~~Although it is cheap, but…~~ → *Although it is cheap, it is slow.*
+- *People is*: ~~people is~~ → *people are*.
+- *Information*: ~~informations, advices~~ → *information, advice*.
+- *Discuss about*: ~~discuss about~~ → *discuss the problem*.
+q "Although the weather was bad, ___ went out." ; but we ; +we ; however we = *Although* bo'lsa, *but* kerak emas.
+q Qaysi biri to'g'ri? ; This cause many problem. ; This causes many problem. ; +This causes many problems. = Fe'lga -s, ko'plikka -s.
+q "The city is expensive. ___, many people want to live there." ; Because ; +However ; Therefore = Qarama-qarshilik: *however*.
+q Qaysi biri to'g'ri? ; We should discuss about it. ; +We should discuss it. ; We should discuss on it. = *Discuss* dan keyin predlog kelmaydi.
+
+@ speaking | Speaking qanday o'tadi? | 11–14 daqiqa, 3 qism
+j Qism | Vaqt | Nima
+j Part 1 | 4–5 daqiqa | Tanishuv, uy, ish, qiziqish haqida qisqa savollar
+j Part 2 | 3–4 daqiqa | Kartochka: 1 daqiqa tayyorlanish, 1–2 daqiqa gapirish
+j Part 3 | 4–5 daqiqa | O'sha mavzu bo'yicha chuqurroq suhbat
+h 4 mezon, har biri 25%
+- *Fluency and Coherence* – to'xtamay, mantiqli gapirish.
+- *Lexical Resource* – so'z boyligi, kerak so'zni bilmasangiz, boshqacha tushuntira olish.
+- *Grammatical Range and Accuracy* – xilma-xil va to'g'ri gaplar.
+- *Pronunciation* – tushunarlilik. Aksent uchun ball *olinmaydi*.
+! *Fikringiz* baholanmaydi, *tilingiz* baholanadi. Haqiqatni aytish shart emas, lekin yodlangan javobni imtihon oluvchi darrov sezadi.
+q Savolni tushunmadingiz. Nima deysiz? ; Jim turaman ; +"Sorry, could you repeat that, please?" ; "What?" = Qayta so'rash uchun ball olinmaydi.
+q Part 2 da necha daqiqa tayyorlanasiz? ; +1 daqiqa ; 5 daqiqa ; Tayyorlanish yo'q = Qog'oz va qalam beriladi, qisqa eslatma yozing.
+
+@ speaking | Part 1: qisqa savollar | 2–4 gap
+p «Ha» yoki «yo'q» bilan tugatmang, lekin ma'ruza ham qilmang. Formula: *javob + sabab + tafsilot*.
+x Do you like cooking? – I do, actually. It helps me relax after work. My speciality is soup. = Ovqat pishirishni yoqtirasizmi? – Ha. Ishdan keyin dam beradi. Sho'rvam zo'r chiqadi.
+x Do you often read books? – Not as often as I'd like. I used to read a lot, but now I mostly listen to audiobooks on the bus. = Tez-tez kitob o'qiysizmi? – Xohlaganimchalik emas. Ilgari ko'p o'qirdim, hozir avtobusda audiokitob eshitaman.
+h Tabiiy boshlash
+x Well, it depends. = Vaziyatga qarab.
+x To be honest, I've never thought about it. = Rostini aytsam, o'ylab ko'rmaganman.
+x I'm quite keen on football. = Futbolga ancha qiziqaman.
+x I can't say I'm a big fan of it. = Uncha yoqtirmayman.
+q "Do you like your job?" – eng yaxshi javob? ; Yes. ; +I do. I like it because every day is different, and my colleagues are great. ; Yes, I like my job my job is good. = Javob + sabab + tafsilot.
+q "Do you play any sports?" – o'ynamasangiz? ; No. ; +Not really, but I walk a lot. I usually do about five kilometres a day. = *Yo'q* javobini ham kengaytiring.
+
+@ speaking | Part 2: kartochka | 2 daqiqa to'xtamay
++ *1 daqiqa*: to'liq gap yozmang, har band uchun 2–3 kalit so'z yozing.
++ *Kirish*: *I'd like to talk about… / I'm going to tell you about…*
++ Bandlarni tartib bilan yoriting, eng ko'p vaqtni oxirgisiga (*explain why*) bering.
++ To'xtab qolsangiz, *tafsilot* qo'shing: rang, his, kim nima dedi.
++ Imtihon oluvchi to'xtatguncha gapiravering. To'xtatsa – bu yaxshi belgi.
+h Hikoya zamonlari
+x I used to go there every summer. = Har yozda borardim.
+x We had been driving for an hour when the car stopped. = Mashina to'xtaganda bir soatdan beri yo'lda edik.
+x I'll never forget the moment when she opened the door. = U eshikni ochgan lahzani hech unutmayman.
+h Vaqt yutish
+x How can I put it? = Qanday aytsam ekan?
+x What else can I say? Oh yes, … = Yana nima desam? Ha, aytgancha…
+! Mashq: telefonga yozib oling. 1:30 dan kam chiqsa, *his va tafsilot* qo'shing.
+q Tayyorlanish daqiqasida nima yozasiz? ; To'liq matn ; +Kalit so'zlar ; Hech narsa = To'liq gap yozishga vaqt yetmaydi, o'qib berish ham sezilib qoladi.
+
+@ speaking | Part 3: muhokama | Fikr va dalil
+p Endi *siz* haqingizda emas, *odamlar, jamiyat* haqida so'raladi. 4–6 gap yetarli. Formula: *fikr + sabab + misol + boshqa tomon*.
+x I'd say that … = Menimcha…
+x There are two main reasons for this. = Buning ikkita asosiy sababi bor.
+x Take my city, for example. = Masalan, mening shahrimni olaylik.
+x That said, not everyone would agree. = Shunday bo'lsa-da, hamma ham rozi bo'lmaydi.
+x It's hard to say, but I imagine that … = Aytish qiyin, lekin menimcha…
+h Savol turlari
+- *Solishtirish*: *People used to…, whereas now…*
+- *Kelajak*: *I think people will probably…, It's likely that…*
+- *Sabab*: *The main reason is that…*
+- *Faraz*: *If schools had more money, they could…*
+q "Will people read fewer books in the future?" Qaysi boshlanish yaxshiroq? ; Yes, I read books. ; +I think they probably will, mainly because phones take so much of our time. ; Books are good. = Savol kelajak va odamlar haqida.
+q "How has shopping changed?" uchun qaysi tuzilma mos? ; +People used to go to markets, whereas now many buy online. ; I like shopping. ; I will buy a car. = O'zgarish: *used to … whereas now*.
+
+@ speaking | Ravonlik va talaffuz | Ballni oshiradigan odatlar
+- *Tez* gapirish – ravonlik emas. Bir me'yorda, uzun pauzasiz gapiring.
+- «Eee…» o'rniga: *Well…, Let me think…, That's an interesting question.*
+- Xato qilsangiz, bir marta tuzating va davom eting: *He go… he goes there every day.*
+- *Muhim so'z*ga urg'u bering: *I LOVE the food, but I HATE the weather.*
+- So'zlarni ulang: *an apple → a-napple*, *pick it up → pi-ki-tup*.
+h O'zbeklar uchun qiyin tovushlar
+x think, three, health = th – til tishlar orasida
+x this, mother, weather = th – jarangli
+x west, wine, why = w – lablar cho'chchayadi, «v» emas
+x ship – sheep, live – leave = qisqa va cho'ziq i
+p Bularni *Gapirish → Talaffuz* bo'limida mashq qiling.
+! Yodlangan matn aytsangiz, imtihon oluvchi mavzuni almashtiradi va ball tushadi. Iboralarni yodlang, *javoblarni emas*.
+q So'z esingizdan chiqdi: «chang yutgich». Nima qilasiz? ; Jim qolaman ; O'zbekcha aytaman ; +"It's a machine that you use to clean the carpet." = Boshqacha tushuntira olish – baholanadigan ko'nikma.

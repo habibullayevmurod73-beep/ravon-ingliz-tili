@@ -1,0 +1,102 @@
+@ R1 | The sea that walked away
+t Passage 1. You should spend about 20 minutes on questions 1–13.
+P In the town of Moynaq, in the north-west of Uzbekistan, a row of rusty fishing boats lies on the sand. Children climb on them, and visitors take pictures. There is no water in sight. Yet within living memory this was a busy port on the shore of the Aral Sea, and the boats brought home thousands of tonnes of fish every year.
+P In 1960 the Aral Sea was the fourth largest lake in the world, covering an area of about 68,000 square kilometres. It had no way out to the ocean. Two great rivers, the Amu Darya and the Syr Darya, brought water from the mountains, and the sun took roughly the same amount away again. As long as these two forces were equal, the level of the lake remained more or less constant.
+P The balance was destroyed by a decision made far away. Planners in Moscow wanted to turn the dry lands of Central Asia into one of the world's great cotton-growing regions, and from the late 1950s thousands of kilometres of canals were dug to carry river water to the fields. Many of the canals were badly built. They were neither lined nor covered, so a large part of the water sank into the ground or evaporated before it reached a single plant. The planners knew that the lake would shrink. Some of them regarded this as a reasonable price for the cotton.
+P The results came faster than anybody had expected. By the end of the 1980s the lake had split into two parts, a small one in the north and a large one in the south. As the water disappeared, the salt stayed behind, and what remained of the lake became saltier than the ocean. Almost all of the native species of fish died out. By the early 1980s commercial fishing had come to an end, and tens of thousands of people had lost their living. For some years, frozen fish was brought from the Baltic and even from the Pacific to keep the canning factory at Moynaq open.
+P The dry bed of the lake is now one of the youngest deserts in the world. The wind lifts salt and dust from it, together with the remains of chemicals that were once used on the cotton fields, and carries them for hundreds of kilometres. Doctors in the region have reported high levels of lung disease and other illnesses. Even the weather has changed. The lake used to soften the climate, and without it the summers have become hotter and the winters colder.
+P The story is not entirely without hope. In 2005 Kazakhstan, with the help of the World Bank, completed a dam thirteen kilometres long between the northern and the southern parts. The effect astonished the engineers. They had thought that the northern lake would need many years to fill; in fact it rose by more than three metres in less than one year. The water became less salty, fish returned, and boats went out again. The dam did nothing, however, for the much larger southern part, most of which lies in Uzbekistan and which has continued to dry up.
+P In the south, a different approach has been taken. Since the water is unlikely to return, the aim is to keep the ground where it is. Over the past few years, saxaul, a tough desert bush, has been planted on more than a million hectares of the former lake bed. Its roots hold the sand, and one fully grown plant can stop a surprising amount of it from blowing away. Not all of the seedlings survive the salty soil and the lack of rain, but where they do, grass begins to grow between them and small animals come back.
+P Could the whole sea be saved? In theory, yes, if most of the water now used for irrigation were left in the rivers. In practice, millions of people depend on those fields. What is possible is to waste less. Drip irrigation, which brings water directly to the roots, needs far less water than flooding a field, and it is spreading quickly in the region. The boats at Moynaq will probably never float again. But they have become useful in another way: as a warning, visible to everyone, of what happens when a river is treated as if it had no end.
+? tf | Do the following statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.
+q In 1960 there were only three lakes in the world larger than the Aral Sea. = T | 2-xatboshi: *the fourth largest lake in the world*, ya'ni undan kattasi uchta.
+q The Aral Sea was connected to the ocean by a river. = F | 2-xatboshi: *It had no way out to the ocean.*
+q The planners did not realise that the canals would make the lake smaller. = F | 3-xatboshi: *The planners knew that the lake would shrink.*
+q The canning factory at Moynaq closed in 1985. = NG | 4-xatboshida zavod muzlatilgan baliq bilan ishlab turgani aytiladi, yopilgan yili yo'q.
+q The northern lake filled more quickly than engineers had expected. = T | 6-xatboshi: *They had thought… many years; in fact… less than one year.*
+q The dam also helped the southern part of the lake. = F | 6-xatboshi: *The dam did nothing, however, for the much larger southern part.*
+q Saxaul is planted by schoolchildren. = NG | 7-xatboshida kim ekkani aytilmagan.
+? fill | Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.
+h The Aral Sea disaster
+b Cause: river water was used to grow {cotton} = 3-xatboshi: *one of the world's great cotton-growing regions*
+b As the lake shrank, the water became full of {salt} = 4-xatboshi: *the salt stayed behind*
+b Effect on people: loss of work and more {lung} disease = 5-xatboshi: *high levels of lung disease*
+b Effect on the {climate/weather}: hotter summers and colder winters = 5-xatboshi: *Even the weather has changed. The lake used to soften the climate.*
+h Solutions
+b North: a {dam} was completed in 2005 = 6-xatboshi: *completed a dam thirteen kilometres long*
+b South: the {roots} of desert plants hold the sand = 7-xatboshi: *Its roots hold the sand*
+
+@ R2 | Concrete that heals itself
+t Passage 2. You should spend about 20 minutes on questions 14–26.
+A Concrete is the most widely used man-made material on the planet. Each year we pour about four tonnes of it for every person alive. It is cheap, it can take any shape, and it resists enormous pressure. Its weakness is cracks. They appear almost from the first day, as the material dries and as temperatures change, and at first they are thinner than a hair. But water finds its way in, and when it reaches the steel bars inside, the steel begins to rust. Rust takes up more space than steel, so it pushes the concrete apart from within. Bridges that were meant to last for a century may need serious repairs after forty years.
+B It is therefore slightly embarrassing for modern engineers that some of the oldest concrete in the world is still in excellent condition. The roof of the Pantheon in Rome, finished around the year 128, is the largest dome of unreinforced concrete ever built. Harbour walls which the Romans built in the sea two thousand years ago have been hit by waves ever since, and have become harder, not weaker.
+C For a long time the credit was given to a volcanic ash which the Romans mixed into their concrete. It certainly helped. But in 2023 a team led by Admir Masic at the Massachusetts Institute of Technology published another explanation. Roman concrete is full of small white lumps of lime. Earlier researchers had seen them as a sign of careless mixing. Masic was not convinced. The Romans, he argued, followed detailed recipes for centuries. Why would they have been careless about this?
+D His team suggested that the Romans had mixed their concrete hot, using a very reactive form of lime. The heat left the white lumps behind, and the lumps act as a store of repair material. When a crack forms, it runs through them. When rain enters the crack, it dissolves some of the lime, which then hardens again as it moves along, and closes the gap. To test the idea, the researchers made two kinds of concrete, one with hot mixing and one without, broke them, and let water run through the cracks. Within two weeks the cracks in the first kind had closed completely. In the second kind the water never stopped flowing.
+E Other scientists have turned to living helpers. In the Netherlands, the microbiologist Henk Jonkers has developed a concrete that contains bacteria. He chose types that live near volcanoes and in very salty lakes, because concrete is a hard place to live: it is dry and extremely alkaline. The bacteria are packed into small capsules together with their food. There they sleep, for decades if necessary. When a crack opens and water comes in, they wake up, eat, and produce limestone, which fills the crack. Then they fall asleep again.
+F None of this is simple to sell. The bacterial concrete costs considerably more than the ordinary kind, and in the building industry, contracts usually go to the company with the lowest price. The people who pay for a bridge today are rarely the ones who will pay for its repair in fifty years. Builders are also cautious for a good reason: nobody wants to be the first to discover that a new material does not work.
+G There is, however, another argument, which may turn out to be stronger than money. The production of cement, the powder that holds concrete together, is responsible for around eight per cent of the world's carbon dioxide emissions. We are unlikely to stop building. But if a bridge lasted for two hundred years instead of fifty, we would need to build it only once. Seen in this way, the most environmentally friendly concrete may be the kind that never has to be replaced.
+? info | The passage has seven paragraphs, A–G. Which paragraph contains the following information? You may use any letter more than once.
+o A
+o B
+o C
+o D
+o E
+o F
+o G
+q a comparison of two materials in an experiment = D | Issiq va oddiy usulda tayyorlangan ikki xil beton sinab ko'riladi.
+q an explanation of how damage develops inside concrete = A | Yoriq → suv → zang → beton ichidan yoriladi.
+q a reason why companies hesitate to use new materials = F | *nobody wants to be the first to discover that a new material does not work*
+q a mention of a mistaken view held by earlier scientists = C | *Earlier researchers had seen them as a sign of careless mixing.*
+q the effect of concrete production on the climate = G | *eight per cent of the world's carbon dioxide emissions*
+? match | Look at the following statements and the list of people or groups. Match each statement with the correct person or group, A–C.
+o Admir Masic
+o Henk Jonkers
+o the Romans
+q They built walls that have grown stronger in sea water. = C | B xatboshi: *have become harder, not weaker*
+q He looked for organisms in places with extreme conditions. = B | E xatboshi: *types that live near volcanoes and in very salty lakes*
+q He doubted that a feature of old concrete was an accident. = A | C xatboshi: *Masic was not convinced.*
+? fill | Complete the flow-chart below. Choose ONE WORD ONLY from the passage for each answer.
+h How bacterial concrete works
+b Bacteria and their food are placed in small {capsules}. = E xatboshi: *packed into small capsules together with their food*
+b A crack opens and {water} enters. = E xatboshi: *When a crack opens and water comes in*
+b The bacteria wake up, eat and produce {limestone}. = E xatboshi: *produce limestone, which fills the crack*
+? mc | Choose the correct letter, A, B, C or D.
+q Why is it difficult to sell the new kinds of concrete? ; They are less strong. ; They cannot be used for bridges. ; +The buyer pays more now, but others benefit later. ; The law does not allow them. = F xatboshi: *rarely the ones who will pay for its repair in fifty years*
+q What is the writer's main point in paragraph G? ; We should stop building bridges. ; Cement should be more expensive. ; Roman bridges are better than modern ones. ; +Concrete that lasts longer is better for the environment. = *the kind that never has to be replaced*
+
+@ R3 | The trouble with experts
+t Passage 3. You should spend about 20 minutes on questions 27–40.
+P Every evening, somewhere on television, a person in a suit explains what will happen next. Oil will rise; a government will fall; a currency will recover by the spring. We listen because the person is an expert. What we hardly ever do is look back a year later and check. In the 1980s a young psychologist, Philip Tetlock, decided to do exactly that, and he kept on doing it for about twenty years.
+P Tetlock asked 284 people who made their living by commenting on politics and economics to estimate how likely various events were. He was careful not to accept vague phrases such as "a real possibility". He wanted numbers. In the end he had more than 80,000 predictions, and he compared them with what had really happened. The result has often been summed up in one cruel sentence: the average expert did about as well as a chimpanzee throwing darts. Tetlock himself has said that the joke hides something more interesting. The word that matters is "average". Some of the experts were worse than chance, but others were clearly better, and he wanted to know why.
+P It was not a question of education, nor of political opinions, nor of access to secret information. It was a question of style. Borrowing an image from the philosopher Isaiah Berlin, Tetlock divided his experts into hedgehogs and foxes. The hedgehog knows one big thing. He has a single great idea, whether it is the free market or the class struggle, and he explains everything with it. When facts do not fit, he finds a reason to ignore them. The fox knows many small things. He takes ideas from different places, changes his mind, and is comfortable with words like "however" and "on the other hand". The foxes were better forecasters in almost every area.
+P Here comes the uncomfortable part. Hedgehogs were the ones that we saw on television. In fact, Tetlock found that the more famous an expert was, the less accurate his predictions tended to be. This is not really surprising. A programme has four minutes. A guest who says "It will certainly happen" makes better television than one who says "There are three reasons to think so and two reasons to doubt it." We reward confidence, and then we complain that we are misled.
+P In 2011, an American intelligence agency organised a tournament in order to find better ways of forecasting. Tetlock and his colleagues entered a team of volunteers, whom they had found through the internet: among them a retired computer programmer, a social worker and a film maker. They worked at home, with a search engine and a few hours a week. The best two per cent of them, whom Tetlock called "superforecasters", were remarkably good. According to one report, they even did better than professional analysts who could read secret documents.
+P What did these people have in common? They were intelligent, but not geniuses. They liked numbers, but rarely used complicated mathematics. What set them apart was the way they treated their own opinions: not as treasures to be protected, but as guesses to be tested. They began with a simple question: how often do things of this kind happen? Only then did they look at the details of the particular case. They changed their estimates often, and usually in small steps. And they kept score. A doctor or an engineer soon learns that he was wrong. A commentator, as a rule, does not, and without feedback nobody improves.
+P Some of this can be taught. In the tournament, volunteers who had been given a training course of about one hour were roughly ten per cent more accurate than those who had not, and the effect lasted for a year. Teams did better than individuals, provided that their members were willing to disagree politely.
+P There are limits, of course. Beyond about five years, nobody's forecasts were better than chance, and the events which change the world most are often those that nobody thought of asking about. Even so, I believe that the lesson is worth learning. We do not need to stop listening to experts; on the question of how a virus spreads or why a bridge stands, their knowledge is priceless. But when they tell us what will happen, we should ask two simple questions. How sure are you, in numbers? And how did your last prediction turn out?
+? yn | Do the following statements agree with the claims of the writer? Choose YES, NO or NOT GIVEN.
+q People seldom check whether experts' predictions were correct. = Y | 1-xatboshi: *What we hardly ever do is look back a year later and check.*
+q All the experts in Tetlock's study made worse predictions than chance. = N | 2-xatboshi: *others were clearly better*
+q Experts with a better education made more accurate predictions. = N | 3-xatboshi: *It was not a question of education*
+q Television companies pay hedgehogs more than foxes. = NG | Televideniye tipratikanlarni ko'proq chaqirishi aytilgan, to'lov haqida gap yo'q.
+q The training course in the tournament had a long-lasting effect. = Y | 7-xatboshi: *the effect lasted for a year*
+? mc | Choose the correct letter, A, B, C or D.
+q Why did Tetlock refuse phrases such as "a real possibility"? ; They were impolite. ; They were used only by hedgehogs. ; +They could not be checked precisely. ; They made the experts sound uncertain. = 2-xatboshi: *He wanted numbers.* – aniq tekshirish uchun.
+q According to the writer, why do we see hedgehogs on television? ; They are better known to journalists. ; They have more free time. ; They are usually right. ; +They sound certain. = 4-xatboshi: *"It will certainly happen" makes better television*
+q What is said about the volunteers in the tournament? ; +They came from ordinary professions. ; They had access to secret documents. ; They had studied mathematics. ; They worked full time. = 5-xatboshi: *a retired computer programmer, a social worker and a film maker*
+q Why are doctors mentioned in the sixth paragraph? ; +They find out quickly when they are wrong. ; They make few mistakes. ; They use statistics. ; They took part in the tournament. = *A doctor or an engineer soon learns that he was wrong.*
+? box | Complete the summary below using the list of words, A–H.
+o frequency
+o small
+o opinions
+o sudden
+o record
+o politics
+o secrets
+o disagree
+h How superforecasters think
+b They see their own {C} as something that must be tested. = 6-xatboshi: *not as treasures to be protected, but as guesses to be tested*
+b They first consider the {A} of similar events, and look at the details later. = *how often do things of this kind happen?*
+b They make {B} changes to their estimates. = *usually in small steps*
+b They also keep a {E} of their results. = *And they kept score.*
+b In teams, it is important that members can {H} in a friendly way. = 7-xatboshi: *willing to disagree politely*

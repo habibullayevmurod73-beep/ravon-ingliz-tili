@@ -1,0 +1,145 @@
+@ Trends | Grafik va o'zgarish
+increase sharply = keskin oshmoq | Prices increased sharply in 2015.
+rise steadily = barqaror oshib bormoq | The number of visitors rose steadily.
+decline gradually = asta-sekin kamaymoq | Sales declined gradually over ten years.
+remain stable = o'zgarmay turmoq | The figure remained stable at 20%.
+reach a peak = eng yuqori nuqtaga chiqmoq | Production reached a peak in 2008.
+fluctuate = goh oshib, goh kamaymoq | The temperature fluctuated between 10 and 15 degrees.
+account for = (ulushni) tashkil qilmoq | Agriculture accounts for 40% of water use.
+the proportion of = … ulushi | The proportion of cyclists doubled.
+twice as many as = ikki barobar ko'p | Twice as many women as men took the course.
+a slight decrease = biroz kamayish | There was a slight decrease in bus use.
+overtake = o'zib ketmoq | Smartphones overtook landlines in 2013.
+by contrast = aksincha | By contrast, the figure for Italy fell.
+respectively = mos ravishda | The figures were 20% and 35% respectively.
+the overall trend = umumiy yo'nalish | The overall trend is upward.
+
+@ Education | Ta'lim
+higher education = oliy ta'lim | Higher education is expensive in some countries.
+compulsory subject = majburiy fan | English is a compulsory subject.
+gain knowledge = bilim olmoq | Students gain knowledge through practice.
+practical skills = amaliy ko'nikmalar | Schools should teach practical skills.
+meet the requirements = talablarga javob bermoq | She met all the requirements of the course.
+drop out of school = maktabni tashlab ketmoq | Fewer pupils now drop out of school.
+learn by heart = yod olmoq | We had to learn poems by heart.
+a tuition fee = o'qish to'lovi | Tuition fees have risen again.
+academic performance = o'quv natijalari | Sleep affects academic performance.
+critical thinking = tanqidiy fikrlash | Discussion develops critical thinking.
+lifelong learning = umr bo'yi o'qish | Lifelong learning is now a necessity.
+fall behind = orqada qolmoq | Pupils who miss lessons fall behind.
+
+@ Work | Ish va mansab
+job satisfaction = ishdan mamnunlik | Job satisfaction matters more than money.
+earn a living = tirikchilik qilmoq | He earns a living as a driver.
+career prospects = mansab istiqbollari | The job offers good career prospects.
+flexible working hours = moslashuvchan ish vaqti | Parents need flexible working hours.
+work under pressure = bosim ostida ishlamoq | Nurses often work under pressure.
+be made redundant = shtat qisqarib, ishdan ketmoq | Fifty workers were made redundant.
+job security = ish o'rnining barqarorligi | Older people value job security.
+a skilled worker = malakali ishchi | There is a lack of skilled workers.
+work-life balance = ish va hayot muvozanati | A good work-life balance prevents stress.
+meet a deadline = muddatga ulgurmoq | We worked late to meet the deadline.
+gain experience = tajriba orttirmoq | Volunteers gain valuable experience.
+raise productivity = unumdorlikni oshirmoq | New machines raised productivity.
+
+@ Environment | Atrof-muhit
+renewable energy = qayta tiklanadigan energiya | Wind is a source of renewable energy.
+carbon emissions = karbonat angidrid chiqindilari | Cars produce carbon emissions.
+climate change = iqlim o'zgarishi | Climate change affects farmers first.
+fossil fuels = qazilma yoqilg'i | Coal and oil are fossil fuels.
+cause damage to = zarar yetkazmoq | Plastic causes damage to sea life.
+an endangered species = yo'qolib borayotgan tur | The snow leopard is an endangered species.
+water shortage = suv tanqisligi | Many regions face water shortages.
+dispose of waste = chiqindini yo'q qilmoq | Factories must dispose of waste safely.
+raise awareness = ongini oshirmoq, e'tibor qaratmoq | The film raised awareness of the problem.
+take measures = choralar ko'rmoq | The government took measures to reduce smog.
+sustainable = barqaror, tabiatga zararsiz | We need sustainable farming.
+have an impact on = ta'sir qilmoq | Tourism has an impact on nature.
+
+@ Technology | Texnologiya
+technological progress = texnologik taraqqiyot | Technological progress creates new jobs.
+have access to = foydalana olmoq | Every pupil should have access to the internet.
+artificial intelligence = sun'iy intellekt | Artificial intelligence can read X-rays.
+rely on = tayanmoq, bog'lanib qolmoq | We rely on our phones too much.
+replace human workers = odamlar o'rnini egallamoq | Robots may replace human workers.
+data protection = ma'lumotlarni himoya qilish | Data protection laws are stricter now.
+keep in touch = aloqada bo'lib turmoq | Video calls help us to keep in touch.
+become outdated = eskirib qolmoq | Phones become outdated quickly.
+save time and effort = vaqt va kuchni tejamoq | Online banking saves time and effort.
+spread false information = yolg'on ma'lumot tarqatmoq | Some websites spread false information.
+be addicted to = qaram bo'lib qolmoq | Some teenagers are addicted to games.
+a major breakthrough = katta yutuq | The battery was a major breakthrough.
+
+@ Health | Sog'liq
+a balanced diet = to'g'ri ovqatlanish | A balanced diet includes vegetables.
+physical activity = jismoniy faollik | Children need daily physical activity.
+mental health = ruhiy salomatlik | Work affects our mental health.
+life expectancy = o'rtacha umr | Life expectancy has risen by ten years.
+prevent diseases = kasalliklarning oldini olmoq | Vaccines prevent diseases.
+a sedentary lifestyle = kamharakat turmush tarzi | A sedentary lifestyle is harmful.
+suffer from = (kasallikdan) aziyat chekmoq | Millions suffer from back pain.
+health care = sog'liqni saqlash | Health care should be available to all.
+put on weight = vazn orttirmoq | People put on weight in winter.
+cut down on = kamaytirmoq | You should cut down on sugar.
+recover from = tuzalmoq | She recovered from the operation quickly.
+reduce stress = stressni kamaytirmoq | Walking reduces stress.
+
+@ Society | Jamiyat
+low-income families = kam ta'minlangan oilalar | The city supports low-income families.
+the gap between rich and poor = boy va kambag'al orasidagi farq | The gap between rich and poor is growing.
+an ageing population = qarib borayotgan aholi | Japan has an ageing population.
+equal opportunities = teng imkoniyatlar | Education gives equal opportunities.
+play an important role = muhim rol o'ynamoq | Families play an important role.
+take responsibility for = mas'uliyatni olmoq | Parents take responsibility for their children.
+the standard of living = turmush darajasi | The standard of living has improved.
+cultural heritage = madaniy meros | Bukhara protects its cultural heritage.
+tackle a problem = muammoni hal qilishga kirishmoq | The city must tackle this problem.
+the younger generation = yosh avlod | The younger generation reads online.
+have a duty to = burchi bo'lmoq | Schools have a duty to protect children.
+social media = ijtimoiy tarmoqlar | Social media influences elections.
+
+@ City life | Shahar hayoti
+traffic congestion = yo'l tirbandligi | Traffic congestion costs the city millions.
+public transport = jamoat transporti | Public transport should be reliable.
+affordable housing = hamyonbop uy-joy | Young families need affordable housing.
+the cost of living = yashash xarajatlari | The cost of living is lower in villages.
+green spaces = yashil hududlar | Green spaces keep the city cool.
+overcrowded = odam haddan ko'p | Buses are overcrowded in the morning.
+rural areas = qishloq joylari | Doctors are needed in rural areas.
+residential area = turar joy hududi | They live in a quiet residential area.
+air pollution = havo ifloslanishi | Air pollution is worst in winter.
+within walking distance = piyoda borsa bo'ladigan masofada | The school is within walking distance.
+the crime rate = jinoyatchilik darajasi | The crime rate has fallen.
+rapid growth = tez o'sish | The rapid growth of cities is a challenge.
+
+@ Essay phrases | Insho iboralari
+it is often argued that = ko'pincha … deb aytiladi | It is often argued that exams are unfair.
+in my view = mening fikrimcha | In my view, the benefits are greater.
+the main reason is that = asosiy sabab shuki | The main reason is that it saves time.
+as a result = natijada | As a result, many shops closed.
+for this reason = shu sababli | For this reason, I disagree.
+on the other hand = boshqa tomondan | On the other hand, it is expensive.
+a case in point is = yaqqol misol – | A case in point is Norway.
+to a certain extent = ma'lum darajada | I agree to a certain extent.
+outweigh = ustun kelmoq | The advantages outweigh the disadvantages.
+in the long term = uzoq muddatda | In the long term, it is cheaper.
+despite the fact that = … ga qaramay | Despite the fact that it rained, we went.
+in conclusion = xulosa qilib aytganda | In conclusion, both views have some truth.
+not only … but also = nafaqat … balki | It is not only cheap but also safe.
+it is likely that = ehtimol | It is likely that prices will rise.
+
+@ Speaking phrases | Gapirish iboralari
+to be honest = rostini aytsam | To be honest, I've never thought about it.
+as far as I know = bilishimcha | As far as I know, it opened last year.
+it depends on = … ga bog'liq | It depends on the weather.
+off the top of my head = o'ylamasdan, birdan aytganda | Off the top of my head, I'd say ten.
+I'm not really into = unchalik qiziqmayman | I'm not really into football.
+I'm quite keen on = ancha qiziqaman | I'm quite keen on cooking.
+that's a good question = yaxshi savol (o'ylashga vaqt) | That's a good question. Let me think.
+what I mean is = demoqchimanki | What I mean is that it's too noisy.
+from time to time = vaqti-vaqti bilan | We meet from time to time.
+I'd say that = menimcha | I'd say that most people prefer tea.
+once in a while = ahyon-ahyonda | I eat out once in a while.
+compared to = … ga qaraganda | It's cheap compared to London.
+for instance = masalan | My uncle, for instance, never uses a card.
+I can't stand = chiday olmayman | I can't stand loud music.
