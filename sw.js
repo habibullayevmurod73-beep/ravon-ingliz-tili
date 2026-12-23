@@ -1,6 +1,6 @@
 /* Yangi versiya chiqarganda: QOBIQ raqamini, index.html dagi ?v= ni va js/lugat.js dagi VER ni birga oshiring.
    Oflayn ishlash: dastur fayllari — avval tarmoq (3 s), bo'lmasa kesh; ovozlar — avval kesh. */
-const QOBIQ = 'ravon-qobiq-4', OVOZ = 'ravon-ovoz';
+const QOBIQ = 'ravon-qobiq-5', OVOZ = 'ravon-ovoz';
 const FAYL = ['./', 'index.html', 'css/app.css', 'js/tekshir.js', 'js/qoshimcha.js', 'js/asos.js', 'js/video.js', 'js/mashq.js', 'js/app.js', 'js/lugat.js', 'js/reja.js', 'js/oqish.js', 'js/ielts.js', 'js/ielts_sinov.js', 'js/turkum.js', 'js/erkin.js', 'data/kurs.json', 'manifest.webmanifest', 'img/icon-192.png', 'img/icon-512.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(QOBIQ).then(c => c.addAll(FAYL.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x.startsWith('ravon-') && ![QOBIQ, OVOZ].includes(x)).map(x => caches.delete(x)))).then(() => self.clients.claim())));

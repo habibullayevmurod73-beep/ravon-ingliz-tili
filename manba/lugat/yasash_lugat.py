@@ -11,10 +11,13 @@ tok=lambda s:re.findall(r"[a-z']+",s.lower())
 def oqi(f): return open(f,encoding='utf-8').read()
 
 # ---------- qo'lda yozilgan ro'yxat
-AS={}
+AS={}; TASH=set() # !so'z=tarjima: ochiq lug'atdagi xato tarjima olib tashlanadi
 for f in sorted(glob.glob(B+'/asosiy*.txt')):
     for x in oqi(f).replace('\n',';').split(';'):
-        if '=' in x: a,b=x.split('=',1); AS[a.strip()]=b.strip()
+        if '=' in x:
+            a,b=x.split('=',1); a=a.strip(); b=toza(b)
+            if a[0]=='!': TASH.add((a[1:],b))
+            else: AS[a]=b
 # ---------- ishonchli o'zbekcha so'zlar
 g=json.loads(oqi(D+'uzwordnet.json'))['@graph'][0]
 wk=[json.loads(x) for x in open(D+'uzbek.jsonl',encoding='utf-8')]
@@ -148,7 +151,7 @@ for w in sorted(set(E)|set(AS)|set(KL)|set(WK)):
     for p in 'nvar':
         u=[]; zax=[]
         for i,y in [(-1,z) for z in WK.get(w,{}).get(p,[])]+E.get(w,{}).get(p,[]):
-            if y.lower() in bor or not yaroqli(y) or (a and i>=2) or re.search('[a-z][A-Z]',y): continue
+            if y.lower() in bor or (w,toza(y).lower()) in TASH or not yaroqli(y) or (a and i>=2) or re.search('[a-z][A-Z]',y): continue
             bor.add(y.lower()); (u if i<0 or all(ish(t) for t in tok(y)) else zax).append(y)
         u=(u or ([] if a else zax[:1]))[:3 if a else 6]
         if u: q.append(p+':'+', '.join(u))

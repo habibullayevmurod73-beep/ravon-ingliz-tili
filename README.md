@@ -41,6 +41,7 @@ python manba/lugat/yasash_lugat.py
 node manba/sinov3.js
 node manba/sinov4.js
 node manba/sinov_lugat.js
+node manba/sinov_lugat2.js
 ```
 
 ## Manbalar

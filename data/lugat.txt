@@ -59,10 +59,10 @@ got	oldi (get)
 want	xohlamoq	n:istak, xohish, orzu;v:talab qilmoq
 think	oʻylamoq	v:qaramoq, fikr yuritmoq, ishonmoq
 as	sifatida, kabi, chunki
-see	koʻrmoq, tushunmoq	v:qaramoq, tasavvur etmoq, anglamoq
+see	koʻrmoq, tushunmoq (I see)	v:qaramoq, tasavvur etmoq, anglamoq
 good	yaxshi	n:tovar, manfaat;a:mustahsan, toʻla;r:bemalol, butunlay
 who	kim, qaysiki (odam)
-why	nega
+why	nima uchun, nega
 from	-dan, dan
 let	ruxsat bermoq, qoʻymoq	v:ijozat bermoq
 his	uning (erkak)
@@ -86,7 +86,7 @@ y		n:uchtalik
 or	yoki	n:jarrohlik
 been	boʻlgan (be)
 our	bizning
-gonna	... moqchi (going to)
+gonna	moqchi (going to)
 tell	aytmoq
 really	haqiqatan, rostdan	r:chinakam, chin yurakdan, haqiqatan ham
 man	erkak, odam	n:er, kishi, aviatsiya oddiy askari
@@ -97,7 +97,7 @@ hey	hey
 could	qila olardi
 by	tomonidan, yonida, bilan, gacha, -ga kelib	r:tomoniga
 need	kerak boʻlmoq	n:ehtiyoj, hojat, talab;v:oʻramoq, oʻrab qoʻymoq, oʻrab olmoq
-something	nimadir
+something	bir narsa, nimadir
 too	juda, ham, haddan tashqari	r:shuningdek, undan tashqari, shunday tarzda
 more	koʻproq, yana
 way	yoʻl, usul	n:harakat tarzi, harakat, uslub
@@ -112,15 +112,15 @@ over	ustida, tugagan, ortiq	a:toʻliq, mukammal
 because	chunki
 little	kichkina, ozgina	a:kichik, katta boʻlmagan;r:oz
 please	iltimos	v:yoqmoq, zavqlantirmoq, xursand qilmoq
-love	sevmoq, juda yaxshi koʻrmoq, sevgi	n:muhabbat, ishq, yaxshi koʻrmoq;v:kuymoq
+love	yaxshi koʻrmoq, sevmoq, sevgi, muhabbat, juda yaxshi koʻrmoq	n:ishq, qizgʻinlik, gʻayrat;v:kuymoq
 should	kerak (maslahat)
 mean	anglatmoq, qizgʻanchiq, oʻrtacha	v:niyat qilmoq, xohlamoq, nazarda tutmoq;a:jirkanch, nafratni keltiradigan
 said		a:manqul
 sorry	uzr, afsusdaman, kechirasiz	a:maʼyus, gʻamgin
 give	bermoq	n:bahor
-Ne		n:neon
+NE		n:neon
 off	oʻchirilgan, uzoqlashgan	r:uzoqlashish yoki ketishni, qutulishni ifodalaydi
-thank	minnatdorchilik bildirmoq
+thank	rahmat aytmoq, minnatdorchilik bildirmoq
 any	har qanday, biror	a:nima boʻlsa ham, qanaqa boʻlsa ham, qaysi biri boʻlmasin
 two	ikki	n:darvozabon, eshik qorovuli
 even	hatto, juft (son)	n:oqshom, arafa, kechqurun;v:yuvib tozalamoq;a:toʻgʻri, tekis
@@ -131,7 +131,7 @@ these	bular
 help	yordam bermoq	n:yordam, madad, xizmat
 first	birinchi, avval	r:birinchidan
 into	ichiga
-anything	biror narsa, har narsa
+anything	biror narsa, hech narsa
 still	hali ham, hanuz	n:jimlik, jimjitlik, sukunat;v:yupatmoq, tinchlantirmoq, taskin bermoq;a:sokin, faoliyatsiz, harakatsiz
 find	topmoq	n:kashfiyot, topilgan narsa;v:sodir boʻlmoq, yuz bermoq, uchrashmoq
 life	hayot, umr	n:jon, yashash
@@ -166,7 +166,7 @@ better	yaxshiroq	v:tuzatmoq, tuzalmoq, yaxshilamoq
 everything	hamma narsa
 told	aytdi (tell)
 new	yangi	a:soʻnggi, endigina uzilgan, yangi chiqqan;r:yaqinda, kechagina, hali
-always	har doim	r:doim, azaldan, doimo
+always	doim, har doim, hamisha	r:azaldan, doimo, hamma vaqt
 keep	saqlamoq, davom etmoq	n:qoʻllab-quvvatlash, madad, yordam;v:davom ettirmoq
 long	uzun, uzoq	v:niyat, orzu, ishtiyoq
 years		n:yosh, keksalik
@@ -189,7 +189,7 @@ hello	salom
 nice	yoqimli, yaxshi	a:chuchuk, odobli, tartibli
 believe	ishonmoq	v:fikr yuritmoq, oʻylamoq
 girl	qiz
-someone	kimdir	n:odam, shaxs, yurak
+someone	kimdir, bir kishi	n:odam, shaxs, yurak
 fine	yaxshi, jarima, mayda	n:jarima solish;a:musaffo, birinchi darajali
 thanks	rahmat
 wanted		a:qidirilayotgan, qimmatbaho
@@ -205,7 +205,7 @@ stay	qolmoq	n:qolish, turish, bolish
 year	yil	n:sana
 left	chap, qolgan, ketdi (leave)	a:juft emas
 dad	dada, ota	n:Rim papasi, ada
-doe		n:urgʻochi, moda
+doe		n:urgʻochi, moda, makiyon
 enough	yetarli	n:seroblik, yetarlilik, moʻllik;a:kifoya, talabga javob beradigan, odobli;r:yetarli darajada, yetarlicha
 came	keldi (come)
 May	mumkin, ehtimol, may	n:shoir
@@ -255,7 +255,7 @@ saw	arra, koʻrdi (see)	n:maqol
 family	oila	n:hovli, uy, palata
 without	-siz, siz
 baby	chaqaloq	n:sabiy, goʻdak, yangi kelgan kishi;v:koʻngilchanlik qilmoq, boʻsh qoʻymoq, erkalamoq
-Ba		n:bariy
+BA		n:bariy
 room	xona, joy	n:yoʻl
 already	allaqachon
 move	koʻchmoq, qimirlamoq	v:harakatlanmoq
@@ -272,7 +272,7 @@ used	ishlatilgan, oʻrgangan
 idea	fikr, gʻoya	n:xayol, tafakkur
 knew	bilardi (know)
 hold	ushlab turmoq, ushlamoq	n:ushlash, ushlab olish, yuqori baho;v:tutmoq
-happy	xursand	a:shod, yorugʻ, obod
+happy	baxtli, xursand, mamnun	a:shod, yorugʻ, obod
 door	eshik	n:eshikcha, kirish yoʻli
 such	shunday, bunday
 brother	aka, uka	n:birodar, tugʻishgan aka
@@ -293,7 +293,7 @@ guess	taxmin qilmoq	n:taxmin, moʻljal, mulohaza qilish;v:oʻylamoq, sanamoq, da
 tomorrow	ertaga
 morn		n:ertalab, sahar, tong, erta, long
 matter	masala, ahamiyatga ega boʻlmoq	n:modda, narsa, predmet;v:mulohaza qilmoq
-meet	uchrashmoq	v:koʻrmoq, qaramoq
+meet	uchrashmoq, tanishmoq, kutib olmoq	v:koʻrmoq, qaramoq
 bring	olib kelmoq	v:yubormoq, joʻnatmoq
 tonight	bugun kechqurun	r:bugun
 everyone	hamma
@@ -304,7 +304,7 @@ alone	yolgʻiz	a:yakka, tanho;r:batamom, toʻla, yagona
 myself	oʻzim
 school	maktab	v:yemi haydamoq, madaniylashtirmoq
 gone		a:rahmatli, marhum
-end	oxir, tugatmoq	n:chegara, xotima, oqibat;v:bitmoq, toʻxtatmoq
+end	tugamoq, tugatmoq, oxir, yakun	n:chegara, xotima, oqibat;v:bitmoq, toʻxtatmoq
 saying	maqol
 phone	telefon, qoʻngʻiroq qilmoq	n:telefon apparati, ovoz, tovush
 play	oʻynamoq, chalmoq, pyesa	n:spektakl;v:ijro etmoq
@@ -330,7 +330,7 @@ die	oʻlmoq	n:oshiq oʻyini;v:tugamoq, bitmoq, oʻtmoq
 heart	yurak, qalb
 soon	tez orada	r:tez, ildam, tezda
 each	har bir	r:har bir donasiga
-worry	xavotir olmoq, tashvish	n:xavotir, alam, aloqa;v:tashvishlanmoq
+worry	xavotirlanmoq, tashvishlanmoq, xavotir, tashvish	n:alam, aloqa, notinchlik
 later	keyinroq	a:orqadagi, yashirin, maxfiy;r:keyinchalik, kelgusida, oqibatida
 watch	tomosha qilmoq, qoʻl soati, kuzatmoq	n:soat;v:koʻrmoq
 music	musiqa	n:yoqimlilik
@@ -358,7 +358,7 @@ crazy	aqldan ozgan, jinni	a:majnun, kasal, xom
 forget	unutmoq	v:esdan chiqarmoq
 everybody	hamma	n:umum
 kid	bola	n:ustara, yigitcha, oʻspirin
-change	oʻzgartirmoq, almashtirmoq, qaytim, mayda pul	n:oʻzgarish, oʻzgartirish
+change	oʻzgarmoq, oʻzgartirmoq, almashtirmoq, oʻzgarish, qaytim, mayda pul	n:oʻzgartirish
 damn		n:nafrat, laʼnat, qargʻish, signal ovozi;v:urishmoq, koyimoq, soʻkmoq;a:doʻzax, buzilgan, xarob bodgan, jazoga hukm etilgan, doʻzaxga oid
 five	besh	n:suzgichi, besh predmetning toʻplami
 drink	ichmoq, ichimlik	n:ichish;v:toʻydirmoq, toʻygʻizmoq, qondirmoq
@@ -382,7 +382,7 @@ body	tana, jasad	n:jism, badan, vujud
 afraid	qoʻrqqan
 sleep	uxlamoq, uyqu	n:uxlash
 chance	imkoniyat, tasodif	n:omad, mulk;a:tasodifiy
-dear	aziz, qadrli	n:yaxshi koʻrmoq, asal, birovni dildan sevgan kishi;a:najib, sevikli, dildan sevgan
+dear	aziz, qimmatli, qimmat	n:yaxshi koʻrmoq, asal, birovni dildan sevgan kishi;a:najib, sevikli, dildan sevgan
 quite	ancha, butunlay	r:tezroq
 four	toʻrt	n:toʻrt raqami
 anyway	baribir, nima boʻlganda ham	r:qanday qilib boʻlmasin
@@ -401,7 +401,7 @@ least	eng kam
 hurt	ogʻrimoq, jarohatlamoq, xafa qilmoq	n:zarar, shikast, shikastlanish
 wish	tilamoq, xohlamoq, istamoq (afsus bilan)	n:muddao, istak, xohish
 moment	lahza, on	n:dam, fursat, payt
-fight	jang qilmoq, janjal	n:mashgʻulot, urush, kurashish;v:kurashmoq, qarshilik koʻrsatmoq, toʻsqinlik qilmoq
+fight	urishmoq, jang qilmoq, janjal	n:mashgʻulot, urush, kurashish;v:kurashmoq, qarshilik koʻrsatmoq, toʻsqinlik qilmoq
 week	hafta
 husband	er	n:zavj, qalliq;v:saqlamoq, asramoq
 rest	dam olmoq, qolgani	n:rohat, istirohat, farogʻat;v:nafas chiqarmoq
@@ -435,11 +435,11 @@ trouble	muammo, tashvish	n:kulfat, ovoralik, ovoragarchilik;v:tinchini buzmoq, b
 break	sindirmoq, tanaffus	n:teshik, gʻov, toʻsiq;v:boʻlib qoʻymoq
 war	urush	n:jangovar harakatlar
 city	shahar	n:katta shahar
-walk	piyoda yurmoq, sayr	n:yurish, oʻtish joyi
+walk	piyoda yurmoq, yurmoq, sayr	n:yurish, oʻtish joyi
 town	shaharcha	n:kichik shahar
 trust	ishonmoq	n:ishonch, ishonish;v:qasam ichmoq, qasamyod qilmoq, suyanmoq
 Dr.		n:doktor, shifokor, davolovchi
-office	idora, ofis	n:harakat, hokimiyat
+office	idora, ofis, ishxona	n:harakat, hokimiyat
 question	savol	n:masala, soʻroq, tekshirish;v:soʻroq qilmoq
 welcome	xush kelibsiz, kutib olmoq	n:tabrik, qabul, kutib olish;v:olmoq
 high	baland, yuqori
@@ -453,9 +453,9 @@ power	quvvat, kuch, hokimiyat	n:qudrat, iqtidor, davlat
 bye	xayr	n:oʻtish joyi, ikkinchi darajali qandaydir narsa, uyqu
 buy	sotib olmoq	v:xarid qilmoq
 telling		n:qarindosh, bildirish, eʼ lon, xabarnoma, safsata, bekorchi gap;a:fosh qiladigan, aybini ochadigan, vazmin, ogʻir, ishonchli, taʼsirli
-honey	asal	n:yaxshi koʻrmoq, birovni dildan sevgan kishi
+honey	asal, azizim (murojaat)	n:yaxshi koʻrmoq, birovni dildan sevgan kishi
 tried	sinab koʻrgan (try)	a:sinovdan oʻtgan, sinab koʻrilgan
-front	old tomon	n:saf
+front	old, old tomon	n:saf
 team	jamoa	n:guruh, toʻda
 answer	javob bermoq, javob	n:yechish, hal etish;v:javob qaytarmoq, javob qilmoq
 gun	qurol, toʻpponcha	n:artilleriya, artilleriya quroli
@@ -494,7 +494,7 @@ feeling	his, tuygʻu	n:ishonch, taassurot, xotirada qolgan iz
 living	yashash, tirikchilik	n:hayot;a:jonli
 cause	sabab, sabab boʻlmoq	n:bahona;v:bajarmoq, amalga oshirmoq, qilmoq
 ahead	oldinda, oldinga	a:yetakchi, bosh;r:ilgari, avval, oldin
-lose	yoʻqotmoq
+lose	yoʻqotmoq, yutqazmoq
 king	qirol, shoh	n:korol, podsho, qirolicha
 plan	reja, rejalashtirmoq
 dinner	kechki ovqat	n:tushki ovqat, tushlik
@@ -558,7 +558,7 @@ street	koʻcha
 hang	osmoq	n:havas, mayl, kasbiy mahorat
 dance	raqsga tushmoq, raqs	n:oʻyin;v:oʻynamoq
 month	oy
-meeting	yigʻilish	n:majlis, ziyorat
+meeting	uchrashuv, majlis, yigʻilish	n:ziyorat
 till	gacha, kassa	n:chodir, soyabon
 sometime	qachondir	a:qari, sobiq;r:bir kunmas, bir kun, bir payti kelib
 catch	ushlab olmoq, tutmoq, yuqtirmoq (kasallik)	n:hiyla, nayrang, makr;v:ushlamoq
@@ -593,7 +593,7 @@ secret	sir, maxfiy	n:maxfiy narsa;a:nihon, yashirin
 k		n:kaliy, hovli, ingichka suyuqlik yoki gaz oqimi
 date	sana, uchrashuv, xurmo	n:tarix, kun
 seeing		n:koʻrish, koʻrish qobiliyati
-fall	yiqilmoq, pasaymoq, kuz (AQSH)	v:tushmoq
+fall	yiqilmoq, tushmoq, pasaymoq, kuz (AQSH)
 sigh	xoʻrsinmoq	n:nafas, dam, nafas olish va chiqarish
 fault	nosozlik, ayb	n:qabohat, xato, adashish
 straight	toʻgʻri, tekis	a:ketma-ket sodir boʻladigan
@@ -662,11 +662,11 @@ final	yakuniy, final	a:soʻnggi, oxirgi, oxir
 worse	yomonroq	a:yaramas, yomon
 chuckle		n:qiqillnb kulish
 busy	band, serqatnov	v:egallamoq, bosib olmoq, zabt etmoq;a:mashgʻul, faol, gʻayratli
-mistake	xato	n:adashish;v:toymoq, sirpanmoq, sirgʻanmoq
+mistake	xato	n:adashish;v:toymoq, sirgʻanmoq
 kiss	oʻpmoq, boʻsa	n:boʻsa olmoq
 court	sud, maydoncha (sport)	n:mahkama, saroy, podsho saroyi;v:soʻramoq, iltimos qilmoq, oʻtinmoq
 building	bino	n:inshoot, imorat, taʼmir
-finish	tugatmoq, marra	n:oxir, soʻng, tugatish;v:tamomlamoq, bitmoq
+finish	tugatmoq, tugamoq, marra	n:oxir, soʻng, tugatish;v:tamomlamoq, bitmoq
 during	davomida
 age	yosh, davr	n:asr
 ship	kema, joʻnatmoq	v:yubormoq
@@ -767,7 +767,7 @@ present	sovgʻa, hozirgi, taqdim etmoq	n:hadya;v:koʻrsatmoq, namoyish qilmoq, v
 enjoy	rohatlanmoq, yoqtirmoq	v:isinmoq
 crime	jinoyat	n:ranj, nohaq gapdan, ishdan yetgan ozor
 horse	ot
-ground	yer, tuproq	n:zamin, quruqlik, yer shari
+ground	yer, tuproq, maydon	n:zamin, quruqlik, yer shari
 American	amerikalik
 count	sanamoq, graf	n:kont, hisob, hisoblash;v:hisoblamoq, mulohaza qilmoq
 area	hudud, maydon	n:mintaqa, yer maydoni, mamlakat
@@ -787,7 +787,7 @@ decide	qaror qilmoq	v:aniqlamoq, belgilamoq, tartibga solmoq
 bar	bar, toʻsiq, plitka	n:metalning chizigʻi, avtomobil saloni;v:taqiqlamoq, man qilmoq
 fish	baliq, baliq tutmoq
 mark	baho, belgi, belgilamoq	n:qayd, daraja, marka
-tire	charchatmoq, shina	v:jonga tegmoq, bezor qilmoq
+tire	charchamoq, charchatmoq, shina	v:jonga tegmoq, bezor qilmoq
 wearing		n:yemirilish, eroziya, kiyish, kiyib yurish
 crying		a:shovqinli, talabchan, qattiqqoʻl, qoʻpol, dahshatli, ashaddiy
 accident	baxtsiz hodisa, tasodif	n:hodisa, urish, turtish
@@ -825,7 +825,7 @@ complete	tugatmoq, toʻliq	v:tamomlamoq;a:toʻq, tamom, mukammal
 brain	miya	n:aql, fahm
 fix	tuzatmoq, mahkamlamoq	n:teshik, siqish, qisish;v:sozlamoq, oʻmatmoq, toʻgʻrilamoq
 total	jami, umumiy	n:yigʻindi, son, miqdor;v:kelmoq, qoʻshmoq, qoʻshib olmoq;a:jam, toʻla, butun
-proud	magʻrur	a:kekkaygan, botir, mard
+proud	magʻrur, faxrlanadigan	a:kekkaygan, botir, mard
 tea	choy
 service	xizmat	v:xizmat qilmoq
 screaming		n:xirillash, qattiq baqirish, qattiq chinqirish;a:shod, quvnoq, shovqin-suronli, xursand
@@ -835,7 +835,7 @@ park	bogʻ, mashina qoʻymoq	n:oddiy xalq
 soul	ruh, qalb	n:jon, yurak, koʻngil
 fighting		a:faol
 definite	aniq	a:muayyan, muqarrar, qatʼiy
-peter		n:dastgoh, ish asbobi, ukol, dori yuborish
+peter	(peter out) asta soʻnmoq
 rich	boy	a:saxiy, badavlat
 agent	agent, vakil	n:josus
 blow	puflamoq, zarba	n:zarb
@@ -848,7 +848,7 @@ respect	hurmat, hurmat qilmoq	n:izzat, ikrom, tavoze;v:koʻtarmoq, koʻtarib qo�
 killer	qotil
 ice	muz
 mess	tartibsizlik	n:oshxona, yemakxona, teshik
-tough	qattiq, qiyin	n:qotil, chirigan;a:metin, notekis, gʻadir-budur
+tough	qattiq, qiyin, chidamli	n:qotil, chirigan;a:metin, notekis, gʻadir-budur
 church	cherkov	n:butxona
 sad	xafa	a:maʼyus, gʻamgin
 cell	hujayra, kamera (qamoq)	n:yacheyka, qamoqxonadagi xona
@@ -863,7 +863,7 @@ smell	hidlamoq, hid
 broken	siniq, buzilgan
 mum	oyi, ona	n:mumiyo, koʻkrak bezi
 honest	halol, rostgoʻy
-often	tez-tez	r:ketma-ket
+often	koʻpincha, tez-tez	r:ketma-ket
 spent		a:ozib ketgan, charchagan, tinkasi qurigan
 third	uchinchi
 English	ingliz, ingliz tili
@@ -871,7 +871,7 @@ visit	tashrif buyurmoq, mehmonga bormoq, ziyorat qilmoq	n:safar, tashrif;v:koʻr
 mama	oyi, ona	n:mumiyo, koʻkrak bezi, oyijon
 judge	sudya, hukm qilmoq	n:hakam, yurist, huquqshunos;v:baholamoq, narx qoʻymoq
 window	deraza
-hungry	och (qorni)
+hungry	och, och qolgan
 dare	jurʼat qilmoq	v:koʻzlamoq, niyat qilmoq, moʻljallamoq
 relationship	munosabat	n:aloqa, nisbat, qarindoshlik
 moved		a:hayajonlangan, iztirobli, tashvishli
@@ -883,7 +883,7 @@ position	lavozim, holat, oʻrin	n:vaziyat, maqom, oʻmashgan joy
 lieutenant	leytenant
 realize	anglamoq, tushunib yetmoq	v:tushunmoq, tasavvur etmoq, tan olmoq
 especially	ayniqsa	r:xususan, alohida, maxsus
-machine	mashina, uskuna	n:mexanizm
+machine	mashina, dastgoh, uskuna	n:mexanizm
 walking	piyoda yurish	n:yurish
 art	sanʼat
 pleasure	rohat, mamnuniyat	n:lazzat, huzur-halovat, mamnun boʻlish
@@ -979,9 +979,9 @@ search	qidirmoq, qidiruv	n:taftish, koptikov, ov
 arrest	hibsga olmoq	n:hibs, qamoqqa olish, turtish;v:tushunib yetmoq, mix qoqmoq, mixlamoq
 holding		n:saqlash, tutib qolish, fazilat, xususiyat, xislat, pi tegishli buyumlar
 suddenly	birdan	r:dafʼatan, ittifoqan
-usually	odatda	r:umuman, odatga koʻra, odatdagidek
+usually	odatda, koʻpincha	r:umuman, odatga koʻra, odatdagidek
 lots		n:gemoroy
-shoes	oyoq kiyim	n:joy, oʻrin
+shoes	poyabzal, oyoq kiyim
 scream	chinqirmoq	n:xirillash, qattiq baqirish, qattiq chinqirish
 jump	sakramoq
 rid	qutulgan	v:qiyinchilikdan xalos qilmoq
@@ -1038,7 +1038,7 @@ guard	qoʻriqchi, qoʻriqlamoq	n:qorovul;v:qaramoq, asramoq
 begin	boshlamoq	v:boshlab yubormoq
 spot	joy, dogʻ, payqamoq	n:yacheyka, oʻrin;v:koʻrmoq, koʻrib qolmoq, koʻzi tushmoq
 especial		a:alohida, maxsus
-surprised	hayron qolgan, hayron	a:hayron boʻlgan, hayratda qolgan
+surprised	hayron, hayratda	a:hayron boʻlgan, hayratda qolgan
 innocent	begunoh	a:aybsiz, zararsiz
 narrator	hikoyachi	n:hikoya qiluvchi, ertak aytib beruvchi
 herself	oʻzi (ayol)
@@ -1065,7 +1065,7 @@ hero	qahramon
 destroy	vayron qilmoq	v:buzmoq
 stage	sahna, bosqich	n:bekat, davr, daraja;v:sahnalashtirmoq, vakil boʻlmoq, vakil boʻlib qatnashmoq;a:sahnaviy
 bunch	dasta, toʻda	n:ishchilar guruhi, olomon, ekipaji
-chicken	tovuq goʻshti	n:joʻja, qush bolasi
+chicken	tovuq, tovuq goʻshti	n:joʻja, qush bolasi
 low	past	a:razil
 helping		n:madad, yordam, ulush, boʻlak, dalda
 admit	tan olmoq, qabul qilmoq	v:tushunmoq, anglamoq, yoʻl qoʻymoq
@@ -1073,7 +1073,7 @@ closed	yopiq
 witness	guvoh, guvoh boʻlmoq	n:shohid, axborot beruvchi, qorovul;v:koʻrmoq, qaramoq
 upstairs	yuqori qavatda	r:yuqoriga, tepaga, yuqori tomonga
 arm	qoʻl, qurollantirmoq	v:mustahkamlamoq
-steal	oʻgʻirlamoq	v:oʻgʻirlik qilmoq, toymoq, sirpanmoq
+steal	oʻgʻirlamoq	v:oʻgʻirlik qilmoq, toymoq, sirgʻanmoq
 jimmy		v:koʻtarmoq, koʻtarib qoʻymoq
 kick	tepmoq	n:oyoq bilan tepish, urish, portlash
 twice	ikki marta
@@ -1115,7 +1115,7 @@ fresh	yangi, toza	a:endigina uzilgan, yangi chiqqan;r:yaqinda, kechagina, hali
 weapon	qurol	n:siloh, artilleriya
 sky	osmon	n:koʻk
 study	oʻqimoq, oʻrganmoq, tadqiqot	n:oʻrganish, soʻrash, soʻroq qilish;v:lahlil qilmoq
-burn	yonmoq, kuydirmoq	n:yonish, kuyish, soy;v:kuymoq
+burn	yonmoq, kuydirmoq, kuyish	n:yonish, soy, ariq;v:kuymoq
 reading	oʻqish
 crowd	olomon	n:ishchilar guruhi, ekipaji
 treat	muomala qilmoq, davolamoq	n:nafislik, noziklik, xipcha-lik
@@ -1159,7 +1159,7 @@ sudden	toʻsatdan boʻlgan	a:kutilmagan
 usual	odatdagi	a:oddiy, umumiy
 wild	yovvoyi	n:sahro, dasht;a:vahshiy
 ridiculous	kulgili, bemaʼni	a:ahmoq, aqli kam, aqli zaif
-shoe	oyoq kiyim	n:tufli, oyoq kiyimi
+shoe	poyabzal (bir poyi), oyoq kiyim, tufli	n:oyoq kiyimi
 simply	shunchaki	r:hozirgina
 lee		n:himoya
 animal	hayvon	n:mol;a:sezgiga oid, shahvoniy, shahvatga oid
@@ -1170,7 +1170,7 @@ shame	uyat	n:nomus, sharm, isnod
 whom	kimni, kimga
 bird	qush	n:kush, parranda, uy parrandalari
 majesty	ulugʻvorlik, janobi oliylari	n:haybat, mahobat
-famous	taniqli	a:katta, buyuk, atoqli
+famous	mashhur, taniqli	a:katta, buyuk, atoqli
 asleep	uxlab yotgan	a:karaxt
 beauty	goʻzallik	n:chiroy, idish, qopqon
 passe		a:eski, eskirgan, isteʼmoldan chiqqan, modadan qolgan, eski modadagi, eskirib qolgan
@@ -1242,7 +1242,7 @@ east	sharq	n:mashriq
 blind	koʻr, koʻzi ojiz	a:koʻzi koʻrmaydigan
 ghost	arvoh, sharpa	n:ruh, soya, xayoliy sharpa;v:egallamoq, egallab olmoq
 cup	piyola, kosa, kubok, chashka
-tight	tor, qattiq	a:mahkam, qalin, zich;r:diqqat bilan, sinchiklab
+tight	tor (kiyim), tarang, zich, qattiq	a:mahkam, qalin;r:diqqat bilan, sinchiklab
 conversation	suhbat	n:musohaba
 nor	ham emas
 dollar	dollar	n:erkak
@@ -1256,7 +1256,7 @@ possibly	ehtimol	r:mumkin, balki, tasodifan
 inspector	inspektor	n:nazoratchi, imtihon oluvchi
 cousin	amakivachcha, xolavachcha
 trial	sud jarayoni, sinov	n:sinash, koʻrik
-emergency	favqulodda holat	n:kutilmagan hodisa
+emergency	favqulodda holat, shoshilinch	n:kutilmagan hodisa
 somehow	qandaydir yoʻl bilan	r:ilojini qilib
 hearing	eshitish, sud majlisi	n:omma, tomoshabinlar
 account	hisob raqami, hisob, bayon	n:schyot, rivoyat, hikoya;v:hisoblamoq
@@ -1392,7 +1392,7 @@ universe	koinot	n:olam, dunyo, jahon
 prepare	tayyorlamoq	v:oʻmatmoq, mahkamlamoq, tayyorlanmoq
 opinion	fikr	n:qarash, sezish, nuqtayi nazar
 soldier	askar	n:soldat
-wash	yuvmoq
+wash	yuvmoq, yuvinmoq
 program	dastur	n:reja
 heat	issiqlik, qizdirmoq	n:issiq, harorat
 ticket	chipta	n:bilet
@@ -1452,9 +1452,9 @@ property	mulk, xususiyat	n:mol, fazilat, xislat
 settle	hal qilmoq, joylashmoq	n:divan;v:tartibga solmoq, y oʻlga qoʻymoq
 indistinct	noaniq	a:xira
 weight	vazn	n:ogʻirlik, vazminlik
-shout	baqirmoq	n:xitob, chaqirish, toʻpolon
+shout	baqirmoq, qichqirmoq	n:xitob, chaqirish, toʻpolon
 gang	toʻda, bezorilar guruhi	n:jarang, jaranglagan ovoz, ishchilar guruhi
-bite	tishlamoq, luqma
+bite	tishlamoq, chaqmoq
 Friday	juma
 interview	suhbat (ishga), intervyu	n:musohaba, uchrashuv, omma
 kinda		r:tezroq
@@ -1534,7 +1534,7 @@ good-bye		n:uyqu, ikkinchi darajali qandaydir narsa
 trade	savdo	n:tijorat, kasb, mavoza
 journey	safar	n:sayohat
 stomach	qorin, oshqozon	n:meʼda, qorin boʻshligʻi;v:azob tortmoq, chidamoq, bardosh bermoq
-divorce	ajralish	n:taloq;v:ajratmoq, taqsimlamoq, ayirmoq
+divorce	ajrashmoq, ajralish	n:taloq;v:ajratmoq, taqsimlamoq, ayirmoq
 funeral	dafn marosimi	n:koʻmish marosimi
 maria		n:biya
 football	futbol
@@ -1598,7 +1598,7 @@ ate	yedi (eat)
 professional	mutaxassis, professional	a:yuqori malakali
 goodness	yaxshilik	n:karam
 university	universitet
-square	kvadrat, maydon	n:qovoq, oshqovoq;a:toʻgʻri
+square	kvadrat, maydon, toʻrtburchak	n:qovoq, oshqovoq;a:toʻgʻri
 grandfather	bobo	n:buva
 Europe	Yevropa
 genius	daho	n:qobiliyat, miya, isteʼdod
@@ -1669,7 +1669,7 @@ map	xarita	n:karta, tayinlash, vazifa
 horn	shox, signal	n:muguz
 eventually	oxir-oqibat	r:axir, oxirida, vaqti kelib
 pity	achinish, afsus	n:hamdard boʻlish, nomus, uyat
-ashamed	uyalgan
+ashamed	uyalgan, xijolatda
 assume	taxmin qilmoq, faraz qilmoq	v:koʻzlamoq, niyat qilmoq, moʻljallamoq
 glasses	koʻzoynak, stakanlar
 rise	koʻtarilmoq, oʻsish	n:koʻtarish, oshirish, balandroq qilish
@@ -1849,7 +1849,7 @@ tied		a:toʻgʻri, tekis
 edge	chet	n:yuz, dam, chegara
 load	yuk, yuklamoq
 boom	gumburlash, tez oʻsish	n:momaqaldiroq, yashin, gumburlagan qattiq ovoz;v:mix qoqmoq, mixlamoq
-former	sobiq	a:burungi, qari
+former	sobiq, oldingi	a:burungi, qari
 holiday	taʼtil, bayram	n:istirohat, mehnat taʼtili
 yell	baqirmoq	n:chaqirish, toʻpolon, baqiriq
 sue	sudga bermoq	v:ish ochmoq
@@ -1885,7 +1885,7 @@ Africa	Afrika
 intelligence	aql, razvedka	n:zehn, idrok, zehniyat
 borrow	qarz olmoq	v:oʻgʻil qilib asrab olmoq
 winning		n:yutuq, yutilgan narsa;a:gʻolib, muzaffar, gʻolibona, gʻalabaga olib boruvchi, zafarli
-popular	mashhur
+popular	ommabop, mashhur
 witch	jodugar	n:jodugar ayol, sehrgar;v:sehrlamoq
 warn	ogohlantirmoq
 announcer	diktor	n:notiq
@@ -2001,7 +2001,7 @@ merry	quvnoq	a:shod, xushchaqchaq, xursand
 zone	hudud, zona	n:yoʻl, doira, kesim
 senior	katta, yuqori	a:kattakon, yoshi katta
 closing		n:oxiri, tugashi, tugatish, yakunlash, eng yuqori nuqta, oxiriga yetkazish
-freeze	muzlamoq	n:sovuq, ayoz;v:toʻngmoq
+freeze	muzlamoq, muzlatmoq	n:sovuq, ayoz;v:toʻngmoq
 emperor	imperator
 incident	hodisa	n:voqea
 snake	ilon
@@ -2050,7 +2050,7 @@ term	muddat, atama, semestr	n:muhlat, istiloh, fursat
 gunshot	oʻq ovozi
 device	qurilma	n:mexanizm
 troops		n:askar, armiya, qoʻshin
-hug	quchoqlamoq	n:qisqich, siqish, qisish
+hug	quchoqlamoq, quchoq	n:qisqich, siqish, qisish
 design	loyihalamoq, dizayn	n:reja;v:oʻylab topmoq
 movement	harakat
 thunder	momaqaldiroq	n:yashin, gumburlagan qattiq ovoz
@@ -2060,7 +2060,7 @@ pen	ruchka	n:qalam;v:tuzmoq
 politics	siyosat	n:hukumat, hokimiyat
 despite	qaramay	n:nafratlanish, jirkanish
 alcohol	spirtli ichimlik
-climb	tirmashmoq	n:koʻtarilish, koʻtarish, oshirish
+climb	tirmashmoq, chiqmoq	n:koʻtarilish, koʻtarish, oshirish
 conference	konferensiya	n:kengash
 provide	taʼminlamoq	v:yetkazib bermoq
 seek	izlamoq
@@ -2103,7 +2103,7 @@ duck	oʻrdak, engashmoq	n:o ʼrdak
 reputation	obroʻ	n:yuz, martaba, shuhrat
 confidence	ishonch	n:kafolat, hokimiyat, ishonish
 yard	hovli
-beloved	sevimli	n:mahbub, yaxshi koʻrmoq, asal;a:sevikli, dildan sevgan, yurakdan organ
+beloved	sevimli, sevikli	n:mahbub, yaxshi koʻrmoq, asal;a:dildan sevgan, yurakdan organ
 lack	yetishmaslik	n:istak, xohish, orzu;v:qoʻldan chiqarmoq
 mental	ruhiy, aqliy	a:zehniy
 salt	tuz	n:osh tuzi
@@ -2126,9 +2126,9 @@ pill	tabletka	n:ilgak, kichkina, mayda taxta
 chat	suhbatlashmoq
 mummy	oyijon, mumiyo	n:koʻkrak bezi, ona
 bay	koʻrfaz	n:qoʻltiq
-slip	sirpanmoq	n:notoʻgʻri qadam;v:koʻtarilmoq, toymoq, sirgʻanmoq
+slip	sirgʻanmoq, toyib ketmoq	n:notoʻgʻri qadam;v:koʻtarilmoq, toymoq, oʻgʻirlamoq
 disappointed	hafsalasi pir boʻlgan
-settled		a:mustaqil, barqaror, bardoshli, chidamli, pishiq
+settled	joylashgan, hal qilingan, barqaror
 bleed	qon ketmoq
 alert	hushyor, ogohlantirish	n:tashvish, vahima, xavotirlik;a:eʼtiborli, sergak, chaqqon
 pink	pushti	v:urmoq, tepmoq
@@ -2177,7 +2177,7 @@ demon	iblis	n:jin, shayton, xunuk
 heavily	qattiq, ogʻir
 coincidence	tasodif	n:bir-biriga toʻgʻri kelish
 perform	ijro etmoq, bajarmoq	v:amalga oshirmoq, qilmoq
-thin	ingichka
+thin	ingichka, ozgʻin, yupqa
 terrific	ajoyib	a:dahshatli, vahimali, dahshat soladigan
 mac		n:makintosh
 crown	toj	n:kampirak
@@ -2282,7 +2282,7 @@ possibility	imkoniyat, ehtimol	n:mumkinlik, imkon
 civil	fuqarolik	a:fuqarolarga oid, xushmuomala
 June	iyun
 baseball	beysbol	n:sport
-express	ifodalamoq, tezyurar	v:soʻz bilan ifoda etmoq;a:tez, shoshilinch, tez yuradigan
+express	tezkor, ifodalamoq, ekspress	v:soʻz bilan ifoda etmoq;a:tez, shoshilinch, tez yuradigan
 miserable	baxtsiz, ayanchli	n:badbaxt;a:faqir, achinarli, qashshoq
 Tuesday	seshanba
 lion	sher	n:arslon
@@ -2320,6 +2320,7 @@ knee	tizza	n:tiz
 defeat	magʻlub etmoq, magʻlubiyat	n:barbod boʻlish;v:yengmoq, bartaraf etmoq
 lane	yoʻl boʻlagi
 blast	portlash	n:shamolning birdan kuchayishi, urish;v:mix qoqmoq, mixlamoq
+wounded	yarador, jarohatlangan
 circumstance	sharoit, vaziyat	n:jihat, holat, muhit
 ages		n:davron
 ceremony	marosim	n:rioya qilish, amal qilish
@@ -2343,10 +2344,10 @@ tunnel	tunnel	n:uya, in
 designed		a:oʻylab qilingan, moʻljallangan
 neighbor	qoʻshni
 aboard	bortda	r:kemada
-sweat	ter	n:tor, parda;v:terlamoq, ter chiqarmoq
+sweat	terlamoq, ter	n:tor, parda;v:ter chiqarmoq
 dreaming		n:lush, tush koʻrish, uyqu
 bust	byust, sindirmoq	a:butunlay xarob boʻlgan
-connect	ulamoq, bogʻlamoq	v:birlashtirmoq
+connect	ulamoq, ulanmoq, bogʻlamoq	v:birlashtirmoq
 el		n:koʻtarilish, oshish, balandlik
 teddy		n:oʻzgarish, ayollar koʻylagi
 afterwards	keyinchalik	r:kelgusida, oqibatida
@@ -2438,9 +2439,9 @@ crystal	billur	n:kristall
 confirm	tasdiqlamoq	v:tasdiqlashmoq, tutib turmoq, koʻtarib turmoq
 lad		n:oʻspirin, yigitcha, yigit, bola, laʼnat, shod
 division	boʻlinma, boʻlish	n:diviziya, qism, boʻlak
-scratch	tirnamoq	n:tirnalgan joy, tirnoq izi, chaqa;v:eskirmoq
+scratch	qashimoq, tirnamoq	n:tirnalgan joy, tirnoq izi, chaqa;v:eskirmoq
 ending	tugash, yakun	n:oxir, tamom, tugatish
-previous		a:burungi, qari, sobiq
+previous	oldingi, avvalgi	a:burungi, qari, sobiq
 Russia	Rossiya
 sport	sport	v:irgʻitmoq, shoʻxlik qilmoq, toʻpolon qilmoq
 contest	tanlov, musobaqa	n:poyga;v:kurashmoq
@@ -2524,6 +2525,7 @@ foolish	ahmoqona	a:jinni, gʻozga oid
 loaded		a:boy, badavlat, holdan toygan, qalin, zich, horigan
 costume	kostyum, libos
 whisper	shivirlamoq	n:pichirlash, shivirlash
+injured	yarador, jarohatlangan
 pet	uy hayvoni	n:sevimli, sevikli, sevilgan
 cage	qafas	n:katak, tovuqxona
 digging		n:oʻyish
@@ -2550,7 +2552,7 @@ average	oʻrtacha	n:oʻrtacha son, meʼyor, tartib
 ease	yengillik	n:tinchlik, osoyishtalik, orom
 interrupt	gapini boʻlmoq	v:boʻlmoq, boʻlib qoʻymoq, tinchini buzmoq
 satisfied	mamnun
-starving		n:ochlik, och qolish
+starving	juda och, ochlikdan qiynalgan	n:ochlik, och qolish
 anniversary	yillik (bayram)
 election	saylov	n:saylash
 warrior	jangchi	n:askar
@@ -2569,7 +2571,7 @@ smaller	kichikroq
 determined		a:majburiy
 blown		a:harsillagan
 hail	doʻl	v:kelmoq
-unhappy	baxtsiz	a:baxti qora
+unhappy	baxtsiz, xafa	a:baxti qora
 booth	kabina, rasta	n:doʻkoncha, otxonadagi har bir alohida boʻlma, katak
 pour	quymoq	v:toshmoq, toʻkmoq, oqizmoq
 cleared		a:ochiq, toza, tiniq, sof
@@ -2762,14 +2764,14 @@ Mars		n:Mars
 increase	koʻpaymoq, oshirmoq, oshmoq, oshish	n:qoʻshish, koʻpaytirish, toʻldirish
 whirring		n:shovqin-suron, shov-shuv
 meanwhile	shu orada
-chop	toʻgʻramoq, chopmoq
+chop	toʻgʻramoq
 reverend	muhtaram (ruhoniy)	n:ruhoniy;a:hurmatli, izzatli
 commercial	tijorat, reklama	a:tijoriy
 escort	kuzatib bormoq	n:kuzatish;v:koʻrmoq, qaramoq
 engagement	unashtirish	n:mashgʻulot, urush, kurashish
 corpse	murda	n:mayyit, jasad, loy
 worthy	loyiq	a:munosib, mustahiq, najib
-scale	miqyos, tarozi	n:tangacha
+scale	shkala, miqyos, tangacha
 threatening		a:dahshatli, yovuz, yomon, xafa, maʼyus, vahimali
 academy	akademiya
 furniture	mebel	n:jihoz
@@ -2890,7 +2892,7 @@ soap	sovun
 locker	shkafcha
 development	rivojlanish	n:kamol, tadrij, taraqqiyot
 global	global, jahon	a:yumaloq, butun dunyoda, dumaloq
-string	ip, tor	n:shnur, ingichka arqon
+string	ip, tor (soz), qator	n:shnur, ingichka arqon
 bitter	achchiq	r:shiddatli
 sharing		n:aloqa qilish, aloqada boʻlish
 corn	makkajoʻxori	n:gʻalla, joʻxori, don
@@ -2906,7 +2908,7 @@ abuse	suiisteʼmol, haqorat	n:xiyonat, soʻkish, qattiq soʻkish
 relate	bogʻlamoq, aloqador boʻlmoq	v:birlashtirmoq, tegmoq, turtmoq
 survival	omon qolish	n:tirik qolish, tanlash, saralash
 gloves	qoʻlqop
-bend	egmoq	v:bukmoq
+bend	egmoq, egilmoq	v:bukmoq
 review	sharh, koʻrib chiqmoq	n:koʻzdan kechirish, qayta koʻrib chiqish, qaytadan koʻrish
 separated		a:ajralishgan, xotinini qoʻygan yoki eridan chiqqan, qismlarga ajratilgan
 elder	yoshi katta	n:oqsoqol
@@ -3005,7 +3007,7 @@ September	sentabr
 basketball	basketbol
 appearance	tashqi koʻrinish	n:surat, qiyofa, bashara
 musical	musiqiy	a:ohangdor
-slide	sirgʻanmoq, slayd	v:toymoq, sirpanmoq, oʻldirmoq
+slide	sirgʻanmoq, slayd	v:toymoq, oʻldirmoq
 ultimate	yakuniy, oliy	a:eng olis
 pork	choʻchqa goʻshti
 communication	muloqot, aloqa	n:axborot, xabar
@@ -3093,7 +3095,7 @@ blessing	baraka, duo	n:xayr, quvvatlash, maʼqullash
 rage	gʻazab	n:qahr
 basis	asos	n:zamin, holat, tayanch
 manners		n:adab
-recover	tuzalmoq	v:qayta qoʻlga kiritmoq
+recover	tuzalmoq, sogʻaymoq, tiklanmoq	v:qayta qoʻlga kiritmoq
 twist	buramoq	n:qurish, bino qurish, qurilish;v:oʻrmoq, eshmoq, ishdan chiqarmoq
 leak	oqmoq (suv), sizib chiqish
 item	buyum, band	n:mukammallik
@@ -3108,7 +3110,7 @@ necessarily	albatta, shart	r:muqarrar, soʻzsiz, turgan gap
 booked		a:buyurtirilgan
 humor	hazil	n:hazil-mutoyiba, aql, fahm
 torn	yirtilgan
-e-mail	elektron pochta
+e-mail	elektron pochta, elektron xat
 rocky	toshloq	a:qoyalardan iborat, qoyali, dagʻal
 creative	ijodiy
 instruction	koʻrsatma	n:yoʻriqnoma, yoʻnalish, tomon
@@ -3164,7 +3166,7 @@ web	toʻr, veb	n:oʻrgimchak ini va uning har bir tolasi, chigallik, chalkashlik
 phase	bosqich	n:bekat, sahna, davr
 prom		n:tomosha, sayr, sayr qilish, aylanib kelish
 fleet	flot	v:qoqmoq, silkitmoq, bir joydan boshqa joyga uchmoq;a:tez, ildam, jadal
-lame	choʻloq, boʻlmagʻur	n:qovoq, oshqovoq
+lame	choʻloq, boʻlmagʻur
 Irish		a:Irlandiyaga oid, Irlandiya
 editor	muharrir
 October	oktabr
@@ -3253,7 +3255,7 @@ superman	supermen	n:yarmi xudo, doza, oʻlchovi
 questioning		a:kulgili, ishonmaydigan
 unfair	adolatsiz	a:nohaq
 polite	xushmuomala, muloyim	a:odobli, madaniyatli
-swallow	yutmoq, qaldirgʻoch	n:ichish, ichimlik
+swallow	yutmoq (ovqat), qaldirgʻoch	n:ichish, ichimlik
 conduct	oʻtkazmoq, boshqarmoq	n:adab, harakat, xulq
 sheet	choyshab, varaq	n:yaproq
 consequence	oqibat	n:natija, yechim, yakun
@@ -3323,7 +3325,7 @@ combination	birikma	n:birikish
 nanny	enaga	n:echki, urgʻochi echki
 severe	ogʻir, qattiq	a:dahshatli, qoʻrqinchli, keskin
 splendid	aʼlo, dabdabali	a:muhtasham, yaltiroq, shonli
-Pm		n:murdani yorib koʻrish, oʻlikni yorish
+PM		n:murdani yorib koʻrish, oʻlikni yorish
 vulnerable	himoyasiz, zaif	a:gap koʻtara olmaydigan, koʻngli nozik
 vital	hayotiy muhim	a:muhim, hayoliy, zaruriy
 bureau	byuro	n:harakat, idora, hokimiyat
@@ -3419,7 +3421,7 @@ elsewhere	boshqa joyda	r:boshqa bir yerda
 lamp	chiroq	n:lampa
 marked		a:belgilangan
 adorable	yoqimtoy	a:yoqimli, aziz
-rubber	rezina	n:kauchuk
+rubber	rezina, oʻchirgʻich	n:kauchuk
 purple	binafsharang	n:toʻq qizil rang;v:qizil tus bermoq, qizil rangga boʻyamoq
 operating		a:harbiy harakatlarga oid
 suite	lyuks xona	n:syuita
@@ -3481,7 +3483,7 @@ corporal	kapral	a:jismoniy, tanga oid, moddiy
 hopeless	umidsiz	a:noumid
 debate	bahs	n:muzokara, munozara, dalillar;v:kengashmoq, maslahatlashmoq
 era	davr	n:vaqt
-luckily	baxtga
+luckily	xayriyat, omadga, baxtga
 ton	tonna	n:ovoz, tovush, ohang
 liquid	suyuqlik
 swell	shishmoq	a:koʻrkam, kelishgan, oʻtkir
@@ -3605,7 +3607,7 @@ faint	hushidan ketmoq, xira	n:hushidan ketish, behush boʻlib yotish, hushsizlik
 recovery	tuzalish, tiklanish	n:shifo, asl holiga qaytish, sogʻayish
 volunteer	koʻngilli	v:taklif qilmoq, taqdim qilmoq;a:toʻlanmagan, haq toʻlanmagan
 tech	texnologiya
-narrow	tor	v:kamaytirmoq, kamaymoq
+narrow	tor, toraymoq	v:kamaytirmoq, kamaymoq
 forbid	taqiqlamoq	v:man etmoq, toʻsqinlik qilmoq, oldini olmoq
 meter	metr, hisoblagich	n:schyotchik, oʻlchagich, oʻlchash asbobi
 perspective	nuqtai nazar	n:oʻmashgan joy, joylashgan yer, fikr
@@ -3720,7 +3722,7 @@ luxury	hashamat
 pistol	toʻpponcha
 v		n:suzgichi, besh predmetning toʻplami
 sunset	quyosh botishi	n:botish, quyosh bolishi, quyoshning botishi
-fortunately	baxtga
+fortunately	xayriyat, baxtimizga
 tomb	maqbara	n:daxma, qabr
 engineering	muhandislik	n:texnologiya texnika
 element	element, qism	n:unsur, omil, harakatga keltiruvchi kuch
@@ -3891,7 +3893,7 @@ tide	suv koʻtarilishi	n:dengiz suvining koʻtarilishi va pasayishi
 rot	chirimoq	n:buzilish, aynish, chirish
 password	parol	n:soʻz, chin soʻz, vaʼda
 kirk		n:cherkov, butxona, shod
-spill	toʻkmoq	v:toʻkib yubormoq, chayqalmoq
+spill	toʻkmoq, toʻkilmoq	v:toʻkib yubormoq, chayqalmoq
 cured		a:tuzlangan, keksaygan, qarigan, yoshi qaytgan
 muffle		v:boʻgʻib oʻldirmoq, kuch bilan bosmoq, boʻgʻmoq, namlamoq, nafasini qaytarmoq, hoʻllamoq
 deceased	marhum	n:rahmatli
@@ -3951,7 +3953,7 @@ Elvis		n:doza, oʻlchovi, nuqta, deraza oynasi
 forty	qirq
 brass	latun	n:sariq mis
 shrink	kichraymoq	n:psixiatr;v:kichiklashmoq, burushtirmoq, tirishtirmoq
-email	elektron xat
+email	elektron pochta, elektron xat
 proven	isbotlangan
 tasty	mazali	a:laziz, shirin, lazzatli
 rarely	kamdan-kam
@@ -4096,7 +4098,7 @@ assign	tayinlamoq	v:topmoq, aniqlamoq, taqsimlamoq
 educated	oʻqimishli	a:bilimdon, maʼlumotli
 doomed		a:jazoga hukm etilgan, dahshatli, vahimali, muvaffaqiyatsiz
 offensive	haqoratli, hujum	n:ranj, nohaq gapdan, ishdan yetgan ozor
-harvest	hosil	n:oʻrish, oʻrin, yigʻim-terim;v:oʻrmoq
+harvest	hosil, hosil yigʻmoq	n:oʻrish, oʻrin, yigʻim-terim;v:oʻrmoq
 qualified		a:tobe, qaram
 relaxed		a:tinch, xotirjam
 cape	burun (geografiya), plash	n:sakrash, irgʻish, yelkaga tashlanadigan yengsiz kiyim
@@ -4108,7 +4110,7 @@ leadership	yetakchilik
 ambition	intilish, katta maqsad	n:niyat, ishtiyoq, kuchli orzu
 trousers	shim	n:ishton
 dedicate	bagʻishlamoq	v:sodir qilmoq
-melt	erimoq	v:erib ketmoq
+melt	erimoq, eritmoq	v:erib ketmoq
 racist	irqchi	n:irqchilik tarafdori
 bam		n:urish, portlash, shamolning birdan kuchayishi, chapak, qarsak
 ankle	toʻpiq	n:toʻpiq suyagi
@@ -4176,7 +4178,7 @@ crucial	hal qiluvchi, juda muhim	a:asosiy, muhim, ahamiyatli
 annual	yillik	n:yilda bir maria chiqadigan toʻplam;a:har yilgi, yilda bir marta boiadigan
 torch	mashʼala, fonar	n:mashʼal
 fulfill	bajarmoq	v:amalga oshirmoq, roʻyobga chiqarmoq, toʻgʻri kelmoq
-reunion	uchrashuv
+reunion	qayta uchrashuv, yigʻin
 suspend	toʻxtatib turmoq, osmoq	v:toʻxtatmoq, bas qilmoq
 sub		n:maydalash mashinasi, suv osti kemasi
 howling		n:nola, yigʻi;a:ajoyib, dahshatli, vahimali, qoʻrqinchli, dahshat soladigan, kishini hayron qiladigan
@@ -4237,7 +4239,7 @@ salute	salomlashmoq (harbiy)	n:tabrik, tabriklash;v:tabriklamoq, qutlamoq
 bartender	barmen	n:bar xodimi, barda ishlaydigan erkak
 calendar	taqvim	n:kalendar
 balcony	balkon
-fold	taxlamoq, buklamoq	n:egish, bukish, egilish
+fold	buklamoq, taxlamoq	n:egish, bukish, egilish
 Einstein		n:qobiliyat, miya, daho, isteʼdod
 suitable	mos	a:munosib, toʻgʻri keladigan, maʼqul
 inaudible		a:tushunib boʻlmaydigan, noaniq, eshitib boʻlmaydigan
@@ -4371,7 +4373,7 @@ mentally	ruhan, aqlan	r:fikran
 flee	qochmoq
 gangster	gangster	n:bosqinchi, yoʻltoʻsar, qurollangan oʻgʻri
 beautifully	chiroyli
-slim	xushbichim	v:qisqartirmoq, kamaytirmoq;a:kelishgan, nozik, ozgʻin
+slim	ozgʻin, xushbichim	v:qisqartirmoq, kamaytirmoq;a:kelishgan, nozik, ingichka
 promising		a:umidvor, umidli
 objective	maqsad, xolis	n:niyat, intilish, nishon
 altogether	butunlay, jami	r:mutlaqo, batamom, toʻliq
@@ -4415,7 +4417,7 @@ offend	xafa qilmoq	v:buzmoq, chetga chiqmoq
 straighten	toʻgʻrilamoq	v:tuzatmoq, dam bermoq, yaxshilamoq
 legitimate	qonuniy
 sting	chaqmoq (ari)	n:tishlash
-fork	vilka	n:shox chiqarish, sershox boʻlib ketish
+fork	vilka, sanchqi, ayri	n:shox chiqarish, sershox boʻlib ketish
 ciao	xayr
 coroner	sud-tibbiy ekspert
 marching		n:yurish, harbiycha qadam tashlab yurish
@@ -4600,7 +4602,7 @@ disco	diskoteka
 flirting		n:ishva, noz-karashma, tannozlik
 dolly	qoʻgʻirchoq	n:kichkina qoʻgʻirchoq
 handful	hovuch	n:sayoz bilim
-pumpkin	oshqovoq
+pumpkin	qovoq, oshqovoq
 elect	saylamoq	a:saylangan
 anchor	langar	n:tirgovuch, qasr toshi
 thankful	minnatdor	a:yaxshilikni biluvchi
@@ -4643,7 +4645,7 @@ prank	hazil, qiliq	n:masxarabozlik, qiziqchilik, hiyla;v:bezamoq
 appointed		a:saylov yoʻli bilan emas, tayinlangan
 treason	xoinlik	n:xiyonat, xiyonat qilish
 violin	skripka
-stir	aralashtirmoq	v:tashviqot yurgizmoq
+stir	aralashtirmoq, qoʻzgʻatmoq	v:tashviqot yurgizmoq
 lifestyle	turmush tarzi
 realm	soha, saltanat	n:dunyo, yer, quruqlik
 fitting		n:koʻnikish, tartibga solish, uchrashuv
@@ -4810,7 +4812,7 @@ generator	generator	n:ishlab chiqaruvchi
 federation	federatsiya	n:ittifoq, uyushma, konfederatsiya
 arresting		a:eʼtiborini jalb qiladigan, shov-shuv gap boʻladigan, hammani hayratga soladigan
 feather	pat	n:qush patlari
-untie		v:ipini yechmoq, bogʻichini boʻshatmoq, ipini yechib qoʻymoq
+untie	yechmoq (tugunni)	v:ipini yechmoq, bogʻichini boʻshatmoq, ipini yechib qoʻymoq
 hay	pichan	n:xashak
 stalking		n:siydik
 phony	soxta	n:ayyor, firibgar
@@ -4850,7 +4852,7 @@ combined		a:qoʻshma, birlashtirilgan
 probation	sinov muddati	n:sinash, sinov, sinash muddati
 gemma		n:kurtak
 pinch	chimchilamoq	v:siltamoq, oʻrmoq
-RA		n:radiy
+Ra		n:radiy
 hurricane	boʻron	n:toʻfon, dovul
 mini	kichik
 bandit	qaroqchi
@@ -4913,7 +4915,7 @@ kneel	tiz choʻkmoq
 tammy		n:elak
 clumsy	qoʻpol, besoʻnaqay	a:katta, uyatchan, qobiliyatsiz
 rupee	rupiya
-rapid	tez	a:lez yuradigan, tezyurar
+rapid	tezkor, tez	a:lez yuradigan, tezyurar
 roller	rolik	n:val, silindr
 justify	oqlamoq, asoslamoq
 garlic	sarimsoq	n:sarimsoqpiyoz
@@ -4946,7 +4948,7 @@ sultan	sulton
 attraction	diqqatga sazovor joy	n:joziba, oʻziga jalb qilishlik
 fortress	qalʼa
 café	kafe
-peel	poʻstini archmoq	n:teri, poʻst, poʻchoq;v:kesmoq, bir qavatini kesib olib tashlamoq
+peel	poʻstini archmoq, poʻst	n:teri, poʻchoq;v:kesmoq, bir qavatini kesib olib tashlamoq
 petrol	benzin	n:gaz
 asset	mulk, aktiv	n:qoʻshuv alomati
 warp	qiyshaymoq	n:yoʻnalishini oʻzgartirish, toʻqa;v:soxtalashtirmoq, buzib koʻrsatmoq, qayishmoq
@@ -4970,7 +4972,7 @@ crook	firibgar	n:muttaham, jinoyatchi, haydalgan qilingan odam;v:egmoq, bukmoq
 mack		n:makintosh
 grasp	tushunib olmoq, ushlamoq	n:yuqori baho, yuqori narx, ushlash;v:fahmlamoq, qazimoq, tushunib yetmoq
 translate	tarjima qilmoq	v:ogʻzaki tarjima qilmoq, aylantirmoq
-quarrel	janjallashmoq	n:bahs, janjal, nizo
+quarrel	urishib qolmoq, urishmoq, janjal	n:bahs, nizo, adovat
 lively	joʻshqin	a:koʻtarinki, jonli
 fury	gʻazab	n:vasvasa
 battlefield	jang maydoni	n:dala, oʻtzor
@@ -5415,7 +5417,7 @@ slavery		n:qullik
 parallel	parallel	n:analog, parallel chiziq, kenglik
 grove	daraxtzor	n:kichkina oʻrmon, mevali bogʻ
 coverage	yoritish (axborot)	n:oʻrab olish
-hen	tovuq
+hen	makiyon, tovuq
 pyramid	piramida
 overall	umuman olganda	n:ishga kiyiladigan xalat, ish kiyimi
 hum	xirgoyi qilmoq	n:ish bilan bandlik
@@ -5937,7 +5939,7 @@ rover		n:daydi, darbadar, musofir, darvesh
 moreover	bundan tashqari
 fascist	fashist
 spitting		n:yoʻtalib tupurib tashlash
-hardy		a:qattiq, jasur, botir, mustahkam, mahkam, qoʻrqmas
+hardy	chidamli, baquvvat	a:qattiq, jasur, botir
 truce		n:vaqtinchalik sulh, oʻt ochishni toʻxtatish, vaqtinchali sulh
 plaza		n:joy, oʻrin, bozor maydoni, markaz, sayr qilish uchun joy
 guarded		a:ogʻir, vazmin, oʻzini tuta biladigan
@@ -6068,7 +6070,7 @@ bikini		n:bikini
 sway	chayqalmoq	n:tebranish, charx;v:silkitmoq, tebratmoq
 install	oʻrnatmoq	v:qurmoq
 soy	soya
-salty		a:nordon, taʼmi oʻtkir
+salty	shoʻr	a:taʼmi oʻtkir
 elf	elf	n:jin, shayton, pitsa
 devastate	vayron qilmoq	v:xarob qilmoq
 contractor	pudratchi
@@ -6150,7 +6152,7 @@ drip	tomchilamoq	n:tomish, tomchilab tushish;v:tommoq
 gale		n:dovul, toʻfon
 flint		a:toshli, toshloq
 membership		n:aʼzolik
-chalk		n:boʻr, muz, eski-tuski, lash-lush
+chalk	boʻr
 liable		a:ehtimol
 manuscript	qoʻlyozma
 acquire	egallamoq, orttirmoq	v:oʻz zimmasiga olmoq, oʻgʻil qilib asrab olmoq
@@ -6228,7 +6230,7 @@ asthma		n:astma, koʻksov
 hypocrite		n:ayyor, firibgar
 advocate	tarafdor, himoya qilmoq	n:muhokama qilish, maslahatchi;v:tavsiya etmoq, maslahat bermoq, xutba oʻqimoq
 radioactive	radioaktiv
-apprentice		n:oʻquvchi
+apprentice	shogird	n:oʻquvchi
 unreasonable		a:yengiltak, oʻylamasdan ish qiladigan, oʻta, haddan tashqari, ortiq darajadagi
 inmate	mahbus	n:ruhiy kasal
 siege		n:qamal qilish, qamal qilinish
@@ -6239,6 +6241,7 @@ rattle	shiqirlamoq
 trim	qirqib tekislamoq	v:kesmoq, bir qavatini kesib olib tashlamoq
 declaration		n:deklaratsiya, bayonnoma, bayonot
 intuition		n:sezgi, sezgirlik, ichki his, bukur, chiqiq
+scales	tarozi
 bypass		n:zaxiradagi yoʻlga surib qoʻyish
 pneumonia		n:oʻpka yalligʻlanishi
 manly		a:mardona, jasur, botir, mard, erkak, erkaklarga oid
@@ -6251,7 +6254,7 @@ pitcher		n:koʻza, kuvacha, koʻtarma
 courtyard		n:hovli, saroy, podsho saroyi
 royalty	qirol oilasi
 spontaneous	oʻz-oʻzidan	a:tayyorlanmagan, tayyorgarliksiz bajarilgan, yozilmagan
-CA		n:kalsiy
+Ca		n:kalsiy
 restroom		n:qulaylik
 peep	moʻralamoq	n:chiyillash
 ache	ogʻrimoq	v:azob tortmoq, tinkasi qurimoq
@@ -6283,7 +6286,7 @@ meaningful	mazmunli	a:maʼnoli
 stranded		a:qirgʻoqqa chiqarib tashlangan
 daytime		n:nahor, tong, tong payti, gʻalaba, kun, tong yorishgan payt
 dowry		n:ulush, boʻlak
-starved		a:och, och qolgan
+starved	och qolgan	a:och
 collision	toʻqnashuv
 comeback		n:qaytarish, qaytarib berish, qaytib kelish, qarshi harakat, qarshi javob
 Hungarian		a:Vengriyaga va vengrlarga oid
@@ -6327,7 +6330,7 @@ fading		n:ozib ketish
 prop	tirgak	n:fazilat, xususiyat
 mend	tuzatmoq	n:yamoq, tovon, badal;v:sozlamoq, oʻmatmoq, mahkamlamoq
 lonesome		a:yakka, yolgʻiz, tanho
-separately		r:boʻlak, ayrim, mustaqil ravishda, boshqalardan ajralgan holda, alohida olib
+separately	alohida-alohida, alohida	r:boʻlak, ayrim, mustaqil ravishda
 legion	legion	n:xoʻjayin;a:koʻp sonli, koʻp kishili
 viewer	tomoshabin	n:qorovul, tomoshachi, kuzatuvchi
 tread	bosmoq (oyoq)	n:qadam
@@ -6960,7 +6963,7 @@ detour	aylanma yoʻl
 desperation		n:maʼyuslik, noumidlik, umidsizlik
 wrestle	kurashmoq	n:kurash
 parting		n:qism
-err		v:toymoq, sirpanmoq, sirgʻanmoq
+err		v:toymoq, sirgʻanmoq
 savannah	savanna
 dreamer		n:xayolparast, hayotdan uzilib qolgan kishi, orzu-xayollarga beriluvchan odam
 mandatory	majburiy
@@ -7271,7 +7274,7 @@ reluctant	istamaydigan	a:istar-istamas bajaruvchi
 rand		n:baxya
 retain	saqlab qolmoq	v:ushlab qolmoq, tutib qolmoq, davom ettirmoq
 cruiser		n:kreyser
-screwdriver	otvertka
+screwdriver	otvyortka, otvertka
 exploration		n:tadqiqot, tadqiq etish, oʻrganish
 newborn	yangi tugʻilgan chaqaloq
 shivering		n:sovuq;a:shaloq
@@ -7296,7 +7299,7 @@ criticize	tanqid qilmoq
 continental	kontinental
 bookstore		n:kitob doʻkoni
 balanced		a:ogʻir, vazmin
-workplace		n:faoliyat, xizmat, ish, yumush, mehnat
+workplace	ish joyi, ishxona	n:faoliyat, xizmat, ish
 dumbass		n:ahmoq
 superstitious		a:xurofiy, xurofotga berilgan
 clause		n:maqola
@@ -7451,7 +7454,7 @@ sap		n:shirasi, suvi, ahmoq, pivo idishi, ahmoq odam, esi yoʻq odam;v:charchatm
 shifting		n:oʻzgarish
 refill		n:qoʻshimcha, ilova
 famine		n:ochlik, kamlik, yetishmaslik, yetishmovchilik, tabiiy ofat, yoʻqchilik
-sneeze	aksirmoq
+sneeze	aksirmoq, aksirish
 shite		n:loy, befahm odam
 platinum		n:platina
 preferably		r:afzal, ortiq, tezroq
@@ -7499,7 +7502,7 @@ goon		n:parcha, ahmoq, ablah, qotil, chirigan, yumaloqlangan tuproq
 watchman		n:qorovul, qoʻriqchi, lungi qorovul
 caress		n:erkalash
 exclusively		r:batamom, toʻla, yagona, yolgʻiz, toʻliq, birdan-bir
-disciple	shogird	n:oʻquvchi, izdosh
+disciple	shogird, izdosh, murid	n:oʻquvchi
 misty		a:gʻira-shira, tumanli, gʻuborli, tuman qoplagan, tuman bosgan
 aura		n:esish
 hedge		n:jonli devor;v:aldamoq, bosh tortmoq, qochmoq, oʻzini chetga olmoq
@@ -8080,7 +8083,7 @@ elusive		a:tutqich bermaydigan, qochib keladigan, yumshoq, nozik, muloyim, ingic
 flawless	benuqson
 harmful	zararli	a:ziyonli, mufsid
 horseback		n:otning orqasi
-thankfully		r:xayriyat, baxtiga
+thankfully	xayriyat, shukrki	r:baxtiga
 recreate		v:kuch toʻplamoq, tiriltirmoq, jonini saqlab qolmoq, oʻynamoq, jon kiritmoq, ijro etmoq
 navigate		v:suzmoq
 pun	soʻz oʻyini	n:lutf
@@ -8089,7 +8092,7 @@ esteemed		a:muhtaram
 exterior		n:tashqi dunyo;a:zohir, tashqi
 triad		n:bezak, it arqoni, tasmasi, uchlik, lavha, uch raqami
 licensed		a:vakil qilib yuborilgan, vakolatli
-dissolve	erimoq
+dissolve	erimoq	v:eritmoq
 Iraqi		n:iroqlik
 portfolio		n:portfel
 pussycat		n:mushuk bolasi
@@ -8291,7 +8294,7 @@ dashing		a:botir, mard, jasur, shod, quvnoq, xushchaqchaq
 plank		n:taxta
 chevy		v:buzmoq, tinchini buzmoq, bezovta qilmoq, vayron qilmoq, undamoq, ovora qilmoq
 senile		a:ahmoq, qari, keksalarga xos boʻlgan, keksalarcha
-commando		n:daydi, tezkor hujumchi guruh, eshikma-eshik yuradigan kishi
+commando	maxsus kuchlar askari	n:daydi, tezkor hujumchi guruh, eshikma-eshik yuradigan kishi
 mantle		n:yelkaga tashlanadigan yengsiz kiyim, plash, parda, gazlama, sakrash, gazmol
 broth	shoʻrva
 interaction	oʻzaro taʼsir
@@ -8652,6 +8655,7 @@ calamity		n:musibat, halokat, fojiali sahna asari, falokat, katta baxtsizlik
 nectar		n:hayot suvi
 judicial		a:yuridik, farqlovchi, ajratib turuvchi
 swarm		n:bulut;v:tirmashib chiqmoq, toshmoq, quymoq, toʻkmoq, oqizmoq, agʻdarmoq
+trolley	aravacha (yuk, doʻkon uchun)
 rowan		n:chetan
 density	zichlik	n:qalinlik, tigʻizlik, toʻplash
 shilling		n:shilling
@@ -8693,6 +8697,7 @@ geometry		n:geometriya
 horizontal	gorizontal
 indebted	qarzdor
 spook		n:arvoh, xayoliy sharpa, soya, sharpa
+fertilizer	oʻgʻit
 helium		n:geliy
 implement	amalga oshirmoq	v:murojaat qilmoq
 supervise		v:boshqarmoq, rahbarlik qilmoq, yurgizmoq, kuzatmoq
@@ -8800,7 +8805,7 @@ defiance		n:bosh tortish, boʻysunmaslik, itoat qilmaslik
 mutton		n:qoʻy goʻshti
 hypocrisy		n:ayyorlik, munofiqlik, ikkiyuzlamachilik
 invaluable		a:qimmatli, qimmatbaho
-CE		n:kirn, seriy
+Ce		n:kirn, seriy
 lucrative		a:foydali
 endlessly		r:nihoyatda, ortiq darajada, juda, cheksiz ravishda
 redo		v:yangidan yasamoq, qaytadan qilmoq, qayta qurmoq
@@ -9044,7 +9049,7 @@ runt		n:mayda qisqichbaqa
 intolerable		a:juda yomon, chidab boʻlmaydigan, toqat qilib boʻlmaydigan, juda ogʻir
 pavilion		n:katta chodir, shiyponcha
 pretext		n:daʼvo, talab
-skid		n:oyoq kiyimi;v:toymoq, sirpanmoq, sirgʻanmoq, oʻldirmoq
+skid		n:oyoq kiyimi;v:toymoq, sirgʻanmoq, oʻldirmoq
 barbed		a:oʻtkir
 ecstatic		a:gʻazabi oshgan, biror narsaga berilib ketgan
 weakly		a:kuchsiz, oriq, zaif, raxit kasalligiga oid
@@ -9089,7 +9094,7 @@ firefighter		n:oʻt oʻchiruvchi
 sequel		n:davom ettirish
 earnest		a:jiddiy, muhim, rasmiy, samimiy, sevikli, dildan sevgan
 disposable		a:kirish mumkin boʻlgan
-sturdy		a:qattiq, jasur, botir, mustahkam, mahkam, qoʻrqmas
+sturdy	mustahkam, baquvvat	a:qattiq, jasur, botir
 Finnish		n:fin tili
 so-so		a:beparvo
 traditionally	anʼanaga koʻra
@@ -9212,7 +9217,7 @@ moderate		v:oʻz ichiga olmoq, yumshatmoq, muloyimlashtirmoq, yumshoq qilmoq;a:m
 sociopath		n:jinni, psixopat, telba
 nighttime	tun
 namely	yaʼni
-cannabis		n:nasha, tovuq, marixuana
+cannabis	nasha	n:makiyon, marixuana
 spraying		n:tarqatish, yoyish
 craziness		n:ahmoqlik, aqlsizlik, erk berish, boʻsh qoʻyish, koʻngliga qarash, ahmoqona xatti-harakat
 uncanny		a:dahshatli, vahimali, qoʻrqinchli
@@ -9318,7 +9323,7 @@ rabid		a:dargʻazab, shiddatli, quturgan, ashaddiy, mutaassib boʻlgan
 lovable	yoqimtoy
 termination		n:oxir, tamom, natija, oqibat, tugatish, yakunlash
 coy		a:oddiy, sipo, kamtar, uyatchan
-high-speed	tezyurar
+high-speed	tezkor, yuqori tezlikdagi
 insufficient	yetarli emas	a:yetarli boʻlmagan, kam
 ceremonial		n:marosim, rioya qilish, amal qilish;a:rasmiy
 muller		n:oʻgʻir dastasi
@@ -9969,7 +9974,7 @@ bellow		n:uvillash, naʼra
 bickering		n:asabiy holat, biroz aytishib qolish, gina, kalsit, oʻzaro aytishib qolish
 calve		v:tugʻmoq
 entourage		n:tantanali yurish, namoyish, sharoit, oʻrab olgan muhit
-thaw		v:erimoq, erib ketmoq
+thaw		v:erimoq, eritmoq, erib ketmoq
 unexplained	tushuntirilmagan
 acquisition		n:oʻzlashtirish, bajarish, yetish, erishish, egallash, olish
 unholy		a:gunohkor, gunohli, gunohga botgan, shafqatsiz, doʻzax, rahmsiz
@@ -11063,7 +11068,7 @@ cultivated		a:xushmuomala, madaniyatli, odobli, muloyim
 sunscreen	quyoshdan himoya kremi
 buffoon		n:qiziqchi, masxaraboz
 rapture		n:ulugʻlash, zavq, jazava, shavq
-grate		n:panjara;v:maydalamoq, qirqmoq, yiringlamoq, yiring olmoq
+grate	qirgʻichdan oʻtkazmoq	n:panjara;v:maydalamoq, qirqmoq, yiringlamoq
 inconsiderate		a:oʻzgalarga eʼtiborsiz
 armchair	kreslo
 floppy		n:kompyuter diski
@@ -11392,7 +11397,7 @@ pimple	husnbuzar
 quench		v:task in bermoq, tinchlantirmoq, bartaraf qilmoq, bosmoq
 rendering		n:izohlash, tushuntirib berish, tarjima, tarjima qilish, rivoyat, naql
 giver		n:beradigan, sovgʻa qiladigan kishi, qurbonlik qilgan odam
-SM		n:kirn
+Sm		n:kirn
 ulterior		a:yashirin, maxfiy, sirli, yer ostidagi, yer ostida joylashgan, orqadagi
 deduct		v:olib tashlamoq, ayirmoq, olmoq, ushlab qolmoq, toʻxtatib qolmoq, badal toʻlamoq
 confer		v:suhbatlashmoq, bermoq, bagʻishlamoq, topshirmoq, inʼom qilmoq
@@ -11642,7 +11647,7 @@ midterm	oraliq imtihon
 sickle	oʻroq
 famed		a:buyuk, atoqli, shonli, taniqli, mashhur, dongʻi chiqqan
 farrow		n:bolalash, tugʻish
-slew		n:qarash, koʻrish, biroz miqdordagi, bir necha, gʻaram, toʻda;v:egmoq, bukmoq, dengiz boʻshatmoq, toymoq, sekin-asla qoʻyib yubormoq, sirpanmoq
+slew		n:qarash, koʻrish, biroz miqdordagi, bir necha, gʻaram, toʻda;v:egmoq, bukmoq, dengiz boʻshatmoq, toymoq, sekin-asla qoʻyib yubormoq, oʻldirmoq
 leprosy		n:moxov
 registrar		n:arxiv boshligʻi, arxivchi, tovush yozish apparati
 onset		n:bosqin, qattiq hujum, hamla, tajovuz, shiddatli hujum
@@ -11659,7 +11664,7 @@ olden		a:esk
 tosh		n:aldash, uydirma, yolgʻon gap, yolgʻon, firib berish, bemaʼni gap
 dominating		a:shikoyatga, qalʼiy, boʻrtib chiqqan
 trickery		n:hiyla, nayrang, firibgarlik, makr, aldamchilik, asossiz ayblash
-Ob		n:akusherlik
+OB		n:akusherlik
 forearm		n:bilak
 dribble		n:tomish, soʻlakay, tupuk;v:tommoq, tomchilamoq, olib bormoq
 daimon		n:jin, shayton, iblis
@@ -12172,6 +12177,7 @@ hilt		n:dasta
 Norse		a:Norvegiya va norvegiyaliklarga oid
 consequent		a:kuzatuvchi, ketma-ket sodir boʻladigan, ergashib boruvchi, birga yuradigan
 hammerhead		n:ahmoq
+eraser	oʻchirgʻich
 monstrosity		n:xunuk, bahaybat, injiqlik
 veritable		a:shubhasiz, haqiqiy, aniq, vijdonli, soʻzsiz
 exempt		v:yengillashtirmoq;a:ozod qilingan, boʻshatilgan
@@ -12240,7 +12246,7 @@ idealist		n:xayolparast, hayotdan uzilib qolgan kishi, orzu-xayollarga beriluvch
 inkling	ishora, gumon
 foresight		n:oldindan koʻra bilish, bashorat qilish, uzoqni koʻrish, oldindan koʻrish, kelajakni koʻrish
 pram		n:yengil arava, bolalar aravachasi
-hemp		n:kanop, tovuq, arqon, sirtmoq
+hemp	kanop	n:makiyon
 celibacy		n:bokiralik
 anthropologist		n:antropologiya olimi
 deviant		a:adashib qolgan, adashgan, yoʻlini yoʻqotib qoʻygan
@@ -12259,7 +12265,7 @@ unveiling		n:kirish, muqaddima, soʻz-boshi, birinchi marta chiqish
 billiard		a:bilyardga oid
 outlawed		a:noqonuniy, gʻayriqonuniy, qonunga toʻgʻri kelmaydigan, qonunga xilof, man etilgan
 homestead	hovli-joy
-dislocate		v:chiqarmoq, toymoq, sirpanmoq, sirgʻanmoq
+dislocate		v:chiqarmoq, toymoq, sirgʻanmoq
 adhere		v:yopishmoq, yopishib olmoq ʼ, bogʻliq boʻlmoq
 fixation		n:qayd qilish, avvalgi holatiga qaytish, yozib olish, butun vujudi bilan berilgan kishi
 decently		r:insof bilan, odob bilan, qunt bilan, yaxshilab
@@ -12471,7 +12477,7 @@ amorous		a:oshiq boʻladigan, xayolparast
 screwy		a:jinni, esi past
 pesticide	pestitsid
 adulthood		n:ihtilom, yetilganlik, pishganlik
-lessen		v:qisqartirmoq, kamaytirmoq
+lessen		v:qisqartirmoq, kamaytirmoq, toʻkilmoq
 confines		n:chegaralar, hududlar
 footballer		n:futbolchi
 cynicism		n:beadablik
@@ -12911,14 +12917,14 @@ handwritten	qoʻlda yozilgan
 inadvertent		a:beparvo, tasodifiy, diqqat-eʼtiborsiz
 mindful		a:xabardor, biluvchi
 Bacchus		n:Baxus
-footwear	oyoq kiyim
+footwear	poyabzal, oyoq kiyim
 overture		n:uvertyura, kirish, muqaddima, boshlanish, oldinga harakat qilish
 exceeding		a:buyuk, ulkan, alohida
 drowsy		a:uyquga oid, uyqudagi
 fluorescent		a:nurlatilganda yaltirab koʻrinadigan
 pretender		n:ayyorlik, yasamalik, qalbaki, ayyor, soxta, yasama
 sawmill		n:taxta tilish zavodi
-fluster		n:tartibsizlik;v:xavotirlanmoq
+fluster	shoshirib qoʻymoq	n:tartibsizlik;v:xavotirlanmoq
 nutmeg	muskat yongʻogʻi
 turquoise		n:feruza
 correlation		n:oʻzaro munosabat
@@ -13297,7 +13303,7 @@ inefficient		a:natijasiz, samarasiz, befoyda, behuda
 sheath		n:qin, gʻilof, hodisa, voqea
 wristwatch	qoʻl soati
 reformation		n:islohot, oʻzgartirish, oʻzgartirib yuborish, oʻzlashtirish
-durable		a:mustahkam, ishonchli, uzoq yashaydigan, uzoq umr koʻradigan
+durable	chidamli, bardoshli, uzoq xizmat qiladigan	a:mustahkam, ishonchli, uzoq yashaydigan
 spatula	kurakcha
 oncologist	onkolog
 well-behaved	odobli
@@ -13626,7 +13632,7 @@ earplugs	quloq tiqini
 childlike		a:oddiy, sodda
 lifelike		a:gʻayratli, yorqin, yorugʻ, tabiatga oid, tabiiy, qizgʻin
 unselfish		a:xolis, begʻaraz, tana qilmaydigan
-disband		v:tarqatib yubormoq, ozod qilmoq, javob berib yubormoq
+disband		v:tarqatib yubormoq, ozod qilmoq, javob berib yubormoq, eritmoq
 adequately	yetarlicha
 dishonour		v:buzmoq, chetga chiqmoq, oʻgʻirlamoq, oʻgʻirlab ketmoq
 uncovering		n:kashfiyot, topilgan narsa
@@ -14286,7 +14292,7 @@ fatherhood		n:ota boʻlish, otalik
 demean		v:tushkunlikka yuz tutmoq, oʻzini tutmoq
 catty		n:kalti;a:mushukka oid
 saintly		a:aziz, muqaddas
-able-bodied		a:qobiliyatli, mohir, yaroqli, chidamli, baquvvat, sogʻlom
+able-bodied	sogʻlom, jismonan baquvvat	a:qobiliyatli, mohir, yaroqli
 traitorous		a:xoin, ishonchsiz, vafosiz, oʻz soʻzida turmaydigan
 industrious		a:mehnatsevar, hormas, tolmas
 dapper		a:shod, quvnoq, xushchaqchaq, toza, pokiza, ozoda
@@ -14783,7 +14789,7 @@ labourer		n:inson, kishi, tajribasiz ishchi
 gosling		n:gʻoz bolasi
 redundancy		n:ortiqlik, haddan tashqarilik, oʻta
 predominantly	asosan
-subside		v:tartibga solmoq, hal qilmoq, y oʻlga qoʻymoq, choʻkmoq, botmoq, gʻarq boʻlmoq
+subside		v:toʻkilmoq, tartibga solmoq, hal qilmoq, y oʻlga qoʻymoq, choʻkmoq, botmoq
 clear-cut		a:aniq, ochiq, ravshan, toza, tiniq, sof
 tint		n:soya, rang turi, rangdagi nozik farq;v:tegmoq, turtmoq, qoʻl tegizmoq
 thrower		n:tuvak, kulol
@@ -14818,7 +14824,7 @@ neurology		n:nevrologiya
 unrelenting		a:shafqatsiz, zolim, qahri qattiq, rahmsiz, ayamaydigan, bagʻri tosh
 nipping		a:oʻtkir, qattiq
 civility		n:muloyimlik, xushmuomalalik
-pensioner		n:nafaqa oluvchi
+pensioner	nafaqaxoʻr	n:nafaqa oluvchi
 savagery		n:zolimlik, shafqatsiz, qahri qattiqlik, yovuzlik, johillik
 advisement		n:chuqur oʻylash, mulohaza qilish
 batten		n:pol taxta;v:taʼminlamoq, himoya qilmoq
@@ -15120,7 +15126,7 @@ steamboat		n:paroxod
 marchioness		n:eshik soyaboni, markiza
 hopelessness		n:umidsizlik
 rafter		n:toʻsiq, xalat, xalaqit, solni kuzatib boruvchi
-defrost		v:muz dan tushirmoq, muzlashni oldini olmoq
+defrost		v:muz dan tushirmoq, eritmoq, muzlashni oldini olmoq
 amphetamine		n:amfetamin, yuqori, yuqoridagi, tepadagi, ustki
 deafen		v:kar qilmoq
 tenuous		a:uncha koʻp boʻlmagan, ozgina, yengil, nozik, moʻrt
@@ -15220,7 +15226,7 @@ harken		v:eshitmoq, quloq solmoq
 unintentional		a:tasodifiy, bexosdan qilingan, bexabar, bilmaydigan, bilimsiz, maʼlumotsiz
 unexplainable		a:tushuntirib boʻlmaydigan
 do-gooder		n:gumanizm tarafdori
-rectangle		n:toʻgʻri burchak
+rectangle	toʻrtburchak, toʻgʻri toʻrtburchak	n:toʻgʻri burchak
 seducer		n:vasvasa qiluvchi, yoldan ozdiruvchi
 crawler		n:xushomadgoʻy odam, tilyogʻlamachi, xushomadgoʻy, chuvalchang
 convulsion		n:silkitish, qoqish, siqish, shovqin-suron, shovqin, shov-shuv
@@ -15331,6 +15337,7 @@ beckon		v:imo-ishora qilmoq
 overt		a:ochiq, oshkora
 inlet		n:tanaffus, qirgʻoqlari qoyali, tor va chuqur dengiz koʻrfazi, yutish
 astonishment		n:hayron qolish
+weekdays	ish kunlari
 escapade		n:nojoʻya harakal, ahmoqona qiliq, sarguzasht
 infraction		n:buzish, rioya qilmaslik, bajarmaslik
 engrossed		a:asirga olingan, berilib ketgan
@@ -15431,6 +15438,7 @@ materialize		v:amalga oshirmoq, sodir boʻlmoq, yuz bermoq
 flagrant		a:qoʻpol, dahshatli, ashaddiy, uchiga chiqqan, oʻtaketgan, hajmi katta
 splurge		n:aysh-ishrat, ichkilik bazmi
 vocational		a:kasbga oid, kasb bilan bogʻliq, kasbiy
+weekday	ish kuni
 larder		n:omborxona, ombor
 fluently	ravon
 breastfeed		v:emmoq
@@ -15521,7 +15529,7 @@ snowboard		n:snoubord
 tippy		a:shaloq
 buttery		n:omborxona, ombor;a:yogʻga oid
 verily		r:haqiqatan, chindan ham, rosti bilan
-irrigate		v:sugʻormoq, suv qoʻymoq
+irrigate	sugʻormoq	v:suv qoʻymoq
 contributor		n:yordamchi
 flatly		r:tekis, tep-tekis, silliq
 loafing		n:bekorchilik, bekor yurish
@@ -15549,7 +15557,7 @@ omit		v:chiqarib tashlamoq, oʻtkazmoq, inkor elmoq, qoʻldan chiqarmoq, baland 
 preface		n:muqaddima, soʻz boshi;v:kiritmoq, biror kimsa yoki narsadan oldin yurmoq
 spoilsport		n:boshqalarning kayfiyaiini buzuvchi odam
 colonization		n:joy, makon
-halter		n:arqon, sirtmoq, tovuq;v:boʻgʻib oʻldirmoq
+halter		n:arqon, sirtmoq, makiyon, tovuq;v:boʻgʻib oʻldirmoq
 lascivious		a:shahvatparast, shahvoniy hisga berilgan
 behemoth		n:juda ulkan, xunuk, bahaybat, begemot
 forevermore		r:mangu, umrbod
@@ -15749,6 +15757,7 @@ lop		v:uzmoq
 notation		n:qayd qilish, qayd, yozuv
 ix		n:toʻqqiz
 alphabetically		r:alifbo larlibida
+schoolchildren	maktab oʻquvchilari
 tenfold		a:oʻn marta oshirilgan
 waddle		n:lapanglab yurish;v:eshkak eshmoq
 dorsal		a:orqa, anal, orqadagi
@@ -15966,12 +15975,12 @@ drumbeat		n:doʻmbirachalish
 clean-cut		a:aniq, ochiq, toza, ravshan, tiniq, sof
 sporadic		a:tasodifiy, onda-sonda boʻladigan
 gnat		n:pashsha, chivin
-colonized		a:mustaqil, barqaror, bardoshli, chidamli, pishiq
+colonized	mustamlaka qilingan
 friendless		a:yakka, tanho, yolgʻiz, boshqalardan ajralgan
 entanglement		n:chigallik, chalkashlik, oʻrgimchak ini va uning har bir tolasi
 dispensation		n:taqsimlash
 actionable		a:sudlov ishini qoʻzgʻashga asos boʻladigan
-slither		v:toymoq, sirpanmoq, sirgʻanmoq
+slither		v:toymoq, sirgʻanmoq
 conformity		n:toʻgʻri kelish, rozilik, muvofiqlik, moslik, yakdillik
 turncoat		n:qochoq, dindan qaytgan kishi, xoin, xiyonatchi
 patriarchal		a:qadimiy, qadimdan qolgan
@@ -16176,7 +16185,7 @@ high-priced		a:qimmat, qimmatbaho
 fathead		n:kakkuqush, hazilkash, qiziqchi, masxaraboz
 cassock		n:jubba
 diddly		n:inson, kishi
-RN		n:kirn
+Rn		n:kirn
 disassemble		v:olib chiqib qoʻymoq
 reliance		n:ishonch, ishonish
 bilingual		a:ikki tilli
@@ -16335,7 +16344,7 @@ Briton		n:britaniyalik
 baldness		n:kallik, boshida sochi yoʻqlik, sochi toʻkilganlik
 keister		n:joy, orqa, eshak, dumgʻaza, katta bochka, oʻrindiq
 glassy		a:oyna solingan
-Kr		n:kirn
+KR		n:kirn
 alder		n:olxa
 humdrum		n:oʻxshashlik, bir xillik, farq qilmaslik;a:koʻp chaynalgan, nasriy, bir ohangdagi, nasr bilan yozilgan, bir ovozli
 come-on		n:ilgak, ilmoq, shakarning oʻrnini bosuvchi narsa, qiziqtiradigan narsa
@@ -16515,7 +16524,7 @@ reviewer		n:oʻquvchi, kitobxon, sharhlovchi, mushtariy, hakam, sudya
 shyster		n:ishkalboz
 fragility		n:moʻrtlik, nafislik, noziklik, xipcha-lik
 absurdly		r:bemaʼni
-briny		a:shoʻr
+briny		a:shoʻrroq, shoʻr
 cockamamie		a:ahmoq, esi past, aqli kam, aqli zaif, miyasi yoʻq, ahmoqona
 cellblock		n:vasiylik
 laryngitis		n:laringit
@@ -16970,7 +16979,7 @@ Wiccan		n:jodugar ayol
 taper		n:xira chiroq;v:tasdiqlamoq, uchini chiqarmoq, oʻtkirlamoq, charxlamoq
 alpaca		n:alpoka junidan qilingan gazlama
 hot-tempered		a:vaboga yoʻliqqan, bajo keltirilmagan
-unfreeze		v:erimoq, erib ketmoq, ochmoq, boʻshatmoq, ozod qilmoq, ochib qoʻymoq
+unfreeze		v:erimoq, eritmoq, erib ketmoq, ochmoq, boʻshatmoq, ozod qilmoq
 earshot		n:ovozni eshitib boʻladigan uzoqlikdagi masofa
 predisposition		n:havas, qiziqish, mayl, intilish, ishtiyoq, moyillik
 calibration		n:kalibrlash, standart-lash, bir standartga solish, bir standartda tayyorlash
@@ -17074,7 +17083,7 @@ falsify		v:soxtalashtirmoq, buzib koʻrsatmoq, qayishmoq, qiyshaymoq, notoʻgʻr
 understate		v:kamsitmoq, kichraytirib koʻrsatmoq
 dissension		n:qarama-qarshilik, zidlik, nizo, kelishmovchilik, norozilik, ziddiyat
 duplicitous		a:yolgʻon, notoʻgʻri
-lathe		n:tokarlik dastgohi
+lathe	tokarlik dastgohi
 nastiness		n:adovat, gina
 monolith		n:monolit
 bap		n:bulochka
@@ -17156,6 +17165,7 @@ Aramaic		n:aramey tili
 unblemished		a:dogʻ tegmagan, benuqson, aybsiz, nuqsonsiz
 fop		n:olifta, oʻziga bino qoʻyuvchi odam
 interchange		n:almashish, ayirboshlash;v:oʻz joyiga qoʻymoq, aralashtirmoq
+cacti	kaktuslar
 subdivision		n:boʻlish, qismlarga ajratish, qism, boʻlak
 unwillingly		r:beixtiyor, xohlamasdan, xohlamay
 sortie		n:panadan chiqib qoʻqqisdan qilingan hujum
@@ -17313,7 +17323,7 @@ additive		n:qoʻshimcha, maʼlum bir maqsadda qoʻshiladigan narsa;a:chiziqli
 snoot		n:olifta kishi, tumshuq, aft, angor, bashara
 twiddle		v:aylantirmoq, buramoq
 rhymed		a:qofiyaga solingan
-MN		n:marganes
+Mn		n:marganes
 lucerne		n:beda
 principally		r:avval, oldin, xususan, ayniqsa, asosan, koʻpincha
 recitation		n:tilovat, sanab chiqish, oʻqish, tajriba, amaliyot, tik
@@ -17888,24 +17898,24 @@ do in		v:zararsizlantirmoq
 is not		a:emas
 and so on	va hokazo	r:va boshqalar
 and so		r:demak, shunday qilib, u vaqtda, u mahalda
-so that	... uchun, toki
+so that	uchun, toki
 get to		v:erishmoq, xafa qilmoq, alam qildirmoq, tashib boʻlmoq, tashib qoʻymoq, hammasini olib borib qoʻymoq
 go to		v:eʼtibor bermoq
 see to it		v:saqlamoq, koʻrmoq, qaramoq, sugʻurta qildirmoq, sugʻurta qilmoq, ishonch hosil qilmoq
 get to know	yaqindan tanimoq
 how do you do	yaxshimisiz (rasmiy)
-up to	... gacha	a:qobiliyatli, layoqatli
+up to	gacha	a:qobiliyatli, layoqatli
 what time is it	soat necha?
 all in all	umuman olganda
 are not		a:emas
 get in	kirmoq (mashinaga)	v:kelmoq
 go in		v:kirmoq
 good for you	barakalla	a:bardan, sihat, foydali
-out of	... dan tashqariga
+out of	dan tashqariga
 come to		v:tegmoq, turtmoq, qoʻl tegizmoq, eslatmoq, gapirmoq, tilga olmoq
 that is why	shuning uchun
-what about	... chi?
-get on	minmoq (avtobusga), chiqishmoq
+what about	chi?
+get on	chiqmoq (transportga), kelishmoq
 go for		v:murojaat qilmoq, qabul qilmoq
 get on with	chiqishmoq (yaxshi munosabat)
 go on	davom etmoq	v:davom ettirmoq, boʻlmoq, sodir boʻlmoq
@@ -17918,11 +17928,11 @@ what I mean is	demoqchimanki
 think of		v:yodda tutmoq, eslamoq, xotirlamoq, mehmonlarni qabul qilmoq, mehmon qilmoq, tuxumdan chiqmoq
 come on	boʻla qol, qani
 go with		v:kuzatib qoʻymoq
-going to	... moqchi
+going to	moqchi
 no one	hech kim
 of all time	barcha davrlarning
 all right	yaxshi, mayli	a:birinchi darajali
-as for	... ga kelsak
+as for	ga kelsak
 have got	ega boʻlmoq, -da bor
 let in		v:tan olmoq, qabul qilmoq, yoʻl qoʻymoq
 let go of		v:ozod qilmoq, topshirmoq, oʻtkazmoq, bermoq
@@ -17935,7 +17945,7 @@ time to come		n:istiqbol, kelajak
 get out	chiqib ketmoq	v:joʻnab ketmoq
 let on		v:ochmoq, ochib tashlamoq, kashf qilmoq, uchramoq, duchor boʻlmoq, koʻrsatmoq
 come up with	oʻylab topmoq
-get up	oʻrnidan turmoq
+get up	turmoq, oʻrnidan turmoq
 go out	tashqariga chiqmoq, sayrga chiqmoq	v:chiqmoq, joʻnab ketmoq
 get at		v:xafa qilmoq, alam qildirmoq, tashib boʻlmoq, tashib qoʻymoq, hammasini olib borib qoʻymoq, gʻazablantirmoq
 and then		r:demak, shunday qilib, u vaqtda, u mahalda
@@ -17947,6 +17957,7 @@ now and then	ahyon-ahyonda
 look for	qidirmoq
 take in		v:ahmoq qilmoq, bir yerda toʻplamoq, ushlamoq, koʻrmoq, qaramoq, olmoq
 look out on		v:baland koʻtarilmoq
+get well	tuzalmoq, sogʻaymoq
 right now	hozir
 look on		v:koʻrmoq, tomosha qilmoq
 let me think	oʻylab koʻray
@@ -17956,7 +17967,7 @@ take for		v:hisoblamoq, faraz qilmoq, deb hisoblamoq
 the right way		r:insof bilan, odob bilan, qunt bilan, yaxshilab
 come up		v:kelmoq, koʻtarilmoq, chaqirmoq, kimnidir masxara qilib kulmoq
 take on		v:oʻz zimmasiga olmoq, oʻgʻil qilib asrab olmoq, oʻz boʻyniga olmoq, zimmasiga olmoq, tan olmoq, qabul qilmoq
-how about	... ga nima deysiz?
+how about	ga nima deysiz?
 as if	xuddi ... kabi
 get the better of		v:yengmoq, bartaraf etmoq
 tell on		v:ochib tashlamoq, fosh qilmoq, oshkor qilmoq, xiyonat qilmoq
@@ -17969,7 +17980,7 @@ one and only		a:ajoyib, tengsiz, eng yaxshi, bemisl, misli yoʻq, eng birinchi
 let go		v:ozod qilmoq, topshirmoq, oʻtkazmoq, bermoq
 make up for	oʻrnini toʻldirmoq
 from then on	oʻshandan beri
-good at	... ni yaxshi biladigan
+good at	ni yaxshi biladigan
 let out		v:tarqatmoq, chiqarmoq, ochmoq, soʻz bilan ifoda etmoq, ochib tashlamoq, kashf qilmoq
 a little	ozgina
 by the time	-guncha
@@ -18040,7 +18051,7 @@ look out over		v:baland koʻtarilmoq
 come down		v:qisqartirmoq, kamaytirmoq
 put up with	chidamoq
 in the first place		r:avval, oldin, dastlab, avvalo, boshida
-get off	tushmoq (avtobusdan)
+get off	tushmoq (transportdan)
 go off		v:qutulib qolmoq, qochib ketmoq, qochib qolmoq
 or back		v:qaramoq
 give out		v:tarqatmoq, chiqarmoq, taqsimlamoq, muvaffaqiyatsizlikka uchramoq, oʻlmoq, vafot etmoq
@@ -18083,7 +18094,7 @@ one day	bir kuni	r:axir
 go after		v:taʼqib qilmoq
 take over	boshqaruvni olmoq, qabul qilib olmoq	v:oʻz zimmasiga olmoq, egallamoq, bosib olmoq
 give back	qaytarib bermoq	v:qaytarmoq
-as long as	... ekan, sharti bilan
+as long as	ekan, sharti bilan
 go away		v:joʻnamoq, joʻnab ketmoq, yoʻqotmoq, yoʻq boʻlmoq, yoʻq boʻlib ketmoq, gʻoyib boʻlmoq
 stop up		v:taʼminlamoq, himoya qilmoq
 call up		v:oʻylamoq, yodda tutmoq, safarbar etmoq, eslamoq, xotirlamoq, kimnidir masxara qilib kulmoq
@@ -18111,7 +18122,7 @@ at last	nihoyat	r:oxiri, oqibatda, axir
 come home		v:ichiga kirmoq, ichiga oʻtmoq, kirib oʻtib ketmoq
 look into	oʻrganib chiqmoq, tekshirmoq
 get the idea	asosiy fikrni tushunmoq
-get used to	koʻnikmoq
+get used to	koʻnikmoq, oʻrganib qolmoq
 as far as I know	bilishimcha
 of course	albatta
 the other way around		r:aksincha, teskari, qayta, aksi, qaytaga
@@ -18166,7 +18177,7 @@ nice to meet you	tanishganimdan xursandman
 keep back		v:cheklamoq, chek qoʻymoq, chegaralamoq, ushlab qolmoq, tutib qolmoq, toʻxtatib qolmoq
 take hold of		v:ushlamoq, tortib olmoq
 I take your point	fikringizni tushundim
-had better	... qilganing maʼqul
+had better	qilganing maʼqul
 care for		v:umid bogʻlamoq
 love life		n:yaxshi koʻrmoq
 day by day		r:kun sayin, har kuni
@@ -18199,7 +18210,7 @@ end of the world		n:qiyomat, qiyomat kuni, taqdir, qismat
 very last		a:oxirgi
 put over		v:kechirmoq, avf etmoq, kechiktirmoq, keyinga qoldirmoq, parlament ishida tanaffus eʼlon qilmoq, keyinga surmoq
 call off	bekor qilmoq
-most of	... ning koʻpi
+most of	ning koʻpi
 still life		n:natyurmort
 move in	koʻchib kirmoq
 one another	bir-birini
@@ -18240,7 +18251,7 @@ from each one		r:har bir, har bir donasiga
 move out	koʻchib chiqmoq
 guess what	bilasizmi nima boʻldi
 move up		v:koʻtarilmoq
-as soon as	... bilanoq, -shi bilanoq
+as soon as	bilanoq, -shi bilanoq
 bring in		v:kiritmoq, tushunmoq, tasavvur etmoq, anglamoq
 in any case		r:qanday qilib boʻlmasin, undan tashqari
 get ready	tayyorlanmoq
@@ -18260,7 +18271,7 @@ be able to	qila olmoq
 at once	darhol	r:toʻgʻri, hozir, tezlik bilan
 a few	bir nechta
 morning time		n:ertalab, sahar, tong, erta, long
-no matter	... dan qatʼi nazar
+no matter	dan qatʼi nazar
 get the hang of	oʻrganib olmoq
 hold out		v:bardosh bermoq, qarshi turmoq, chidamoq, qarshilik qilnioq, yashamoq, umr kechirmoq
 hold up		v:tutib turmoq, koʻtarib turmoq, kechiktirmoq, yashamoq, chidamoq, bardosh bermoq
@@ -18283,7 +18294,7 @@ turn in		v:yetkazib bermoq, tarqatmoq, isteʼfoga chiqmoq
 such as	masalan, kabi
 call girl		n:fohisha
 excuse me	kechirasiz
-in case	... ehtimoliga qarshi
+in case	ehtimoliga qarshi
 bring out		v:ochmoq, ochib tashlamoq, koʻrsatmoq, oshkor qilmoq, fosh etmoq, ozod qilmoq
 quite a little		n:qarash, koʻrish, biroz miqdordagi, bir necha, gʻaram, toʻda
 take the stand		v:tasdiqlamoq
@@ -18291,7 +18302,7 @@ bring about	keltirib chiqarmoq	v:mahsulot bermoq, yetishtirmoq
 show off	maqtanmoq, koʻz-koʻz qilmoq
 go too far	haddidan oshmoq
 bring up	tarbiyalamoq, gap ochmoq, voyaga yetkazmoq	v:uygʻotmoq, koʻtarmoq, aralashtirmoq
-in order to	... uchun
+in order to	uchun
 run out		v:tugamoq, bitmoq, oʻtmoq, toʻkmoq, toʻkib yubormoq, muvaffaqiyatsizlikka uchramoq
 man in the street		n:askar
 pretty good	ancha yaxshi
@@ -18316,7 +18327,7 @@ big money		n:gʻaram, toʻda
 take a break	tanaffus qilmoq
 body of work		n:shoh asar, faoliyat, xizmat, ish, yumush, mehnat
 of late		r:yaqinda, yaqin kunlarda, yaqindan beri, keyingi vaqtlarda, oxirgi paytlarda
-get lost		v:adashmoq
+get lost	adashmoq, adashib qolmoq
 next day	ertasi kuni
 open up		v:ochmoq
 have young		v:tugʻmoq
@@ -18364,7 +18375,7 @@ walk of life		n:yurish
 bring down		v:zoʻrlab, majburan qabul qildirmoq, qisqartirmoq, kamaytirmoq
 go under		v:tartibga solmoq, hal qilmoq, y oʻlga qoʻymoq, choʻkmoq, botmoq, gʻarq boʻlmoq
 out of the blue		a:tasodifiy, kutilmagan, nogahoniy, oʻylanmagan, xayolga ham kelmagan, kutilmaganda yuz bergan
-close to		r:taxminan, taqriban, deyarli, atrofida, hamma yerda, har yerda
+close to	yaqin	r:taxminan, taqriban, deyarli
 run down		v:charchatmoq
 turn back		v:oldingi holatga qaytmoq, tarqatib yubormoq, haydab yubormoq, oʻz ichiga olmoq, teskari tomoni
 put together		v:uymoq, chaqirmoq
@@ -18384,7 +18395,7 @@ deal with	shugʻullanmoq, hal qilmoq
 woman of the street		n:fohisha, shaloq xotin, sayoq xotin
 down in the mouth		a:shafqatsiz, koʻk, zolim, boʻlgan, qahri qattiq, rahmsiz
 run off		v:qutulib qolmoq, qochib ketmoq, qochib qolmoq, tarqatib yubormoq, haydab yubormoq, birovdan qochib yurmoq
-be afraid		v:qoʻrqmoq
+be afraid	qoʻrqmoq
 make friends	doʻstlashmoq, doʻst orttirmoq
 shut out		v:yopmoq, bekilmoq
 line of work		n:egallash, bosib olish, yoʻl, ish, yumush, chiziq
@@ -18405,7 +18416,7 @@ point out	koʻrsatib oʻtmoq	v:koʻrmoq, koʻrsatib bermoq, sezmoq
 be important		v:qaramoq
 take part		v:qatnashmoq, ishtirok etmoq
 pay back	qaytarib toʻlamoq	v:oʻmatmoq, mahkamlamoq
-supposed to	... kerak edi
+supposed to	kerak edi
 turn over		v:erishmoq, agʻdarmoq, qazimoq, kengashmoq, maslahatlashmoq
 follow up on		v:taʼqib qilmoq
 day of the month		n:tarix, sana, kun
@@ -18536,7 +18547,7 @@ cut off	uzib qoʻymoq	v:boʻlmoq, boʻlib qoʻymoq
 good news		n:bashorat
 even though	garchi ... boʻlsa ham
 in charge of	masʼul
-break down	buzilib qolmoq	v:ezib yubormoq, lahlil qilmoq, yormoq
+break down	buzilmoq, ishdan chiqmoq, buzilib qolmoq	v:ezib yubormoq, lahlil qilmoq, yormoq
 get ahead		v:yutmoq, gʻalaba qozonmoq, gʻolib chiqmoq, gʻalabani qoʻlga kiritmoq
 crazy house		n:sanatoriya
 pick out		v:ajratmoq, tanlamoq, koʻrmoq, tan olmoq, tanimoq, bilib olmoq
@@ -18573,6 +18584,7 @@ Good Book		n:kadastrdaftari
 go past		v:ortiq boʻlmoq, oshib ketmoq, ustun chiqmoq, oshirib yubormoq, oshmoq, chegaradan chiqmoq
 train of thought		n:ip
 hang in		v:matonat bilan davom ettirmoq, qattiq turib olmoq, qaysarlik qilmoq, oʻjarlik qilmoq
+be proud of	faxrlanmoq
 baby doctor		n:bolalar shifokori
 high life		n:isrofgarchilik, behuda sarflashlik, sovurib yuborishlik
 ship of the line		n:harbiy kema
@@ -18622,9 +18634,10 @@ good luck	omad yor boʻlsin	n:baxtli tasodif
 catch up	yetib olmoq
 be honest with	bilan rostgoʻy
 close friend	yaqin doʻst
-whether or not	... mi yoki yoʻqmi
+whether or not	mi yoki yoʻqmi
 fall for	ishonib aldanmoq
 sign here	shu yerga imzo qoʻying
+be careful	ehtiyot boʻlmoq
 drive back		v:itarib yubormoq, turtib yubormoq, surib qoʻymoq
 state of matter		n:shtat
 dream up		v:tuxumdan chiqmoq, ovqat tayyorlamoq
@@ -18690,6 +18703,7 @@ walk on air		v:zavqlanmoq, shodlanmoq, shod-xurram boʻlmoq
 lie down	yotmoq
 black and white		n:oq-qora tasvir
 young person		n:yoshlik, oʻspirinlik
+be worried	xavotirda boʻlmoq
 fall back		v:sudralib yurmoq, madad, yordam, himoya, qaytmoq, qaytib kelmoq
 write down	yozib olmoq
 funny house		n:sanatoriya
@@ -18713,11 +18727,12 @@ get rid of	qutulmoq	v:bartaraf qilmoq, tugatmoq
 head office	bosh ofis
 fall down	yiqilmoq
 safe and sound		a:butun, lat yemagan, sogʻ-salomat
+get tired	charchamoq
 make a difference	oʻzgarish kiritmoq
 any longer		r:endi, bundan keyin, bundan boshqa
 act as		v:oʻynamoq, ijro etmoq
 front room		n:mehmonxona, umumiy xona
-instead of	... oʻrniga
+instead of	oʻrniga
 family line		n:odamlar
 pass out	hushidan ketmoq	v:tarqatmoq, taqsimlamoq
 pull off		v:rahbarlik qilmoq
@@ -18745,13 +18760,13 @@ human being		n:kishi, inson, aviatsiya oddiy askari
 pull away		v:isteʼfoga chiqmoq
 throw off		v:otmoq, irgʻitmoq, uloqtirmoq, silkitmoq, tebratmoq
 living room	mehmonxona (uyda)	n:umumiy xona
-except for	... dan tashqari
+except for	dan tashqari
 first step		n:tashabbus, tashabbuskorlik
 married person		n:oʻrtoq, qatnashuvchi, kuyov
 by choice		r:ataylab, joʻrttaga, qasddan, atayin, puxta oʻylab
 street girl		n:baliq ovlaydigan kema, isqirt odam, iflos
 take a crap		v:tozalamoq, tozalanmoq
-fall away		v:toymoq, sirpanmoq, sirgʻanmoq
+fall away		v:toymoq, sirgʻanmoq
 wear out	eskirmoq, eskirib ketmoq	v:charchatmoq
 lead to	-ga olib kelmoq
 power play		n:siqish, qisish
@@ -18762,7 +18777,7 @@ meeting house		n:shil va uchqal
 business office		n:idora
 pass by		v:ortiq boʻlmoq, oshib ketmoq, ustun chiqmoq
 phone line		n:yoʻl, chiziq
-drop away		v:toymoq, sirpanmoq, sirgʻanmoq
+drop away		v:toymoq, sirgʻanmoq
 by mistake	adashib
 lead on		v:aldamoq, firib bermoq, chalgʻitmoq
 pass over		v:oʻtkazib yubormoq, yopmoq, solmoq, qoplamoq, ustiga yozmoq, tozalamoq
@@ -18855,6 +18870,7 @@ water company		n:suv stansiyasi
 small change	mayda pul, qaytim
 trip up		v:ushlamoq
 fix up		v:tartibga solmoq
+get angry	achchiqlanmoq, jahli chiqmoq
 go forward		v:davom ettirmoq
 movie house		n:kino
 by and large		r:umuman, odatda, keng koʻlamda
@@ -18884,6 +18900,7 @@ early days		n:yoshlik, oʻspirinlik
 fool away		v:otmoq, otib tashlamoq
 work force		n:ishchi kuchi
 New York	Nyu-York
+get broken	sinmoq, buzilmoq
 night club		n:kabare
 in french		r:fransuzcha
 grace of God		n:nazokat, noziklik, goʻzallik
@@ -18900,6 +18917,7 @@ home ground		n:vatan, ona yurt
 pain in the neck		n:ogʻriq, dard, koʻngilsizlik, jahli chiqish, tashvish, bezovtalik
 carry on	davom etmoq	v:davom ettirmoq
 drop the ball		v:ahmoqona xato qilmoq
+be upset	xafa boʻlmoq
 long horse		n:erkak
 piece of ground		n:biror muammoga bagʻishlangan ilmiy asar
 out of sight		r:yashirinib
@@ -18941,6 +18959,7 @@ slow up		v:sekinlashtirmoq, toʻxtatmoq, toʻxtatib qolmoq
 at a lower place		r:pastda, tagda
 picture taking		n:surat olish
 experience in	boʻyicha tajriba
+have a wash	yuvinmoq
 in my opinion	mening fikrimcha
 train hard	qattiq shugʻullanmoq
 strong drink		n:spirtli ichimlik
@@ -18969,6 +18988,7 @@ red hot		n:issiq sosiskali buterbrod
 water system		n:suv
 fall behind	orqada qolmoq	v:sudralib yurmoq
 carry off		v:rahbarlik qilmoq, bartaraf qilmoq, tugatmoq, yoʻq qilmoq
+feel sad	xafa boʻlmoq
 push back		v:itarib yubormoq, turtib yubormoq, surib qoʻymoq
 one thousand		n:hovli
 come upon		v:ochmoq, kashf qilmoq
@@ -19007,10 +19027,11 @@ pop the question		v:taklif qilmoq, taklif etmoq, taqdim qilmoq
 wind off		v:yozilmoq, yoyilmoq
 allow in		v:tan olmoq, qabul qilmoq, yoʻl qoʻymoq
 pull ahead		v:yutmoq, gʻalaba qozonmoq, gʻolib chiqmoq, gʻalabani qoʻlga kiritmoq
+be surprised	hayron boʻlmoq, hayratlanmoq
 allow for		v:joʻnab ketmoq, taʼminlamoq, ijozat bermoq
 dead on target		a:sodiq, sadoqatli
 Holy Father		n:Rim papasi
-according to	... ga koʻra
+according to	ga koʻra
 secret plan		n:oʻyin, fitna, igʻvo
 take turns	navbatlashmoq
 built in bed		n:yotish uchun joy
@@ -19156,7 +19177,7 @@ fill in a form	anketa toʻldirmoq
 one C		n:yuz, yuztalik
 bank line		n:yoʻl, chiziq
 court of justice		n:saroy, podsho saroyi
-in terms of	... jihatidan
+in terms of	jihatidan
 sea dog		n:matros, dengizchi, qatron
 under the weather	mazasi yoʻq
 video call	videoqoʻngʻiroq
@@ -19504,6 +19525,7 @@ broken wind		n:harsillash
 square off		v:tartibga solmoq, hal qilmoq, y oʻlga qoʻymoq, aniqlamoq, belgilamoq
 gun for hire		n:bosqinchi, bosmachi, qurollangan oʻgʻri
 take shape		v:shakllanmoq
+be ashamed	uyalmoq
 suck up		v:toʻydirmoq, toʻygʻizmoq, qondirmoq
 writing table		n:kotib
 coffee rose		n:kekirdak olmasi
@@ -19669,7 +19691,7 @@ rose window		n:rozetka
 speech sound		n:ovoz, tovush, telefon
 rock oil		n:moy, yogʻ, neft
 load down		v:joylamoq, joylashtirmoq
-Black Maria		n:toʻrt gʻildirakli arava
+black Maria		n:toʻrt gʻildirakli arava
 drag in		v:sudramoq, tashimoq
 legal power		n:sudqilish huquqi
 blind drunk		a:holdan toygan, qalin, zich, horigan, hoʻl, nam
@@ -19771,6 +19793,7 @@ physical body		n:shakl, koʻrinish, qiyofa, ust-bosh, tashqi koʻrinish, skelet
 political boss		n:xoʻjayin
 make progress	oldinga siljimoq
 passing play		n:oʻtish joyi
+get bored	zerikmoq
 school text		n:matn
 center field		n:markaz
 pressure level		n:tazyiq, taʼsir
@@ -20024,7 +20047,7 @@ battle royal		n:urish, janjal, nizo
 chocolate tree		n:kakao daraxti
 fellow member		n:aʼzo
 from scratch	noldan boshlab
-Christian Church		n:cherkov, butxona
+Christian church		n:cherkov, butxona
 wipe off		v:oʻchirmoq
 traffic island		n:xavfsizlik yoʻlakchasi
 surface area		n:maydon, hudud, yer maydoni, koʻlam, masofa
@@ -20059,6 +20082,7 @@ second joint		n:son
 sweat room		n:sauna
 spit out		v:tupurmoq, tutlamoq
 spit up		v:yoʻtalib lupurib tashlamoq
+get divorced	ajrashmoq
 bug out		v:chiqarmoq, chiqazmoq
 intelligence service		n:donolik
 magic spell		n:joziba, dilbarlik
@@ -20089,7 +20113,7 @@ baseball game		n:sport, beysbol
 mental picture		n:taassurot, xotirada qolgan iz, rasm, surat, portret
 blue bull		n:kiyiklar
 get smaller		v:kichiklashmoq
-in addition to	... dan tashqari
+in addition to	dan tashqari
 burst out laughing	kulib yubormoq
 natural spring		n:bahor, favvora fontan
 manner of walking		n:yurish
@@ -20216,7 +20240,7 @@ personal identity		n:bir xillik, aynan oʻxshashlik, tenglik, oʻziga xoslik
 bay window		n:kichkina qozon
 be worthy		v:arzimoq
 cross section		n:koʻndalang kesim
-in spite of	... ga qaramay
+in spite of	ga qaramay
 reading material		n:oʻqish
 gun trigger		n:tepki
 sneak in		v:qoʻymoq
@@ -20353,7 +20377,7 @@ tap house		n:kichik mayxona
 common salt		n:tuz, osh tuzi
 gain ground		v:yutmoq, gʻalaba qozonmoq, gʻolib chiqmoq, gʻalabani qoʻlga kiritmoq
 mountain range		n:zanjir, doira, soha
-with regard to	... ga kelsak
+with regard to	ga kelsak
 hospital ward		n:vasiylik
 shed blood		v:qon ketmoq
 forest fire fighter		n:daydi, eshikma-eshik yuradigan kishi
@@ -20746,6 +20770,7 @@ Christian Bible		n:kadastrdaftari
 military commission		n:vakolat
 hush up		v:yupatmoq, tinchlantirmoq, taskin bermoq
 chess set		n:shaxmat
+machine tool	dastgoh, stanok
 Christian religion		n:xristian dini
 chess game		n:shaxmat
 side drum		n:qopqon, pistirma, tuzoq
@@ -21256,7 +21281,7 @@ cardinal number		n:asosiy
 seed coat		n:zirh, kosa
 pillow slip		n:hodisa, voqea
 X-ray picture		n:rentgen nurlari
-fade out		v:erilmoq
+fade out		v:eritmoq
 closed circuit		n:ilmoq, halqa
 high treason		n:xoinlik, xiyonat qilish
 supreme authority		n:hakam
@@ -21272,7 +21297,7 @@ chemical bond		n:aloqa
 electric battery		n:batareya
 deserved punishment		n:sazo
 goose egg		n:oʻqlarning gʻiz-gʻiz ovozi, oʻqlarning gʻizillab oʻtishi, shifr, hech nima, hech narsa, biror narsa
-fade away		v:oʻlmoq
+fade away		v:oʻlmoq, eritmoq
 chapel service		n:mehrobsiz kichik butxona
 European wolf spider		n:biy
 Nina from Carolina		n:toʻqqiz
@@ -23276,7 +23301,7 @@ grass parakeet		n:toʻtiqush, toʻti
 reddish blue		n:binafsha
 endowment fund		n:bankka qoʻyilgan pul
 smoked haddock		n:dudlangan piksha
-slip one's mind		v:toymoq, sirpanmoq, sirgʻanmoq
+slip one's mind		v:toymoq, sirgʻanmoq
 juke house		n:bahosi past, arzon restoran
 drag one's feet		v:kechiktirmoq, keyinga qoldirmoq, keyinga surmoq
 compiling program		n:tuzuvchi
@@ -23936,7 +23961,7 @@ equinoctial circle		n:tengkunlikka oid
 subroutine library		n:kutubxona
 causal agency		n:sabab
 Adam's apple		n:kekirdak olmasi
-hangman's rope		n:arqon, sirtmoq, tovuq
+hangman's rope		n:makiyon, arqon, sirtmoq, tovuq
 eider duck		n:gaga
 marshalling yard		n:saralaydigan stansiya
 mental defectiveness		n:gʻayritabiiylik
@@ -24276,7 +24301,7 @@ Sturm und Drang		n:siqish, gʻazab, hayajon, qattiq jazava
 Mongol Tatar		n:tatar
 Beta vulgaris rubra		n:qand lavlagi
 Libyan dinar		n:dinor
-hempen necktie		n:arqon, sirtmoq, tovuq
+hempen necktie		n:makiyon, arqon, sirtmoq, tovuq
 ammonium alum		n:achchiqtosh
 cairn terrier		n:piramida
 hanky panky		n:hiyla, nayrang, firibgarlik, makr, aldamchilik
@@ -24351,7 +24376,7 @@ Narcissus jonquilla		n:nargis gul
 Narcissus pseudonarcissus		n:nargiz
 coitus interruptus		n:qaytarib olish, qaytish, olib chiqish, olib chiqib ketish
 pneumatic caisson		n:zaryad qutisi
-hangman's halter		n:arqon, sirtmoq, tovuq
+hangman's halter		n:makiyon, arqon, sirtmoq, tovuq
 hurly burly		n:buzish, bezovta qilish, tinchini buzish, yemirilish
 Eucalyptus amygdalina		n:yalpiz
 Yugoslavian dinar		n:dinor
@@ -24724,6 +24749,7 @@ Gallia		n:gallar
 Gallic		a:gal ga oid, gal, fransuzcha
 Gautama		n:Budda
 Gehenna		n:jahannam, doʻzax
+HF		n:gafniy
 Hadean		a:doʻzaxda boʻladigan, doʻzaxga oid
 Hallowmas		n:barcha azizlar kuni
 Hallowmass		n:barcha azizlar kuni
@@ -24732,7 +24758,6 @@ Hebraism		n:iudaizm
 Heracles		n:gerkules
 Herakles		n:gerkules
 Hesperian		a:gʻarbiy, gʻarbdagi, gʻarb tomondagi, gʻarb
-Hf		n:gafniy
 Hindoo		n:hindi, hindu
 Hindooism		n:induizm
 Hindustani		n:hindi, hindu
@@ -26411,7 +26436,7 @@ boreal		a:shimoliy
 boreas		n:qalliq shimoliy shamol
 borecole		n:karam, karam shoʻrva
 borer		n:parnta
-boron		n:kirn, bor
+boron	bor (kimyoviy element)	n:kirn
 bos'n		n:bolsman
 bosk		n:kichkina oʻrmon
 bosky		a:choʻtkagaoʻxshagan
@@ -26445,7 +26470,7 @@ boxwood		n:quti
 boyishness		n:siynaband
 boylike		a:bolalarga xos, bolalarcha
 brabble		v:soʻz oʻynamoq, sudlashmoq
-brackish		a:shoʻr
+brackish	shoʻrroq (suv)	a:shoʻr
 bradawl		n:bigiz
 braggadocio		n:boʻronning uvillashi
 bragger		n:maqtanchoq
@@ -27299,7 +27324,7 @@ collyrium		n:koʻz malhami
 colonialist		n:mustamlakachi
 colonisation		n:joy, makon
 colonise		v:mustamlakaga aylantirmoq
-colonised		a:mustaqil, barqaror, bardoshli, chidamli, pishiq
+colonised	mustamlaka qilingan
 coloniser		n:mustamlakachi
 colonizer		n:mustamlakachi
 colonnade		n:doʻkonlar rastasi
@@ -27992,7 +28017,7 @@ daybook		n:kundalik
 dayspring		n:ertalab, sahar, azon, tong, tong payti, quyosh chiqishi
 de-Nazification		n:fashizmni yoʻqotish
 de-escalate		v:zaiflashtirmoq
-de-ice		v:muz dan tushirmoq, muzlashni oldini olmoq
+de-ice		v:muz dan tushirmoq, eritmoq, muzlashni oldini olmoq
 deaconess		n:dyakon xotini
 deaden		v:namlamoq, hoʻllamoq, pasaytirmoq, yumshatmoq
 deadening		n:ichqotish;a:ongsiz, bemaʼni, zerikarli, toliqtiradigan, zeriktiradigan, charchatadigan
@@ -28122,7 +28147,7 @@ degressive		a:kamayib boradigan
 dehiscent		a:ochilayotgan
 dehumanise		v:vahshiyga aylantirmoq
 dehumanize		v:vahshiyga aylantirmoq
-deice		v:muz dan tushirmoq, muzlashni oldini olmoq
+deice		v:muz dan tushirmoq, eritmoq, muzlashni oldini olmoq
 deicer		n:eritgich
 deictic		a:bevosita isbotlovchi, ishontiruvchi
 deification		n:sigʻinish, xudo deb bilish, ulugʻlash, maqtash, koʻklarga koʻtarish
@@ -28303,7 +28328,7 @@ determinism		n:determinism
 deterrence		n:qoʻrquv, qoʻrqitish
 detestably		r:kir qilib, iflos holda
 detestation		n:nafrat, nafratlanish, yomon koʻz bilan qarash, jirkanish, laʼnat, yomon koʻrish
-dethaw		v:erimoq, erib ketmoq
+dethaw		v:erimoq, eritmoq, erib ketmoq
 dethrone		v:tashlamoq, tashlab yubormoq
 dethronement		n:mansabdan tushirish
 detract		v:qisqartirmoq, kamaytirmoq
@@ -31922,7 +31947,7 @@ lustre		n:chaqnash
 lustreless		a:xira, nursiz, jozibasiz, rangsiz
 lustrelessness		n:yassilik, tekislik
 lustrous		a:yaltiroq, quyoshli, porloq, yorqin, yarqiragan
-luxate		v:chiqarmoq, toymoq, sirpanmoq, sirgʻanmoq
+luxate		v:chiqarmoq, toymoq, sirgʻanmoq
 luxuriant		a:dabdabali, sezgiga oid, juda koʻp, serob, aysh-ishrat qilishga chaqiradigan, moʻl
 luxuriate		v:koʻngilchanlik qilmoq, boʻsh qoʻymoq
 luxuriously		r:boy, toʻq, farovon, hasham bilan
@@ -33338,7 +33363,7 @@ penning		n:mualliflik, musiqali yoki adabiy asar
 pennon		n:tishli gʻildirak
 penny-pinching		n:tejamkorlik, foydalilik;a:yopiq, oriq, ozgʻin
 pennywhistle		n:hushtak, hushtak ovozi
-pensionary		n:nafaqa oluvchi
+pensionary		n:nafaqaxoʻr, nafaqa oluvchi
 pentad		n:suzgichi, besh predmetning toʻplami
 pentathlon		n:sport, beshlik musobaqa
 penurious		a:xasis, ziqna, qurumsoq, pulsiz, tejamkor
@@ -34067,7 +34092,7 @@ quadrangle		n:toʻrtburchak, toʻrtburchaklik
 quadrangular		a:toʻrtburchak, toʻrtburchakli
 quadratic		a:ikkinchi darajali, kvadrat
 quadriceps		n:quadrangle soʻzining qisqartirilgan shakli
-quadrilateral		n:toʻrtburchak, toʻrtburchaklik;a:toʻrt tarafli, toʻrt tomonli, toʻrt yoqli
+quadrilateral	toʻrtburchak	n:toʻrtburchaklik;a:toʻrt tarafli, toʻrt tomonli, toʻrt yoqli
 quadrille		n:kadril
 quadripartite		a:toʻrt qismdan iborat boʻlgan
 quadruped		a:toʻrt oyoqli
@@ -34822,6 +34847,7 @@ schnoz		n:tumshuq, aft, angor, bashara
 schnozzle		n:tumshuq, aft, angor, bashara
 schoolbook		n:matn
 schoolboyish		a:bolalarga xos, bolalarcha
+schoolchild	maktab oʻquvchisi
 schoolgirlish		a:qizlik davridagi
 schoolma'am		n:xoʻjayin
 schoolman		n:akademik
@@ -35263,7 +35289,7 @@ slovenly		a:sust, sekin
 slow-witted		a:ahmoq, esi past, aqli kam
 slowcoach		n:koʻp ishlaydigan, mehnatkash
 slowness		n:sustkashlik, sekinlik, qoʻpollik, noqulaylik, chuqur oʻylash, mulohaza qilish
-slue		v:egmoq, bukmoq, dengiz boʻshatmoq, toymoq, sekin-asla qoʻyib yubormoq, sirpanmoq
+slue		v:egmoq, bukmoq, dengiz boʻshatmoq, toymoq, sekin-asla qoʻyib yubormoq, oʻldirmoq
 sluggard		n:shilliq quit, ishyoqmas, yalqov, tanbal, dangasa
 sluggishness		n:sustkashlik, kuchsizlik, zaiflik, yassilik, tekislik
 slushy		a:hoʻl, nam, koʻngilga legadigan, koʻngilga uradigan, zax
@@ -35471,7 +35497,7 @@ spiv		n:olibsotar, chayqovchi
 splanchnic		a:qorin, ich
 splashiness		n:pulning qadrsizlanishi
 splashy		a:ishonchli, taʼsirchan, kuchli taassurot qoldiradigan, yorqin, yarqiragan, koʻzga yaqin
-splay		v:chiqarmoq, toymoq, sirpanmoq, sirgʻanmoq
+splay		v:chiqarmoq, toymoq, sirgʻanmoq
 splendiferous		a:yaltiroq, shonli, shuhratli, faxrlanmoq, hashamatli
 splenetic		a:qorajigarga oid
 splenic		a:qorajigarga oid
@@ -36621,7 +36647,7 @@ unerasable		a:yuvib boʻlmaydigan
 unessential		a:ikkinchi darajali, uncha ahamiyati yoʻq, unchalik ahamiyatli emas
 unevenness		n:oʻzgaruvchanlik, oʻzgarib turish, beqarorlik, qarori yoʻqlik
 unexampled		a:tengi yoʻq, tengsiz, mislsiz, misli koʻrilmagan
-unexceptionable		a:ajoyib, juda yaxshi, aʼlo darajadagi
+unexceptionable		a:ajoyib, juda yaxshi, juda soz, aʼlo darajadagi
 unexchangeable		a:mayda qilib boʻlmaydigan
 unexclusive		a:cheksiz, cheklanmagan, chek qoʻyilmagan
 unexpectedness		v:qaramoq
@@ -36689,7 +36715,7 @@ unhygienic		a:betob, xasta, nosogʻ
 unicellular		a:bir hujayrali
 unimaginative		a:foydasiz, samarasiz, olmaydigan, bekor, behuda, natijasiz
 unimpaired		a:butun
-unimpeachable		a:benuqson, ajoyib, juda yaxshi, aʼlo darajadagi
+unimpeachable		a:benuqson, ajoyib, juda yaxshi, juda soz, aʼlo darajadagi
 unimpeded		a:erkin, bemalol, qarshiliksiz, hech qanday toʻsqinliksiz
 unimproved		a:tuzatish kiritilmagan
 uninfected		a:toza, pokiza, ozoda
@@ -36911,7 +36937,7 @@ untaxed		a:soliqdan ozod etilgan, soliq toʻlashdan ozod qilingan
 untellable		a:taʼriflab boʻlmaydigan, taʼrifga sigʻmaydigan
 untempting		a:yoqimsiz, koʻrimsiz, oʻziga jalb qilmaydigan, xunuk, jozibasiz, tortmaydigan
 unthankful		a:yaxshilikni bilmaydigan, oqibatsiz
-unthaw		v:erimoq, erib ketmoq
+unthaw		v:erimoq, eritmoq, erib ketmoq
 unthinking		v:qaramoq;a:mulohazasiz, oʻylamasdan qilingan
 unthoughtful		a:mulohazasiz, oʻylamasdan qilingan
 untier		n:konserva ochadigan pichoq

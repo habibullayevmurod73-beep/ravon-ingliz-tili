@@ -1,6 +1,6 @@
 /* Katta lug'at: qidiruv, so'z sahifasi, bosib tarjima qilish, shaxsiy so'zlar */
 'use strict';
-const VER = 4;
+const VER = 5;
 const Lugat = {
   p: null, S: [], M: new Map(), U: null,
   yukla() {
@@ -25,6 +25,17 @@ const Lugat = {
   /** So'z yoki uning aslini topadi */
   top(s) { s = s.toLowerCase().replace(/[’‘ʼ`]/g, "'"); return this.ol(s) || this.asl(s)[0]?.w || null; },
   qisqa(w, n = 3) { return w.a || w.b.split(';').map(x => x.slice(2)).join(', ').split(', ').slice(0, n).join(', '); },
+  /** O'zbekcha qo'shimchali shakldan lug'at shakliga nomzodlar: boraman → bormoq, kitoblarim → kitob */
+  uzAsl(n) {
+    const r = [], qo = x => { if (x.length > 1 && x !== n && !r.includes(x)) r.push(x); }, OT = /(larimiz|laringiz|larining|laridan|larida|lariga|larini|imizning|imizdan|imizda|imizga|imizni|ingizning|ingizdan|ingizda|ingizga|ingizni|larning|lardan|larda|larga|larni|larim|laring|lari|lar|imning|imdan|imda|imga|imni|ining|idan|ida|iga|ini|sining|sidan|sida|siga|sini|imiz|ingiz|ning|dagi|dan|da|ga|ka|qa|ni|cha|im|ing|si|i|m|ng)$/;
+    const FE = /(ayotganman|ayotgan|yotgan|ayapman|ayapsan|ayapti|ayapmiz|ayapsiz|yapman|yapsan|yapti|yapmiz|yapsiz|yaptilar|aman|asan|adi|amiz|asiz|adilar|yman|ysan|ydi|ymiz|ysiz|ydilar|ganman|gansan|ganmiz|gansiz|gandim|gandi|gan|kan|qan|dim|ding|dik|dingiz|dilar|di|sam|sang|sak|sangiz|sa|moqchiman|moqchi|ishim|ishi|ish|ib|ing|ingiz|ay|aylik|b|sh|y|a)$/;
+    const fel = v => { qo(v + 'moq'); if (/[bcdfghjklmnpqrstvxyz]$/.test(v)) qo(v + 'amoq'); qo(v.replace(/v$/, 'moq').replace(/^(.*[^q])$/, '$1')); };
+    if (/moq$/.test(n)) { const v = n.slice(0, -3); for (const [re, b] of [[/tir$/, ''], [/t$/, ''], [/(la)n$/, '$1'], [/(la)sh$/, '$1'], [/il$/, ''], [/in$/, ''], [/l$/, ''], [/ish$/, '']]) if (re.test(v)) qo(v.replace(re, b) + 'moq'); ['tirmoq', 'tmoq', 'lmoq'].forEach(x => qo(v + x)); return r; }
+    const in1 = n.replace(/(ma|may)(yapman|yapsan|yapti|yapmiz|yapsiz|yman|ysan|ydi|ymiz|ysiz|man|san|di|miz|siz|dim|ding|dik|dingiz|dilar|gan|ganman|gandi)$/, (m, a, b) => /^(man|san|di|miz|siz)$/.test(b) ? 'a' + b : b.replace(/^y(?=man|san|di|miz|siz)/, 'a'));
+    let o = n; for (let i = 0; i < 3 && OT.test(o); i++) { o = o.replace(OT, ''); if (o.length > 1) { qo(o); if (/g$/.test(o)) qo(o.replace(/g$/, 'q')); if (/g$/.test(o)) qo(o.replace(/g$/, 'k')); if (/[^aeiou][^aeiou]$/.test(o)) { qo(o.replace(/(.)$/, 'i$1')); qo(o.replace(/(.)$/, 'u$1')); } } }
+    for (const x of new Set([in1, n])) { let f = x; for (let i = 0; i < 5; i++) { const m = f.match(FE); if (!m) break; for (let j = Math.max(0, m[0].length - 1), t = f; j >= 0; j--) { const v = t.slice(0, t.length - m[0].length + j); if (v.length > 1 && (j === 0 || FE.test(t.slice(v.length)))) fel(v); } f = f.slice(0, -m[0].length); if (f.length < 2) break; } }
+    return r;
+  },
   qidir(q0) {
     const q = q0.trim().toLowerCase().replace(/[’‘ʼ`]/g, "'").replace(/\s+/g, ' '), n = this.nor(q0), R = [], bor = new Set(), qo = (w, izoh, t) => { if (w && !bor.has(w)) { bor.add(w); R.push({ w, izoh, t }); } };
     if (!n) return R; const lotin = !/[а-яёўқғҳ]/.test(q);
@@ -37,7 +48,10 @@ const Lugat = {
     if (lotin) for (let i = 0; i < this.S.length && bosh.length < 25; i++) { const e = this.S[i].en.toLowerCase(); if (e.startsWith(q) && e !== q) bosh.push(this.S[i]); }
     if (R.length && !A.length) { bosh.forEach(w => qo(w, '', 2)); uz.forEach(w => qo(w, '', 3)); } else { uz.forEach(w => qo(w, '', 3)); bosh.forEach(w => qo(w, '', 2)); }
     [...C.slice(0, 15), ...D.slice(0, 15)].forEach(i => qo(this.S[i], '', 4));
-    if (lotin && R.length < 4 && q.length > 3) { // imlo xatosi: yaqin so'zlar
+    let t = 0; if (!R.some(x => x.t < 3) && !A.length && !B.length) { // qo'shimchali o'zbekcha so'z
+      const nz = this.uzAsl(n); for (const c of nz) { const f = []; for (let i = 0; i < this.S.length && f.length < 8; i++) if (this.U[i][0].includes(c) && this.U[i][0].split(/, |;/).includes(c)) f.push(i); if (f.length) { const eski = R.splice(0); eski.forEach(x => bor.delete(x.w)); if (!t) f.forEach(i => qo(this.S[i], `«${uzKor(this.S[i], c, this)}» soʻzi boʻyicha`, 3)); eski.forEach(x => qo(x.w, x.izoh, x.t)); if (++t) break; } }
+    }
+    if (lotin && !t && R.length < 4 && q.length > 3) { // imlo xatosi: yaqin so'zlar
       const y = []; for (const w of this.S) { const e = w.en.toLowerCase(); if (Math.abs(e.length - q.length) > 2 || e.includes(' ')) continue; const d = TEKSHIR.lev(e, q); if (d <= (q.length > 6 ? 2 : 1) || d === 2 && e[0] === q[0]) { y.push([d - (e[0] === q[0] ? .5 : 0), y.length, w]); if (y.length > 80) break; } }
       y.sort((a, b) => a[0] - b[0] || a[1] - b[1]).slice(0, 8).forEach(x => qo(x[2], 'yozilishi yaqin', 5));
     }
@@ -45,6 +59,8 @@ const Lugat = {
   },
   tarix(en) { S.qid = [en, ...(S.qid || []).filter(x => x !== en)].slice(0, 24); saqla(); }
 };
+/** Me'yorlashgan shaklga mos asl o'zbekcha yozuv: organmoq → oʻrganmoq */
+const uzKor = (w, c, L) => w.a.split(/, /).find(x => L.nor(x) === c) || c;
 const KIRILL = { а: 'a', б: 'b', в: 'v', г: 'g', д: 'd', е: 'e', ё: 'yo', ж: 'j', з: 'z', и: 'i', й: 'y', к: 'k', л: 'l', м: 'm', н: 'n', о: 'o', п: 'p', р: 'r', с: 's', т: 't', у: 'u', ф: 'f', х: 'x', ц: 'ts', ч: 'ch', ш: 'sh', щ: 'sh', ъ: '', ы: 'i', ь: '', э: 'e', ю: 'yu', я: 'ya', ў: 'o', қ: 'q', ғ: 'g', ҳ: 'h' };
 const TURKUM = { n: 'ot', v: 'feʼl', a: 'sifat', r: 'ravish' };
 const mening = en => S.mening && S.mening[en];
