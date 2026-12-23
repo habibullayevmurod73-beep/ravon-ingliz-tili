@@ -1,13 +1,13 @@
 /* IELTS: Listening va Reading sinov testi, Writing tekshiruvi, Speaking simulyatsiyasi */
 'use strict';
-const ieQismlar = k => k === '3R' ? IELTS.gt : IELTS.testlar[k[0] - 1]?.[k[1]];
-const ieNom = k => k === '3R' ? 'General Training Reading' : `${k[0]}-test · ${k[1] === 'L' ? 'Listening' : 'Academic Reading'}`;
+const ieQismlar = k => k === 'GR' ? IELTS.gt : IELTS.testlar[k[0] - 1]?.[k[1]];
+const ieNom = k => k === 'GR' ? 'General Training Reading' : `${k[0]}-test · ${k[1] === 'L' ? 'Listening' : 'Academic Reading'}`;
 const ieSon = q => q.v && q.j.length === 2 ? 2 : 1;
 const ieSavollar = P => P.flatMap((p, pi) => p.b.flatMap(b => b.q.flatMap(q => q.h ? [] : q.g ? q.g.map(g => ({ n: g.n, j: g.j, i: q.i, b, p: pi, s: q.l })) : [{ n: q.n, j: q.j, i: q.i, b, p: pi, s: q.s, v: q.v, son: ieSon(q) }])));
 const ieNor = s => String(s ?? '').toLowerCase().replace(/[’‘ʼ`]/g, "'").replace(/[£$€%]/g, '').replace(/[-–]/g, ' ').replace(/(\d),(?=\d{3})/g, '$1').replace(/^[\s.,;:!?"']+|[\s.,;:!?"']+$/g, '').replace(/\s+/g, ' ');
 /** Nechta to'g'ri (0, 1 yoki «ikki javob» uchun 2) */
 function ieTogri(q, a) { if (!a) return 0; if (q.son === 2) return a.split(',').filter(x => q.j.includes(x)).length; return q.v || !/^(fill|short)$/.test(q.b.tur) ? +(a === q.j[0]) : +q.j.some(j => ieNor(j) === ieNor(a)); }
-const ieHisob = (k, J) => { const Q = ieSavollar(ieQismlar(k)); let r = 0; const tur = {}, qism = [0, 0, 0, 0]; for (const q of Q) { const t = ieTogri(q, J[q.n]), x = tur[q.b.tur] = tur[q.b.tur] || [0, 0]; r += t; x[0] += t; x[1] += q.son || 1; qism[q.p] += t; } return { r, tur, qism, b: IE.ball(k === '3R' ? 'G' : k[1], r) }; };
+const ieHisob = (k, J) => { const Q = ieSavollar(ieQismlar(k)); let r = 0; const tur = {}, qism = [0, 0, 0, 0]; for (const q of Q) { const t = ieTogri(q, J[q.n]), x = tur[q.b.tur] = tur[q.b.tur] || [0, 0]; r += t; x[0] += t; x[1] += q.son || 1; qism[q.p] += t; } return { r, tur, qism, b: IE.ball(k === 'GR' ? 'G' : k[1], r) }; };
 
 const IeT = {
   T: null, au: null, soat: 0, url: {},
@@ -61,7 +61,7 @@ const IeT = {
     if (a === 'play') { T.bosdi = 1; A.paused ? A.play() : A.pause(); } if (a === 'yur') { $('.itah').textContent = ''; A.play(); } if (a === 'orqa10') A.currentTime = Math.max(0, A.currentTime - 10); if (a === 'tez') { T.tez = A.playbackRate = { 1: .85, .85: .7, .7: 1 }[A.playbackRate] || 1; b.textContent = T.tez + '×'; } if (a === 'qayta') { T.xato = 0; this.ovoz(T.qism, T.au); }
   },
   tugat() {
-    const T = this.T, s = IE.hol(), x = ieHisob(T.k, T.j), old = s.t[T.k]; s.t[T.k] = { r: Math.max(x.r, old?.r || 0), b: Math.max(x.b, old?.b || 0), k: kunRaqam(), j: T.j, rej: T.rej, son: (old?.son || 0) + 1 }; delete s.q; xp(20 + x.r); saqla(); this.toxta(1); location.hash = `#/ielts/test/${T.k}/tahlil`;
+    const T = this.T, s = IE.hol(), x = ieHisob(T.k, T.j), old = s.t[T.k]; s.t[T.k] = { r: Math.max(x.r, old?.r || 0), b: Math.max(x.b, old?.b || 0), k: kunRaqam(), j: T.j, rej: T.rej, son: (old?.son || 0) + 1 }; delete s.q; xp(20 + x.r); bajar('iet'); this.toxta(1); location.hash = `#/ielts/test/${T.k}/tahlil`;
   },
   toxta(jim) { if (this.T && !jim) this.saqla(1); clearInterval(this.soat); this.au?.pause(); this.T = null; document.body.classList.remove('testda'); }
 };
@@ -69,10 +69,10 @@ const IeT = {
 function ieToxta() { IeT.toxta(); clearInterval(ieVaqt); ieVaqt = 0; ieSimN++; if ($('#sim')) Nutq.bekor(); const A = ieTa.au; if (A) A.pause(); }
 
 function ieTest(k, rej) {
-  const P = k && /^[123][LR]$/.test(k) && ieQismlar(k); if (!P) return bosh404(); const s = IE.hol(), L = k[1] === 'L', t = s.t[k], q = s.q?.k === k ? s.q : null;
+  const P = k && /^(\d[LR]|GR)$/.test(k) && ieQismlar(k); if (!P) return bosh404(); const s = IE.hol(), L = k[1] === 'L', t = s.t[k], q = s.q?.k === k ? s.q : null;
   if (rej === 'tahlil') return ieTahlil(k);
   if (rej) { setTimeout(() => IeT.boshla(k, rej === 'davom' ? q?.rej || 'mashq' : rej === 'imtihon' ? rej : 'mashq', rej === 'davom')); return '<div id="itest"></div>'; }
-  return `${orqa('#/ielts', 'IELTS')}<div class="gapk"><small>IELTS · ${L ? 'Listening' : 'Reading'}</small><h1>${ieNom(k)}</h1><p>${L ? '4 qism, 40 savol, taxminan 28 daqiqa. Turli talaffuzlar: Britaniya, Avstraliya, Yangi Zelandiya, Amerika.' : k === '3R' ? '3 boʻlim, 40 savol, 60 daqiqa: eʼlonlar, ish hujjatlari va bitta uzun matn.' : '3 matn, 40 savol, 60 daqiqa.'}</p>${t ? `<p>Eng yaxshi natija: <b>${t.r}/40 · ${IE.b(t.b)}</b></p>` : ''}
+  return `${orqa('#/ielts', 'IELTS')}<div class="gapk"><small>IELTS · ${L ? 'Listening' : 'Reading'}</small><h1>${ieNom(k)}</h1><p>${L ? '4 qism, 40 savol, taxminan 28 daqiqa. Turli talaffuzlar: Britaniya, Irlandiya, Avstraliya, Yangi Zelandiya, Amerika, Kanada.' : k === 'GR' ? '3 boʻlim, 40 savol, 60 daqiqa: eʼlonlar, ish hujjatlari va bitta uzun matn.' : '3 matn, 40 savol, 60 daqiqa.'}</p>${t ? `<p>Eng yaxshi natija: <b>${t.r}/40 · ${IE.b(t.b)}</b></p>` : ''}
     ${q ? `<a class="tug1" href="#/ielts/test/${k}/davom">Davom ettirish (${Object.keys(q.j).length} javob)</a>` : ''}<a class="${q ? 'tug2' : 'tug1'}" href="#/ielts/test/${k}/imtihon">${q ? 'Boshidan: imtihon rejimi' : 'Imtihon rejimi'}</a><p class="izoh">${L ? 'Yozuv bir marta qoʻyiladi, toʻxtatib boʻlmaydi. Quloqchin taqing.' : 'Vaqt orqaga sanaladi, soʻzlar tarjimasi yopiq.'}</p>
     <a class="tug2" href="#/ielts/test/${k}/mashq">Mashq rejimi</a><p class="izoh">${L ? 'Toʻxtatish, orqaga qaytarish va sekinlatish mumkin.' : 'Vaqt cheklanmagan, notanish soʻzni bossangiz, tarjimasi chiqadi.'}</p>${t?.j ? `<a class="tug2" href="#/ielts/test/${k}/tahlil">Oxirgi javoblar tahlili</a>` : ''}</div>`;
 }
@@ -124,7 +124,7 @@ function ieYoz(y) {
     if (a === 'ai') return nusxa(ieYozAi(y, M.value));
     if (a === 'tek') {
       if (son() < 30) return xabar('Avval kamida 30 ta soʻz yozing'); b.disabled = true; b.textContent = 'Tekshirilmoqda…'; let bor = 1; try { await IB.yukla(); } catch { bor = 0; } b.disabled = false; b.textContent = 'Tekshirish va ball olish'; if (!M.isConnected) return; if (!bor) return xabar('Ball maʼlumoti yuklanmadi. Internetni tekshirib, yana bosing.');
-      const t = ieYozTahlil(M.value, y), s = IE.hol().y, ilk = !s[y.id]?.t; s[y.id] = { ...s[y.id], m: M.value, t: 1, n: t.n }; t.X.forEach(x => { S.tur[x.tur] = (S.tur[x.tur] || 0) + 1; }); if (ilk && t.n >= mn * .8) xp(40); N.innerHTML = ieYozNatija(M.value, y, t); saqla(); N.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      const t = ieYozTahlil(M.value, y), s = IE.hol().y, ilk = !s[y.id]?.t; s[y.id] = { ...s[y.id], m: M.value, t: 1, n: t.n }; t.X.forEach(x => { S.tur[x.tur] = (S.tur[x.tur] || 0) + 1; }); if (t.n >= mn * .8) { if (ilk) xp(40); bajar('iey'); } N.innerHTML = ieYozNatija(M.value, y, t); saqla(); N.scrollIntoView({ behavior: 'smooth', block: 'start' });
     }
   };
 }

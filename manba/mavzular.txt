@@ -20,7 +20,7 @@ roof=tom; stairs=zinapoya; bed=karavot; pillow=yostiq; blanket=ko'rpa; carpet=gi
 aunt=xola, amma; uncle=amaki, tog'a; cousin=amakivachcha, xolavachcha; nephew=jiyan (o'g'il); niece=jiyan (qiz); grandfather=bobo; grandchild=nabira; twins=egizaklar; relative=qarindosh; baby=chaqaloq; adult=katta odam; teenager=o'smir; single=bo'ydoq, turmushga chiqmagan; divorced=ajrashgan; guest=mehmon; love=sevgi; respect=hurmat; care=g'amxo'rlik
 # Kasblar | 💼 | A2
 builder=quruvchi; electrician=elektrik; plumber=santexnik; cook=oshpaz; farmer=fermer; nurse=hamshira; dentist=tish shifokori; lawyer=huquqshunos; accountant=buxgalter; journalist=jurnalist; pilot=uchuvchi; soldier=askar; police officer=politsiyachi; writer=yozuvchi; actor=aktyor; scientist=olim; programmer=dasturchi; operator=operator; welder=payvandchi; mechanic=mexanik; seller=sotuvchi; businessman=tadbirkor
-# Xarakter | 🙂 | A2
+# Xarakter | 🌟 | A2
 clever=aqlli; stupid=ahmoq; funny=kulgili; serious=jiddiy; lazy=dangasa; hard-working=mehnatkash; polite=muloyim; rude=qo'pol; brave=jasur; shy=uyatchan; generous=saxiy; greedy=ochko'z; patient=sabrli; friendly=samimiy; selfish=xudbin; reliable=ishonchli; calm=vazmin; strict=qattiqqo'l; curious=qiziquvchan; proud=mag'rur; modest=kamtar
 # His-tuyg'ular | 💛 | A2
 sad=xafa; angry=jahldor; afraid=qo'rqqan; worried=xavotirda; surprised=hayron; excited=hayajonda; bored=zerikkan; lonely=yolg'iz; nervous=asabiy, hayajonlangan; jealous=rashkchi, hasadgo'y; disappointed=hafsalasi pir bo'lgan; confused=chalkashgan; grateful=minnatdor; ashamed=uyalgan; glad=mamnun; laugh=kulmoq; cry=yig'lamoq; smile=tabassum; feel=his qilmoq; mood=kayfiyat

@@ -62,7 +62,7 @@ b A crack opens and {water} enters. = E xatboshi: *When a crack opens and water 
 b The bacteria wake up, eat and produce {limestone}. = E xatboshi: *produce limestone, which fills the crack*
 ? mc | Choose the correct letter, A, B, C or D.
 q Why is it difficult to sell the new kinds of concrete? ; They are less strong. ; They cannot be used for bridges. ; +The buyer pays more now, but others benefit later. ; The law does not allow them. = F xatboshi: *rarely the ones who will pay for its repair in fifty years*
-q What is the writer's main point in paragraph G? ; We should stop building bridges. ; Cement should be more expensive. ; Roman bridges are better than modern ones. ; +Concrete that lasts longer is better for the environment. = *the kind that never has to be replaced*
+q What is the writer's main point in paragraph G? ; We should stop building bridges until better materials are found. ; Cement should be made more expensive so that people use less. ; Roman bridges are better than any that we can build today. ; +Concrete that lasts longer is better for the environment. = *the kind that never has to be replaced*
 
 @ R3 | The trouble with experts
 t Passage 3. You should spend about 20 minutes on questions 27–40.
@@ -84,7 +84,7 @@ q The training course in the tournament had a long-lasting effect. = Y | 7-xatbo
 q Why did Tetlock refuse phrases such as "a real possibility"? ; They were impolite. ; They were used only by hedgehogs. ; +They could not be checked precisely. ; They made the experts sound uncertain. = 2-xatboshi: *He wanted numbers.* – aniq tekshirish uchun.
 q According to the writer, why do we see hedgehogs on television? ; They are better known to journalists. ; They have more free time. ; They are usually right. ; +They sound certain. = 4-xatboshi: *"It will certainly happen" makes better television*
 q What is said about the volunteers in the tournament? ; +They came from ordinary professions. ; They had access to secret documents. ; They had studied mathematics. ; They worked full time. = 5-xatboshi: *a retired computer programmer, a social worker and a film maker*
-q Why are doctors mentioned in the sixth paragraph? ; +They find out quickly when they are wrong. ; They make few mistakes. ; They use statistics. ; They took part in the tournament. = *A doctor or an engineer soon learns that he was wrong.*
+q Why are doctors mentioned in the sixth paragraph? ; +They find out quickly when they are wrong. ; They make fewer mistakes than other professionals. ; They use statistics more often than political experts. ; They took part in the tournament with great success. = *A doctor or an engineer soon learns that he was wrong.*
 ? box | Complete the summary below using the list of words, A–H.
 o frequency
 o small

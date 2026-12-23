@@ -1,0 +1,174 @@
+@ L1 | Problems in a rented flat
+v A en-GB-ThomasNeural
+v B en-US-AvaNeural
+i You will hear a woman phoning a letting agency about problems in the flat she rents.
+A: Hillside Lettings, Peter speaking.
+B: Hello, Peter. I'm one of your tenants, and I'm calling because there are several things in my flat that need repairing.
+A: I'm sorry to hear that. Let me open a report. What's the address, please?
+B: It's flat six, forty-two Quayside. That's Q U A Y, side.
+A: Quayside. Ah yes, the building by the harbour. And your name?
+B: Natalie Brandt. B R A N D T.
+A: B R A N D T. Thank you, Natalie. How long have you been living there?
+B: Not long. I signed the contract at the end of January, but I didn't move in until the second of March, because I was finishing a job in Leeds.
+A: The second of March. Right. And what seems to be the trouble?
+B: Well, the worst thing's the heating. It works in the living room, but there's none at all in the bedroom. I've been sleeping in a sweater.
+A: Oh dear. That's certainly urgent. Have you tried turning the little wheel on the side of the radiator?
+B: Yes, and I've checked everything that's in the instructions. The radiator stays completely cold.
+A: Fine. I'll put that at the top of the list. What else?
+B: The kitchen window doesn't close properly. The lock's broken. I'm on the ground floor, so I'm not happy about it, especially when I'm out at work.
+A: No, of course not. We'll have to replace that lock. Anything else?
+B: There's a stain on the bathroom ceiling, a brown one, about the size of a plate. I think it's getting bigger, so there may be a leak in the flat upstairs.
+A: I'd better call the people upstairs, then. Was it there when you moved in?
+B: I don't think so. I took photographs on the first day, and you can't see it on any of them.
+A: That was very sensible of you. Could you send them to us? It'll help us with the insurance.
+B: Sure. And the last thing isn't really urgent. The previous tenant left an old sofa on the balcony. I've asked the neighbours, and nobody wants it.
+A: We'll have it taken away. There's no charge for that, because it should've been done before you moved in.
+% 8-10
+A: Now, when could somebody come round? I can send our engineer about the heating tomorrow. He's free either between eight and ten or in the afternoon.
+B: I leave for work at half past seven, I'm afraid, and I'm not back until five.
+A: Could you leave the key with somebody? A neighbour, perhaps?
+B: The neighbours are lovely, but they work as well. Oh, wait. There's a bakery downstairs. The owner's keeping a key for me anyway, in case I lock myself out.
+A: Perfect. I'll tell him to ask at the bakery. He'll be there soon after eight. For the window we use another company, and they're rather busy at the moment. The earliest they can do is Thursday.
+B: Thursday's OK. I'm working from home that day, so I can let them in myself.
+A: Even better. They'll ring you about half an hour before they arrive. What's the best number?
+B: Oh seven eight oh six, four one nine, three three seven.
+A: Oh seven eight oh six, four one nine, three three seven. Good. And the ceiling. First I need to find out what's going on upstairs. If it really is a leak, that has to be repaired before anybody can paint your bathroom.
+B: That makes sense. How long will it take, do you think?
+A: Give me a week. If you haven't heard from me by then, please ring again. And Natalie, if the stain suddenly gets much bigger, or if you see water coming through, don't wait. We've got an emergency number, and there's somebody there day and night. It's printed on the back of your contract.
+B: On the back of the contract. OK. I'll take a picture of it now, so I have it on my phone.
+A: Good idea. One last question. Are you happy with the flat apart from all this?
+B: I love it, actually. In the morning I can see the boats from my kitchen. I'd just like to be a little warmer while I'm looking at them.
+A: We'll take care of it. I'm sorry for the trouble, and thanks for letting us know.
+B: Thank you, Peter. Bye.
+? fill | Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.
+h Repair report
+b Address: Flat 6, 42 {Quayside} = Birinchi qismi harflab aytiladi: Q-U-A-Y.
+b Name: Natalie {Brandt} = Harflab aytiladi: B-R-A-N-D-T.
+b Moved in on: 2 {March} = Shartnoma yanvarda imzolangan, lekin koʻchib kirgani – *the second of March*.
+b Problem 1: no heating in the {bedroom} = *It works in the living room, but there's none at all in the bedroom.*
+b Problem 2: broken {lock} on the kitchen window = *The kitchen window doesn't close properly. The lock's broken.*
+b Problem 3: brown stain on the bathroom {ceiling} = *There's a stain on the bathroom ceiling*
+b Problem 4: an old {sofa} on the balcony = *The previous tenant left an old sofa on the balcony.*
+h Appointments
+b Tomorrow: the engineer will get the key from the {bakery} = *I'll tell him to ask at the bakery.*
+b {Thursday}: window repair = *The earliest they can do is Thursday.*
+b Emergency number: on the back of the {contract} = *It's printed on the back of your contract.*
+
+@ L2 | Open day at the university
+v A en-AU-NatashaNeural
+i You will hear a woman welcoming visitors to a university open day.
+A: Good morning, and welcome to Ashford University. My name's Karen Doyle, and I'm head of student services. It's wonderful to see so many of you, and so many parents, too.
+A: Let me start with a few things that aren't in the brochure. Most universities will tell you today how old they are, or how famous. We're neither. We were founded in nineteen ninety-four, on the site of a biscuit factory. If you come here, you won't be sitting in a hall that's five hundred years old, but you'll be taught by people who know your name. There are never more than eighteen students in a class, and as far as we're concerned that's the best reason to choose us.
+A: Another thing that we do differently is the first year. Whatever subject you choose, you'll spend one day a week outside your own department. Our engineers learn to write clearly, and our historians learn to understand statistics. When we introduced this, ten years ago, some students complained that it was a waste of time. The strange thing is that when we ask them after they've graduated, it's the part they say was most useful.
+A: Now, money. I know it's on everybody's mind. The rents in town have gone up a lot, and so we've decided to guarantee a room on campus to every first year student who applies before the end of June. Please notice the date. Last year about sixty people missed it, and some of them were still looking for a flat in October. If your grades are very good, you can also apply for a scholarship, but that has a different form and a much earlier date, the first of March.
+A: You'll hear a lot today about clubs. We've got more than ninety, from chess to rowing. My advice, and I give it to my own children as well, is to join two and not ten. One should be something that you're already good at, and the other something you've never tried before.
+A: There's one change to today's programme. The talk on student finance was going to be at eleven. The speaker's train has been cancelled, so it'll now take place at two, in the same room. The tour of the laboratories isn't affected. It'll start at eleven thirty as planned.
+% 15-20
+A: Right, let me help you to find your way around. Take a look at the map. You came in through the main gate, which is on the left-hand side of the map. From there, a wide path leads straight to the central square, with the fountain in the middle.
+A: The first place you'll need is the registration desk, where you can pick up your badge and a free lunch ticket. When you come through the main gate, it's in the first building on your left. The building opposite, on your right, is the old library, but that's closed for repairs until the spring.
+A: Carry on along the path until you reach the fountain, and stop there for a moment. If you look straight ahead, you'll see a large building with a glass roof on the far side of the square. That's Franklin Hall. All the big talks today will be given there.
+A: Now stay by the fountain, with Franklin Hall in front of you. The building on your left, on the northern side of the square, is the science centre. That's where the tour of the laboratories begins.
+A: On the opposite side of the square, so on your right, you'll find the accommodation office. They'll show you photographs of the rooms, and if you ask nicely, they may even let you see one.
+A: If you're interested in sport, go past the science centre and keep walking until you see the tennis courts. The sports centre's right beside them, in the top right-hand corner of the map. The pool was opened last year, and I can recommend it.
+A: And when you need a rest, there's the lake café. As the name suggests, it's next to the lake, in the bottom left-hand corner. Don't go to the one near the car park, at the other end. It's only for staff.
+A: If you get lost, just look for a student in a yellow T-shirt. There are forty of them around the campus today, and they're being paid to answer your questions, so do ask them the difficult ones. Thank you very much, and enjoy your day.
+? mc | Choose the correct letter, A, B or C.
+q According to the speaker, what is the best reason to choose Ashford? ; its long history ; +its small classes ; its famous teachers = *There are never more than eighteen students in a class… that's the best reason to choose us*
+q What do former students think about the first year programme? ; It was too difficult. ; It was a waste of time. ; +It was very useful. = *it's the part they say was most useful*. Vaqtni behuda ketkazish – oʻqib turgan paytdagi fikr.
+q Students who want a room on campus must ; +apply before the end of June. ; have very good grades. ; fill in the form by the first of March. = *every first year student who applies before the end of June*. 1-mart – stipendiya uchun.
+q Which event will take place at a different time? ; the tour of the laboratories ; +the talk about money ; the welcome speech = *The talk on student finance was going to be at eleven… it'll now take place at two*
+? map | Label the map below. Write the correct letter, A–H, next to questions.
+m kampus
+q registration desk = B | *it's in the first building on your left*
+q Franklin Hall = E | *straight ahead… on the far side of the square*
+q science centre = C | *on the northern side of the square*
+q accommodation office = F | *On the opposite side of the square, so on your right*
+q sports centre = D | *in the top right-hand corner of the map*
+q lake café = H | *next to the lake, in the bottom left-hand corner*
+
+@ L3 | A machine for drying fruit
+v A en-NZ-MitchellNeural
+v B en-GB-SoniaNeural
+i You will hear two engineering students, called Ben and Leila, discussing their design project.
+A: Hi, Leila. I've got the feedback on our first design, the solar dryer.
+B: Oh, great. What did Professor Marsh say?
+A: Quite a lot. Overall it's positive, but there are some things we'll have to change. Shall we go through it together?
+B: Yes, let's. Remind me what we said in the introduction, though. I wrote it at two in the morning.
+A: We said that in many hot countries, up to a third of the fruit is lost after the harvest. It isn't because farmers don't grow enough, and it isn't because there's nobody to buy it. It's because everything gets ripe in the same two weeks, and nobody can keep it.
+B: Right, and if you dry it, it lasts for a year. Did he like that part?
+A: He did. He said that it was clear why the machine was needed. What he didn't like was the fan.
+B: The fan? But that's the best bit! It makes the whole thing twice as fast.
+A: I know, but it needs electricity, and he pointed out that half of the villages in our own report don't have any. He suggests using a chimney instead. Warm air rises, so if we put a tall black chimney at the back, the air will move by itself.
+B: Hmm. It hurts me to say it, but he's right. It's cheaper as well. OK, no fan.
+A: The second point's the material. We'd planned to use aluminium for the box.
+B: Because it's light and it doesn't rust.
+A: Yes, but if it breaks, who's going to repair it? You can't find somebody who welds aluminium in a small village. He asked us to think about what's already there.
+B: So wood, then? Any carpenter could repair it.
+A: That's what I thought. We only need to protect it from the rain, with paint or oil.
+B: Fine. And the cover? Please don't tell me he wants us to change the glass.
+A: No, he's happy with the glass. He says that plastic would be cheaper, but it turns yellow in the sun after a year or two, and then it lets in less light. So we were right about that.
+B: Finally! What did he say about the test?
+A: Ah, that was the weakest part, he says. We dried two kilos of apples on the roof of the engineering building, and it took eleven hours. But we did it only once, on a sunny day in July.
+B: What else could we do? It was July.
+A: He wants us to repeat it at least five times, in different weather, and to put some fruit next to the machine, without any cover, so that we can compare.
+B: That's fair. Without a comparison, eleven hours doesn't mean anything.
+% 26-30
+A: So we need a plan. We've got six weeks. I've made a list of what has to be done, and I thought we could decide who does what.
+B: Good idea. I could draw the new design on the computer. You know I'm faster than you with that program.
+A: Much faster. That's yours, then. I'll build the new box. My uncle's a carpenter, and he's got a workshop where I can use all the tools.
+B: Wonderful. Then we have to buy the glass. Shall I do that? There's a shop near my flat.
+A: No need. My uncle can get it for us, he knows somebody. I'll ask him tonight.
+B: Lovely. What about the tests? That'll take days. Somebody has to weigh the fruit every hour.
+A: I think we should share that. You do the mornings and I'll do the afternoons, or the other way round.
+B: Mornings are better for me. And then there's the cost. He wants a table with the price of every part, doesn't he?
+A: Yes, and he wants it in the local currency, not in pounds. You did the calculations last time, and they were very clear. Would you mind doing it again?
+B: Not at all. I've still got the file. And who's going to write to that organisation in Kenya? Professor Marsh said they might actually try our machine.
+A: I'd like to do that, if it's all right with you. I spent a summer there, and I know one of the engineers.
+B: Of course. That would be amazing, if they really built it. Tell them that we'd be happy to send the drawings for free.
+A: I will. One more thing. We need a name for it. We can't keep calling it "the box".
+B: What about Sundry? You know, sun, and dry.
+A: Sundry! That's terrible. I love it. Let's see what Professor Marsh says.
+? mc | Choose the correct letter, A, B or C.
+q According to the students, why is so much fruit lost? ; Farmers grow more than they can harvest. ; There are not enough customers for it. ; +It all becomes ripe at the same time. = *everything gets ripe in the same two weeks, and nobody can keep it*
+q Why did the professor criticise the fan? ; It was too expensive. ; +It needed electricity. ; It made too much noise. = *it needs electricity, and… half of the villages in our own report don't have any*
+q Why will the students use wood for the box? ; +It can be repaired locally. ; It is lighter than metal. ; It looks better. = *Any carpenter could repair it.*
+q What do the students say about the glass cover? ; They will replace it with plastic. ; They have not decided about it. ; +They will keep it. = *No, he's happy with the glass.*
+q What was wrong with the test? ; It took too many hours. ; +It was done only once. ; They used the wrong fruit. = *But we did it only once, on a sunny day in July.*
+? match | Who will do each of the following tasks? Choose the correct letter, A, B or C, next to questions.
+o Ben
+o Leila
+o both of them
+q draw the new design = B | *That's yours, then.* – Ben buni Leilaga topshiradi.
+q build the box = A | *I'll build the new box. My uncle's a carpenter*
+q do the tests = C | *I think we should share that.*
+q calculate the cost = B | *You did the calculations last time… Would you mind doing it again?* – Leila rozi boʻladi.
+q contact an organisation abroad = A | *I'd like to do that, if it's all right with you.* – Ben.
+
+@ L4 | Reading the ice
+v A en-GB-RyanNeural
+i You will hear part of a lecture about what scientists can learn from ancient ice.
+A: Good afternoon. In the last lecture, we saw how trees record the weather year by year. The trouble with trees is that they don't live long enough. If we want to go back not thousands but hundreds of thousands of years, we need another kind of archive, and it lies at the coldest places on earth.
+A: In the middle of Antarctica, snow falls, but it never melts. Each winter a new layer covers the last one, and the weight slowly presses the snow into ice. The ice there is more than three kilometres thick. If you drill straight down, you travel back in time, and the long pieces of ice that you bring up are called cores.
+A: Now, how can a piece of ice tell us how warm it was? The idea came from a Danish scientist, Willi Dansgaard. One rainy weekend in nineteen fifty-two he put an empty beer bottle in his garden and collected the rain. He analysed the water and noticed that the oxygen in it wasn't always the same. There are heavier and lighter forms of oxygen, and the balance between them depends on the temperature when the rain or the snow was formed. He realised that old ice must therefore contain a thermometer.
+A: The second great idea is said to have come to a French scientist, Claude Lorius, one evening in his tent. He'd dropped a piece of very old Antarctic ice into a glass of whisky. As it melted, small bubbles came out of it with a little pop, and he suddenly understood that they were full of ancient air. When snow turns to ice, the air between the flakes is trapped. So if you crush the ice in a closed container, you can measure exactly how much carbon dioxide there was in the atmosphere when mammoths were walking around.
+A: The work itself is very hard. At the station where the most famous core was drilled, the average temperature over the year is minus fifty-four degrees. The drill can bring up only about three metres at a time, so it took several seasons to reach the bottom. Finally, in two thousand and four, the team announced that they had ice that was eight hundred thousand years old.
+% 36-40
+A: So what does this archive tell us? First, it shows that ice ages came and went in a regular rhythm, about every hundred thousand years. Second, it shows that temperature and carbon dioxide have always moved up and down together, like two dancers. And third, and this is the part that worries people, in all those eight hundred thousand years the level of carbon dioxide never rose above three hundred parts in a million. Today it's well over four hundred.
+A: But the ice records more than climate. There are thin dark lines of ash in it, and each of them is the signature of a volcano. By comparing them, scientists can connect a core from Greenland with one from Antarctica. In the ice of Greenland, there's also a surprising amount of lead from the time of the Romans. They melted it in order to obtain silver, and the smoke travelled thousands of kilometres north. When there was a war or a plague, less silver was produced, and the pollution went down. You can, in a way, read the history of the Roman economy in the snow.
+A: There are problems, naturally. Near the bottom, the layers are so thin that a thousand years may be squeezed into a few centimetres. And ice, of course, can melt. In twenty seventeen, a freezer at a Canadian university broke down over a weekend, and part of a valuable collection simply turned into puddles on the floor. Some of that ice had come from glaciers which no longer exist.
+A: For that reason, an international group has started to bring samples from mountains all over the world to Antarctica. They're being stored in a cave under the snow, where no electricity is needed to keep them cold. The scientists who'll study them may not even have been born yet.
+A: Meanwhile, the search for older ice goes on. In January twenty twenty-five a European team reported that it had reached ice that was at least one point two million years old. They hope that it'll help to answer one of the great open questions. Around a million years ago, for some reason, the rhythm of the ice ages changed. They became longer and colder, and nobody knows why.
+A: Next week, we'll leave the cold behind and turn to the bottom of the sea. Thank you.
+? fill | Complete the notes below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.
+h How ice keeps a record
+b Willi Dansgaard collected rain in a beer {bottle}. = *he put an empty beer bottle in his garden and collected the rain*
+b The form of {oxygen} in the water depends on the temperature. = *There are heavier and lighter forms of oxygen*
+b Claude Lorius noticed {bubbles} coming out of old ice in his drink. = *small bubbles came out of it with a little pop*
+b They contain ancient {air}. = *they were full of ancient air*
+b The drill can bring up about {3/three/3 metres/three metres} metres of ice at a time. = *The drill can bring up only about three metres at a time*
+h What the ice shows
+b Ice ages came about every {100,000/hundred thousand/a hundred thousand/one hundred thousand} years. = *about every hundred thousand years*
+b Dark lines of ash show when a {volcano} was active. = *each of them is the signature of a volcano*
+b The Romans melted lead because they wanted {silver}. = *They melted it in order to obtain silver*
+b In 2017 ice was lost in Canada because a {freezer} stopped working. = *a freezer at a Canadian university broke down*
+b Samples from many mountains are now kept in a {cave} in Antarctica. = *They're being stored in a cave under the snow*

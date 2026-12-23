@@ -1,0 +1,156 @@
+# Eng kerakli otlar 3 | 🗝️ | B1
+town; food; step; picture; state; choice; space; test; force; ground; rule; practice; condition; member; model; unit; trouble; luck; voice; situation; fear; mission; action; cost; pleasure; laughter; conversation; sight
+# Eng kerakli otlar 4 | 🧮 | B1
+detail; background; direction; location; connection; difference; possibility; reality; property; desire; protection; surface; movement; object; prize; lack; reward; disaster; explanation; production; punishment; collection; impression; reaction; balance; electricity; construction; response
+# Eng kerakli sifatlar 3 | ✨ | B1
+quick; bad; sick; alive; interested; smart; tough; broken; cute; evil; stuck; grand; closed; crazy; lovely; silly; asleep; awake; blind; powerful; national; natural; prepared; weak; regular; romantic; political; decent
+# Eng kerakli sifatlar 4 | 🔆 | B1
+wise; separate; exact; direct; entire; female; male; local; social; impressive; violent; urgent; negative; actual; recent; painful; distant; religious; international; senior; basic; electric; pleasant; typical; remote; scientific; absolute; commercial; ugly
+# Eng kerakli feʼllar 4 | 🧲 | B1
+worry; kill; let; set=oʻrnatmoq, qoʻymoq; reach; control; shoot; split; suffer; appear; disappear; receive; cure; provide=taʼminlamoq, bermoq; lower=pasaytirmoq, pastroq; arrange; insist; wipe; gain; apply; develop; connect; admire; threaten; depend; behave; shine; confuse; satisfy; educate
+# Ravish va predloglar 2 | 🔗 | B1
+within; clearly; properly; surely; likely; possibly; perfectly; naturally; heavily; quietly; terribly; deeply; closely; easily; badly; slowly; lately; mostly; afterwards; meantime; throughout; rather; instead; indeed; apart; beneath; unlike; elsewhere; halfway; shortly
+# Uy va roʻzgʻor 3 | 🍵 | B1
+furniture; closet; refrigerator; laundry; sandwich; dessert; appetite; supper; meal; chef; cooking; dish; pile; bubble; kit=jihozlar toʻplami; package; mail; toilet; desk; piano; photograph; lighting; household; servant; honey; grain; salt shaker=tuzdon; kettle; lunchbox=tushlik idishi
+# Odamlar va lavozimlar 3 | 📇 | B1
+assistant; worker; designer; specialist; representative; musician; banker; trainer; instructor; runner; physician; analyst; consultant; landlord; resident; visitor; buyer; dealer; collector; observer; administrator; foreman; inspector; guard; commander; governor; fisherman; housewife
+# Sport va dam olish 3 | 🎾 | B1
+golf; tennis; cricket; baseball; swimming; athlete; athletic; contest; compete; marathon; ski; skate; rally=avtopoyga, miting; entertainment; cinema; circus; amusement; musical; ballet; symphony; trainee; stopwatch=sekundomer; spectator; fan club=muxlislar klubi; indoor; outdoor; leisure centre=dam olish markazi
+# Shahar va yoʻllar 2 | 🛤️ | B1
+avenue; supermarket; grocery; motel; cafeteria; corridor; elevator; terrace; chapel=kichik cherkov; cathedral; plaza; province; territory; countryside; creek; marsh; barrier; carriage; rail; railway; airline; crossroads; roundabout; car park=avtoturargoh; city council=shahar kengashi; ticket office=chipta kassasi; platform; timetable change=jadval oʻzgarishi
+# Akademik feʼllar 3 | 🖊️ | C1
+consist; distribute; involve; proceed; vary; administer; affect; assist; compute; construct; participate; regulate; reside; secure=taʼminlamoq, xavfsiz; select; constrain; convene; correspond; deduce; interact; locate; maximise; minimise; negate; rely; specify; approximate
+# Akademik feʼllar 4 | 📐 | C1
+commit=bagʻishlamoq, sodir etmoq; communicate; confer; emerge; grant; implement; implicate; occupy; promote; retain; alter; amend; enforce; evolve; modify; monitor; orient=yoʻnaltirmoq, moslamoq; substitute; sustain; acknowledge; cite; discriminate; display; edit; incorporate; inhibit; migrate; precede
+# Akademik feʼllar 5 | 🔍 | C1
+trace=izidan topmoq, iz; transport; underlie; utilise; differentiate; dispose; equip; extract; infer; innovate; insert; intervene; isolate; prohibit; quote=iqtibos keltirmoq; simulate; submit; transmit; append; conform; denote; detect; deviate; displace; exhibit; highlight; induce; inspect
+# Akademik feʼllar 6 | 🧫 | C1
+manipulate; offset; reinforce; restore; revise; accommodate; attain; commence; devote; diminish; distort; erode; mediate; overlap; refine; restrain; supplement; suspend; trigger=keltirib chiqarmoq, tepki; unify; violate; assemble; collapse; conceive; depress; encounter; incline; invoke; persist=davom etmoq (toʻxtamay); pose=tugʻdirmoq (muammo), turish; undergo
+# Akademik otlar 2 | 📒 | C1
+finance; percent; region; resource; role; section; sector; text; core; fund=jamgʻarma, mablagʻ; layer; register=roʻyxat, roʻyxatdan oʻtmoq; scheme; technique; technology; attitude; cycle; option; parameter; project; regime; statistic; compound; entity; image; logic; margin; style=uslub, moda; transit; sex
+# Akademik otlar 3 | 📓 | C1
+bond; domain; estate; expert; gender; ignorance; incidence; index; intelligence; ministry; aid; couple; hierarchy; ideology; paradigm; successor; topic; bias; commodity; guideline; infrastructure; practitioner; prospect; theme; analogy; behalf; bulk; ethic; format; medium=vosita, oʻrtacha
+# Akademik otlar 4 | 📔 | C1
+protocol; scenario; sphere; vision; integrity; levy; reluctance; converse; complement; proximity; magnitude; rationale; premise=asos, dastlabki fikr; consensus; inquiry; precedent; dynamics; discourse; synthesis; benchmark; correlation; discrepancy; anomaly; subset; pinnacle; cornerstone; hallmark; by-product
+# Akademik sifatlar 1 | 🟦 | C1
+distinct; evident; major; primary; positive; final; constant; initial; minor; physical; corporate; civil; domestic; ethnic; internal; overall; parallel; technical; apparent; aware; discrete; equivalent; external; fundamental; liberal; medical; mental; prime; consequent
+# Akademik sifatlar 2 | 🟩 | C1
+abstract; diverse; federal; neutral; rational; chemical; comprehensive; contrary; definite; empirical; finite; global; identical; sole; ultimate; unique; visible; arbitrary; eventual; nuclear; predominant; radical; random; tense; visual; widespread; coherent; concurrent
+# Akademik sifatlar 3 | 🟪 | C1
+inherent; integral; intermediate; manual; military; minimal; mutual; passive; preliminary; qualitative; quantitative; subordinate; adjacent; forthcoming; intrinsic; ongoing; so-called; straightforward; reluctant; prominent; credible; viable; legitimate; sophisticated; analytical; theoretical; conceptual; methodical
+# Akademik ravish va bogʻlovchilar | ⛓️ | C1
+somewhat; thereby; via; albeit; notwithstanding; whereby; overseas; primarily; potentially; specifically; necessarily; relatively; seemingly; undoubtedly; evidently; incidentally; theoretically; partially; solely; largely; increasingly; repeatedly; temporarily; permanently; accordingly; presumably; secondly; firstly; beforehand; in contrast=bundan farqli oʻlaroq; by contrast=aksincha
+# Mavhum otlar 2 | 🔷 | C1
+sense=sezgi, maʼno; existence; importance; necessity; certainty=ishonch komilligi; probability; accuracy=toʻgʻrilik, aniqlik; precision=oʻta aniqlik; clarity=ravshanlik; perception; recognition; interpretation; belief; illusion; imagination; intent; intention; inspiration; insanity; wit=hozirjavoblik, zukkolik; intellect; reasoning; awareness; assumption; coincidence; diversity; absence of mind=parishonxotirlik; common ground=umumiy nuqta, murosa asosi
+# Sabab va oqibat | 🧨 | C1
+burden; impulse=toʻsatdan kelgan istak, turtki; momentum; outbreak; emergence; aftermath; breakthrough; setback; drawback; downside; upside; loss; damage; stability; instability; uncertainty; vulnerability; threshold; catalyst; repercussion; root cause=asosiy sabab; side effect=nojoʻya taʼsir; chain reaction=zanjirli reaksiya; ripple effect=toʻlqinsimon taʼsir, ketma-ket oqibat; turning point=burilish nuqtasi; knock-on effect=keltirib chiqargan oqibat
+# Iqlim va tabiat himoyasi | 🌡️ | C1
+drought; flood; famine; species; conserve; sustainability; sustainable; pollute; polluted; hazardous; recycling; recyclable; biodegradable; fumes; carbon; dioxide; hydrogen; nitrogen; greenhouse; polar; tropical; climate; deplete; depletion; endangered; wildlife; overfishing; reforestation; global warming; climate change; sea level=dengiz sathi
+# Geografiya va yer | 🗻 | C1
+terrain; altitude; latitude; longitude; equator; hemisphere; basin; delta; dune; savannah; prairie; tundra; archipelago; isle; lagoon; coral; coastline; seabed; sediment; soil; fertile; barren; arid; crust; lava; volcanic; earthquake; tsunami; landslide; avalanche; erupt; eruption
+# Biologiya | 🧬 | C1
+organism; cell; molecule; molecular; gene; genetic; mutation; evolution; bacteria; parasite; fungus; microbe; enzyme; tissue; organ; nervous; neural; artery; vein=vena (tomir); skeleton; spinal; embryo; offspring; vertebrate; reproduce; reproduction; hereditary; hibernate; camouflage; venom; metabolism; immune system
+# Fizika va kimyo | ⚛️ | C1
+atom; atomic; particle; matter=modda, masala; mineral; crystal=kristall, billur; fluid; vapour; gravity; friction; velocity; magnet; magnetic; electromagnetic; radioactive; laser; beam; lens; spectrum; acid; alkaline; solvent; dissolve=eritmoq, erimoq (suyuqlikda); evaporate; condense; combustion; fusion; sodium; sulphur; oxide; titanium; thermal
+# Tibbiyot 2 | 💉 | C1
+clinical; clinic; surgical; surgery; transplant; vaccine; vaccination; vaccinate; immune; immunity; antibody; chronic; acute; contagious; epidemic; pandemic; quarantine; diagnose; prescribe; dose; dosage; medication; remedy; antidote; placebo; rehabilitation; disorder=kasallik, buzilish; syndrome; dementia; cancer; tumour; pneumonia
+# Sogʻliq va jamiyat | 🩹 | C1
+hygiene; sanitation; disability=nogironlik; disabled; longevity; ageing; mortality; fatality; life expectancy; healthcare; paramedic; caregiver; well-being; sedentary; addiction rate=qaramlik darajasi; balanced diet; public health=jamoat salomatligi; mental health; preventive; alternative medicine; junk food; eating disorder=ovqatlanish buzilishi; physiotherapy; first responder=birinchi yetib boruvchi qutqaruvchi; waiting list=navbat roʻyxati; health insurance=tibbiy sugʻurta
+# Ruhiyat va ong 2 | 🧠 | C1
+cognitive; cognition; unconscious=ongsiz, behush; impulsive; trait; temperament; resilience; resilient; stimulus; stimulate; distraction; procrastinate; procrastination; empathetic; introvert; extrovert; mindset; nostalgia; melancholy; gloomy; restless; weary; overwhelmed; apathy; burnout; attention span; peer pressure; comfort zone; role model; self-discipline=oʻzini tiya bilish; second nature=odat boʻlib qolgan narsa
+# Taʼlim 2 | 📖 | C1
+educated; educational; educator; scholar; scholarly; pedagogy; lecture; lecturer; enrolment; examiner; degree; bachelor=bakalavr, boʻydoq; master's degree; doctorate; dean; kindergarten; nursery; elementary; secondary; semester; lifelong; rote learning; critical thinking; distance learning; gap year; extracurricular; higher education; well-rounded; learning outcome=oʻqish natijasi; hands-on
+# Ish bozori | 📋 | C1
+workforce; workplace; employ; employment; unemployment; unemployed; recruit; recruitment; applicant; resume; promotion; resignation; redundancy; redundant; overtime; self-employed; entrepreneur; entrepreneurship; personnel; payroll; retirement; probation; expertise; skilled; unskilled; white-collar; blue-collar; job security; job satisfaction; work-life balance; glass ceiling=koʻrinmas toʻsiq (karerada); career ladder
+# Biznes va moliya 2 | 💼 | C1
+venture; capital; asset; liability=qarz majburiyati, javobgarlik; dividend; stock; stock market; lender; interest rate; budget; profitable; merge; acquisition; bankruptcy; auction; retail; merchant; merchandise; commerce; marketing; startup; tycoon; syndicate; supply chain; market share; cash flow=pul oqimi; break even=xarajatni qoplamoq; launch; niche; endorse; franchise; sponsor
+# Iqtisodiyot 2 | 💰 | C1
+globalization; austerity; growth; prosperity; poverty; income; affluent; impoverished; deprived; fiscal; taxation; subsidise; consumption; consumerism; supply; demand; scarce; stagnation; stagnant; allocation; embargo; sanction; trader; purchasing power; cost of living; standard of living; developing country; gross domestic product=yalpi ichki mahsulot; free trade=erkin savdo; public spending=davlat xarajati; tax evasion=soliqdan qochish
+# Siyosat 2 | 🗳️ | C1
+politician; senate; senator; congress; parliamentary; cabinet; coalition; alliance; pact; diplomat; diplomatic; diplomacy; consul; referendum; ballot; poll; constituency; legislation; legislative; legislate; veto; dictator; tyranny; capitalism; socialism; communist; bureaucracy; bureaucratic; sovereign; jurisdiction; turnout=saylovda qatnashish; foreign policy
+# Qonun 2 | 🔒 | C1
+law; lawful; unlawful; prosecute; prosecutor; prosecution; verdict; convict; conviction; defendant; plaintiff; witness; courtroom; custody; detention; imprisonment; parole; bail; offence; offender; theft; robbery; burglary; smuggle; smuggling; trafficking; bribery; corruption; corrupt; forgery; solicitor; lawyer; culprit; alibi; deterrent
+# Jamiyat 2 | 🏘️ | C1
+civilian; civilisation; civilised; citizen; citizenship; society; humanity; humanitarian; solidarity; tolerance; tolerant; intolerance; equality; majority; marginalised; exclusion; inclusive; inclusion; integration; segregation; refugee; asylum; migrant; migration; settlement=aholi punkti, kelishuv; settler; tribe; tribal; indigenous; native; elite; stigma; taboo; philanthropy
+# Shaharlashish | 🌆 | C1
+urbanisation; congestion; commute; commuter; metropolitan=katta shaharga oid; metropolis; outskirts; slum; housing; tenant; residential; high-rise; sewage; pipeline; amenities; renovate; renovation; demolish; demolition; refurbish; dwell; dwelling; inhabit; inhabitant; vicinity; parish; rush hour; public transport; green space; carbon-neutral=uglerod-neytral; affordable housing=arzon uy-joy; car-free zone=mashinasiz hudud
+# Madaniyat va meros | 🏺 | C1
+culture; heritage; legacy; folklore; myth; mythology; legend; rite; archaeology; archaeologist; artifact; excavate; excavation; ruins; relic; manuscript; inscription; archive; curator; dynasty; empire; colony; colonial; conquest; prehistoric; antique; antiquity; craft; craftsman; pottery; carve; weave; embroidery; calligraphy
+# Tarix va davlatlar | 👑 | C1
+revolt; uprising; siege; cavalry; infantry; regiment; artillery; ammunition; armour; shield; sword; spear; ambush; massacre; liberation; liberate; reign; throne; crown; coronation; emperor; feudal; slave; slavery; abolish; abolition; treason; tyrant; martyr; pioneer; invade; surrender terms=taslim shartlari; monument to=…ga oʻrnatilgan yodgorlik; golden age
+# Sanʼat va adabiyot 2 | 🖼️ | C1
+aesthetic; sculptor; sketch; installation=oʻrnatish, installyatsiya (sanʼat); composition; classical; opera; choreography; choreographer; playwright; narrative; narrator; novelist; poet; poetic; verse; rhyme; prose; satire; parody; critic; acclaim; renowned; improvise; improvisation; bestseller; box office; soundtrack; rehearse; premiere; genre; anthology
+# OAV va reklama | 📺 | C1
+journalism; press; headline; editorial; columnist; coverage; broadcaster; correspondent; biased; impartial; misinformation; fake news; censor; viral; influencer; podcast; advert; advertising; advertisement; slogan; sensational; credibility; source; leak; anonymous; mainstream media=yirik ommaviy axborot vositalari; social media; target audience=maqsadli auditoriya; word of mouth; breaking news=shoshilinch xabar; outlet=nashr yoki kanal, doʻkon
+# Texnologiya 3 | 🖥️ | C1
+artificial intelligence; machine learning; automate; automated; device; gadget; software; console; module; processor; bandwidth; encrypt; firewall; malware; hack; breach=buzib kirish, buzilish (himoya); cloud storage=bulutli xotira; data centre=maʼlumotlar markazi; cutting-edge; state-of-the-art; pioneering; invent; inventor; disruptive; wearable; navigation; virtual reality; simulation; search engine; digital divide=raqamli tengsizlik; tech-savvy; outdated software=eskirgan dastur
+# Muhandislik | 🛠️ | C1
+mechanical; machinery; hydraulic; pneumatic; piston; crank=krivoship, aylantirish dastasi; cylinder; bearing; torque; load=yuk, yuklama; strain; compression=siqish, siqilish; alloy; weld; solder; disassemble; dismantle; install; maintenance; malfunction; overhaul; reliability; durability; scaffold; girder; conveyor belt; circuit breaker=avtomat (elektr uzgich); spare part; wear and tear; fault-tolerant=nosozlikka chidamli; predictive maintenance=oldindan taʼmirlash; safety valve=saqlagich klapan
+# Energetika | 🔋 | C1
+energy; power plant; power station; grid=elektr tarmogʻi, toʻr; solar panel; wind farm; nuclear power; reactor; coal; petroleum; crude oil; refinery; natural gas; fuel cell; hydropower; geothermal; biomass; efficient; insulate; voltage; current; blackout; outage; non-renewable; uranium; charge; discharge=zaryadsizlantirmoq, chiqarmoq; peak demand=eng yuqori talab; energy-efficient; power grid=elektr tarmogʻi; heat pump=issiqlik nasosi
+# Dehqonchilik va oziq-ovqat 2 | 🌾 | C1
+agricultural; cultivate; cultivation; irrigation; irrigate; harvest; yield; livestock; cattle; poultry; dairy; fertiliser; herbicide; plantation=katta ekinzor, plantatsiya; genetically modified; staple=asosiy oziq-ovqat mahsuloti; nutrition=oziqlanish; nutrient; nutritional; malnutrition; starvation; preservative; additive; processed food; cuisine; culinary; gourmet; edible; raw; ferment; fermentation; food security=oziq-ovqat xavfsizligi; arable land=haydaladigan yer
+# Turizm va kashfiyot | 🧭 | C1
+tourism; ecotourism; accommodation; hospitality; trek; explorer; exploration; discover; scenic; scenery; picturesque; unspoilt; secluded; peak season; off-season; carrier; customs; passport; baggage; backpacking; attraction; mass tourism; culture shock; off the beaten track; tourist trap; hustle and bustle; package holiday=tayyor sayohat paketi; overcrowding; wanderlust; layover
+# Xarakter: ijobiy | 🌻 | C1
+charismatic; compassionate; considerate; conscientious; courageous; decisive; determined; diligent; disciplined; enthusiastic; articulate; thoughtful; gracious; industrious; ingenious=zukko, topqirlik bilan qilingan; insightful; intuitive; optimistic; outgoing; open-minded; passionate; persistent; punctual; resourceful; reliable; righteous; self-confident; sincere; sympathetic; trustworthy; versatile; witty; down-to-earth
+# Xarakter: salbiy | 🌵 | C1
+careless; clumsy; cowardly; cynical; deceitful; dishonest; envious; fussy; grumpy; gullible; hypocritical; ignorant; immature; incompetent; indecisive; indifferent; insecure; insensitive; irresponsible; narrow-minded; naive; obnoxious; pessimistic; reckless=oʻylamay tavakkal qiladigan; sarcastic; smug; stingy; superstitious; timid; unreliable; vain=oʻziga bino qoʻygan, behuda; vulgar; wicked; short-tempered; two-faced
+# His-tuygʻular 3 | 🎢 | C1
+ecstatic; thrilled; overjoyed; content=mamnun, mazmun; anxious; apprehensive; ashamed; astonished; astounded; baffled; bewildered; puzzled; devastated; heartbroken; disgusted; distressed; exhausted; frustrated; horrified; humiliated; irritated; outraged; panicked; petrified; regretful; remorse; resentful; sentimental; stunned; triumphant; uneasy; wary
+# Muloqot feʼllari 2 | 📢 | C1
+declare; proclaim=tantanali eʼlon qilmoq; assert; claim; allege; argue; contend; protest; dispute=bahslashmoq, tortishuv; criticise; blame; condemn; denounce=oshkora qoralamoq; warn; urge; plead; boast; brag; mumble; whisper; exclaim; remark=izoh bermoq, mulohaza; utter; summarise; paraphrase; elaborate=batafsil tushuntirmoq, murakkab; suggest; propose; negotiate; convince; dissuade; reassure; compliment; flatter; mock; ridicule
+# Fikrlash feʼllari 2 | 💭 | C1
+analyse; assume; conclude; deem; deliberate; envisage; estimate; hypothesise; misinterpret; ponder; predict; recall; reckon; recollect; regard; scrutinise; theorise; weigh up; overlook; underestimate; overestimate; misjudge; take for granted; jump to conclusions; bear in mind; come to terms with; make up one's mind=qaror qilmoq; change one's mind=fikrini oʻzgartirmoq; give it some thought=oʻylab koʻrmoq
+# Oʻzgarish feʼllari 2 | 📊 | C1
+accelerate; descend; ascend; retreat; advance=oldinga siljimoq, avans; expand; contract; broaden; narrow; intensify; escalate; deteriorate; decay=chirimoq, chirish; dwindle; fade; flourish; thrive=yaxshi rivojlanmoq, yashnamoq; prosper=ravnaq topmoq; prevail; boost; enhance; heighten; lessen; ease=yengillatmoq, yengillik; relieve; stabilise; revolutionise; modernise; disperse; scatter; detach; attach; level off; peak at=eng yuqori …ga yetmoq
+# Qoʻl va jism harakati | 🥊 | C1
+grip; clutch; tug; tuck; haul=sudrab tortmoq; heave; nudge; poke; pinch; pat; slap; tap; stamp; stagger; stroll; march; sprint; crouch; kneel; slide; slip; glide; fold; bind; untie; fasten; loosen; tighten; peel; scrape; sprinkle; spill; soak; rinse; scrub=ishqalab yuvmoq; sweep
+# Kuchli sifatlar 2 | 🌋 | C1
+tremendous; colossal; gigantic; miniature; abundant; ample; excessive; drastic; fierce; extensive; intensive; detailed; superb; fabulous; spectacular; phenomenal; marvellous; exquisite; mediocre; inferior; superior; atrocious; horrific; ghastly; grim; dire; bleak; notorious; infamous; formidable; staggering; astonishing; unbearable
+# Baholovchi sifatlar | ⚖️ | C1
+compelling; convincing; persuasive; controversial; contentious; debatable=munozarali; questionable=savol tugʻdiradigan; dubious=ishonchsiz, shubhali; doubtful; plausible; implausible; valid; invalid; flawed; flawless; sound; logical; illogical; irrational; reasonable; unreasonable; worthwhile; beneficial; detrimental; harmful; counterproductive; ineffective; inefficient; cost-effective; practical; impractical; realistic; unrealistic; desirable; undesirable
+# Miqdor va daraja | 📏 | C1
+abundance; fraction; numerous; countless; negligible; insignificant; marginal; marginally; significantly; considerably; substantially; dramatically; drastically; moderately; steadily; sharply; exponentially; precisely; twofold; tenfold; outnumber; dozens of; a handful of; a wide range of; a wide variety of; the vast majority of; by far; to a certain extent; to a great extent=katta darajada; the bulk of=…ning asosiy qismi; more or less; at least; at most
+# Vaqt va davr 2 | ⌛ | C1
+millennium; century; epoch; dawn; dusk; twilight; eventually; subsequently; formerly; imminent; foreseeable; in the long run; in the short term=yaqin muddatda; in the long term=uzoq muddatda; instantaneous; prolonged; intermittent; occasional; frequent; sporadic; seldom; annually; chronological; timely; deadline; for the time being; from time to time; in due course=oʻz vaqtida; ahead of schedule=muddatidan oldin; behind schedule=jadvaldan orqada; at short notice; around the clock; once and for all
+# Phrasal verbs 3 | 🔀 | C1
+bring about; come across; come up with; carry on; cut down on; deal with; do away with; face up to; fall behind; figure out; get rid of; give rise to; go through; hold back; keep up with; lay off; look into; look up to; make up for; phase out; point out; put forward; put off; put up with; run out of; set up; settle down; single out; stem from; take into account; take on; take over; turn out; wear off; wipe out
+# Phrasal verbs 4 | 🔂 | C1
+back down; break out; build up; call for; catch up with; clear up; come down to; cut back on; draw up; drop out; end up; fall through; get by; get round to; go along with; hand over; iron out; lead to; leave out; live up to; look down on; miss out on; opt for; pass on; pick up on; play down; pull through; result in; rely on; sort out; stand by; step down; think over; tie in with; touch on; turn into; warm up to; zero in on
+# Kuchli birikmalar 1 | 🧷 | C1
+play a vital role; have an impact on; pose a threat; raise awareness; reach a compromise; meet the needs; gain access to; draw a conclusion; address an issue; bridge the gap; strike a balance; take measures; take responsibility; lay the foundation; set an example; pay attention to; make an effort; take advantage of; keep pace with; come into force; shed light on; put pressure on; bear the cost; make progress; take precautions; cause damage; have access to; express concern
+# Kuchli birikmalar 2 | 📎 | C1
+high demand; widespread belief; growing concern; key factor; major drawback; significant increase; vicious circle; last resort; driving force; rule of thumb; food for thought; vested interest; public opinion; strong evidence; valid point; sharp contrast; steep decline; heated debate; pressing issue; viable solution; far-reaching consequences; deeply rooted; highly unlikely; widely accepted; fully aware; bitterly disappointed; perfectly normal; mutually beneficial
+# Idiomalar 2 | 🎯 | C1
+hit the nail on the head; a blessing in disguise; the tip of the iceberg; once in a blue moon; go the extra mile; bite the bullet; cut corners; get the hang of; in the same boat; on the same page; think outside the box; the last straw; under the weather; up in the air; burn the midnight oil; learn the ropes; keep an eye on; have second thoughts; ring a bell; sit on the fence; get out of hand; make ends meet; against the clock; from scratch; at the end of the day; miss the point; a double-edged sword; a drop in the ocean
+# Soʻz yasash: -tion, -ment, -ance | 🧩 | C1
+distribution; participation; regulation=tartibga solish, qoida; selection; implementation; transformation; contribution; involvement; requirement; establishment; improvement; development; replacement; adjustment; measurement; arrangement; acceptance; reliance; dependence; preference; confidence; evidence; appreciation; expectation; expansion; reduction; restriction; satisfaction; commitment; investment; treatment; encouragement; refusal; proposal
+# Soʻz yasash: -ity, -ness, -th | 🧱 | C1
+capability; flexibility; complexity; popularity; creativity; availability; accessibility; visibility; mobility; security; priority; weakness; fitness=jismoniy tayyorgarlik; readiness; willingness; uniqueness; usefulness; effectiveness; truth; simplicity; similarity; possibility of; reality check=haqiqatni eslatish; authenticity; validity; intensity; rarity; familiarity; carelessness; greatness; seriousness
+# Soʻz yasash: inkor va old qoʻshimchalar | ➖ | C1
+disagree; disapprove; disadvantage; discourage; discontinue; dissatisfied; disobey; inaccurate; incapable; incorrect; independent; indirect; informal; invisible; irregular; misbehave; mislead; misuse; non-existent; overcrowded; overpopulated; overrated; underpaid; undervalued; unfair; unlikely; unpredictable; unforeseen; unacceptable; interdependent; multicultural; counteract; rebuild; regain; self-sufficient; deforested
+# Falsafa va axloq | 🏛️ | C1
+moral; morality; immoral; ethics; ethical; unethical; injustice; vice; free will; doctrine; dogma; paradox; contradiction; enlightenment; temptation; philosopher; sceptic; sceptical; scepticism; integrity of character=halollik; hypocrisy; altruism; selfishness; accountability; transparency; legitimacy; sanctity of life=hayotning muqaddasligi; moral duty=axloqiy burch; double standard
+# Oila va tarbiya 3 | 🏡 | C1
+upbringing; nurture; parenting; childhood; adolescence; adolescent; youth; maturity; adulthood; infancy; infant; toddler; guardian; breadwinner; generation gap; nuclear family; extended family; divorce; divorced; obedient; disobedient; spoil; spoilt; pamper; sibling rivalry=aka-uka raqobati; lifestyle; single parent=yolgʻiz ota yoki ona; stay-at-home; childcare; elderly care=qariyalarga gʻamxoʻrlik; look after
+# Sonlar 13–90 | 🔢 | A1
+thirteen=oʻn uch; fourteen=oʻn toʻrt; fifteen=oʻn besh; sixteen=oʻn olti; seventeen=oʻn yetti; eighteen=oʻn sakkiz; nineteen=oʻn toʻqqiz; eighty=sakson; ninety=toʻqson
+# Har kungi oddiy soʻzlar | 🧺 | A1
+classroom; television; telephone; programme=koʻrsatuv, dastur; chocolate; sunny; rainy; bin=axlat qutisi; lunchtime; weekday; front=old tomon; class; sport; nearby
+# Tartib sonlar | 🏁 | A2
+fourth=toʻrtinchi; fifth=beshinchi; sixth=oltinchi; seventh=yettinchi; eighth=sakkizinchi; ninth=toʻqqizinchi; tenth=oʻninchi; twelfth=oʻn ikkinchi; twentieth=yigirmanchi
+# Oʻzi, oʻzlari, hamma | 🔁 | A2
+everybody; somebody; anybody=har kim, hech kim (inkorda); itself=oʻzi (narsa); himself=oʻzi (erkak); herself=oʻzi (ayol); themselves=oʻzlari; ourselves=oʻzimiz; plenty=moʻl, yetarlicha koʻp
+# Oʻlchov birliklari 2 | 📐 | B1
+kilometre; centimetre=santimetr; millimetre; litre; tonne=tonna; hectare=gektar; pound=funt; thermometer; per cent=foiz; northern=shimoliy; southern=janubiy; eastern=sharqiy; western=gʻarbiy; upwards=yuqoriga; outwards=tashqariga; onwards=oldinga, …dan boshlab; sideways=yonlamasiga; altogether=hammasi boʻlib; till=…gacha
+# Hunar va qurilish 2 | 🔨 | B2
+mill=tegirmon, fabrika; dam; drain=suvini qochirmoq; arch=arka, ravoq; pedal; saddle; pigment=boʻyoq moddasi; sew; cloth; wooden=yogʻochdan yasalgan; rot; charcoal; lime=ohak; slab=plita, qalin boʻlak; wagon=arava, vagon; ramp; radiator; hoist=yuk koʻtargich; strap; sheet=varaq, choyshab
+# Mutaxassislar va fan | 🔭 | C1
+psychologist; historian; biologist; linguist=tilshunos; sociologist=sotsiolog; economist=iqtisodchi; mathematician; astronomer; physicist; investigator=tergovchi, tadqiqotchi; participant; committee; institution; reputation; prediction; comparison; calculation; demonstration; description; distinction=farq, tafovut; limitation; mixture; provision=taʼminot, shart; succession=ketma-ketlik; occasion; misfortune; possession; reflection=aks, mulohaza; value=qiymat; item=buyum, band; site=joy, maydon
+# Aniq sifatlar | 🔎 | C1
+distinctive; systematic; universal; continuous; continual=takror-takror boʻladigan; verbal; dense; obscure; hesitant=ikkilanayotgan; trivial; ideal; solitary; respectable; valuable; worthless; unjust; uneven=notekis; exclusive=maxsus, faqat tanlanganlar uchun; lethal; poisonous
+# Fikr va harakat feʼllari | 🧭 | C1
+absorb; contain; differ; resemble; possess; oblige=majbur qilmoq; compel; provoke; uncover=fosh qilmoq, ochib tashlamoq; contaminate; memorise=yod olmoq; soften; harden; straighten; flatten=yassilamoq, tekislamoq; lengthen=uzaytirmoq; supervise; activate; devise=oʻylab topmoq (usul, reja); dictate; elapse=oʻtmoq (vaqt haqida); halt; collide; choke; surround; outlive=…dan uzoqroq yashamoq; intrude; entertain; fetch; gamble
+# Foydali soʻzlar: qolganlari | 🧮 | C1
+simply; remarkably; notably; chiefly=asosan; briefly; reasonably; truly; aloud; alike; whichever; nor=…ham emas; though=garchi, lekin; whom=kimni; ought to=kerak; focus=diqqatni qaratmoq; combine=birlashtirmoq; operate=ishlatmoq, boshqarmoq; injure=jarohatlamoq; equate=tenglashtirmoq; immigrate=(boshqa davlatga) koʻchib kelmoq

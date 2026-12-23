@@ -1,23 +1,29 @@
-/* 78 haftalik reja, hikoyalar, talaffuz, savol-javob, vaziyatlar, erkin gapirish tahlili */
+/* 104 haftalik reja, hikoyalar, talaffuz, savol-javob, vaziyatlar, erkin gapirish tahlili */
 'use strict';
 const ik2 = n => String(n).padStart(2, '0');
 const hId = n => 'h' + ik2(n), qId = n => 'q' + ik2(n), tId = n => 't' + ik2(n), zId = n => 'z' + ik2(n);
 
-/* ---------- reja: 48 hafta dars + 30 hafta ravonlik ---------- */
-const HAFTA = 78, DARJ = ['A1', 'A2', 'B1', 'B2'];
+/* ---------- reja: 48 hafta dars + 30 hafta ravonlik + 26 hafta C1 va IELTS ---------- */
+const HAFTA = 104, RAVON = 78, DARJ = ['A1', 'A2', 'B1', 'B2', 'C1'];
+/** C1 bosqichidagi sinovlar tartibi: haftasiga bitta, 13 tasi ikki martadan */
+const C1T = ['1L', '1R', '2L', '2R', '3L', '3R', '4L', '4R', '5L', '5R', '6L', '6R', 'GR'];
+/** C1 bosqichida haftalik insho: ielts.json dagi topshiriq raqami. 6 dan katta va 7–9, 20–22 dan boshqasi – Task 2 */
+const C1Y = [10, 1, 11, 2, 12, 3, 13, 4, 23, 20, 24, 21, 25, 22, 26, 5, 27, 6, 14, 15, 16, 7, 17, 18, 8, 19];
+/** IELTS bo'limidagi to'plamlar soni: reja data/ielts.json ochilmasdan tuziladi (sinov6.js moslikni tekshiradi) */
+const IESON = { dars: 28, soz: 10, gap: 12 }, ieTask2 = n => n > 9 && (n < 20 || n > 22);
 function rejaHolat() {
   if (!S.reja) S.reja = { k: S.tanishdi ? ((keyingiDars()?.n || 48) - 1) * 7 : 0, b: {} };
   const r = S.reja; if (r.tugadi && r.tugadi < kunRaqam()) { r.k = Math.min(r.k + 1, HAFTA * 7 - 1); r.b = {}; delete r.tugadi; saqla(); }
   return r;
 }
 const oxirgiDars = n => n === 48 || KURS.darslar[n].dar !== KURS.darslar[n - 1].dar;
-/** Mavzu so'zlarini 9 tadan oshmaydigan teng bo'laklarga ajratadi: har kunga bittasi */
-const bolak = m => { const n = Math.ceil(m.w.length / 9); return Array.from({ length: n }, (_, i) => m.w.slice(Math.round(i * m.w.length / n), Math.round((i + 1) * m.w.length / n))); };
+/** Mavzu so'zlarini teng bo'laklarga ajratadi, har kunga bittasi: A1–A2 da 9 tagacha, keyin 10 tagacha */
+const bolak = m => { const n = Math.ceil(m.w.length / (m.dar < 'B' ? 9 : 10)); return Array.from({ length: n }, (_, i) => m.w.slice(Math.round(i * m.w.length / n), Math.round((i + 1) * m.w.length / n))); };
 /** k-kunning bo'lagi. Dars so'zlari o'tiladigan kunda (haftaning 1-kuni, 48-haftagacha) mavzu so'zi yo'q */
 const kunBolak = k => { const w = Math.min(Math.floor(k / 7) + 1, 49), B = bolakR(), jami = HAFTA * 7 - 48, i = k - Math.min(w, 48); return k % 7 === 0 && w <= 48 ? null : B[Math.floor(i * B.length / jami)]; };
 /** Hamma bo'laklar daraja tartibida: [mavzu, bo'lak raqami] */
 let _bol; const bolakR = () => _bol ||= DARJ.flatMap(D => KURS.mavzular.filter(m => m.dar === D)).flatMap(m => bolak(m).map((_, i) => [m, i + 1]));
-const matnR = w => w < 17 ? [] : KURS.matnlar.filter(m => m.dar === 'A2' || w >= 29 && m.dar === 'B1' || w >= 41);
+const matnR = w => w < 17 ? [] : KURS.matnlar.filter(m => m.dar === 'A2' || w >= 29 && m.dar === 'B1' || w >= 41 && m.dar === 'B2' || w >= 62);
 function rejaKun(k) {
   const w = Math.floor(k / 7) + 1, d = k % 7, T = [];
   const q = (id, nom, izoh, i, daq, href, b, bn) => T.push({ id, nom, izoh, i, daq, href, b, bn });
@@ -34,8 +40,8 @@ function rejaKun(k) {
     if (d === 4) { dq('r', 6); q('tezkor', 'Tezkor tarjima', 'Oʻylamasdan ovoz chiqarib ayting', 'mik', 5, '', 'tezkor'); }
     if (d === 5) { q('sj', 'Savol-javob', `${w}-dars savollariga oʻzingizdan javob bering`, 'suhbat', 7, `#/sj/${w}`); q('hayta', 'Hikoyani aytib berish', 'Oʻz soʻzlaringiz bilan', 'yozuv', 5, `#/hik/${w}`); }
     if (d === 6) { dq('t', 8); const g = D.dar, gi = w % GAPLAR[g].length; if (w > 3) q('gap', 'Erkin gapirish', GAPLAR[g][gi][1], 'yozuv', 8, `#/gap/${g}/${gi}`); else q('tinglash', 'Tinglab yozish', '10 ta gap', 'ovoz', 6, '', 'tinglash'); if (oxirgiDars(w)) q('imt:' + g, `${g} imtihoni`, 'Daraja yakuni, 30 savol', 'test', 15, `#/imtihon/${g}`); }
-  } else {
-    const i = w - 48, V = KURS.vaziyatlar[(i - 1) % 30], h2 = 18 + i, D = ['B1', 'B2'][i % 2], gi = (i >> 1) % 6, G = KURS.plus[(i - 1) % KURS.plus.length], A = KURS.matnlar[(i - 1) % KURS.matnlar.length];
+  } else if (w <= RAVON) {
+    const i = w - 48, V = KURS.vaziyatlar[(i - 1) % 30], h2 = 18 + i, D = ['B1', 'B2'][i % 2], gi = (i >> 1) % 6, G = KURS.plus[(i - 1) % KURS.plus.length], O = KURS.matnlar.filter(m => m.dar !== 'C1'), A = O[(i - 1) % O.length];
     if (d === 0) { q('vm', 'Vaziyat iboralari', V.nom, 'soz', 7, `#/vaz/${V.id}`); }
     if (d === 1) { q('plus', 'Grammatika plus', G.uz, 'gram', 10, `#/gp/${G.id}`); q('hsoya', 'Diktor bilan birga ayting', KURS.hikoyalar[h2 - 1].uz, 'mik', 7, '', 'hsoya', h2); }
     if (d === 2) { q('vai', 'Jonli suhbat', `AI yoki odam bilan: ${V.nom}`, 'suhbat', 15, `#/vaz/${V.id}`); q('tal', 'Talaffuz', KURS.talaffuz[i % 20].nom, 'mik', 7, `#/tal/${i % 20 + 1}`); }
@@ -43,9 +49,18 @@ function rejaKun(k) {
     if (d === 4) { q('gap', 'Erkin gapirish: 3 – 2 – 1', GAPLAR[D][gi][1], 'yozuv', 12, `#/gap/${D}/${gi}`); q('tinglash', 'Tinglab yozish', '10 ta gap', 'ovoz', 6, '', 'tinglash'); }
     if (d === 5) { q('aralash', 'Aralash mashq', '15 ta savol', 'mashq', 8, '', 'aralash'); q('sj', 'Savol-javob', KURS.darslar[(i * 5) % 48].uz, 'suhbat', 7, `#/sj/${(i * 5) % 48 + 1}`); }
     if (d === 6) { q('vai', 'Jonli suhbat, tayyorgarliksiz', V.nom, 'suhbat', 20, `#/vaz/${V.id}`); if (i % 10 === 0) q('imt:B2', 'B2 imtihoni', 'Bilimni tekshirish', 'test', 15, '#/imtihon/B2'); }
+  } else { // C1 · IELTS 7+
+    const i = w - RAVON - 1, C = KURS.matnlar.filter(m => m.dar === 'C1'), A = C[i % C.length], T1 = C1T[i % C1T.length], V = KURS.vaziyatlar[(i * 7 + 3) % 30], G = KURS.plus[(i + 15) % KURS.plus.length], L = T1[1] === 'L', y = C1Y[i % C1Y.length], t2 = ieTask2(y), gi = i % GAPLAR.C1.length, gn = i % IESON.gap + 1, dn = i % IESON.dars + 1, sn = i % IESON.soz + 1;
+    if (d === 0) { matn(A); q('mhayta', 'Matnni aytib berish', A.uz, 'yozuv', 5, `#/matn/${A.id}`); q('hsoya', 'Diktor bilan birga ayting', KURS.hikoyalar[22 + i].uz, 'mik', 6, '', 'hsoya', 23 + i); }
+    if (d === 1) { q('ied', 'IELTS strategiyasi', `${dn}-dars`, 'test', 8, `#/ielts/dars/${dn}`); q('plus', 'Grammatika plus', G.uz, 'gram', 10, `#/gp/${G.id}`); }
+    if (d === 2) { q('ies', 'IELTS iboralari', `${sn}-mavzu`, 'soz', 7, `#/ielts/soz/${sn}`); q('gap', 'Erkin gapirish: 3 – 2 – 1', GAPLAR.C1[gi][1], 'yozuv', 12, `#/gap/C1/${gi}`); }
+    if (d === 3) q('iet', L ? 'Listening sinovi' : 'Reading sinovi', `${T1[0] === 'G' ? 'General Training' : `${T1[0]}-test`}${i >= C1T.length ? ' · qayta, balingizni solishtiring' : ''}`, L ? 'ovoz' : 'matn', L ? 30 : 60, `#/ielts/test/${T1}`);
+    if (d === 4) { q('vai', 'Jonli suhbat', `AI yoki odam bilan: ${V.nom}`, 'suhbat', 15, `#/vaz/${V.id}`); q('tal', 'Talaffuz', KURS.talaffuz[i % 20].nom, 'mik', 7, `#/tal/${i % 20 + 1}`); }
+    if (d === 5) q('iey', 'IELTS Writing', t2 ? 'Task 2: insho, kamida 250 soʻz' : 'Task 1: kamida 150 soʻz', 'yozuv', t2 ? 40 : 20, `#/ielts/yozish/${y}`);
+    if (d === 6) { q('ieg', 'IELTS Speaking simulyatsiyasi', `${gn}-toʻplam, bali bilan`, 'mik', 14, `#/ielts/gap/${gn}`); q('aralash', 'Aralash mashq', '15 ta savol', 'mashq', 8, '', 'aralash'); }
   }
   if (S.soz.jadal) { // jadal reja: yana 5 ta vazifa, faqat o'tilgan darajadan
-    const n = Math.min(w, 48), g = KURS.darslar[n - 1].dar, R = matnR(w), sj = (k * 7) % n + 1, hn = (k * 3) % n + 1, gi = k % 6;
+    const n = Math.min(w, 48), g = w > RAVON ? 'C1' : KURS.darslar[n - 1].dar, R = matnR(w), sj = (k * 7) % n + 1, hn = (k * 3) % n + 1, gi = k % GAPLAR[g].length;
     const X = [['tezkor', () => q('tezkor', 'Tezkor tarjima', 'Oʻylamasdan ovoz chiqarib ayting', 'mik', 5, '', 'tezkor')], ['matn', () => R.length && matn(R[k % R.length])], ['hsoya', () => q('hsoya', 'Diktor bilan birga ayting', `Takror: ${KURS.hikoyalar[hn - 1].uz}`, 'mik', 6, '', 'hsoya', hn)], ['sj', () => q('sj', 'Savol-javob', `Takror: ${KURS.darslar[sj - 1].uz}`, 'suhbat', 7, `#/sj/${sj}`)], ['tinglash', () => q('tinglash', 'Tinglab yozish', '10 ta gap', 'ovoz', 6, '', 'tinglash')], ['gap', () => w > 3 && q('gap', 'Erkin gapirish', GAPLAR[g][gi][1], 'yozuv', 8, `#/gap/${g}/${gi}`)], ['aralash', () => q('aralash', 'Aralash mashq', 'Oʻtilgan darslardan 15 savol', 'mashq', 8, '', 'aralash')], ['soya', () => q('soya', 'Eshit va takrorla', '10 ta gap, bahosi bilan', 'mik', 6, '', 'soya')]];
     for (let i = 0, bor = T.length; i < X.length && T.length < bor + 5; i++) { const x = X[(k * 4 + i) % X.length]; if (!T.some(t => t.id === x[0])) x[1](); }
   }
@@ -66,18 +81,18 @@ const vazQator = t => { const ok = vazBajarildi(t), ich = `<span class="bi">${ik
 function bugunKarta() {
   rejaTekshir(); const r = rejaHolat(), T = rejaKun(r.k), n = T.filter(vazBajarildi).length, w = Math.floor(r.k / 7) + 1;
   return `<section class="reja"><div class="rb"><div><h2>Bugungi reja</h2><p>${w}-hafta, ${r.k % 7 + 1}-kun · ${T.reduce((a, t) => a + t.daq, 0)} daqiqa</p></div>${halqa(n / T.length, `${n}/${T.length}`)}</div><ol class="vz">${T.map(vazQator).join('')}</ol>
-    ${r.tugadi ? '<div class="tt"><p>Bugun yetarli. Kuchingiz boʻlsa, ertangi kunni hozir boshlang.</p><button class="tug2" data-b="ertangi">Ertangi kunni boshlash</button></div>' : ''}<a class="rl" href="#/reja">Butun yoʻl: 78 hafta ${ik('ong')}</a></section>`;
+    ${r.tugadi ? '<div class="tt"><p>Bugun yetarli. Kuchingiz boʻlsa, ertangi kunni hozir boshlang.</p><button class="tug2" data-b="ertangi">Ertangi kunni boshlash</button></div>' : ''}<a class="rl" href="#/reja">Butun yoʻl: ${HAFTA} hafta ${ik('ong')}</a></section>`;
 }
 const chek = D => { const q = darslarQ(D); return [q[0].n, q[q.length - 1].n]; };
-const BOSQ = () => [['A1', ...chek('A1'), 'Oddiy savollarga javob berasiz, oʻzingiz haqingizda gapirasiz'], ['A2', ...chek('A2'), 'Oʻtmish va rejalar haqida gapirasiz, safarda qiynalmaysiz'], ['B1', ...chek('B1'), 'Fikringizni asoslaysiz, hikoya aytasiz, ishda gaplashasiz'], ['B2', ...chek('B2'), 'Bahslashasiz, tabiiy iboralarni ishlatasiz'], ['Ravonlik', 49, 78, 'Har kuni jonli suhbat: 30 ta hayotiy vaziyat']];
+const BOSQ = () => [['A1', ...chek('A1'), 'Oddiy savollarga javob berasiz, oʻzingiz haqingizda gapirasiz'], ['A2', ...chek('A2'), 'Oʻtmish va rejalar haqida gapirasiz, safarda qiynalmaysiz'], ['B1', ...chek('B1'), 'Fikringizni asoslaysiz, hikoya aytasiz, ishda gaplashasiz'], ['B2', ...chek('B2'), 'Bahslashasiz, tabiiy iboralarni ishlatasiz'], ['Ravonlik', 49, RAVON, 'Har kuni jonli suhbat: 30 ta hayotiy vaziyat'], ['C1', RAVON + 1, HAFTA, 'IELTS 7+ bosqichi: C1 soʻz va matnlari, har hafta bitta toʻliq sinov, Writing va Speaking']];
 
 Object.assign(SAHIFA, {
   reja: () => {
     const r = rejaHolat(), hw = Math.floor(r.k / 7) + 1, [o2, o1] = rejaSoat(false), [j2, j1] = rejaSoat(true);
-    return `${orqa('#/', 'Darslar')}<h1 class="sar">Toʻliq yoʻl: 78 hafta</h1><p class="izoh">Taxminan bir yarim yil. Kun qoldirsangiz, reja sizni kutib turadi.</p><div class="tnl" role="group" aria-label="Kunlik vaqt"><button data-b="hajm" data-n="0" aria-pressed="${!S.soz.jadal}"><b>Oddiy</b><small>kuniga ~${o1} daqiqa</small></button><button data-b="hajm" data-n="1" aria-pressed="${!!S.soz.jadal}"><b>Jadal</b><small>kuniga ~${j1} daqiqa</small></button></div><p class="izoh">Oxirigacha jami: Oddiy ~${o2} soat, Jadal ~${j2} soat. Noldan B2 darajaga odatda 500–600 soat kerak boʻladi, shuning uchun ravon gapirish maqsadingiz boʻlsa, «Jadal»ni tanlang va ilovadan tashqari ham film koʻring, gaplashing.</p>
+    return `${orqa('#/', 'Darslar')}<h1 class="sar">Toʻliq yoʻl: ${HAFTA} hafta</h1><p class="izoh">Ikki yil: bir yarim yil B2 gacha, oxirgi yarim yil C1 va IELTS 7+ uchun. Kun qoldirsangiz, reja sizni kutib turadi.</p><div class="tnl" role="group" aria-label="Kunlik vaqt"><button data-b="hajm" data-n="0" aria-pressed="${!S.soz.jadal}"><b>Oddiy</b><small>kuniga ~${o1} daqiqa</small></button><button data-b="hajm" data-n="1" aria-pressed="${!!S.soz.jadal}"><b>Jadal</b><small>kuniga ~${j1} daqiqa</small></button></div><p class="izoh">Oxirigacha jami: Oddiy ~${o2} soat, Jadal ~${j2} soat. Noldan B2 darajaga odatda 500–600 soat, C1 (IELTS 7+) ga 700–800 soat kerak boʻladi. Shuning uchun maqsadingiz ravon gapirish yoki IELTS 7 boʻlsa, «Jadal»ni tanlang va ilovadan tashqari ham film koʻring, kitob oʻqing, gaplashing.</p>
       ${BOSQ().map(([D, a, b, t]) => `<section class="bq2 ${D}"><div class="db ${hw > b ? 'otdi' : ''}"><b>${D}</b><div><h2>${a}–${b}-haftalar</h2><p>${t}</p></div></div><div class="hft">${Array.from({ length: b - a + 1 }, (_, i) => a + i).map(w => `<button data-b="haftaga" data-n="${w}" class="${w < hw ? 'ot' : w === hw ? 'hz' : ''}" aria-label="${w}-hafta">${w}</button>`).join('')}</div></section>`).join('')}
       <p class="izoh">Boshqa haftadan davom etish uchun raqamini bosing.</p>
-      <section><h3>Haftangiz shunday oʻtadi</h3><p class="izoh">Deyarli har kuni 7–9 ta yangi soʻz va oldingilarini takrorlash bor. Bundan tashqari:</p><ol class="masl"><li>Video va dars soʻzlari</li><li>Grammatika va mashqlar</li><li>Rolli suhbat va talaffuz</li><li>Hikoya filmi, diktorga ergashish</li><li>Oʻqish va tezkor tarjima</li><li>Savol-javob, hikoyani aytib berish</li><li>Dars testi va erkin gapirish</li></ol></section>`;
+      <section><h3>Haftangiz shunday oʻtadi</h3><p class="izoh">Deyarli har kuni 7–10 ta yangi soʻz va oldingilarini takrorlash bor. Bundan tashqari:</p><ol class="masl"><li>Video va dars soʻzlari</li><li>Grammatika va mashqlar</li><li>Rolli suhbat va talaffuz</li><li>Hikoya filmi, diktorga ergashish</li><li>Oʻqish va tezkor tarjima</li><li>Savol-javob, hikoyani aytib berish</li><li>Dars testi va erkin gapirish</li></ol><p class="izoh">${RAVON + 1}-haftadan hafta boshqacha: C1 matni, IELTS strategiyasi, iboralar va fikr bildirish, toʻliq Listening yoki Reading sinovi, jonli suhbat, insho, Speaking simulyatsiyasi.</p></section>`;
   },
   hikoyalar: () => `${orqa('#/gapirish', 'Gapirish')}<h1 class="sar">Temurning yoʻli</h1><p class="izoh">48 qismli hikoya. Samarqandlik elektrik ingliz tilini noldan oʻrganadi. Har qism oʻsha darsning grammatikasida yozilgan.</p><div class="roy">${KURS.hikoyalar.map(x => `<a href="#/hik/${x.n}">${halqa(S.hik?.[x.n] ? 1 : 0, S.hik?.[x.n] ? ik('ok') : x.n)}<div><b>${h(x.uz)}</b><span>${h(x.en)}</span></div></a>`).join('')}</div>`,
   hik: n => {

@@ -1,0 +1,187 @@
+@ L1 | A bag left on a train
+v A en-GB-LibbyNeural
+v B en-IE-ConnorNeural
+i You will hear a man phoning a lost property office about a bag he left on a train.
+A: Northern Railways, lost property. This is Megan. How can I help you?
+B: Hello. I think I've left a bag on one of your trains. It was this morning, and I only noticed when I got to my office.
+A: Oh dear. Don't worry, about two thirds of the things people lose do turn up in the end. Let me take some details. When exactly did you travel?
+B: Today, the fourteenth. I got on at Kelby, and I got off at Marston.
+A: So that was the train that goes on to the coast. And what time did it leave Kelby?
+B: I normally catch the seven fifteen, but I overslept, so it was the one after that. Seven forty.
+A: Seven forty. That one was running a few minutes late today, I believe, but never mind. Do you remember where you were sitting?
+B: Near the front. I think it was the second carriage. No, wait, there was a bicycle space right next to me, so it must have been the third.
+A: Yes, bicycles are always in the third carriage. That's very helpful, because the cleaners write down where they find things. Now, can you describe the bag?
+B: It's a backpack. Quite an old one, actually. My daughter keeps telling me to buy a new one.
+A: And what colour is it? Black, I suppose? Most of them are.
+B: It looks black in a photo, but it's really dark green. It has a leather strap, if that helps.
+A: Dark green, with a leather strap. Lovely. Any name or label on it?
+B: No name, I'm afraid. There used to be a label, but it came off. There's a small badge on the front pocket, though. It's in the shape of a lighthouse. I got it on holiday years ago.
+A: A lighthouse. That's perfect, nobody else is going to say that. And what was inside?
+B: Let me think. There was my lunch, which you can throw away. An umbrella. And a pair of glasses in a brown case.
+A: Reading glasses?
+B: No, they're for driving. That's really why I'm calling. The umbrella only cost a few pounds, but I need those glasses by the weekend.
+A: I understand. Was there anything valuable? A laptop, a phone, any money?
+B: No, my laptop was in my other bag, thank goodness. But there was a library book. It isn't worth much, but it isn't mine, and it's due back on Friday.
+% 7-10
+A: Right. Now I need your own details. What's your surname, please?
+B: It's Garrity. G A double R, I T Y.
+A: G A double R, I T Y. Thank you. And your first name?
+B: Sean. S E A N.
+A: And what's the best way to reach you, Mister Garrity? We usually send an email.
+B: To be honest, I hardly ever look at my email during the day. Could you send me a text message instead?
+A: Of course. What number shall I use?
+B: Oh seven nine double one, three six oh, five double two.
+A: Oh seven nine one one, three six oh, five two two. Good. Now, let me explain what happens next. Everything that's found today will be checked in this evening, so we'll have the full list tomorrow morning.
+B: And if you find it, do I have to come to you? You're in the city centre, aren't you?
+A: We are, next to platform one. But if it's easier, we can send it to any station on the line, and you can collect it from the ticket office there. That takes one more day.
+B: That would be great. Could you send it to Marston? It's closer to my work than Kelby is to my home, if you see what I mean.
+A: Marston. No problem at all. There is a small charge, I'm afraid. It used to be free, and then for years it was three pounds. Since April it's been four pounds fifty.
+B: That's fair enough. Four fifty. Can I pay by card?
+A: Yes, card only, in fact. And please bring something with your name and photograph on it. A driving licence is fine, or a passport. We had a gentleman last month who showed us his gym membership, and we had to say no.
+B: I'll bring my licence. And how long do you keep things if nobody comes?
+A: Three months for most things. Food we throw away the same day, of course. After three months, everything's sold, and the money goes to a hospital.
+B: Really? That's a nice idea.
+A: Yes, last year it paid for a new playroom in the children's ward. We once sold a wedding dress, believe it or not.
+B: Somebody must have had a difficult day. Well, thank you very much, Megan. Shall I ring again tomorrow if I don't hear anything?
+A: Please wait until Thursday. If we haven't sent you a message by then, ring us and give this number. It's your reference. Have you got a pen?
+B: Yes, go ahead.
+A: It's K M, two eight seven.
+B: K M, two eight seven. Got it. Thanks again. Goodbye.
+A: Goodbye, and good luck.
+? fill | Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.
+h Lost property form
+b Train left Kelby at: {7.40/7:40/seven forty} a.m. = Odatda 7.15 dagisiga chiqadi, lekin bugun uxlab qolgan: *it was the one after that*
+b Carriage: {3/third/three} = Avval «ikkinchi» deydi, keyin tuzatadi: *it must have been the third*
+b Item: backpack, dark {green} = *it's really dark green*. Qora – faqat suratda shunday koʻrinadi.
+b Special feature: a badge in the shape of a {lighthouse} = *in the shape of a lighthouse*
+b Contents: umbrella, glasses for {driving} = *No, they're for driving.* Oʻqish koʻzoynagi emas.
+b Also in the bag: a book which belongs to a {library} = *there was a library book… it isn't mine*
+b Surname: {Garrity} = Harflab aytiladi: G-A-R-R-I-T-Y. «Double R» – ikkita R.
+b Contact by: {text} message = Email emas: *Could you send me a text message instead?*
+b Send the bag to: {Marston} station = *Could you send it to Marston?* Kelby – uyiga yaqin bekat.
+b Charge: £ {4.50/4.5} = Avval bepul, keyin 3 funt edi. *Since April it's been four pounds fifty.*
+
+@ L2 | A new library for Brackley
+v A en-GB-RyanNeural
+i You will hear a man called Tom, who works for the town council, talking on local radio about a new library.
+A: Good morning, everybody. I'm Tom Ellis from the town council, and I've been invited to tell you about the new Brackley library, which opens a week on Saturday. I know some of you thought this day would never come.
+A: Let me begin with a question that I'm asked at every meeting. Why did we need a new building at all? The old library in Church Street was much loved, and it wasn't too small, whatever the newspapers said. We measured it, and there was room for another ten thousand books. The real trouble was water. The building stands at the bottom of a hill, and in the last six years the ground floor was flooded four times. Repairing it again would have been like pouring money into the river.
+A: The next question is usually about cost. The whole project came to just over five million pounds. A lottery grant paid for the furniture and the computers, and we're grateful for that. Several local firms also made donations. But the greatest part of the money, more than three million, came from the sale of the old council offices, so no, your taxes haven't gone up because of the library.
+A: What are people going to notice first? I think it'll be the light. Our architect grew up in Norway, where they know a thing or two about dark winters, and the entire south wall is made of glass. But what I'm personally most proud of is something you can't see. The heating comes from the warm water that the paper mill next door used to throw away. It costs us almost nothing. As far as I know, no other library in the country does this.
+A: We've also changed the opening hours. We asked over two thousand residents what they wanted. A few of you asked for Sunday mornings, and I'm sorry, we simply haven't got the staff. What most people wanted was to be able to come after work, so from Monday to Thursday we'll be open until nine in the evening. To make that possible, we'll open an hour later in the mornings, at ten instead of nine.
+A: One more practical point. You don't need a new card. Your old one will work, and so will the app on your phone. But if your card is more than five years old, please do bring some proof of address on your first visit, because we're trying to bring our records up to date.
+% 16-20
+A: Now, let me take you on a quick tour of the building, room by room, and tell you what's special about each of them.
+A: I'll start with the children's room, which is on the ground floor, on the left. We'd planned to paint it ourselves, but then the pupils of Brackley Primary School sent us their own designs, and they were so good that we used them on every wall. So if you think the fish look a little strange, that's exactly how an eight-year-old drew them.
+A: Opposite that is the café. It isn't run by the council, and it isn't run by one of the big chains, either. It's in the hands of six young people from the local college who are training to be cooks. They'd love to hear what you think, as long as you're kind.
+A: Upstairs you'll find the study room. It has thirty desks, and it's the only place in the building where you can't use your phone, not even to send a message. We tried to be flexible about this in the old library, and it didn't work. People need one place that is truly silent. The sign on the door is very large, so please don't say that you didn't see it.
+A: Next to it is the local history room. Its collection has been put online, all eleven thousand photographs of it, so in theory you could look at them at home. But I hope you'll come anyway, because we still don't know who many of the people in those pictures are. If you recognise your grandmother, please tell us! We're really relying on you there.
+A: And finally, on the top floor, there's the workshop. We've got a three D printer, sewing machines and all sorts of tools. Now, you can't just walk in and switch on a machine, for obvious reasons. You need to do a short safety course first. It lasts an hour, it's free, and there's one every Wednesday.
+A: Some people have asked me whether a library should have sewing machines at all. My answer is that a library has always been a place where you can use things that you can't afford to own. A hundred years ago that meant an encyclopedia. Today it may be a printer.
+A: Well, I see that my time is almost up. The opening ceremony starts at eleven, and there'll be music and some cake while it lasts. If you come by car, be warned that the car park is small, so you may prefer to use the one at the station, which is five minutes away on foot. I look forward to meeting you there. Thank you.
+? mc | Choose the correct letter, A, B or C.
+q Why did the town need a new library? ; There was not enough space for books. ; +The old building was often damaged by water. ; The old building was too far from the centre. = *in the last six years the ground floor was flooded four times*. Joy yetishmaydi degan gap – gazetalarniki.
+q Most of the money for the library came from ; a lottery grant. ; local companies. ; +the sale of other buildings. = *came from the sale of the old council offices*. Lotereya faqat mebel va kompyuterlarga ketgan.
+q What is the speaker most proud of? ; +the way the building is heated ; the large glass wall ; the work of the architect = *what I'm personally most proud of is something you can't see… The heating*
+q How will the opening hours change? ; The library will open on Sundays. ; +The library will close later on some days. ; The library will open earlier in the morning. = *from Monday to Thursday we'll be open until nine in the evening*. Ertalab esa kechroq ochiladi.
+q Who should bring a document with their address? ; everybody who comes to the opening ceremony on Saturday ; people who would like to use the app on their phone ; +people who have had their card for a long time = *if your card is more than five years old*
+? match | What is said about each room? Choose FIVE answers from the box, A–G.
+o It is used by people who are learning a job.
+o Users must take a class before they use it.
+o It was decorated with children's ideas.
+o You have to pay to use it.
+o Visitors are asked to help with information.
+o Phones are not allowed there.
+o It is not finished yet.
+q children's room = C | *the pupils of Brackley Primary School sent us their own designs*
+q café = A | *six young people from the local college who are training to be cooks*
+q study room = F | *the only place in the building where you can't use your phone*
+q local history room = E | *we still don't know who many of the people in those pictures are*
+q workshop = B | *You need to do a short safety course first.*
+
+@ L3 | An experiment on taking notes
+v A en-AU-NatashaNeural
+v B en-GB-ThomasNeural
+i You will hear two psychology students, called Chloe and Adam, discussing an experiment about taking notes by hand and on a laptop.
+A: Hi, Adam. Have you got a minute? I'd like to go through our experiment before we write it up.
+B: Sure. I was just looking at the results again, actually. I still can't quite believe them.
+A: Let's start from the beginning. For the introduction, we need to say why we chose this topic. You were the one who suggested it.
+B: I was, but it wasn't because of that famous study that everybody quotes. I only read that later. The truth is that I'd bought a new laptop, and my marks went down that same term. I wanted to know whether it was a coincidence.
+A: That's a good story. I'm not sure Doctor Reeves will want it in the introduction, though.
+B: Maybe one sentence. Now, the method. We had sixty students, and we showed them all the same lecture. Half of them wrote by hand, and half of them typed.
+A: Remember that we have to explain how we divided them. At first we were going to let them choose, weren't we?
+B: Yes, and I'm so glad we didn't. The people who love their laptops would all have been in one group, and perhaps they're different in other ways, too. So in the end we just pulled names out of a box.
+A: And then there was the problem with the lecture itself. I thought the one on Roman coins was fine, but you said it was too easy.
+B: I didn't say it was easy. I said that three of the students were doing a history course, so they might have known the answers already. That's why we changed to the one about bees.
+A: Right, of course. And nobody knew anything about bees. Including me.
+B: So, the results. When we asked about simple facts, such as names and dates, there was no difference at all between the two groups. That's exactly what the famous study found.
+A: But with the questions that asked them to explain something, the students who'd written by hand did better. About fifteen percent better, on average.
+B: And why do you think that is? Is it because they wrote more?
+A: No, it's the opposite. The typists wrote nearly twice as many words. But when we looked at their notes, they'd copied down whole sentences exactly as the speaker said them. The others couldn't write fast enough, so they had to decide what was important and put it into their own words.
+B: So being slow is actually an advantage. I love that.
+A: Me too. I think it should be the main point of our discussion.
+% 26-30
+B: OK. Now, Doctor Reeves always wants a section on the weaknesses of the study. What shall we say?
+A: Well, the first thing that comes to mind is the number of people. Sixty isn't a lot.
+B: It isn't, but for a student project it's quite normal. I looked at last year's reports, and most of them had fewer than forty. I don't think we need to apologise for that.
+A: Fine. What about the time? We tested them only thirty minutes after the lecture.
+B: Now that's a real problem. In real life, nobody has an exam after half an hour. If we'd waited a week and let them read their notes again, the typists might have won, because they had more to read. I think we have to be honest about it.
+A: Agreed. I'll write that part. And the third thing is that everyone was from the same department. They were all psychologists.
+B: Mm, that's true, but does it matter? We're not saying anything about knowledge of psychology. I can't see why an engineer would hold a pen differently.
+A: No, but someone might ask. Let's mention it in one line and move on.
+B: All right. So, who's doing what? The report's due on the twentieth, so we've got about ten days.
+A: I'd like to do the graphs, if you don't mind. I've just learnt how to use the new software, and I want to practise.
+B: Please do. I hate making graphs. I'll do the list of sources, then, because I've got them all saved already. And the introduction, obviously.
+A: Then I'll write the method, as I've got all the details in my notebook. In handwriting, I should say!
+B: Very good. What about the presentation? It's a week after the report.
+A: Let's prepare that together. Last time we each made our own half, and it looked like two different talks.
+B: It did, didn't it? One was blue and the other was orange. So, shall we book a room in the library?
+A: The library's always full before the holidays. My flatmate's away next weekend, so why don't you come to my place on Saturday, and we'll have the kitchen table to ourselves?
+B: Perfect. I'll bring some food. Oh, and one last thing. Do you think we should send our results to the people who took part? Some of them asked me.
+A: Yes, I think we promised, didn't we? But let's wait until we've got our mark. It would be embarrassing if we'd made a mistake somewhere.
+B: Good point. See you on Saturday, then.
+? mc | Choose the correct letter, A, B or C.
+q Why did Adam suggest the topic? ; He had read a famous study that everybody quotes. ; +He had noticed something about his own results. ; His tutor had recommended it to him last term. = *I'd bought a new laptop, and my marks went down that same term*. Mashhur tadqiqotni keyin oʻqigan.
+q How were the students divided into two groups? ; They chose the group they preferred. ; They were divided by their marks. ; +They were divided by chance. = *in the end we just pulled names out of a box*
+q Why did they change the lecture? ; +Some students might have known the subject. ; The first lecture was too easy for everybody to follow. ; The first lecture was too short for the experiment. = *they might have known the answers already*. Adam uni «oson» demagan.
+q What was found about questions on facts? ; Writing by hand was better. ; Typing was better. ; +Both groups did equally well. = *there was no difference at all between the two groups*
+q According to Chloe, students who wrote by hand did better because they ; wrote down more words than the other group. ; +had to choose and rephrase the ideas. ; copied the speaker's sentences exactly. = *they had to decide what was important and put it into their own words*
+? match | What do the students decide about each possible weakness? Choose the correct letter, A, B or C, next to questions.
+o They will discuss it openly as a serious weakness.
+o They will mention it only briefly.
+o They will not mention it.
+q the number of participants = C | *I don't think we need to apologise for that.*
+q the time between the lecture and the test = A | *Now that's a real problem… we have to be honest about it*
+q the participants' department = B | *Let's mention it in one line and move on.*
+? two | Which TWO parts of the work will Chloe do? Choose TWO letters, A–E.
+q Which parts of the work will Chloe do? ; the list of sources ; +the graphs ; the introduction ; the discussion of the presentation room ; +the method = *I'd like to do the graphs… Then I'll write the method*. Manbalar va kirish – Adamning ishi.
+
+@ L4 | The colour that came from far away
+v A en-GB-SoniaNeural
+i You will hear part of a lecture about the history of blue pigments.
+A: Good morning. Last week we talked about the oldest colours in art, the reds, browns and blacks of cave paintings. All of them could be picked up from the ground or taken from a fire. Today I'd like to look at a colour that was missing from those caves, and that is blue.
+A: This may seem strange, since blue is all around us, in the sky and in the sea. But you can't put the sky in a pot. Blue is extremely rare in rocks and plants, and for that reason, many ancient languages didn't even have a separate word for it. In the poems of Homer, for example, the sea is famously described as being like wine.
+A: The first people to solve the problem were the Egyptians. More than four thousand years ago they learned to make a blue powder by heating sand together with copper and a kind of salt. We call it Egyptian blue, and it's generally considered the first artificial pigment in history. They used it on statues, on walls and on the coffins of their kings. Then, some time after the fall of Rome, the recipe was lost.
+A: Meanwhile, a different blue was travelling west. In the mountains of what is now Afghanistan there's a valley where people have been digging out a dark blue stone, lapis lazuli, for at least six thousand years. In the Middle Ages, painters discovered how to turn this stone into a pigment. You couldn't just crush it, because then you got a rather disappointing grey. The powder had to be mixed with wax and oil and then pressed by hand under water, sometimes for days, until only the pure blue came out.
+A: The result was ultramarine, a word that simply means beyond the sea. It was at times more expensive than gold, and this had a curious effect on art. A rich customer who ordered a painting would state in the contract exactly how much ultramarine the artist had to use. Blue became a way of showing how much you had paid. It was kept for the most important figure in a picture, usually for the clothes of Mary, the mother of Jesus.
+A: Artists suffered as a result. There are stories of painters who left their work unfinished because they couldn't afford the blue. The Dutch painter Vermeer, on the other hand, went on using it generously, even underneath other colours where nobody would notice it, and when he died, his family was left with enormous debts.
+% 36-40
+A: So there was every reason to look for a cheaper blue, and the first modern one was found by accident. Around the year 1706, a colour maker in Berlin was trying to produce a red. One of his ingredients, however, was dirty. It had been mixed with animal blood, or so the story goes, and instead of red, he got a deep blue. It became known as Prussian blue. It was cheap, it was strong, and within a few years it was being used all over Europe. Later it reached Japan, and without it we wouldn't have the famous print of the great wave.
+A: A century later, the French government decided to solve the problem once and for all. In 1824 it offered a prize of six thousand francs to anyone who could make artificial ultramarine at a reasonable price. Four years later the prize was given to a chemist called Guimet. His product was chemically identical to the real thing, and it cost about a tenth of the price. Suddenly, blue was a colour for everyone. It was even used in laundries, because a tiny amount of blue makes old sheets look whiter.
+A: You might think that the story ends there, but it doesn't. In 2009, at a university in the American state of Oregon, a student was heating a mixture of metals. The team wasn't interested in colour at all. They were looking for new materials for electronics. When the student opened the oven, the powder inside was a brilliant blue, brighter than anything on the market. It was the first new blue pigment of its kind in two hundred years.
+A: The new blue has a useful quality, by the way. It reflects heat, so if you paint a roof with it, the building underneath stays cooler. The disadvantage is that it contains a very rare metal, so at the moment it's still extremely expensive. In that sense, we're back where we started.
+A: What can we learn from this story? For me, the most interesting point is how often chance was involved. But chance only helps those who are paying attention. The man in Berlin could have thrown his failed red away, and the student in Oregon could have cleaned out the oven and tried again. They didn't. They stopped, and they looked.
+A: For next week, please read the chapter on green, which is, I'm afraid, a much more poisonous story.
+? fill | Complete the notes below. Write ONE WORD ONLY for each answer.
+h Blue in the ancient world
+b In Homer's poems the sea is compared to {wine}. = *the sea is famously described as being like wine*
+b Egyptian blue was made from sand, salt and {copper}. = *heating sand together with copper and a kind of salt*
+b If lapis lazuli is only crushed, it looks {grey/gray}. = *you got a rather disappointing grey*
+b The amount of ultramarine was written in the customer's {contract}. = *would state in the contract exactly how much ultramarine*
+b Vermeer left his family with large {debts}. = *his family was left with enormous debts*
+h Modern blues
+b Prussian blue was discovered by a man who wanted to make a {red}. = *was trying to produce a red*
+b In 1824 the French government offered a {prize} for cheap ultramarine. = *it offered a prize of six thousand francs*
+b Artificial ultramarine was also used in {laundries}. = *It was even used in laundries*
+b The Oregon team was looking for materials for {electronics}. = *new materials for electronics*
+b A roof painted with the new pigment stays cooler because it reflects {heat}. = *It reflects heat, so if you paint a roof with it*

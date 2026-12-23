@@ -228,7 +228,7 @@ def qism_reja(d):
 
 
 async def asosiy():
-    testlar = [{"id": n, "L": test_oqi(f"t{n}_listening.txt", "L"), "R": test_oqi(f"t{n}_reading.txt", "R")} for n in (1, 2)]
+    testlar = [{"id": n, "L": test_oqi(f"t{n}_listening.txt", "L"), "R": test_oqi(f"t{n}_reading.txt", "R")} for n in range(1, 1 + len(list(BU.glob("t*_reading.txt"))))]
     gt = test_oqi("gt_reading.txt", "R")
     yoz, gap, soz, dars = yozish_oqi(), gapirish_oqi(), soz_oqi(), qoll_oqi()
     klip = {}  # id -> {matn: (ovoz, tezlik)}

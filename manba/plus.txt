@@ -423,3 +423,169 @@ q I'm ___ we don't have any tables left. ; +afraid ; sorry for ; scared ; regret
 q Let me ___ it another way. ; say to ; +put ; tell ; speak = *Put it another way* – boshqacha aytganda.
 q "It was ___ boring, to be honest." ; kind ; +kind of ; kindly ; a kind = *Kind of* – sal.
 q "So we meet at six?" — "___" ; Exact. ; +Exactly. ; Is exactly. ; Fairly. = Xuddi shunday: *Exactly*.
+
+@ C1 | Never have I seen… | Teskari tartib: kuchli ta'kid
+~ Rasmiy va ta'sirli gaplarda inkor so'zni oldinga chiqarasiz.
+p Inkor yoki cheklovchi so'z gap boshiga chiqsa, undan keyin *savol tartibi* keladi.
+f Never / Rarely / Seldom | + yordamchi fe'l | + ega | + fe'l
+x Never have I seen such a beautiful city. = Hech qachon bunday go'zal shaharni ko'rmaganman.
+x Rarely does he make a mistake. = U kamdan-kam xato qiladi.
+p Yordamchi fe'l bo'lmasa, *do / does / did* qo'shiladi va asosiy fe'l boshlang'ich shaklga qaytadi.
+x Not only did they lose the match, but they also lost their captain. = Ular nafaqat o'yinni, balki sardorini ham yo'qotdi.
+p *No sooner … than*, *Hardly … when* – bir ish tugar-tugamas ikkinchisi boshlanadi.
+x No sooner had we left than it started to rain. = Endigina chiqqan edik, yomg'ir boshlandi.
+p *Only after / only when / not until* da teskari tartib gapning *ikkinchi* bo'lagida bo'ladi.
+x Only when I got home did I notice the mistake. = Uyga yetganimdagina xatoni payqadim.
+e Never I have been so tired. > Never have I been so tired. = *Never* oldinda bo'lsa, *have* egadan oldin turadi.
+e Not only he speaks English, but also German. > Not only does he speak English, but also German. = *does* qo'shiladi, *speaks* → *speak*.
+e Only when did I arrive I saw him. > Only when I arrived did I see him. = Teskari tartib ikkinchi bo'lakda.
+s Never {have} I felt so proud. = Hech qachon bunchalik faxrlanmaganman.
+s Seldom {does} she complain. = U kamdan-kam shikoyat qiladi.
+s Not only {did} he apologise, but he also paid for the damage. = U nafaqat kechirim so'radi, balki zararni ham to'ladi.
+s No sooner had I sat down {than} the phone rang. = Endi o'tirgan edim, telefon jiringladi.
+s Only then {did} I understand the problem. = Shundagina men muammoni tushundim.
+s Under no {circumstances} should you open this door. = Hech qanday holatda bu eshikni ochmasligingiz kerak.
+q Rarely ___ such a clear explanation. ; I have heard ; +have I heard ; I heard ; did I heard = Oldinda *rarely* – savol tartibi.
+q Hardly had the meeting started ___ the lights went out. ; than ; +when ; then ; that = *Hardly … when*, *No sooner … than*.
+q Not until midnight ___ home. ; they came ; they did come ; +did they come ; came they = *Not until* + vaqt, keyin savol tartibi.
+q Not only ___ late, but he also forgot the documents. ; he was ; +was he ; did he be ; he is = *To be* fe'lining o'zi oldinga chiqadi.
+q Only by practising every day ___ fluent. ; you will become ; you become ; become you ; +will you become = *Only by …* dan keyin teskari tartib.
+q Which sentence is correct? ; Little they knew about the danger. ; Little knew they about the danger. ; +Little did they know about the danger. ; Little do they knew about the danger. = *Little did they know* – ular bexabar edi.
+
+@ C1 | It is said that… He is said to… | Mish-mish va ilmiy ehtiyotkorlik
+~ Kim aytganini ko'rsatmasdan, «aytishlaricha», «hisoblanadi» deb gapirasiz.
+p Manba muhim bo'lmasa yoki noma'lum bo'lsa, *it is said / believed / thought / reported that* ishlatiladi.
+x It is believed that the city was founded in 700 BC. = Shahar miloddan avvalgi 700-yilda asos solingan deb hisoblanadi.
+p Ikkinchi yo'l: egani oldinga chiqarib, *to + fe'l* qo'yasiz. Bu gazeta va ilmiy matnlarda juda ko'p uchraydi.
+f ega + is / are said (thought, known, expected) | to + V1
+x The river is known to be dangerous. = Daryo xavfli ekani ma'lum.
+p O'tmish haqida bo'lsa: *to have + V3*.
+x The ship is thought to have sunk in 1720. = Kema 1720-yilda cho'kkan deb taxmin qilinadi.
+p Davom etayotgan ish: *to be + V-ing*.
+x The company is reported to be planning a new factory. = Xabarlarga ko'ra, kompaniya yangi zavod rejalashtirmoqda.
+e It is said him to be rich. > He is said to be rich. = Ega gap boshiga chiqadi: *He is said to…*
+e He is believed that he left the country. > He is believed to have left the country. = Shaxs egadan keyin *that* emas, *to* keladi.
+e The tower is said to build in 1200. > The tower is said to have been built in 1200. = O'tmish va majhul: *to have been built*.
+s She is {said} to speak nine languages. = Aytishlaricha, u to'qqizta tilda gapiradi.
+s It is widely {believed} that sugar harms the teeth. = Shakar tishga zarar, degan fikr keng tarqalgan.
+s The painting is thought {to} be worth a million dollars. = Rasm bir million dollar turadi deb hisoblanadi.
+s The thieves are believed to {have} escaped by boat. = O'g'rilar qayiqda qochgan deb taxmin qilinadi.
+s Prices are {expected} to rise next year. = Kelasi yili narxlar oshishi kutilmoqda.
+s The president is reported to {be} visiting the region. = Xabarlarga ko'ra, prezident hududga tashrif buyurmoqda.
+q The bridge is said ___ five hundred years ago. ; to build ; to be built ; +to have been built ; that it was built = O'tmish + majhul nisbat.
+q ___ that the climate is changing. ; He is known ; +It is known ; There is known ; Is known = *that* bo'lsa, gap *It is…* bilan boshlanadi.
+q The minister is expected ___ tomorrow. ; that he resigns ; resigning ; to have resigned ; +to resign = Kelajak haqida: *expected to + V1*.
+q They are thought ___ in the mountains at the moment. ; to hide ; +to be hiding ; to have hidden ; hiding = Hozir davom etyapti: *to be + V-ing*.
+q Which sentence is the most suitable for an academic essay? ; Everybody says coffee is bad. ; Coffee is bad, they say. ; +Coffee is often claimed to be harmful. ; I heard coffee is bad. = Ehtiyotkor va rasmiy ohang.
+q The author is ___ to have written it in one night. ; told ; +said ; spoken ; talked = *is said to* – aytishlaricha.
+
+@ C1 | It is vital that he be… | Talab va tavsiya: subjunctive
+~ Rasmiy talab va tavsiyalarda fe'lning boshlang'ich shaklini ishlatasiz.
+p *Suggest, recommend, insist, demand, propose* dan keyin *that + ega + V1*. *-s* ham, *to* ham qo'shilmaydi.
+f suggest / insist / demand | that + ega | + V1
+x The doctor recommended that he stay in bed. = Shifokor unga yotishni tavsiya qildi.
+p Bosh gap o'tgan zamonda bo'lsa ham, bu shakl *o'zgarmaydi*.
+x They insisted that she come at once. = Ular uning darhol kelishini talab qilishdi.
+p *It is vital / essential / important / necessary that* ham shu qoidaga bo'ysunadi. *To be* fe'li – *be*.
+x It is essential that every door be locked. = Har bir eshik qulflangan bo'lishi shart.
+p Inkor: *not + V1*. Britaniya ingliz tilida *should + V1* ham to'g'ri va ko'proq ishlatiladi.
+x She asked that we not tell anyone. = U hech kimga aytmasligimizni so'radi.
+x I suggest that he should see a lawyer. = Unga advokatga uchrashishni maslahat beraman.
+e I suggest him to go. > I suggest that he go. = *Suggest* dan keyin *odam + to* bo'lmaydi.
+e It is vital that he is informed today. > It is vital that he be informed today. = Rasmiy uslubda *be*.
+e They demanded that he leaves. > They demanded that he leave. = *-s* qo'shilmaydi.
+s The teacher suggested that Ali {read} more. = O'qituvchi Aliga ko'proq o'qishni taklif qildi.
+s It is important that everyone {be} on time. = Hamma vaqtida kelishi muhim.
+s The lawyer insisted that the contract {be} changed. = Advokat shartnoma o'zgartirilishini talab qildi.
+s I recommend that she {not} accept the offer. = Unga taklifni qabul qilmaslikni tavsiya qilaman.
+s We {demand} that the company pay for the damage. = Biz kompaniya zararni to'lashini talab qilamiz.
+s He suggested that we {should} take a taxi. = U taksiga o'tirishimizni taklif qildi.
+q The committee proposed that the rule ___. ; is changed ; +be changed ; to be changed ; changes = *propose that … be + V3*.
+q I suggested that he ___ a doctor. ; to see ; sees ; +see ; seeing = *V1*, *-s* siz.
+q It is essential that the report ___ on Friday. ; is ready ; +be ready ; will ready ; being ready = *It is essential that … be*.
+q Which sentence is correct? ; She suggested me to wait. ; +She suggested that I wait. ; She suggested to wait me. ; She suggested that I waited to. = *suggest that + ega + V1*.
+q They asked that he ___ photographs. ; doesn't take ; didn't take ; +not take ; not to take = Inkor: *not + V1*.
+q The boss insisted that she ___ the report again. ; writes ; wrote ; +write ; writing = Bosh gap o'tgan zamonda bo'lsa ham *write*.
+
+@ C1 | However hard I try… | Yon berish: qanchalik … bo'lmasin
+~ «Garchi», «qanchalik urinmay», «shunga qaramay» fikrlarini turlicha aytasiz.
+p *However + sifat yoki ravish + ega + fe'l* – «qanchalik … bo'lmasin».
+f However | + hard / rich / tired | + ega + fe'l
+x However hard I try, I can't remember his name. = Qanchalik urinmay, uning ismini eslay olmayapman.
+p *No matter how / what / who* – xuddi shu ma'no, og'zaki nutqqa yaqinroq.
+x No matter what you say, I won't change my mind. = Nima desangiz ham, fikrimni o'zgartirmayman.
+p *Much as* – «juda … bo'lsam ham».
+x Much as I like him, I can't trust him with money. = Uni juda yoqtirsam ham, unga pul ishonib bo'lmaydi.
+p *Sifat + as / though + ega + be* – kitobiy va kuchli shakl.
+x Strange as it may seem, I enjoy washing the dishes. = G'alati tuyulsa ham, idish yuvishni yoqtiraman.
+p *While* va *whereas* ikki fikrni qarama-qarshi qo'yadi, *albeit* qisqa izoh qo'shadi.
+x The plan is good, albeit expensive. = Reja yaxshi, garchi qimmat bo'lsa ham.
+e However I try hard, I fail. > However hard I try, I fail. = Sifat yoki ravish *however* ning yonida turadi.
+e Despite I was tired, I went on. > Tired as I was, I went on. = *Despite* dan keyin to'liq gap kelmaydi.
+e No matter you do, he complains. > No matter what you do, he complains. = *No matter* + so'roq so'zi.
+s However {rich} he is, he is never satisfied. = Qanchalik boy bo'lmasin, hech qanoat qilmaydi.
+s No {matter} how late it is, call me. = Qanchalik kech bo'lmasin, menga qo'ng'iroq qiling.
+s Much {as} I would like to help, I have no time. = Yordam bergim kelsa ham, vaqtim yo'q.
+s Young {as} she is, she runs a big company. = Yosh bo'lsa ham, u katta kompaniyani boshqaradi.
+s Whatever {happens}, stay calm. = Nima bo'lishidan qat'i nazar, xotirjam bo'ling.
+s He agreed, {albeit} unwillingly. = U rozi bo'ldi, garchi istamay bo'lsa ham.
+q ___ difficult the exam was, she passed it. ; Although ; +However ; Despite ; Much = *However + sifat*.
+q ___ I admire his work, I don't agree with him. ; However ; No matter ; +Much as ; Despite = *Much as* + to'liq gap.
+q Hard ___ it is to believe, he is ninety. ; but ; that ; +as ; however = *Sifat + as + ega*.
+q No matter ___ I explain it, he doesn't understand. ; what ; +how ; who ; that = *How* – qanday tushuntirmay.
+q The results were positive, ___ limited. ; despite ; however hard ; +albeit ; in spite = *Albeit* + sifat: qisqa yon berish.
+q In cities people rent flats, ___ in villages they own houses. ; despite ; +whereas ; however ; albeit = Ikki faktni qarama-qarshi qo'yish.
+
+@ C1 | The growth of cities: nominalisation | Fe'lni otga aylantirish
+~ Insho va hisobotda gapni ixcham, rasmiy va ilmiy qilasiz.
+p Og'zaki nutq fe'lga, ilmiy matn *otga* suyanadi. Fe'l yoki sifatni otga aylantirsangiz, uni sabab yoki natija sifatida ishlata olasiz.
+x Cities grew quickly, and this caused problems. = Shaharlar tez o'sdi va bu muammo keltirdi.
+x The rapid growth of cities caused problems. = Shaharlarning tez o'sishi muammo keltirdi.
+p Ko'p uchraydigan juftlar: *decide – decision, reduce – reduction, improve – improvement, fail – failure, able – ability, important – importance*.
+p Ravish sifatga aylanadi: *prices rose sharply* → *a sharp rise in prices*.
+f a / the + sifat | + ot | + in / of + nima
+x There was a sharp rise in prices. = Narxlar keskin oshdi.
+p Ortiqcha ishlatmang: ketma-ket uchta mavhum ot matnni og'irlashtiradi. Bir gapda *bittasi* yetadi.
+x His failure to reply surprised us. = Uning javob bermagani bizni hayron qoldirdi.
+e There was a sharply rise in prices. > There was a sharp rise in prices. = Ot oldida *sifat* keladi, ravish emas.
+e The develop of technology is fast. > The development of technology is fast. = *develop* – fe'l, *development* – ot.
+e An increase of the unemployment. > An increase in unemployment. = O'zgarish otlari bilan *in*.
+s There was a slight {decrease} in the number of visitors. = Tashrif buyuruvchilar soni biroz kamaydi.
+s The {discovery} of oil changed the country. = Neftning topilishi mamlakatni o'zgartirdi.
+s We were surprised by his {refusal} to answer. = Uning javob berishdan bosh tortishi bizni hayron qoldirdi.
+s The {importance} of sleep is often underestimated. = Uyquning ahamiyati ko'pincha yetarli baholanmaydi.
+s There has been a significant improvement {in} air quality. = Havo sifati sezilarli yaxshilandi.
+s The {introduction} of new laws led to protests. = Yangi qonunlarning joriy etilishi noroziliklarga olib keldi.
+q The population increased rapidly. → There was a ___ in the population. ; rapidly increase ; +rapid increase ; rapid increasing ; increase rapid = Sifat + ot.
+q They decided to close the school. Their ___ made parents angry. ; decide ; deciding ; +decision ; decisive = *decide → decision*.
+q ___ of the bridge took two years. ; Construct ; +The construction ; Constructing ; The constructed = Ot + *of*.
+q There was a fall ___ demand. ; of ; at ; +in ; on = *fall / rise / increase in*.
+q Which is the most formal? ; People are poor, so they leave. ; +Poverty leads to migration. ; They leave because they're poor. ; Being poor makes people go away. = Ikki ot bitta aniq fe'l bilan bog'langan.
+q His ___ to explain the problem clearly impressed everyone. ; able ; ably ; enable ; +ability = *able → ability*.
+
+@ C1 | It may well be that… | Ehtiyotkor da'vo: hedging
+~ Band 7+ inshoda fikrni haddan oshirmasdan, aniq o'lchab aytasiz.
+p Ilmiy matnda «hamma», «doim», «isbotlaydi» kabi so'zlar zaif ko'rinadi: bitta misol ularni yiqitadi. O'rniga *tend to, may, can, is likely to* ishlating.
+x Children who read a lot tend to write better. = Ko'p o'qiydigan bolalar odatda yaxshiroq yozadi.
+p Ehtimol darajalari: *will certainly → is likely to → may well → might → is unlikely to*.
+x The number may well rise next year. = Kelasi yili son oshishi ehtimoldan xoli emas.
+p Dalilni yumshatish: *suggest, indicate, appear, seem* – *prove* o'rniga.
+x The figures suggest that the policy has worked. = Raqamlar siyosat ish berganini ko'rsatadi.
+p Doirani chegaralash: *in most cases, to some extent, in many respects, on the whole, with few exceptions*.
+x On the whole, the results are encouraging. = Umuman olganda, natijalar umidbaxsh.
+p Lekin o'z *pozitsiyangizni* yumshatib yubormang: inshoda fikringiz aniq qolsin.
+e All young people are addicted to their phones. > Many young people appear to be dependent on their phones. = Umumlashtirishni *many* va *appear to* bilan o'lchang.
+e This proves that sport makes people happy. > This suggests that sport may make people happier. = Bitta tadqiqot *isbotlamaydi*.
+e Maybe it can perhaps be possible. > It may be possible. = Bitta ehtimol so'zi yetadi.
+s Older workers {tend} to be more reliable. = Yoshi kattaroq xodimlar odatda ishonchliroq bo'ladi.
+s The new road is {likely} to reduce traffic. = Yangi yo'l tirbandlikni kamaytirishi mumkin.
+s It would {appear} that the plan has failed. = Aftidan, reja barbod bo'lgan.
+s This is true to some {extent}. = Bu ma'lum darajada to'g'ri.
+s The change may {well} have been a mistake. = Bu o'zgarish xato bo'lgan bo'lishi ham mumkin.
+s With few {exceptions}, the pupils enjoyed the lesson. = Bir-ikkitasidan tashqari hamma o'quvchiga dars yoqdi.
+q Which sentence is the best for an essay? ; Television makes children stupid. ; Television always harms children. ; +Too much television can affect children's concentration. ; Everybody knows television is bad. = Aniq va o'lchovli da'vo.
+q The evidence ___ that prices will fall. ; proves for sure ; +suggests ; tells us ; says always = *Suggest* – ehtiyotkor fe'l.
+q Small companies ___ to react more quickly. ; are tend ; tending ; +tend ; have tendency = *tend to + V1*.
+q It is ___ that the trend will continue. ; probable to ; surely ; +likely ; maybe = *It is likely that…*
+q ___ the whole, I agree with this view. ; In ; At ; By ; +On = *On the whole* – umuman olganda.
+q Which phrase makes a claim stronger, not weaker? ; to some extent ; +without doubt ; it appears that ; in some cases = *Without doubt* – shubhasiz.

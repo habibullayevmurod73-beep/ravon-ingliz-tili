@@ -83,7 +83,7 @@ A: Well, that's all from me. Enjoy your visit, and if you have any questions, ju
 q The station closed because ; the war damaged it. ; there was a flood. ; +people started to travel by road. = *a new road was built… fewer and fewer people took the train*. Urush va toshqin – odamlarning noto'g'ri taxmini.
 q Who saved the building? ; +former railway workers ; the local council ; a hotel company = Kengash uni buzmoqchi edi, mehmonxona faqat qiziqqan.
 q What does the speaker think is special about the museum? ; the steam engines ; +the recordings ; the waiting room = *I'd say it's the sound archive*.
-q What is different today? ; +The first train ride is later than usual. ; There are no train rides. ; Tickets for the ride cost more. = *the first ride will be at two o'clock*.
+q What is different today? ; +The first train ride is later than usual. ; There are no train rides because of the weather. ; Tickets for the ride cost more than usual. = *the first ride will be at two o'clock*.
 ? map | Label the map below. Write the correct letter, A–H, next to questions.
 m muzey
 q lockers = A | *on your left, in the corner next to the entrance*
@@ -136,7 +136,7 @@ C: By Thursday, please. I'm away at a conference from Friday.
 q Why did the students change their topic from supermarkets to the canteen? ; Their tutor advised it. ; +They couldn't get data from supermarkets. ; They had read too little about supermarkets. = *the supermarket managers didn't want to share their figures*
 q How did they measure the waste? ; +by weighing the food in the bins ; by asking students questions ; by checking the canteen's records = *we just stood by the bins and weighed everything*
 q What surprised Emma most? ; +the amount of bread ; the amount of meat ; the time when most food was wasted = Kechki ovqat vaqti – Markni hayratlantirgan. Emmani esa non.
-q What does the tutor say about things the students can't explain? ; They should leave them out. ; They should collect more data. ; +They should mention them openly. = *You should say so honestly in your report.*
+q What does the tutor say about things the students can't explain? ; They should leave them out of the report. ; They should collect more data to explain them. ; +They should mention them openly. = *You should say so honestly in your report.*
 ? match | What do the students decide about each idea? Choose the correct letter, A, B or C, next to questions.
 o They will recommend it.
 o They will not recommend it.

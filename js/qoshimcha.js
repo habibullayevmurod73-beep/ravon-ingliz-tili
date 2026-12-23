@@ -102,5 +102,19 @@ window.GAPLAR = {
     ['What do you regret and what did you learn?', 'Nimadan afsuslanasiz va nimani oʻrgandingiz?', 'I wish I had… | If I had known… | I should have…'],
     ['What will the world look like in 2050?', '2050-yilda dunyo qanday boʻladi?', 'By 2050 we will have… | People will be… | It seems to me…'],
     ['Does money make people happy?', 'Pul odamni baxtli qiladimi?', "To be honest… | It depends on… | That's a fair point, but…"],
-    ['Should children have smartphones?', 'Bolalarda smartfon boʻlishi kerakmi?', 'In my opinion… | Although… | Therefore…']]
+    ['Should children have smartphones?', 'Bolalarda smartfon boʻlishi kerakmi?', 'In my opinion… | Although… | Therefore…']],
+  C1: [
+    ['Is it better to be a specialist or to know a little about everything?', 'Bir sohaning ustasi boʻlgan yaxshimi yoki hammasidan ozroq bilganmi?', 'It depends on how you define… | On balance… | The danger is that…'],
+    ['Should governments decide what people are allowed to eat and drink?', 'Davlat odamlar nima yeyishini hal qilishi kerakmi?', 'There is a case for… | That said… | I would draw the line at…'],
+    ['Why do some countries develop faster than others?', 'Nega baʼzi davlatlar tezroq rivojlanadi?', 'One factor is… | This tends to… | What matters even more is…'],
+    ['Can a person really change their character?', 'Odam xarakterini rostdan oʻzgartira oladimi?', 'To some extent… | Take my own case… | It would be naive to…'],
+    ['Has technology brought people closer together or driven them apart?', 'Texnologiya odamlarni yaqinlashtirdimi yoki uzoqlashtirdimi?', 'On the surface… | Whereas… | The real question is whether…'],
+    ['Should museums return objects to the countries they came from?', 'Muzeylar buyumlarni kelib chiqqan davlatiga qaytarishi kerakmi?', 'I can see both sides… | The strongest argument is… | Having said that…'],
+    ['What makes a good leader?', 'Yaxshi rahbar qanday boʻladi?', 'People often assume that… | In my experience… | What sets them apart is…'],
+    ['Is competition good for children?', 'Musobaqa bolalarga foydalimi?', 'Up to a point… | It can lead to… | As long as…'],
+    ['Will robots take our jobs?', 'Robotlar ishimizni tortib oladimi?', 'It is likely that… | Rather than… | We should bear in mind that…'],
+    ['Should everyone go to university?', 'Hamma universitetda oʻqishi shartmi?', 'I am not convinced that… | By contrast… | Provided that…'],
+    ['Is it ever right to break the law?', 'Qonunni buzish qachondir toʻgʻri boʻladimi?', 'In principle… | However, history shows… | Under no circumstances should…'],
+    ['How should a city deal with traffic?', 'Shahar tirbandlikni qanday hal qilishi kerak?', 'The obvious solution is… | In the long run… | It might be worth…'],
+    ['What will our grandchildren blame us for?', 'Nevaralarimiz bizni nimada ayblaydi?', 'I suspect that… | We may well have… | Looking back, they will…']]
 };

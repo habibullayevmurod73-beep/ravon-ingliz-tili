@@ -38,7 +38,7 @@ farm; field; barn; fence; gate; soil; seed; crop; harvest; hay; plough; tractor;
 sunshine; breeze; storm; thunder; lightning; hail; frost; ice; fog; mist; drizzle; shower=qisqa yomg'ir; flood; drought; hurricane; tornado; rainbow; heat; warmth; chilly; freezing; mild; humid; damp; icy; cloudy; windy; foggy; stormy; forecast
 # His-tuygʻular 2 | 🎭 | A2
 glad; cheerful; calm; proud; grateful; curious; excited; surprised; amazed; confused; nervous; anxious; ashamed; jealous; lonely; bored; annoyed; angry; furious; upset; disappointed; frightened; scared; terrified; shocked; desperate; hopeful; relieved; embarrassed; miserable; delighted=juda xursand; pleased=mamnun; satisfied; exhausted=holdan toygan; homesick; impatient; moody; uncomfortable; stressed=asabi taranglashgan; emotional; touched=ta'sirlangan; thirsty; unhappy; hopeless; sleepy
-# Bolalik va oʻyinlar | 🧸 | A2
+# Bolalik va oʻyinlar | 🪁 | A2
 childhood; toy; doll; ball; puzzle; kite; swing=arg'imchoq; slide=sirg'anchiq; hide-and-seek=bekinmachoq; dice; chess; cartoon; fairy tale; magic; monster; giant; prince; princess; king; queen; castle; treasure; adventure; trick; riddle; laugh; giggle; cheat; win; lose
 # Xarakter 2 | 💡 | B1
 honest; reliable; responsible; generous; polite; rude; patient; stubborn; selfish; modest; arrogant; ambitious; creative; sensible; sensitive; confident; shy; talkative; sociable; easygoing; strict; fair; loyal; mature; childish; cunning; greedy; lazy; hardworking; bossy
@@ -100,7 +100,7 @@ increase; decrease; grow; shrink; expand; improve; develop; change; transform; a
 actually; probably; certainly; definitely; obviously; apparently; especially; particularly; generally; usually; rarely; hardly; barely; nearly; exactly; completely; totally; absolutely; extremely; fairly; slightly; suddenly; immediately; eventually; finally; recently; currently; previously; constantly; gradually
 # Eng kerakli sifatlar 2 | 🌟 | B1
 amazing; awful; brilliant; terrible; wonderful; horrible; excellent; ordinary; unusual; strange; weird; common; rare; popular; famous; familiar; unknown; available; necessary; useful; useless; convenient; suitable; proper; accurate; obvious; complicated; exciting; annoying; disgusting
-# Tashqi koʻrinish | 🪞 | B1
+# Tashqi koʻrinish | 🧥 | B1
 appearance; beautiful; pretty; handsome; attractive; elegant; plain=oddiy, sodda; tall; short; slim=ozg'in; skinny; chubby; muscular; bald; curly; straight=to'g'ri; blond; beard; moustache; wrinkle; freckle; scar; mole=xol; tattoo; pale; tanned; young; middle-aged; elderly; well-dressed
 # Bayram va tadbirlar | 🎉 | B1
 celebrate; celebration; anniversary; festival; ceremony; parade; fireworks; invitation; guest; host; gift; present=sovg'a; surprise; decorate; balloon; toast=qadah so'zi, qizartirilgan non; feast; tradition; custom; costume; mask; tribute; reunion; graduation; funeral; memorial; honour; applause; audience; crowd

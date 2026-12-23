@@ -143,10 +143,10 @@ B: How about Tuesday, after the seminar?
 A: Perfect. In the café, not in the library, so that we can talk.
 ? mc | Choose the correct letter, A, B or C.
 q How will the students begin their presentation? ; with a famous example ; +with a question to the audience ; with a short film = *What about beginning with a question?* – *Oh, I like that.*
-q What was wrong with Sophie's last presentation? ; +She tried to include too much. ; The content was weak. ; She spoke too quietly. = *I had thirty slides, and I had to rush*
+q What was wrong with Sophie's last presentation? ; +She tried to include too much. ; Its content was much too weak. ; She spoke too quietly for the audience. = *I had thirty slides, and I had to rush*
 q What happened to the first Eddystone lighthouse? ; +It was destroyed by a storm. ; It burned down. ; It was taken to pieces. = Yong'in – ikkinchisi haqida.
 q What did Smeaton take as his model? ; a puzzle ; a rock ; +a tree = *studied the shape of an oak tree*
-q Why was Smeaton's lighthouse replaced? ; It was too small. ; Its stones were broken. ; +The rock under it was becoming weak. = *It was the rock underneath that was wearing away.*
+q Why was Smeaton's lighthouse replaced? ; It had become too small for modern lamps. ; Its stones had been broken by the sea. ; +The rock under it was becoming weak. = *It was the rock underneath that was wearing away.*
 ? match | What do the students say about each source? Choose the correct letter, A–E.
 o It contains errors.
 o It is up to date but difficult.

@@ -2,7 +2,7 @@
 (async () => {
   const N = {}, eski = JSON.stringify(S.ielts || {}), conf = window.confirm; window.confirm = () => true; await IE.yukla(); await Lugat.yukla();
   const bor = async (h, ms = 250) => { history.replaceState(null, '', h); chizSahifa(); await kut(ms); };
-  for (const k of ['1L', '1R', '2L', '2R', '3R']) for (const rej of ['togri', 'xato']) {
+  for (const k of window.IEK || C1T) for (const rej of ['togri', 'xato']) {
     IE.hol().q = undefined; await bor(`#/ielts/test/${k}/mashq`); let keng = 0;
     for (let i = 0; i < ieQismlar(k).length; i++) {
       $$('.itq button')[i].click(); await kut(40); IeT.kor('q');

@@ -196,7 +196,7 @@ def oqi():
                 a, b = x.split("=", 1)
                 asosiy[a.strip()] = b.strip()
     mavzu, bor = [], {w[0].lower() for d in darslar for w in d["w"]}
-    for n, q in enumerate(((BU / "mavzular.txt").read_text("utf-8") + "\n" + (BU / "mavzular2.txt").read_text("utf-8") + "\n" + (BU / "mavzular3.txt").read_text("utf-8")).splitlines(), 1):
+    for n, q in enumerate(((BU / "mavzular.txt").read_text("utf-8") + "\n" + (BU / "mavzular2.txt").read_text("utf-8") + "\n" + (BU / "mavzular3.txt").read_text("utf-8") + "\n" + (BU / "mavzular4.txt").read_text("utf-8")).splitlines(), 1):
         if q.startswith("#"):
             nom, em, dar = [x.strip() for x in q[1:].split("|")]
             mavzu.append({"id": len(mavzu) + 1, "nom": uz(nom), "em": em, "dar": dar, "w": []})

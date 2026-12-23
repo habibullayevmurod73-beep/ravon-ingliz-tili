@@ -59,7 +59,7 @@ b A cloth {sail}, on the other hand, becomes hot and passes some of its heat to 
 ? two | Choose TWO letters, A–E. Which TWO statements about planting trees are made in paragraph G?
 q Which TWO statements are made? ; It is cheaper than building roofs. ; +Young trees provide very little shade. ; Trees should be planted only in parks. ; +Few campaigns report how many trees survive. ; Local people should water the trees. = *A young tree gives almost no shade for ten years* va *few announce how many are still alive*
 ? mc | Choose the correct letter, A, B, C or D.
-q What does the planner mean by comparing shade with water pipes? ; Shade should be hidden underground. ; Shade needs a lot of water. ; +Shade is a basic service that a city must provide. ; Shade is too expensive for most cities. = *stop treating shade as decoration* – ya'ni bezak emas, zarur xizmat.
+q What does the planner mean by comparing shade with water pipes? ; Shade should be hidden under the streets of a modern city. ; Shade needs a great deal of water to be useful. ; +Shade is a basic service that a city must provide. ; Shade is too expensive for most cities. = *stop treating shade as decoration* – ya'ni bezak emas, zarur xizmat.
 
 @ R3 | The learning styles puzzle
 t Passage 3. You should spend about 20 minutes on questions 27–40.
@@ -79,7 +79,7 @@ q Using words together with pictures helps most learners. = Y | 4-xatboshi: *it 
 ? mc | Choose the correct letter, A, B, C or D.
 q What is the main purpose of the second paragraph? ; +to explain precisely what is being questioned ; to describe different kinds of memory ; to show that students' answers are unreliable ; to defend the theory of learning styles = *It is important to be clear about what exactly is in doubt.*
 q According to the writer, a teacher who questions learning styles may ; lose her job. ; confuse her pupils. ; +seem uncaring. ; annoy the publishers of tests. = 5-xatboshi: *risks appearing cold*
-q What does the writer see as the more serious danger? ; Teachers waste time on tests. ; Lessons become too varied. ; Parents blame the school. ; +Children avoid what they most need to practise. = 6-xatboshi: *The second is more serious… an excuse to avoid the very thing he needs to practise*
+q What does the writer see as the more serious danger? ; Teachers waste many hours on preparing and marking tests. ; Lessons become too varied for most children to follow. ; Parents blame the school when their children do badly. ; +Children avoid what they most need to practise. = 6-xatboshi: *The second is more serious… an excuse to avoid the very thing he needs to practise*
 q In the final paragraph the writer suggests that learning styles are popular because ; +they make a hard question look easy. ; they are based on a questionnaire. ; they change from month to month. ; they are used by the best teachers. = *They offer an easy answer to a question that will always be difficult.*
 ? match | Complete each sentence with the correct ending, A–G.
 o must be divided according to their learning style.

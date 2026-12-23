@@ -1,0 +1,182 @@
+@ L1 | A walking holiday in the mountains
+v A en-AU-WilliamNeural
+v B en-GB-SoniaNeural
+i You will hear a woman phoning a travel company about a walking holiday.
+A: High Path Holidays, good afternoon. This is Greg. What can I do for you?
+B: Good afternoon. I picked up your brochure at a travel fair, and I'm interested in the walking tours. There are two of us, my sister and I.
+A: Lovely. Do you know which tour you'd like?
+B: I was looking at the Lakes Tour, but my sister thinks it's too easy. She'd prefer the one called the Eagle Tour.
+A: The Eagle Tour's a wonderful choice. It's my own favourite. But I should warn you, it's quite demanding. You'd be walking for about six hours a day.
+B: We're used to that. We did seven hours a day in Scotland last year, in the rain.
+A: Then you'll have no trouble at all. Now, when are you thinking of travelling?
+B: Some time in September, if possible. My sister's a teacher, but she's taking a year off, so we don't have to go in the school holidays for once.
+A: Good, it's much quieter then. We've got one group leaving on the fourth and another on the eighteenth.
+B: The fourth is a bit early. The eighteenth would be better.
+A: The eighteenth of September. Let me check. Yes, there are still five places. The tour lasts nine days altogether, with eight nights in small hotels and mountain huts.
+B: Does somebody carry our luggage? Or do we have to take everything with us?
+A: We take your suitcases from one hotel to the next by van. The only exception is the third night. You'll sleep in a hut then, and there's no road, so you'll have to carry a small bag with whatever you need for one night.
+B: That's fine. And what's the food like? My sister doesn't eat meat.
+A: That's no problem, as long as we know in advance. Breakfast and dinner are included. For lunch, you usually buy something in the village before you set off, bread and cheese and so on. It isn't expensive.
+B: And how much is the whole thing?
+A: It's eight hundred and sixty pounds each. That covers everything except your flights and your lunches.
+B: Eight sixty. That's a little more than I expected, but it does look beautiful.
+% 7-10
+A: Shall I make a reservation for you? You don't have to pay anything yet. We'll hold it for seven days.
+B: Yes, please. That gives us time to look at flights.
+A: Can I have your name, then?
+B: It's Fiona Penrose. P E N R O S E.
+A: Penrose. Thank you. And your sister's name?
+B: Ruth. She's got the same surname.
+A: And would you like to share a room, or would you prefer two singles? A single costs a little more.
+B: Oh, two singles, definitely. She snores terribly. Please don't write that down.
+A: I won't! Now, there are a few things that people always ask about. First of all, equipment. You'll find a full list on our website, but the most important thing is a good pair of walking boots, and please, not new ones. Every year somebody has to go home early because of new boots.
+B: I can imagine. Mine are about ten years old.
+A: Perfect. You'll also need a torch for the hut, because there's no electricity there after nine o'clock. The guide has a first aid kit and a map for everybody.
+B: A torch. I'll write that down. Do we need special insurance?
+A: Yes, you do. Ordinary travel insurance often doesn't cover mountain rescue, so please check that it's included. We'll ask to see the document before you leave.
+B: Rescue. All right. And one more question. How do we get to the starting point from the airport?
+A: The group meets in front of the airport, next to the taxi rank, and our bus leaves at half past one. If your flight's late, don't panic. There's a train every hour, and somebody will pick you up at the station.
+B: That's very reassuring. Is the guide English, by the way?
+A: She's from the village where the tour begins, but her English is excellent. Her name's Marta. She used to be a nurse, so you'll be in good hands.
+B: Well, you've convinced me. Could you send me all this by email?
+A: Of course. What's your address?
+B: It's Fiona dot Penrose at quickmail dot com.
+A: Great. You'll have it in a few minutes. Thank you for calling, and give my regards to your sister.
+B: I will. Thank you, Greg. Goodbye.
+? fill | Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.
+h Walking holiday
+b Tour chosen: the {Eagle} Tour = Opasi Lakes Tour ni juda oson deb hisoblaydi.
+b Leaves on: {18/18th/eighteenth} September = *The fourth is a bit early. The eighteenth would be better.*
+b Length: {9/nine} days = *The tour lasts nine days altogether, with eight nights…* Sakkiz – kechalar soni.
+b Suitcases are carried by {van} = *We take your suitcases from one hotel to the next by van.*
+b Price per person: £ {860} = *It's eight hundred and sixty pounds each.*
+b Not included in the price: flights and {lunch/lunches} = *That covers everything except your flights and your lunches.*
+h Booking details
+b Name: Fiona {Penrose} = Harflab aytiladi: P-E-N-R-O-S-E.
+b Rooms: two {single/singles} rooms = *Oh, two singles, definitely.*
+b For the hut, bring a {torch} = *You'll also need a torch for the hut, because there's no electricity*
+b Insurance must include mountain {rescue} = *Ordinary travel insurance often doesn't cover mountain rescue*
+
+@ L2 | First day at the packaging plant
+v A en-IE-EmilyNeural
+i You will hear a manager welcoming new employees to a factory that makes cardboard packaging.
+A: Good morning, everybody, and welcome to Dalton Packaging. My name's Orla Byrne, and I'm responsible for training. I know that the first day in a new job can be a bit overwhelming, so I'll try to tell you only what you really need.
+A: First, a few words about who we are. The company was started in nineteen fifty-two by two brothers who made hat boxes. Hats went out of fashion, as you know, and for a while they tried shoe boxes and even paper toys. What saved the company was the supermarket. In the sixties, shops suddenly needed strong boxes that could be opened quickly and put straight onto the shelf, and that's still what we do best. These days we produce about two million boxes a week, and nearly all of them are made from recycled paper.
+A: You may have heard that we're moving to a new site. That's not true, I'm happy to say. We thought about it two years ago, but we've decided to stay here and replace the oldest machine instead. The new one arrives in March, and some of you will be among the first people trained to use it. I should add that nobody will lose their job because of it. We've put that in writing.
+A: Now, safety. In every factory the same accidents happen again and again, and they're not the ones you'd expect. You're probably looking at the big cutting machine and feeling a little nervous. In fact, it's surrounded by sensors, and it stops as soon as anybody comes near it. Last year we had eleven accidents, and not one of them involved a machine. Eight people slipped or fell, usually on a wet floor or on a piece of plastic that somebody had dropped. So if you see something on the floor, don't walk past it. Pick it up.
+A: The second rule's about your ears. The noise in the main hall is above eighty-five decibels. You won't feel any pain, and after a week you'll hardly notice it, and that's exactly the danger. The damage is slow, and it can't be repaired. So wear your ear protection from the first minute, even if you're only walking through the hall to get to the canteen.
+A: If you make a mistake, tell your supervisor at once. I really mean that. Three years ago somebody pressed the wrong button, was too embarrassed to say anything, and we had to throw away forty thousand boxes. We don't punish people for mistakes here. We do get rather cross when they're hidden.
+% 16-20
+A: Let me now introduce the people you'll be working with. They couldn't all be here this morning, so I'll just tell you who they are and when you should go to them.
+A: Martin Shaw's the person you'll see most often. He's in charge of the shift timetable. If you need to change a shift with someone, or if you'd like a day off, talk to him, and please give him at least two weeks' notice.
+A: Then there's Helen Osei. She's our nurse, and her office is next to the main gate. You don't need an appointment. She'll also be giving each of you a hearing test this week, so that we can compare it with another one next year.
+A: Paul Lindqvist's an engineer, and he looks after the machines. If something sounds strange or smells strange, call him. Don't try to repair it yourself, even if you were a mechanic in your last job. His number's on every machine, on a yellow label.
+A: Your pay's handled by Anita Rao, who works upstairs in the main office. She needs your bank details by Wednesday, or you won't be paid until the end of next month. If there's ever anything on your payslip that you don't understand, she'll be glad to explain it.
+A: And finally, there's Sam Porter. Sam's been here for thirty-one years, and he represents the workers in our meetings with the management. If you've got a complaint, or an idea about how something could be done better, he's the one to talk to. Last year one of his suggestions saved us nine thousand pounds in electricity.
+A: Right. In a moment we'll go and collect your uniforms. You'll each get two pairs of trousers, three shirts and a pair of safety shoes. Please check the size of the shoes carefully before you sign for them, because you'll be standing in them for eight hours. After that we'll have a tour of the plant, and lunch is at half past twelve. Today it's on us. Are there any questions so far?
+? mc | Choose the correct letter, A, B or C.
+q The company became successful when it started making boxes for ; hats. ; shoes. ; +supermarkets. = *What saved the company was the supermarket.*
+q What is the company going to do in March? ; move into a new building ; +start using a new machine ; reduce the number of its employees = *The new one arrives in March*. Koʻchish va qisqartirish – notoʻgʻri mish-mishlar.
+q What caused most of the accidents last year? ; +things on the floor ; the cutting machine ; tired workers = *Eight people slipped or fell, usually on a wet floor or on a piece of plastic*
+q What does the speaker say about the noise in the main hall? ; It hurts for the first few days, but then the pain goes away. ; It is much lower than it used to be before the sensors came. ; +It is dangerous because people get used to it. = *after a week you'll hardly notice it, and that's exactly the danger*
+q What should workers do if they make a mistake? ; correct it themselves ; +report it immediately ; write it down = *tell your supervisor at once*
+? match | Who should new employees talk to about each of the following? Choose FIVE answers from the box, A–G.
+o Sam Porter
+o Anita Rao
+o the canteen manager
+o Martin Shaw
+o Orla Byrne
+o Helen Osei
+o Paul Lindqvist
+q a free day = D | *if you'd like a day off, talk to him* – Martin.
+q a test of their hearing = F | *She'll also be giving each of you a hearing test this week* – Helen.
+q a machine that makes an unusual sound = G | *If something sounds strange or smells strange, call him.* – Paul haqida.
+q a question about wages = B | *anything on your payslip that you don't understand, she'll be glad to explain it* – Anita.
+q a suggestion for improving the work = A | *an idea about how something could be done better, he's the one to talk to* – Sam.
+
+@ L3 | Choosing a subject for a dissertation
+v A en-GB-LibbyNeural
+v B en-CA-LiamNeural
+i You will hear a student called Nina discussing her dissertation with her tutor.
+B: Come in, Nina. Have a seat. So, you wanted to talk about your dissertation.
+A: Yes, thank you. I've been thinking about it all summer, and I still can't decide exactly what to do. I know I want to write about advertising.
+B: That's a very big field. When we spoke in June, you were interested in the history of posters.
+A: I was, and I did quite a lot of reading. But the more I read, the more I felt that everything had been said already. And then something happened at home. My little cousin, who's six, was watching a video of a boy opening presents, one after another. I asked her what it was, and she said it was her favourite programme. She had no idea that it was an advertisement.
+B: Ah, those videos where children unpack toys.
+A: Exactly. The boy's family's paid by the toy companies, but nobody tells the viewers. So I'd like to find out at what age children understand that somebody's trying to sell them something.
+B: Now that's a real question. I like it much better than the posters. Is there any research on it?
+A: There's plenty on television. Most studies agree that children can tell an advertisement from a programme by the age of about five. But understanding why it's there, that comes later, at around eight. On television, though, there's always a break, and some music, so it's quite easy to notice. Online there's no border at all, and I could only find four or five studies about that.
+B: Four or five is perfect. It means you've something to build on, but there's still work to do. How would you collect your data?
+A: I'd thought of sending a questionnaire to parents.
+B: Mm. What would that tell you? You'd learn what parents believe their children understand, and parents usually believe that their children are cleverer than average.
+A: I hadn't thought of that. So I'd have to talk to the children themselves?
+B: I think so. Show them a short video and ask them some simple questions. But you'll need permission from the parents, from the school and from our own ethics committee, and that takes time. The committee only meets once a month, so I'd write to them first, before you do anything else.
+A: All right. How many children would I need?
+B: With interviews, you don't need hundreds. Twenty-four would be reasonable, say eight at each of three ages. I'd rather see twenty-four careful interviews than a hundred quick ones.
+% 26-30
+A: Can I ask you about the structure as well? I've got the guide from the department, but it's a bit general.
+B: Of course. The first thing's the literature review. Students tend to make a long list. This author says this, that author says that. What I want to see is an argument. Group the studies by the question they try to answer, not by the author or by the date.
+A: So, for example, one part about recognising advertisements, and one about understanding them.
+B: Precisely. Then the method. Here you can't have too much detail. Another researcher should be able to repeat your study without phoning you. Tell us which video you used, how long it was, even where the children were sitting.
+A: OK. And the results? Should I explain them at the same time?
+B: No, keep the two things apart. In the results chapter, you report what the children said, and that's all. Your own opinion belongs in the discussion. And be modest there. With twenty-four children you can say that something seems to be true. You can't say that you've proved it.
+A: And the conclusion?
+B: Keep it short, two pages at the most, and please, no new information. I once read a conclusion that suddenly described a completely different experiment.
+A: Oh no. And what about the length of the whole thing? The guide says twelve thousand words.
+B: That's the maximum. Ten thousand good words will do very nicely.
+A: Could I ask one more thing? Would I be allowed to use pictures from the videos? I'm worried about the legal side.
+B: That's a good question, and to be honest, I'm not sure. Ask Mrs Hall in the library. She knows everything about copyright.
+A: I will. So, what should I do first?
+B: Two things. Write one page for me, with your question, your method and a rough timetable. And find a school. That's usually the hardest part. Do you know any teachers?
+A: My aunt's a head teacher, actually. Her school's only ten minutes from here.
+B: Then you're luckier than most. But don't include your cousin, will you? You know her too well.
+A: I won't, I promise. Shall I come back next week?
+B: I'm at a conference next week. Let's say the week after, on Tuesday at eleven. And Nina, start writing early. The best dissertations are written twice.
+? mc | Choose the correct letter, A, B or C.
+q Why did Nina give up the idea of writing about posters? ; Her tutor did not like it. ; She could not find enough books. ; +She felt there was nothing new to say. = *the more I felt that everything had been said already*
+q What surprised Nina about her cousin? ; +She did not recognise an advertisement. ; She spent too much time watching videos. ; She wanted to have the same toys. = *She had no idea that it was an advertisement.*
+q According to the studies, what can children do at about eight? ; tell an advertisement from an ordinary programme ; +understand the purpose of an advertisement ; ignore all kinds of advertisements completely = *understanding why it's there, that comes later, at around eight*. Farqlash – besh yoshda.
+q Why does the tutor not like the idea of a questionnaire? ; Most parents would refuse to answer it. ; It would take too much time to prepare. ; +The answers would not be reliable. = *parents usually believe that their children are cleverer than average*
+q What does the tutor advise Nina to do before anything else? ; visit a school ; +contact the committee ; choose a video = *The committee only meets once a month, so I'd write to them first, before you do anything else.*
+? match | What advice does the tutor give about each part of the dissertation? Choose FIVE answers from the box, A–G.
+o Do not claim too much.
+o Write this part first.
+o Do not add anything new.
+o Organise it by questions.
+o Give as many details as possible.
+o Do not give your own opinion here.
+o Use pictures.
+q literature review = D | *Group the studies by the question they try to answer*
+q method = E | *Here you can't have too much detail.*
+q results = F | *you report what the children said, and that's all. Your own opinion belongs in the discussion*
+q discussion = A | *And be modest there… You can't say that you've proved it.*
+q conclusion = C | *please, no new information*
+
+@ L4 | The long life of a T-shirt
+v A en-GB-ThomasNeural
+i You will hear part of a lecture about what happens to clothes that people no longer want.
+A: Good morning. I'd like to begin with an experiment. Please look at the label in the shirt or the sweater you're wearing. You'll find out where it was made and how to wash it. What the label doesn't tell you is what happens to it when you've finished with it. That's the subject of today's lecture.
+A: Let's take an ordinary cotton T-shirt. To grow the cotton for it, you need about two thousand seven hundred litres of water. That's roughly what one person drinks in two and a half years. The cotton is spun, woven, coloured and sewn, usually in three or four different countries, and then it's sold for the price of a sandwich. On average we wear a piece of clothing far less often than we did at the beginning of this century. Some studies say that the number has gone down by more than a third.
+A: And then we get tired of it. Most people feel guilty about throwing clothes away, so they put them in one of those metal containers in the street and imagine that they'll be given to a person in need. In reality, only a small part, perhaps ten to twenty percent, is sold in local charity shops. The rest is sold by weight to dealers. And this is where the really interesting part of the journey begins.
+A: The dealers take the clothes to huge halls, where they're sorted by hand. An experienced worker needs about two seconds to decide which of more than a hundred categories a piece belongs to. Machines have been tried, but so far nothing can compete with human fingers. The best pieces, less than five percent, are known in the business as the cream, and they go to fashionable second hand shops in cities like Tokyo or Paris.
+A: The largest group is packed into bales of fifty-five kilos and sent abroad by ship. One of the most important destinations is the Kantamanto market in Accra, the capital of Ghana. Around fifteen million pieces of clothing arrive there every week. A trader buys a bale without being allowed to open it first, so every purchase is a gamble. If the clothes are good, she can feed her family for a month. If they're dirty or torn, she's lost her money.
+% 36-40
+A: The traders say that the quality's getting worse every year, and this brings me to the problem. Cheap modern clothes simply aren't made to have a second life. According to some estimates, about forty percent of what arrives at the market can't be sold at all. It ends up on rubbish dumps, or it's washed down the drains and into the sea, and after heavy rain the beaches of Accra are covered with long ropes of cloth.
+A: You may wonder why we don't simply recycle old clothes into new ones. After all, we do it with glass and paper. In fact, less than one percent of clothing is turned into new clothing. The main obstacle is that most fabrics are mixtures. Once cotton and polyester have been spun together, separating them is a bit like trying to take the milk out of your coffee. Buttons and zips have to be cut off, too, and that takes time.
+A: It wasn't always so. In eighteen thirteen, in the north of England, a man called Benjamin Law found a way of tearing old woollen clothes apart and spinning them again. The new material was called shoddy. It was warm and cheap, and it was used for blankets and for army uniforms. Today the word shoddy means badly made, which is rather unfair, because the original was an excellent idea. The Indian city of Panipat still lives from this trade.
+A: So what can be done? Chemists have developed methods for dissolving mixed fabrics and getting the cotton back, and the first factories are being built, but it'll take years before they can deal with the quantities we produce. Some governments are now making the producers pay for the waste, as they already do with batteries. France was the first country to introduce such a system for clothes, in two thousand and seven.
+A: But the most effective solution is also the least exciting. If we wore every piece of clothing twice as long, the harm to the climate would fall by almost half. No new technology is required. All you need is a needle.
+A: Next time, we'll look at shoes, which are even more difficult, since a single sports shoe may contain as many as forty different materials.
+? fill | Complete the notes below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.
+h The journey of old clothes
+b About 2,700 litres of {water} are needed to produce one T-shirt. = *about two thousand seven hundred litres of water*
+b Most donated clothes are sold to {dealers} by weight. = *The rest is sold by weight to dealers.*
+b Clothes are sorted by {hand}. = *where they're sorted by hand*
+b The best pieces are called the {cream}. = *are known in the business as the cream*
+b In Accra, traders cannot {open} a bale before they buy it. = *without being allowed to open it first*
+h Problems and solutions
+b About {40/forty}% of the clothes that reach the market cannot be sold. = *about forty percent of what arrives at the market can't be sold at all*
+b Recycling is difficult because most fabrics are {mixtures}. = *The main obstacle is that most fabrics are mixtures.*
+b "Shoddy" was used to make uniforms and {blankets}. = *it was used for blankets and for army uniforms*
+b In some countries the {producers} have to pay for the waste. = *Some governments are now making the producers pay for the waste*
+b The best solution is to wear clothes {twice} as long. = *If we wore every piece of clothing twice as long*

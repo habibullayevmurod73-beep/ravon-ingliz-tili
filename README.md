@@ -1,17 +1,17 @@
 # Tilmoch — ingliz tili
 
-Oʻzbek tilida tushuntirilgan ingliz tili kursi: noldan B2 darajasigacha. Telefonga dastur kabi oʻrnatiladi, internetsiz ham ishlaydi.
+Oʻzbek tilida tushuntirilgan ingliz tili kursi: noldan B2 gacha, keyin C1 va IELTS tayyorgarligi. Telefonga dastur kabi oʻrnatiladi, internetsiz ham ishlaydi.
 
-- 78 haftalik reja: dastur har kuni nima qilishni aytadi. Oddiy (kuniga oʻrtacha 26 daqiqa) va jadal (kuniga 1 soatcha) tartib bor
+- 104 haftalik reja: dastur har kuni nima qilishni aytadi. Oxirgi 26 haftasi «C1 · IELTS 7+» bosqichi. Oddiy va jadal tartib bor
 - 48 ta dars: ovozli video dars, soʻzlar, grammatika, mashqlar, rolli suhbat va test
 - «Temurning yoʻli»: 48 qismli ovozli hikoya, savollari va diktor bilan birga aytish mashqi bilan
 - 193 ta savol-javob, 30 ta hayotiy vaziyat, 20 ta talaffuz mavzusi, tezkor tarjima va erkin gapirish
 - Yozma va ogʻzaki xatoni topib, sababini oʻzbekcha tushuntiradi. Xatolar daftarga yoziladi va qayta soʻraladi
-- 4200 dan ortiq soʻz va ibora, 158 mavzuda. Reja har kuni 7–9 ta yangi soʻz beradi, oldingilarini oraliqli takrorlatadi
+- 6300 dan ortiq soʻz va ibora, 236 mavzuda, akademik soʻzlar bilan. Reja har kuni 7–10 ta yangi soʻz beradi, oldingilarini oraliqli takrorlatadi
 - 4 ta daraja imtihoni va boshlangʻich darajani aniqlash testi
-- Lugʻat: 34 800 dan ortiq soʻz va ibora, shundan 10 700 tasi shu kurs uchun yozilgan. Ikki tomonlama qidiruv (inglizcha–oʻzbekcha), oʻz soʻzlaringiz roʻyxati
-- Darajali 30 ta oʻqish matni va «Grammatika plus» (15 mavzu)
-- IELTS boʻlimi: imtihon qoidalari, 28 ta strategiya darsi, 2 ta toʻliq Listening va Reading testi, General Training Reading, 19 ta Writing topshirigʻi, 8 ta Speaking toʻplami, 12 haftalik reja va ball hisoblagich
+- Lugʻat: 35 200 dan ortiq soʻz va ibora, shundan 11 400 tasi shu kurs uchun yozilgan. Ikki tomonlama qidiruv (inglizcha–oʻzbekcha), oʻz soʻzlaringiz roʻyxati
+- Darajali 46 ta oʻqish matni (A2–C1) va «Grammatika plus» (21 mavzu)
+- IELTS boʻlimi: imtihon qoidalari, 28 ta strategiya darsi, 6 ta toʻliq Listening va Reading testi, General Training Reading, 27 ta Writing topshirigʻi, 12 ta Speaking toʻplami, 12 haftalik reja va ball hisoblagich
 - Writing va Speaking uchun taxminiy ball: 4 mezon, sababi va keyingi qadam bilan. Hammasi telefonning oʻzida hisoblanadi
 
 Ogʻzaki va insho xatolarini qoidalar asosida topadi: koʻp uchraydigan xatolarni taniydi, hammasini emas.

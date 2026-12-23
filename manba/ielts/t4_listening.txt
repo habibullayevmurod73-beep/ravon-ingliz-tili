@@ -1,0 +1,174 @@
+@ L1 | A weekend job at a garden centre
+v A en-GB-RyanNeural
+v B en-US-JennyNeural
+i You will hear a student phoning a garden centre about a weekend job.
+A: Greenfield Garden Centre, David speaking.
+B: Hi there. I'm calling about the weekend job. I saw it on your website last night, and I was wondering if it's still open.
+A: It is, yes. We've had a few calls this morning, but we haven't decided on anybody yet. What would you like to know?
+B: Well, quite a lot, actually. The website didn't say much. What would I be doing? Is it working at the till?
+A: Not at first. We've got two people for that. What we really need is somebody to water the plants. We have over three thousand of them, and in summer it has to be done twice a day.
+B: OK, I can do that. And is that all?
+A: No, you'd also help customers carry heavy things to their cars. Soil, mostly. The bags weigh about twenty kilos, so you'd need to be reasonably fit.
+B: That's not a problem. I do a lot of climbing. So, what are the hours?
+A: The centre's open from nine to six, but staff on the early shift start at eight, before the customers arrive. You'd finish at two o'clock with a half hour break.
+B: Eight o'clock on a Saturday. Hmm. And on Sundays, too?
+A: To begin with, only Saturdays. If it goes well, we might ask you to do some Sundays as well, later in the year.
+B: That suits me perfectly, because I have hockey on Sunday mornings. And, um, can I ask about the money?
+A: Of course you can. It's twelve pounds twenty an hour for the first three months. After that it goes up to thirteen.
+B: That's better than my last job. Do you give staff any discount?
+A: Yes, twenty percent on everything in the shop except for the café. In the café you get a free lunch when you're working.
+B: Wow, great. And what should I wear? Do I need to buy anything?
+A: We'll give you a green shirt and a pair of gloves. The one thing you have to bring yourself is boots, the strong kind, with steel in the front. A lady in the shop dropped a pot on her foot last year, and since then we've been very strict about it.
+B: Ouch. Yes, I've got some. My brother works on a building site, and we're the same size.
+% 7-10
+A: Good. Well, you sound very suitable. Could I take some information from you now?
+B: Sure.
+A: What's your full name, please?
+B: It's Alison Meyer. That's M E Y E R.
+A: M E Y E R. Thank you. And are you a student, Alison?
+B: Yes, I'm in my second year at the university. I'm studying chemistry.
+A: Chemistry. My daughter's thinking of that. And have you worked in a shop before?
+B: Not exactly in a shop. I spent last summer in a hotel. I was in the kitchen for the first two weeks, but after that they moved me to reception, and I dealt with guests all day.
+A: Excellent. If you can deal with hotel guests, you can deal with people whose roses have died. Now, we ask everybody for one reference. It can't be a member of your family. Who could we contact?
+B: My old manager at the hotel, I suppose, but she's just moved to Spain. Would my hockey coach be all right? He's known me for years.
+A: A coach is fine. We had one from a priest once. Just bring us his phone number. Now, when could you come for an interview? It's very informal, just a chat and a walk around the greenhouses.
+B: I've got lectures every day until three. Any day after that is OK.
+A: Let's see. I'm away on Wednesday. How about Thursday at four?
+B: Thursday, Thursday. Oh, I've got a dentist's appointment then, I'm sorry. Would Friday be possible?
+A: Friday at four. Yes, that's fine. Come to the main entrance and ask for me. That's David, David Collins.
+B: Lovely. How do I get there by bus? I don't have a car.
+A: The best one is the number sixteen from the university. Don't take the fourteen, because it goes all the way round the hospital first. Get off at the bridge. If you see the church, you've gone too far.
+B: Number sixteen, and get off at the bridge. Thank you so much. I'm really looking forward to it.
+A: So are we. See you on Friday, Alison.
+? fill | Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.
+h Weekend job at Greenfield Garden Centre
+b Main duty: {watering/water} the plants = *What we really need is somebody to water the plants.* Kassa emas.
+b Other duty: carrying bags of {soil} to customers' cars = *Soil, mostly. The bags weigh about twenty kilos*
+b Starts at: {8/eight/8.00/8:00} a.m. = Markaz 9 da ochiladi, xodimlar esa 8 da boshlaydi.
+b Pay for the first three months: £ {12.20/12.2} an hour = *It's twelve pounds twenty an hour for the first three months.* 13 funt – keyin.
+b Staff get a free {lunch} = *In the café you get a free lunch when you're working.*
+b You must bring: strong {boots} = *The one thing you have to bring yourself is boots.* Koʻylak va qoʻlqopni ular beradi.
+h Alison's details
+b Surname: {Meyer} = Harflab aytiladi: M-E-Y-E-R.
+b Experience: worked at the {reception} of a hotel = Avval oshxonada edi, keyin *they moved me to reception*.
+b Reference from: her hockey {coach} = Menejer Ispaniyaga koʻchib ketgan.
+b Interview: {Friday} at four = Payshanba kuni stomatologga boradi.
+
+@ L2 | Highfield Country Park
+v A en-NZ-MollyNeural
+i You will hear a guide talking to a group of visitors at a country park.
+A: Hello, everyone, and welcome to Highfield Country Park. I'm Rachel, one of the rangers here. I'll talk for just a few minutes, and then you're free to explore.
+A: People often think that this park has always been here, because it looks so natural. In fact, sixty years ago it was one of the ugliest places in the county. If you'd stood on this spot in nineteen sixty-five, you'd have been looking down into an enormous hole. Stone was dug here for building roads. When the company left, the hole slowly filled with rainwater, and that's our lake.
+A: For a long time nobody was allowed in, because the edges were dangerous. Then, in the nineteen eighties, the owners wanted to use the place for burying rubbish. It was the local school children who stopped it. They wrote more than four hundred letters to the newspaper, and in the end the council bought the land for one pound. One of those children, by the way, is now my boss.
+A: We're especially proud of the trees. There are about forty thousand of them, and every one was planted by hand. Visitors often ask whether we could cut some of them down to open up the views. We do cut a few each winter, but the reason is different. When trees stand too close together, no light reaches the ground, and then there are no flowers and no butterflies.
+A: Now, a few rules. Dogs are welcome, but please keep them on a lead near the lake between March and July, when the birds are nesting. You may swim, but only from the small beach, and only when there's a lifeguard on duty, which means weekends in summer. As for fires and barbecues, I'm afraid the answer is no, at any time of the year. We lost two hectares of young trees three summers ago because of somebody's sausages.
+A: If you'd like to do something more active, there's a guided walk at two o'clock. It's called the Night Walk, because it follows the route that badgers and foxes take after dark, but don't worry, we do it in the daytime. It takes ninety minutes, and it's quite steep in places, so I wouldn't recommend it for anyone with a pushchair.
+% 15-20
+A: Right, let me show you where everything is. If you look at the map, we're here at the visitor centre, at the bottom, just above the car park. The lake is right in front of us, to the north, and there's a path that goes all the way around it.
+A: Let me start with bicycles. If you'd like to hire one, you don't have to go far. Come out of the front door, turn left, and it's the small building beside the car park, just to the west of us. On the other side of us, to the right, is the rangers' office, but there's nothing to see there except me drinking coffee.
+A: For the picnic area, follow the path along the left-hand side of the lake. About halfway along, there are some tables right by the water. It's a lovely spot in the afternoon, when the sun comes round.
+A: If you carry on a few steps from there, you'll see a narrow wooden bridge that leads to the island. It's the only way onto it. The bird hut stands in the middle of the island, and if you sit quietly inside, you can watch the birds without disturbing them.
+A: Families usually ask me about the playground. You can't quite see it from here, but it's exactly opposite us, on the far side of the lake, right next to the path. You can walk round to it from either side. It takes about the same time.
+A: There are two more places I'd like to mention. On the eastern side of the lake, a small river flows out. Just at that point, where the water leaves the lake, stands the old mill. It's been restored, and on Sundays you can buy flour there.
+A: And finally, my own favourite, the walled garden. Cross the river by the mill, and continue north until you reach the top right-hand corner of the park. Don't confuse it with the wood in the opposite corner, on the left, where some of the paths are closed at the moment because of the storm last week.
+A: That's everything, I think. The gates are locked at eight this evening, so please make sure you're back at your cars by then. Have a wonderful day.
+? mc | Choose the correct letter, A, B or C.
+q What was on the site of the park in 1965? ; a natural lake ; +a place where stone was dug ; a place where rubbish was buried = *Stone was dug here for building roads.* Chiqindi koʻmish – keyingi reja edi, amalga oshmagan.
+q Who prevented the owners' plan in the 1980s? ; +children from the area ; a newspaper ; a building company = *It was the local school children who stopped it.*
+q Why are some trees cut down each winter? ; to improve the views ; to sell the wood ; +to let light reach the ground = *no light reaches the ground, and then there are no flowers*. Manzara – mehmonlarning fikri.
+q What is never allowed in the park? ; bringing a dog ; swimming in the lake ; +making a fire = *I'm afraid the answer is no, at any time of the year*
+? map | Label the map below. Write the correct letter, A–H, next to questions.
+m bog
+q bicycle hire = A | *turn left, and it's the small building beside the car park, just to the west of us*
+q picnic area = C | *along the left-hand side of the lake. About halfway along*
+q bird hut = D | *stands in the middle of the island*
+q playground = F | *exactly opposite us, on the far side of the lake*
+q old mill = G | *where the water leaves the lake, stands the old mill*
+q walled garden = H | *the top right-hand corner of the park*
+
+@ L3 | A field trip to the river Tarn
+v A en-GB-SoniaNeural
+v B en-AU-WilliamNeural
+v C en-GB-RyanNeural
+i You will hear two geography students, called Priya and Jack, talking to their tutor about a field trip.
+C: So, Priya, Jack, how did the field trip go? I heard that the weather wasn't very kind to you.
+A: It wasn't! It rained for the first two days. But we got everything we needed in the end.
+C: Good. Tell me why you picked the River Tarn. Most groups go to the coast.
+B: That was one of the reasons, actually. We'd read last year's reports, and seven out of ten were about the same beach. But the main thing was that there are records of the Tarn's water level going back to nineteen twenty. You can't find that for any other river in the area.
+A: I'd wanted to go somewhere warmer, to be honest, but Jack was right about the records.
+C: And what exactly did you measure?
+A: We chose five points along the river, from the hills down to the town. At each of them we measured how wide and how deep it was, and how fast the water was moving.
+C: How did you do the speed? With one of our electronic meters?
+B: That was the plan. We borrowed one from the department, but it stopped working on the first morning. I think water had got into it. So we used oranges.
+C: Oranges?
+B: Yes. You drop an orange into the water and time how long it takes to travel ten metres. They float just under the surface, so the wind doesn't push them, and you can see the colour from far away.
+A: And you can eat them afterwards.
+C: Excellent. That's how I was taught to do it, in fact. And did the results surprise you?
+A: One of them did. I'd always believed that rivers slow down when they reach flat land. It looks so fast and wild up in the hills. But in fact the water was moving faster near the town.
+B: It's because the river's deeper there, so less of the water touches the bottom. The stones up in the hills slow it down.
+C: That's right. It's one of the most common mistakes in first year essays, so do explain it carefully in your report.
+A: We also talked to people who live along the river, about the floods of two years ago. We'd prepared a questionnaire, but nobody wanted to fill it in, standing in the rain. When we put it away and just asked them to tell us what had happened, they talked for hours.
+C: That often happens. I hope you wrote it down.
+B: We recorded it, with their permission. One farmer showed us a line on his kitchen wall. The water had been above the table.
+% 26-30
+C: Let's think about the report, then. You've got a lot of material, and only three thousand words. How are you going to organise it?
+B: We thought we'd begin with a map, so that the reader can see the five points straight away.
+C: Yes, a map first is a good idea. Make it simple. Last year somebody gave me one with fourteen colours. And after that?
+A: After the map, the photographs. We took some really good ones at each point.
+C: Hmm. I'd be careful there. Photographs look nice, but they take up space. I'd put them all at the end, after the list of sources. Go straight on to the measurements, and show them in a table.
+A: A table, not a graph?
+C: A table first, so that I can check the numbers. You can add one graph later, when you compare your numbers with the old records.
+B: That's the part I'm looking forward to. We think the floods have become more frequent since the nineteen eighties, and we'd like to say why.
+C: Be careful with that word. What do you think the cause is?
+B: Well, everybody says it's climate change. But when we compared the dates, the big change came just after they'd cut down the forest in the upper valley. There were nine floods in the ten years after that, and only two in the ten years before.
+C: Now that's interesting. It isn't proof, of course, but it's a very good point for your discussion. Have you got evidence of when the forest was cut?
+A: Not yet. The man at the museum told us, but he wasn't sure of the exact year. We're going to write to the forestry department and ask.
+C: Good. Do it today, because they're never quick to answer. And the interviews? How will you use those?
+A: We'd like to choose three or four short quotations and put them in boxes next to the text. I think they make the numbers more human.
+C: I like that. Just don't use people's real names. Now, is there anything you need from me?
+B: Could we have a bit more time? The deadline's the ninth, and we've both got exams that week.
+C: I can give you until the sixteenth, but no later, because I have to hand in the marks before the holidays. And tell the department about that meter, please. Somebody else will want to borrow it.
+B: I'll do it straight after this. I suppose I'll have to pay for it.
+C: I doubt it. It was older than you are.
+? mc | Choose the correct letter, A, B or C.
+q What was the main reason for choosing the River Tarn? ; +There is a lot of old data about it. ; No other group had studied it. ; The weather there is usually warmer. = *the main thing was that there are records of the Tarn's water level going back to nineteen twenty*
+q Why did the students use oranges? ; They had forgotten to bring a meter. ; The tutor had told them to. ; +Their equipment had broken. = *it stopped working on the first morning*
+q What surprised Priya? ; The river was deeper in the hills. ; +The river was faster near the town. ; The river was cleaner than she had expected. = *in fact the water was moving faster near the town*
+q What happened with the questionnaire? ; People gave very short answers. ; The rain destroyed it. ; +The students stopped using it. = *When we put it away and just asked them to tell us what had happened, they talked for hours.*
+q What is the tutor's opinion about photographs in the report? ; They should be larger. ; +They should come at the end. ; There should be more of them. = *I'd put them all at the end, after the list of sources*
+? fill | Complete the notes below. Write ONE WORD ONLY for each answer.
+h Plan of the report
+b Start with a {map} which shows the five points. = *Yes, a map first is a good idea.*
+b Present the measurements in a {table}. = *A table first, so that I can check the numbers.* Grafik – keyinroq.
+b Possible cause of the floods: the loss of the {forest} = *just after they'd cut down the forest in the upper valley*
+b Put some quotations from the interviews in {boxes}. = *put them in boxes next to the text*
+b Do not include people's real {names}. = *Just don't use people's real names.*
+
+@ L4 | Skyscrapers made of wood
+v A en-US-GuyNeural
+i You will hear part of a lecture about tall buildings made of wood.
+A: Good afternoon, everybody. When I ask people to imagine the city of the future, they usually describe towers of glass and steel. Today I'd like to suggest that at least some of those towers may be made of one of the oldest building materials we have, and that's wood.
+A: Of course, building high with wood isn't new. In Japan there's a temple tower that has been standing for about thirteen hundred years, in a country full of earthquakes. But in most western cities, wood disappeared from the centre in the nineteenth century. The reason was simple. Cities such as Chicago had burned down, and new laws put a limit on the height of wooden buildings. In many countries these laws stayed the same for more than a hundred years.
+A: What changed the situation was a new product. In the nineteen nineties, companies in Austria and Germany were looking for a use for thin pieces of wood that nobody wanted to buy. They took these boards, laid them side by side, and then put the next layer on top in the opposite direction, so that the layers crossed each other. Then they fixed them together with glue and pressed them hard. The result was a panel that could be as long as a bus, and strong enough to be used as a wall or a floor. Engineers call it cross laminated timber, or C L T.
+A: What are the advantages? The first is weight. A panel of this kind weighs about a fifth of a concrete one of the same size. That means that the foundations can be smaller, and it means that you can build on ground that wouldn't support a heavy tower. In London there are wooden apartment blocks standing right above railway tunnels, for exactly this reason.
+A: The second advantage is speed. The panels are cut in a factory by computer, with the holes for doors and windows already in place. They arrive on the lorry in the right order, and a small team puts them together with screws. When an eighteen storey student residence was built in Vancouver, the wooden part of it went up in less than seventy days. The neighbours were delighted, by the way, because what people hate most about building sites is the noise, and here there was hardly any.
+A: The third advantage is the one that you'll read about in the newspapers. Making steel and cement produces enormous quantities of carbon dioxide. A tree does the opposite. It takes carbon out of the air as it grows, and if you turn the tree into a wall, the carbon stays locked inside that wall for as long as the building stands.
+% 36-40
+A: By now I'm sure that all of you want to ask me the same question. What about fire? It's a fair question. But think about what happens when you try to light a campfire. Small sticks burn at once, but a thick log is surprisingly difficult to light. When a big piece of wood does burn, the outside turns black and forms a layer of charcoal, and this layer protects the wood underneath. It burns slowly and, more importantly, at a speed that we can predict. Steel doesn't burn, but at a high temperature it suddenly becomes soft, and nobody can tell exactly when. So engineers simply make the wooden parts a few centimetres thicker than necessary.
+A: Water is, in my opinion, a more serious enemy. A wet panel may start to rot, and you may not notice it for years. During construction, the building has to be kept dry, and in a rainy climate that isn't easy or cheap. In some projects, sensors are now placed inside the walls to give a warning.
+A: Then there's the wind. Because a wooden tower's so light, it moves more than a concrete one. It isn't dangerous, but it can make people on the upper floors feel sick. In Norway, where an eighty-five metre tower was completed in twenty nineteen, the engineers found a rather simple answer. They made the top floors of concrete, just to add some weight.
+A: Finally, we have to ask where the wood comes from. If we cut down old forests to build green cities, we've gained nothing. The whole idea only makes sense if at least one new tree is planted for every tree that's used, and if the forest is managed carefully for decades.
+A: So will wood replace steel and concrete? I don't think so, and I don't think it should. The most interesting buildings today are mixtures, in which each material does what it's best at. In next week's seminar, I'll show you some drawings, and I'd like you to tell me which parts you'd make of wood, and why.
+? fill | Complete the notes below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.
+h Why wood came back
+b After fires in cities like Chicago, laws limited the {height} of wooden buildings. = *new laws put a limit on the height of wooden buildings*
+b In CLT, layers of wood are joined with {glue}. = *Then they fixed them together with glue and pressed them hard.*
+b A CLT panel has about a {fifth/one fifth} of the weight of concrete. = *weighs about a fifth of a concrete one*
+b Neighbours like wooden building sites because there is little {noise}. = *what people hate most about building sites is the noise*
+b Wood in a building keeps {carbon/the carbon} locked inside. = *the carbon stays locked inside that wall*
+h Problems and solutions
+b Fire: a layer of {charcoal} protects the wood underneath. = *forms a layer of charcoal, and this layer protects the wood underneath*
+b In great heat, steel can suddenly become {soft}. = *at a high temperature it suddenly becomes soft*
+b Water: {sensors} inside the walls can give a warning. = *sensors are now placed inside the walls*
+b Wind: in Norway the top floors were made of {concrete}. = *They made the top floors of concrete, just to add some weight.*
+b Supply: a new {tree} must be planted for each one that is used. = *at least one new tree is planted for every tree that's used*

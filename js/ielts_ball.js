@@ -155,6 +155,6 @@ async function ieSim(g) {
   }
   const dav = (Date.now() - t0) / 1000, u = ovozli ? await Yozgich.tugat() : null; if (!tirik()) return; let tal = null; const soz = A.reduce((a, x) => a + (x.m ? x.m.split(' ').length : 0), 0);
   if (balli && soz >= 5) { tal = await ieOqit(E, tirik, bos); if (!tirik()) return; }
-  IE.hol().g[g.id] = 1; gapSaqla(balli ? A.reduce((a, x) => a + x.sek, 0) : dav, balli ? soz : 0); saqla(); E.onclick = null;
+  IE.hol().g[g.id] = 1; gapSaqla(balli ? A.reduce((a, x) => a + x.sek, 0) : dav, balli ? soz : 0); bajar('ieg'); E.onclick = null;
   E.innerHTML = `<div class="yakun"><h2>Suhbat tugadi</h2><p>${vaqtS(dav)} davom etdi. Haqiqiy imtihon 11–14 daqiqa.</p></div>${A.length ? ieGapNatija(g, A, tal) : `${u ? `<section><h3>Yozuvingiz</h3><audio controls src="${u}"></audio><p class="izoh">Eshitib, uzoq pauza va takrorlangan soʻzlarni belgilang. Yozuv saqlanmaydi: sahifadan chiqsangiz oʻchadi.</p><a class="tug2" href="${u}" download="speaking-${g.id}">Yozuvni yuklab olish</a></section>` : ''}<section><h3>Oʻzingizni baholang</h3>${ieOz(g.id)}</section>`}<section><h3>Ikkinchi fikr: AI imtihon oluvchi</h3>${aiQadam('iegapai', g.id)}</section><a class="tug1" href="#/ielts/gap/${g.id}">Namuna javoblarni koʻrish</a>`; scrollTo(0, 0);
 }
