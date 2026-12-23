@@ -64,8 +64,12 @@
   }
   const egri = (x, N) => { if (x <= N[0][0]) return N[0][1]; for (let i = 1; i < N.length; i++) if (x <= N[i][0]) { const [a, b] = N[i - 1], [c, d] = N[i]; return b + (d - b) * (x - a) / (c - a); } return N.at(-1)[1]; };
   const yarim = x => Math.round(x * 2) / 2;
-  /** Umumiy ball yarimtaga, mezonlar butunga: yig'indisi umumiy ballga teng chiqadi (rasmiy qoida: 4 mezonning o'rtachasi) */
-  function taqsim(t, past = 0) { const n = t.length, um = cheg(yarim(t.reduce((a, x) => a + x, 0) / n), past, 9), s = Math.round(um * n), k = t.map(x => cheg(Math.floor(x), past, 9)); let q = s - k.reduce((a, x) => a + x, 0); const T = t.map((x, i) => [x, i]); while (q) { const y = T.filter(([, i]) => q > 0 ? k[i] < 9 : k[i] > past); if (!y.length) break; const [, i] = y.reduce((a, b) => (q > 0 ? b[0] - k[b[1]] > a[0] - k[a[1]] : b[0] - k[b[1]] < a[0] - k[a[1]]) ? b : a); k[i] += Math.sign(q); q -= Math.sign(q); } return { um, k }; }
+  /** Umumiy ball yarimtaga, har mezon o'z bahosiga eng yaqin butunga yaxlitlanadi; mezonlar o'rtachasi yaxlitlansa, umumiy ball chiqadi (6.25 → 6.5) */
+  function taqsim(t, past = 0) {
+    const n = t.length, um = cheg(yarim(t.reduce((a, x) => a + x, 0) / n), past, 9), k = t.map(x => cheg(Math.round(x), past, 9)), f = () => k.reduce((a, x) => a + x, 0) / n - um;
+    for (let q = 0; q < 8 && (f() > .24 || f() < -.26); q++) { const y = -Math.sign(f()); let e = -1; t.forEach((x, i) => { if (k[i] + y >= past && k[i] + y <= 9 && (e < 0 || (x - k[i]) * y > (t[e] - k[e]) * y)) e = i; }); if (e < 0) break; k[e] += y; }
+    return { um, k };
+  }
 
   /** WRITING. y: {tur:'t2'|'t1'|'gt', savol}, qoida: {tr, cc, lr, gr} – topshiriqqa xos jarimalar (manfiy son), chek: TR uchun yuqori chegara */
   function yoz(matn, y, D, J, qoida = {}) {
