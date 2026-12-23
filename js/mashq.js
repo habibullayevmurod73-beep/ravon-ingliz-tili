@@ -75,6 +75,7 @@ const Seans = {
     if (d.s === 'keyin') return this.keyingi(); if (d.s === 'tamom') return this.yop();
     if (d.s === 'xatoq') { const x = this.xatolar.slice(), nom = this.o.nom; this.yop(); setTimeout(() => Seans.och({ nom, savollar: x }), 80); return; }
     if (d.s === 'togri') { this.ozim(); return; }
+    if (d.s === 'shha') return this.natija(true, { ...this.sh, deyarli: true, sabab: [{ k: 'artikl', m: '' }], izoh: 'Namunani ham bir marta ovoz chiqarib ayting.' }); if (d.s === 'shyoq') return this.natija(false, this.sh);
     if (this.bosildi) return;
     if (d.j) { const i = +d.j, x = this.x, ok = i === x.t; $$('.var button').forEach(e => { if (+e.dataset.j === x.t) e.classList.add('ok'); else if (e === b) e.classList.add('no'); e.disabled = true; }); if (x.toliq) Ovoz.ayt(x.toliq, dId(x.n)); return this.natija(ok, { izoh: x.izoh, javob: x.v[i], togri: x.toliq || x.v[x.t], sabab: ok ? [] : [{ k: x.tur, m: '' }] }); }
     if (d.qo) { this.sana.push(+d.qo); Ovoz.toxta(); return this.plitChiz(); } if (d.ol) { this.sana.splice(+d.ol, 1); return this.plitChiz(); }
@@ -90,11 +91,11 @@ const Seans = {
     if (Nutq.r) return Nutq.toxta(); const x = this.x; b.classList.add('yoz'); $('span', b).textContent = 'Tinglayapman…'; $('.jonli').textContent = '';
     const r = await Nutq.tingla(t => { const j = $('.jonli'); if (j) j.textContent = t; }); if (this.x !== x || !this.faol) return; b.classList.remove('yoz'); $('span', b).textContent = 'Yana bir marta';
     if (r.xato) { $('.jonli').textContent = Nutq.sabab(r.xato); return; }
-    const n = TEKSHIR.nutq(r.matnlar, x.togri), f = Math.round(n.ball * 100); this.gu = (x._g = (x._g || 0) + 1);
+    const n = TEKSHIR.nutq(r.matnlar, x.togri), f = Math.round(n.ball * 100), t = f >= 90 || f >= 80 && !n.muhim.length; this.gu = (x._g = (x._g || 0) + 1);
     $('.jonli').innerHTML = `<div class="nut">${n.farq.filter(q => q.k !== '+').map(q => `<span class="${q.k === '=' ? 'ok' : 'no'}">${h(q.t)}</span>`).join(' ')}</div><small>Eshitildi: ${h(n.matn)} · ${f}%</small>`;
-    if (f >= 75) return this.natija(true, { izoh: f === 100 ? 'Talaffuzingiz aniq tushunildi.' : 'Tushunarli aytdingiz. Qizil soʻzlarni yana eshitib koʻring.', togri: x.togri });
+    if (t) return this.natija(true, { izoh: f === 100 ? 'Talaffuzingiz aniq tushunildi.' : 'Tushunarli aytdingiz. Qizil soʻzlarni yana eshitib koʻring.', togri: x.togri });
     if (x._g >= 3) return this.natija(false, { izoh: 'Qizil soʻzlarni sekin tinglab, alohida takrorlang. Keyin butun gapni ayting.', togri: x.togri, javob: n.matn, sabab: [{ k: 'soz', m: 'Bu soʻzlar tushunilmadi: ' + n.farq.filter(q => q.k === 'x' || q.k === '-').map(q => q.t).join(', ') }] });
-    $('.jonli').innerHTML += '<small>Qizil soʻzlarga eʼtibor berib, yana ayting.</small>';
+    $('.jonli').innerHTML += `<small>${n.muhim.length ? `«${h(n.muhim[0])}» eshitilmadi. Qisqa soʻzlar va oxirgi -s, -ed ham aytilishi kerak.` : 'Qizil soʻzlarga eʼtibor berib, yana ayting.'}</small>`;
   },
   async tezmik(b) {
     if (Nutq.r) return Nutq.toxta(); const x = this.x; b.classList.add('yoz'); $('span', b).textContent = 'Tinglayapman…';
@@ -112,9 +113,15 @@ const Seans = {
     else { j.x.add(a.t === 'e' ? a.k : k); [a.b, b].forEach(e => { e.classList.add('no'); setTimeout(() => e.classList.remove('no'), 450); }); signal(false); }
   },
   tek() {
-    const x = this.x, j = x.k === 'tuz' ? this.sana.map(i => this.plit[i]).join(' ') : $('#seans .maydon').value; const r = TEKSHIR.tekshir(j, x.togri, { uz: x.k === 'eshit' ? '' : x.uz, lugat: LUGAT, fel: FELLAR, qattiq: !!x.xatoGap });
+    const x = this.x, j = x.k === 'tuz' ? this.sana.map(i => this.plit[i]).join(' ') : $('#seans .maydon').value; const r = TEKSHIR.tekshir(j, x.togri, { uz: x.k === 'eshit' ? '' : x.uz, lugat: LUGAT, fel: FELLAR, qattiq: !!x.xatoGap, bor: w => !!Lugat.ol(w), erkin: x.k === 'yoz' && !this.o.imtihon ? m => ERKIN.tekshir(m, FELLAR) : null });
+    if (r.shubha) return this.shubha(j, r);
     $('#seans .maydon')?.setAttribute('readonly', ''); $('#seans .maydon')?.blur(); const yord = (x._y || 0) > 1;
     this.natija(r.ok, { ...r, javob: j, izoh: r.deyarli ? r.sabab[0].m : x.izoh ? x.izoh : '', togri: x.toliq || r.togri, fragment: x.k === 'bosh', yord }); Ovoz.ayt(x.toliq || x.togri, x.id || dId(x.n));
+  },
+  /** Xato topilmadi, lekin javob namunadan boshqa: foydalanuvchi o'zi solishtiradi */
+  shubha(j, r) {
+    this.bosildi = true; const x = this.x, F = $('#seans footer'); $('#seans .maydon')?.setAttribute('readonly', ''); $('#seans .maydon')?.blur(); this.sh = { ...r, javob: j, togri: r.togri }; Ovoz.ayt(x.togri, x.id || dId(x.n));
+    F.className = 'shub'; F.innerHTML = `<div class="nat"><h3>${ik('savol')} Boshqacha yozdingiz</h3><p>Gapingizda qoida xatosi topilmadi, lekin u namunadan farq qiladi. Maʼnosi bir xilmi?</p><div class="farq"><small>Sizniki</small><p>${h(j)}</p><small>Namuna</small><p><b>${h(r.togri)}</b> ${ovozT(x.togri, x.id || dId(x.n))}</p></div></div><div class="ikki"><button class="tug2" data-s="shyoq">Yoʻq, xato</button><button class="tug1" data-s="shha">Ha, maʼnosi bir xil</button></div>`;
   },
   natija(ok, r) {
     this.bosildi = true; const x = this.x, F = $('#seans footer'); signal(ok); this.r = r;

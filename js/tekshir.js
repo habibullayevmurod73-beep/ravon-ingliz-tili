@@ -31,13 +31,64 @@
     });
   }
   // Bir xil ma'noli so'zlar: tarjimada ikkalasi ham to'g'ri (birinchisi – umumiy ko'rinishi)
-  const SINONIM = [['big', 'large'], ['begin', 'start'], ['began', 'started'], ['shop', 'store'], ['film', 'movie'], ['ill', 'sick'], ['quickly', 'fast'], ['difficult', 'hard'], ['maybe', 'perhaps'], ['many', 'lots'], ['flat', 'apartment'], ['bike', 'bicycle'], ['photo', 'picture'], ['phone', 'telephone'], ['holiday', 'vacation'], ['autumn', 'fall'], ['autumn', 'fall'], ['like', 'enjoy'], ['repair', 'fix'], ['repaired', 'fixed'], ['speak', 'talk'], ['speaking', 'talking'], ['spoke', 'talked'], ['near', 'close'], ['buy', 'purchase'], ['finish', 'end'], ['finished', 'ended'], ['help', 'assist'], ['truck', 'lorry'], ['cinema', 'theater'], ['pupil', 'student'], ['physician', 'doctor'], ['everyone', 'everybody'], ['someone', 'somebody'], ['nobody', 'none'], ['also', 'too'], ['learn', 'study'], ['learning', 'studying'], ['job', 'work'], ['answer', 'reply'], ['small', 'little'], ['beautiful', 'pretty'], ['happy', 'glad'], ['kids', 'children'], ['kid', 'child'], ['listening', 'hearing'], ['shall', 'will'], ['town', 'city'], ['road', 'street'], ['rubbish', 'trash'], ['petrol', 'gas'], ['car', 'automobile']];
+  const SINONIM = [['big', 'large'], ['begin', 'start'], ['began', 'started'], ['shop', 'store'], ['film', 'movie'], ['ill', 'sick'], ['quickly', 'fast'], ['difficult', 'hard'], ['maybe', 'perhaps'], ['many', 'lots'], ['flat', 'apartment'], ['bike', 'bicycle'], ['photo', 'picture'], ['phone', 'telephone'], ['holiday', 'vacation'], ['autumn', 'fall'], ['outside', 'outdoors'], ['inside', 'indoors'], ['built', 'constructed'], ['clever', 'smart'], ['cheap', 'inexpensive'], ['maybe', 'possibly'], ['rich', 'wealthy'], ['angry', 'cross'], ['also', 'too'], ['important', 'essential'], ['parents', 'folks'], ['colleagues', 'coworkers'], ['noisy', 'loud'], ['silent', 'quiet'], ['received', 'got'], ['forbidden', 'prohibited'], ['correct', 'right'], ['incorrect', 'wrong'], ['email', 'letter'], ['message', 'text'], ['yard', 'garden'], ['lift', 'elevator'], ['underground', 'metro'], ['sofa', 'couch'], ['terrible', 'awful'], ['great', 'wonderful'], ['excellent', 'great'], ['ended', 'finished'], ['clothes', 'clothing'], ['sentence', 'phrase'], ['repair', 'fix'], ['repaired', 'fixed'], ['speak', 'talk'], ['speaking', 'talking'], ['spoke', 'talked'], ['buy', 'purchase'], ['finish', 'end'], ['finished', 'ended'], ['help', 'assist'], ['truck', 'lorry'], ['cinema', 'theater'], ['pupil', 'student'], ['physician', 'doctor'], ['everyone', 'everybody'], ['someone', 'somebody'], ['nobody', 'none'], ['also', 'too'], ['learn', 'study'], ['learning', 'studying'], ['job', 'work'], ['answer', 'reply'], ['small', 'little'], ['beautiful', 'pretty'], ['happy', 'glad'], ['kids', 'children'], ['kid', 'child'], ['listening', 'hearing'], ['shall', 'will'], ['town', 'city'], ['road', 'street'], ['rubbish', 'trash'], ['petrol', 'gas'], ['car', 'automobile']];
   const sinonim = (a, b) => SINONIM.some(([x, y]) => (x === a && y === b) || (x === b && y === a));
   const PAYT = /^(?:every (?:day|morning|evening|week|month|year)|yesterday|today|tomorrow|tonight|now|last (?:night|week|month|year|summer|sunday)|next (?:week|month|year|summer)|in the (?:morning|evening|afternoon)|at the moment|at the weekend|on (?:monday|tuesday|wednesday|thursday|friday|saturday|sunday))$/;
   /** Payt so'zi gap boshida ham, oxirida ham to'g'ri: bir xil tartibga keltiramiz */
   function paytSur(w) {
     for (const n of [3, 2, 1]) { if (w.length > n + 2 && PAYT.test(w.slice(0, n).join(' '))) return [...w.slice(n), ...w.slice(0, n)]; }
     return w;
+  }
+  /* ---------- Bir xil ma'noli iboralar: ikkala gap ham umumiy ko'rinishga keltiriladi ---------- */
+  const NEGIZ = v => v.replace(/ing$/, '').replace(/([bdgklmnprt])\1$/, '$1').replace(/e$/, '');
+  const KUNLAR = 'monday|tuesday|wednesday|thursday|friday|saturday|sunday';
+  const SORA = 'help|tell|give|open|close|show|say|repeat|speak|wait|bring|pass|explain|call|send|turn|switch|put|take|come|translate|write|do|lend|check|spell|hold|recommend|move|stop|let';
+  const IBORA = [
+    [/\bgonna\b/g, 'going to'], [/\bwanna\b/g, 'want to'], [/\bgotta\b/g, 'have to'], [/\b(mum|mama|mommy|mummy)\b/g, 'mother'], [/\b(grandma|granny)\b/g, 'grandmother'], [/\bgrandpa\b/g, 'grandfather'],
+    [/\b(phoned|telephoned|rang)\b/g, 'called'], [/\bgave (me|him|her|us|them|you|my [a-z]+) a call\b/g, 'called $1'], [/\bgive (me|him|her|us|them|you|my [a-z]+) a call\b/g, 'call $1'], [/\b(phone|telephone) (me|him|her|us|them|you)\b/g, 'call $2'],
+    [/\bswitch(ed|es|ing)? (on|off)\b/g, 'turn$1 $2'], [/\bswitch(ed|es|ing)? (the [a-z]+|it) (on|off)\b/g, 'turn$1 $3 $2'], [/\bturn(ed|s|es|ing)? (the [a-z]+|it) (on|off|down|up)\b/g, 'turn$1 $3 $2'], [/\bturnes\b/g, 'turns'], [/\b(pick|picked|put|take|took) (you|him|her|me|them|it|the [a-z]+) (up|on|off)\b/g, '$1 $3 $2'],
+    [/\btake care of\b/g, 'look after'], [/\btakes care of\b/g, 'looks after'], [/\btook care of\b/g, 'looked after'], [/\btaking care of\b/g, 'looking after'],
+    [/\beven though\b/g, 'although'], [/^though\b/g, 'although'], [/\bin spite of\b/g, 'despite'], [/\btill\b/g, 'until'], [/\bfor instance\b/g, 'for example'], [/\bin order to\b/g, 'to'], [/\bbeside\b/g, 'next to'], [/\bclose to\b/g, 'near'], [/\b(no one|none of us)\b/g, 'nobody'],
+    [new RegExp(`\\b(?:can|could|would|will) you (?=(?:${SORA})\\b)`, 'g'), 'could you '], [/\bwould you mind ([a-z]+)ing\b/g, 'could you $1'], [/\b(?:can|could|may) i (?=(?:have|come|ask|use|help|sit|go|open|take|speak|see|borrow|pay|get)\b)/g, 'could i '],
+    [/\b(?:in my view|in my opinion|from my point of view|to my mind|i believe|i suppose|i guess)\b/g, 'i think'], [/\b(?:honestly|frankly|to tell the truth|honestly speaking)\b/g, 'to be honest'],
+    [/\b(am|is|are) able to\b/g, 'can'], [/\b(was|were) able to\b/g, 'could'], [/\btwo times\b/g, 'twice'], [/\bone time\b/g, 'once'], [/\bone hundred\b/g, 'a hundred'], [/\bone thousand\b/g, 'a thousand'], [/\bone hour\b/g, 'an hour'], [/\bone (year|month|week|day|minute|second)\b/g, 'a $1'],
+    [/\bsince the morning\b/g, 'since morning'], [new RegExp(`\\b(?:on|every) (${KUNLAR})s?\\b`, 'g'), 'on $1'], [/\bin the (morning|evening|afternoon)s\b/g, 'in the $1'], [/\bevery (morning|evening|afternoon)\b/g, 'in the $1'], [/\b(?:at|on) weekends\b|\bon the weekend\b/g, 'at the weekend'], [/\btoday in the (morning|evening|afternoon)\b/g, 'this $1'], [/\btoday evening\b/g, 'this evening'],
+    [/\b(speak|speaks|speaking|spoke|spoken|talk|talks|talking|talked) in (english|russian|uzbek|korean|turkish|german)\b/g, (m, v, t) => ({ talk: 'speak', talks: 'speaks', talking: 'speaking', talked: 'spoke' }[v] || v) + ' ' + t], [/\b(eat|eats|ate|eating|get|gets) (breakfast|lunch|dinner)\b/g, (m, v, o) => ({ eat: 'have', eats: 'has', ate: 'had', eating: 'having', get: 'have', gets: 'has' })[v] + ' ' + o], [/\b(drink|have) (tea|coffee)\b/g, 'have $2'], [/\b(drinks|has) (tea|coffee)\b/g, 'has $2'],
+    [/\bwatched (this|that|the|a|it)\b/g, 'seen $1'], [/\bsaw (this|that|the|a) (film|movie|match|programme)\b/g, 'seen $1 $2'], [/\bsee (this|that|the|a) (film|movie|match|programme)\b/g, 'watch $1 $2'], [/\bmovie\b/g, 'film'], [/\bmovies\b/g, 'films'],
+    [/\b(?:at )?what time\b(?! is it\b| it is\b)/g, 'when'], [/\bwhat is the time\b/g, 'what time is it'], [/\bsince when\b/g, 'how long'], [/\bfor how long\b/g, 'how long'], [/\bin my place\b|\bif you were in my (?:place|shoes|position)\b|\bif you were i\b/g, 'if you were me'], [/\bwhere do you come from\b/g, 'where are you from'], [/\bi come from\b/g, 'i am from'], [/\bwhat is your (?:job|profession|occupation)\b/g, 'what do you do'], [/\bwhat do you do for a living\b/g, 'what do you do'],
+    [/\b(i|you|he|she|it|we|they|[a-z]+) (is|are|am) probably\b/g, '$1 must be'], [/\bprobably (i|you|he|she|it|we|they) (?:is|are|am)\b/g, '$1 must be'], [/\bmust be\b/g, 'must be'], [/\b(?:perhaps|maybe) (i|you|he|she|it|we|they) (?:is|are|am)\b/g, '$1 might be'], [/\b(?:perhaps|maybe) (i|you|he|she|it|we|they) will\b/g, '$1 might'], [/\bmay (be|not|come|go|rain|have|know|need)\b/g, 'might $1'],
+    [/\b(he|she|it) must(?! not| be)\b/g, '$1 has to'], [/\b(i|you|we|they|people) must(?! not| be)\b/g, '$1 have to'], [/(?<!\bnot )(?<!\bto )\b(?:has got to|has to|needs to)\b/g, 'hasto'], [/(?<!\bnot )(?<!\bto )(?<!\bdid )\b(?:have got to|have to|need to)\b/g, 'haveto'], [/\b(have|has) got\b/g, '$1'], [/\bmust not\b|\bnot allowed to\b/g, 'mustnot'], [/\b(?:do|does) not (?:have|need) to\b/g, 'neednot'], [/\bneed not\b/g, 'neednot'],
+    [/(?<!\bhow )(?<!\bso )(?<!\btoo )\b(?:a lot of|lots of|many|plenty of|a large number of|lots)\b/g, 'manyof'], [/\b(?:very much|a lot|so much)$/g, 'verymuch'], [/\bdo not have (?:any|a|an)\b/g, 'have no'], [/\bdoes not have (?:any|a|an)\b/g, 'has no'], [/\bdid not have (?:any|a|an)\b/g, 'had no'], [/\b(is|are|was|were) not (?:any|a|an)\b/g, '$1 no'], [/\b(?:around|approximately|roughly) (?=[a-z]+)/g, 'about '], [/\b(?:over) (?=(?:twenty|thirty|forty|fifty|a hundred|ten|five|two|three)\b)/g, 'more than '],
+    [/\b(man|woman|person|people|friend|friends|teacher|boy|girl|doctor|someone|everyone|somebody|colleague|brother|sister|student|students) (?:who|that)\b/g, '$1 that'], [/\b(film|films|book|books|house|car|phone|city|town|place|thing|things|job|company|machine|letter|story|shop|restaurant|song|money|food|country|language|word|words|programme) (?:which|that)\b/g, '$1 that'], [/\bthat (?=(?:i|you|he|she|we|they|it) )/g, ''], [/\bwhom\b/g, 'that'],
+    [/\b(?:came back|got back|went back)\b/g, 'returned'], [/\b(?:come back|get back|go back)\b/g, 'return'], [/\b(?:comes back|gets back|goes back)\b/g, 'returns'], [/\b(go|goes|went|going) by foot\b/g, '$1 on foot'], [/\bwalks? to\b/g, m => m.replace(/walk(s?) to/, (x, q) => (q ? 'goes' : 'go') + ' on foot to')], [/\bon foot (to (?:the )?[a-z]+)\b/g, '$1 on foot'], [/\b(have|has|had) fun\b/g, '$1 a good time'], [/\bgreat time\b/g, 'good time'],
+    [/\b(?:it )?(?:is|was) necessary to\b/g, 'haveto'], [/\b(stay|stayed|staying|stays) home\b/g, '$1 at home'], [/\b(have|has) been (living|working|studying|learning|teaching)\b/g, (m, h, v) => `${h} ${({ living: 'lived', working: 'worked', studying: 'studied', learning: 'studied', teaching: 'taught' })[v]}`], [/\b(have|has) learned\b/g, '$1 studied'], [/\bany more\b/g, 'anymore'], [/\b(i|you|we|they) no longer ([a-z]+)\b(.*)$/g, '$1 do not $2$3 anymore'], [/\b(he|she|it) no longer ([a-z]+?)(?:es|s)\b(.*)$/g, '$1 does not $2$3 anymore'], [/\bsorry (?:for ([a-z]+)ing|to ([a-z]+))\b/g, (m, a, b) => `sorry ~${NEGIZ(a || b)}`], [/\bpeople say(?: that)?\b/g, 'it is said'], [/\bit is said that\b/g, 'it is said'], [/\bhello|\bhey\b|\bhi\b/g, 'hello'], [/\bgood ?bye\b|\bbye bye\b|\bbye\b/g, 'goodbye'], [/\byeah\b|\byep\b/g, 'yes'], [/\bthanks a lot\b|\bthank you very much\b|\bthanks very much\b|\bmany thanks\b/g, 'thanksmuch'], [/\bthanks\b/g, 'thank you'],
+    [/\b(prefer|prefers) ([a-z]+) (?:rather than|over) ([a-z]+)\b/g, '$1 $2 to $3'], [/\bas well$/g, 'too'], [/\bright now\b|\bat the moment\b|\bat this moment\b|\bcurrently\b/g, 'now'], [/\b(?:nowadays|these days)\b/g, 'nowadays'], [/\beach\b/g, 'every'], [/\bevery one of\b/g, 'every of'], [/\bwill have to\b/g, 'will haveto'], [/\blike (?=(?:a|an)? ?(?:driver|teacher)\b)/g, 'like '], [/\bfinished working\b/g, 'finished work'], [/\bafter that\b|\bthen\b/g, 'then'], [/\bbig (?=(?:city|family|house|company|factory|problem))/g, 'large '], [/\ba few\b|\bseveral\b/g, 'some'], [/\ba bit\b/g, 'a little'], [/\bperhaps\b/g, 'maybe'], [/\bat (?=(?:the )?(?:market|bank|shop|supermarket)$)/g, 'in ']
+  ];
+  const BOSHLA = /\b(continue|continues|continued|start|starts|started|begin|begins|began|love|loves|hate|hates|like|likes|liked|prefer|prefers) (?:to ([a-z]+)|([a-z]{2,}ing))\b/g;
+  const PAYT2 = /^(?:every (?:day|week|month|year)|yesterday|today|tomorrow|tonight|now|nowadays|usually|sometimes|recently|finally|then|this (?:morning|evening|week|month|year|summer|afternoon)|last (?:night|week|month|year|summer|winter|[a-z]+day)|next (?:week|month|year|summer|[a-z]+day)|in (?:the )?(?:morning|evening|afternoon|summer|winter|spring|autumn|future|past)|at (?:night|the weekend|home|work|first|seven|eight|nine|ten|six|five)|on (?:monday|tuesday|wednesday|thursday|friday|saturday|sunday)|(?:some|two|three|four|five|six|seven|eight|nine|ten|an?) (?:minutes?|hours?|days?|weeks?|months?|years?) ago|in [a-z]+ (?:minutes|hours|days|weeks|months|years)|after (?:work|school|lunch|dinner|breakfast|that)|before (?:work|school|lunch|dinner|breakfast))$/;
+  function kanon(w, uz) {
+    let s = ' ' + w.join(' ') + ' '; s = s.trim();
+    for (const [a, b] of IBORA) s = s.replace(a, b);
+    s = s.replace(BOSHLA, (m, a, v, g, i, q) => /\b(would|do you)$/.test(q.slice(0, i).trim()) && /^like/.test(a) ? m : `${a} ~${NEGIZ(v || g)}`);
+    // «-moqchi»: want to / be going to / hozirgi davom zamoni; kelasi zamon: will / be going to
+    s = s.replace(/\b(am|is|are) going to (?!the\b|a\b|my\b|work$|school$|bed\b|england|london|[a-z]+ (?:and|with)$)([a-z]+)/g, (m, b, v) => /moqchi/i.test(uz) ? `istak ${v}` : `will ${v}`);
+    if (/moqchi/i.test(uz)) { s = s.replace(/\b(?:want|wants|plan|plans) to\b/g, 'istak'); if (/\b(next|tomorrow|tonight|on [a-z]+day|soon|this)\b/.test(s)) s = s.replace(/\b(?:am|is|are) ([a-z]{2,}ing)\b/g, (m, v) => `istak ~${NEGIZ(v)}`).replace(/\bistak (?!~)([a-z]+)/g, (m, v) => `istak ~${NEGIZ(v)}`); }
+    let q = s.split(' ').filter(Boolean);
+    const p = []; // o'rni erkin so'zlar oxiriga
+    q = q.filter(x => { if (x === 'please' || x === 'also' || x === 'usually' || x === 'sometimes') { p.push(x === 'also' ? 'too' : x); return false; } return true; });
+    if (q[q.length - 1] === 'too' && q.length > 2) { q.pop(); p.push('too'); }
+    for (let k = 0; k < 2; k++) for (const n of [4, 3, 2, 1]) if (q.length > n + 1 && PAYT2.test(q.slice(0, n).join(' '))) { p.push(q.splice(0, n).join(' ')); break; }
+    for (let k = 0; k < 2; k++) for (const n of [4, 3, 2, 1]) if (q.length > n + 1 && PAYT2.test(q.slice(-n).join(' '))) { p.push(q.splice(-n).join(' ')); break; }
+    const bir = o => SINONIM.reduce((r, [a, b]) => r === b ? a : r, o);
+    return q.map(bir).join(' ').replace(/^and /, '') + ' | ' + p.map(bir).sort().join(' | ');
+  }
+  const BOGLA = 'as soon as|when|if|although|because|before|after|while|until|unless|despite|as long as';
+  /** Bog'langan ikki bo'lak o'rni almashishi mumkin: When A, B = B when A */
+  function almashTartib(x) {
+    let m = x.match(new RegExp(`^((?:${BOGLA}|even though)\\b[^,]+), ([^,]+?)([.!?]?)$`, 'i'));
+    if (m) return [m[2] + ' ' + m[1][0].toLowerCase() + m[1].slice(1) + m[3]];
+    m = x.match(new RegExp(`^(.+?),? ((?:${BOGLA}|even though)\\b .+?)([.!]?)$`, 'i'));
+    return m && !/\?$/.test(x) && !/\b(know|ask|asked|wonder|sure|remember|tell|day|time|the year)$/i.test(m[1]) && m[1].split(' ').length > 1 ? [m[2] + ', ' + m[1] + m[3]] : [];
   }
   function lev(a, b) {
     const m = a.length, n = b.length; let p = Array.from({ length: n + 1 }, (_, i) => i);
@@ -115,6 +166,7 @@
     let v = (Array.isArray(togri) ? togri : [togri]).flatMap(x => x.split(' / '));
     const asl = v[0];
     if (q.uz && /(^|[\s"«])U(ning|ni|nga|lar)?\b/i.test(q.uz) && !/\((ayol|erkak)/i.test(q.uz)) v = v.concat(v.flatMap(almash));
+    if (q.uz && !q.qattiq) v = v.concat(v.flatMap(almashTartib));
     let eng = null;
     for (const x of new Set(v)) for (const d of ['would', 'had']) for (const z of ['is', 'has']) {
       const u = sozlar(javob, d, z), t = sozlar(x, d, z), m = moslash(u, t);
@@ -131,6 +183,7 @@
       if (paytSur(eng.u).join(' ') === paytSur(eng.t).join(' ')) return { ok: true, deyarli: true, farq: eng.farq, sabab: [{ k: 'artikl', m: 'Payt soʻzi gap boshida ham, oxirida ham kelishi mumkin.' }], togri: eng.togri };
       // tushirib qoldirsa bo'ladigan «that»
       if (xt.every(f => (f.k === '-' && f.t === 'that') || (f.k === '+' && f.u === 'that')) && eng.t.some(w => /^(think|thought|know|knew|said|say|hope|told|believe|sure|glad|sorry|afraid|person|man|film|book|thing)$/.test(w))) return { ok: true, deyarli: true, farq: eng.farq, sabab: [{ k: 'artikl', m: 'Bu yerda «that» ni qoʻysa ham, qoʻymasa ham boʻladi.' }], togri: eng.togri };
+      for (const x of new Set(v)) for (const d of ['would', 'had']) for (const z of ['is', 'has']) if (kanon(sozlar(javob, d, z), q.uz) === kanon(sozlar(x, d, z), q.uz)) return { ok: true, deyarli: true, farq: eng.farq, sabab: [{ k: 'artikl', m: 'Toʻgʻri! Buni shunday aytsa ham boʻladi. Darsdagi variantni ham koʻring.' }], togri: asl };
       const sn = xt.filter(f => f.k === 'x' && sinonim(f.u, f.t));
       if (sn.length && sn.length === xt.length) return { ok: true, deyarli: true, farq: eng.farq, sabab: [{ k: 'artikl', m: `Maʼnosi toʻgʻri. Darsdagi soʻz: «${sn[0].t}», siz «${sn[0].u}» yozdingiz.` }], togri: eng.togri };
     }
@@ -138,17 +191,36 @@
     const sabab = uzoq ? [{ k: 'soz', m: 'Javobingiz namunadan ancha farq qiladi. Namunani tinglab, ovoz chiqarib takrorlang.' }] : sabablar(eng.farq, eng.u, eng.t, q.lugat, q.fel);
     const xato = eng.farq.filter(f => f.k !== '=');
     const deyarli = !q.qattiq && xato.length === 1 && xato[0].k === 'x' && xato[0].t.length >= 4 && lev(xato[0].u, xato[0].t) === 1 && sabab.length > 0 && sabab.every(s => s.k === 'imlo');
-    return { ok: deyarli, deyarli, farq: eng.farq, sabab, togri: eng.togri, narx: eng.narx, uzoq };
+    const shubha = !deyarli && !!q.uz && !q.qattiq && !!q.erkin && shubhali(javob, eng, sabab, q);
+    return { ok: deyarli, deyarli, shubha, farq: eng.farq, sabab, togri: eng.togri, narx: eng.narx, uzoq };
+  }
+  /** Javob namunadan boshqa, ammo unda xato ham ko'rinmaydi: hukmni foydalanuvchining o'zi chiqaradi */
+  const YORDAMCHI = new Set([...BE, ...YORDAM, ...ART, ...PRED, ...OLM, 'not', 'and', 'but', 'that', 'this', 'so', 'very', 'there', 'or', 'if', 'as', 'than']);
+  function shubhali(javob, eng, sabab, q) {
+    const u = eng.u, t = eng.t; if (u.length < 3 || t.length < 3) return false;
+    if (u.some(w => /[a-z]{3}/.test(w) && q.lugat && !q.lugat.has(w) && !(q.bor && q.bor(w)))) return false;
+    const xt = eng.farq.filter(f => f.k !== '='), ma = xt.filter(f => (f.t && !YORDAMCHI.has(f.t)) || (f.u && !YORDAMCHI.has(f.u)));
+    if (ma.length < 1 || xt.some(f => f.k === 'x' && f.u.slice(0, 3) === f.t.slice(0, 3) && !YORDAMCHI.has(f.t))) return false;
+    if ((u.includes('not')) !== (t.includes('not')) || sabab.some(x => /^(imlo|tartib|s|zamon|olmosh)$/.test(x.k))) return false;
+    const mt = t.filter(w => !YORDAMCHI.has(w)), mos = mt.filter(w => u.includes(w) || u.some(x => sinonim(x, w))).length;
+    return mos >= 1 && mos / mt.length >= .34 && !q.erkin(javob).xatolar.length;
   }
   /** Og'zaki nutq: qancha so'z to'g'ri aytilgan */
+  // Yozuvda farq qilib, talaffuzi bir xil so'zlar xato hisoblanmaydi
+  const OMO = 'to too two|there their|your youre|its it|for four|by buy bye|see sea|right write|here hear|no know|son sun|one won|eight ate|weak week|meet meat|our hour|new knew|be bee|i eye|mail male|whole hole|wait weight|read red|wear where|through threw|peace piece|which witch|would wood|flour flower|rode road|sale sail|break brake|nose knows|past passed|made maid|then than'.split('|').map(x => x.split(' '));
+  const omofon = (a, b) => OMO.some(o => o.includes(a) && o.includes(b));
+  /** ball – so'zlar ulushi; muhim – tushib qolgan yoki o'zgargan grammatik shakllar */
   function nutq(eshitilgan, togri) {
     let eng = null;
-    for (const e of [].concat(eshitilgan)) for (const d of ['would', 'had']) for (const z of ['is', 'has']) {
-      const u = sozlar(e, d, z), t = sozlar(togri, d, z), m = moslash(u, t), b = m.farq.filter(f => f.k === '=').length / Math.max(t.length, 1);
-      if (!eng || b > eng.ball) eng = { ball: b, farq: m.farq, matn: e };
+    for (const e of [].concat(eshitilgan)) for (const x of String(togri).split(' / ')) for (const d of ['would', 'had']) for (const z of ['is', 'has']) {
+      const u = sozlar(e, d, z), t = sozlar(x, d, z), m = moslash(u, t);
+      const farq = m.farq.map(f => f.k === 'x' && omofon(f.u, f.t) ? { k: '=', u: f.t, t: f.t } : f), teng = farq.filter(f => f.k === '=').length, ort = farq.filter(f => f.k === '+').length;
+      const b = Math.max(0, teng - ort * .5) / Math.max(t.length, 1);
+      const muhim = farq.filter(f => f.t && f.k !== '=' && (BE.includes(f.t) || YORDAM.includes(f.t) || f.t === 'not' || f.t === 'to' || (f.k === 'x' && f.u !== f.t && (f.u.startsWith(f.t.slice(0, -1)) || f.t.startsWith(f.u)) && /(s|ed|d|ing|t|n)$/.test(f.t.length > f.u.length ? f.t : f.u)))).map(f => f.t);
+      if (!eng || b > eng.ball) eng = { ball: b, farq, matn: e, muhim };
     }
-    return eng || { ball: 0, farq: [], matn: '' };
+    return eng || { ball: 0, farq: [], matn: '', muhim: [] };
   }
-  const api = { tekshir, nutq, sozlar, lev };
+  const api = { tekshir, nutq, sozlar, lev, kanon };
   if (typeof module !== 'undefined') module.exports = api; else root.TEKSHIR = api;
 })(this);
