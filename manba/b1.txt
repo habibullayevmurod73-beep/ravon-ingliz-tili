@@ -1,0 +1,502 @@
+@ 29 | Work and career | Ish: ikki zamonni farqlash
+~ Ish tajribangiz haqida suhbatda erkin gapirasiz va ikki o'tgan zamonni adashtirmaysiz.
+w company=kompaniya|🏢; salary=maosh|💰; manager=rahbar, menejer; employee=xodim; skill=ko'nikma; interview=suhbat (ishga); apply for=ariza topshirmoq; hire=ishga olmoq; quit=ishdan ketmoq; responsible for=javobgar; career=kasbiy yo'l; achieve=erishmoq
+G Present Perfect yoki Past Simple?
+p Savol bitta: vaqt tugaganmi yoki hozir bilan bog'liqmi? Tugagan vaqt bo'lsa *past simple*, hozir bilan bog'liq bo'lsa *present perfect*.
+f yesterday, in 2020, ago → Past Simple | ever, never, since, so far → Present Perfect
+x I worked there in 2020. = Men 2020-yilda u yerda ishlaganman (endi emas).
+x I have worked here since 2020. = Men 2020-yildan beri shu yerda ishlayman (hali ham).
+p Suhbat ko'pincha umumiy tajriba bilan boshlanib, tafsilotga o'tganda *past simple* ga aylanadi.
+x Have you ever managed a team? = Hech jamoani boshqarganmisiz?
+x Yes, I managed ten people in my last job. = Ha, oldingi ishimda o'n kishini boshqarganman.
+p *this week*, *today* hali tugamagan vaqt, shuning uchun *present perfect* mos.
+x I have had three meetings today. = Bugun uchta yig'ilishim bo'ldi.
+e I have started this job last year. > I started this job last year. = *last year* tugagan vaqt.
+e I am working here since 2020. > I have worked here since 2020. = *since* bilan *have* kerak.
+d A: Thank you for coming. Tell me about yourself. = Kelganingiz uchun rahmat. O'zingiz haqingizda gapirib bering.
+d B: I'm an engineer. I've worked in this field for six years. = Men muhandisman. Bu sohada olti yildan beri ishlayman.
+d A: Why did you leave your last job? = Oldingi ishingizdan nega ketdingiz?
+d B: The company closed its office last year. = Kompaniya o'tgan yili ofisini yopdi.
+d A: Have you ever managed people? = Odamlarni boshqarganmisiz?
+d B: Yes, I was responsible for a team of five. = Ha, besh kishilik jamoaga javobgar edim.
+d A: What is your biggest achievement? = Eng katta yutug'ingiz nima?
+d B: I have saved the company a lot of money. = Kompaniyaga ko'p pul tejab berganman.
+s I {have} worked here for six years. = Men bu yerda olti yildan beri ishlayman.
+s She {left} her job last month. = U o'tgan oy ishidan ketdi.
+s He is {responsible} for the project. = U loyihaga javobgar.
+s I applied {for} this job yesterday. = Men kecha bu ishga ariza topshirdim.
+s The company {hired} ten people last year. = Kompaniya o'tgan yili o'n kishini ishga oldi.
+s We have {achieved} a lot this year. = Biz bu yil ko'p narsaga erishdik.
+s When {did} you start your career? = Kasbiy yo'lingizni qachon boshlagansiz?
+s My salary {has} not changed since 2022. = Maoshim 2022-yildan beri o'zgarmagan.
+t Kamola has always loved computers. She studied economics at university, but she never enjoyed it. In 2019 she took a free online course in programming. For a year she worked in a bank during the day and studied at night. In 2020 she applied for thirty jobs and got twenty-nine negative answers. The last company said yes. She has worked there since then and has already become a team leader. "I have made many mistakes," she says, "but I have never stopped."
+c What did Kamola study at university? ; Programming ; +Economics ; Banking = She studied economics at university.
+c How many companies said yes in 2020? ; +One ; Twenty-nine ; Thirty = The last company said yes.
+c What is her job now? ; A bank worker ; A teacher ; +A team leader = She has already become a team leader.
+q I ___ my boss two hours ago. ; have seen ; +saw ; see = two hours ago – Past Simple.
+q We ___ three new people so far this year. ; hired ; +have hired ; hire = so far – Present Perfect.
+q She's responsible ___ marketing. ; of ; +for ; to = responsible for.
+q He ___ for this company since May. ; works ; worked ; +has worked = since – Present Perfect.
+q "Ariza topshirmoq" – apply ___ a job ; to ; at ; +for = apply for a job.
+
+@ 30 | I've been waiting! | Qachondan beri qilyapsiz?
+~ Ma'lum vaqtdan beri davom etayotgan harakat haqida gapirasiz.
+w all day=kun bo'yi; recently=yaqinda, so'nggi paytda; practise=mashq qilmoq; improve=yaxshilamoq|📈; exhausted=holdan toygan; progress=o'sish, yutuq; get better=yaxshilanmoq; online=onlayn|🌐; hour=soat; paint=bo'yamoq|🎨; dust=chang; search=qidirmoq|🔎
+G Present Perfect Continuous
+p Harakat o'tmishda boshlanib, hozir ham davom etyapti va biz uning davomiyligini ta'kidlaymiz. Shunda *have been* va *ing* ishlatamiz.
+f have / has + been + fe'l + ing
+x I have been waiting for an hour. = Men bir soatdan beri kutyapman.
+x She has been studying English since March. = U martdan beri ingliz tilini o'rganyapti.
+p Hozirgina tugagan, lekin izi qolgan harakat uchun ham mos.
+x You're wet! Have you been swimming? = Ho'l bo'libsiz! Suzdingizmi?
+p Farqni ko'ring. Natija muhim bo'lsa oddiy *perfect*, jarayon muhim bo'lsa davomli.
+x I have written three emails. = Uchta xat yozdim (natija).
+x I have been writing emails all day. = Kun bo'yi xat yozyapman (jarayon).
+p Bilmoq, yoqtirmoq kabi holat fe'llari bu yerda ham *ing* olmaydi.
+x I have known her for years. = Uni ko'p yillardan beri bilaman.
+e I am waiting since two o'clock. > I have been waiting since two o'clock. = Beri bo'lsa *have been waiting*.
+e I have been knowing him for years. > I have known him for years. = *know* holat fe'li.
+d A: Sorry I'm late! Have you been waiting long? = Kechikkanim uchun uzr! Ko'p kutdingizmi?
+d B: I've been standing here for forty minutes! = Qirq daqiqadan beri shu yerda turibman!
+d A: I'm so sorry. The traffic was terrible. = Juda uzr. Tirbandlik dahshat edi.
+d B: You look tired. What have you been doing? = Charchagan ko'rinasiz. Nima qilayotgan edingiz?
+d A: I've been painting my flat all day. = Kun bo'yi kvartiramni bo'yadim.
+d B: That's why there's paint on your nose! = Shuning uchun burningizda bo'yoq bor ekan!
+s I have been {waiting} for an hour. = Men bir soatdan beri kutyapman.
+s She has {been} working all day. = U kun bo'yi ishlayapti.
+s How long have you been {learning} English? = Qachondan beri ingliz tilini o'rganyapsiz?
+s It has been {raining} since morning. = Ertalabdan beri yomg'ir yog'yapti.
+s We {have} been looking for a flat. = Biz kvartira qidiryapmiz.
+s He has been {practising} every day. = U har kuni mashq qilyapti.
+s My English is {getting} better. = Ingliz tilim yaxshilanyapti.
+s I have {known} her for years. = Men uni ko'p yillardan beri bilaman.
+t I have been learning English for eight months. At first I only studied grammar, and I couldn't say a word. Then a friend gave me some advice: speak every day, even to yourself. So I have been talking to my mirror every morning! I have also been listening to podcasts on the bus. I have learned about a thousand words, and last week I spoke to a tourist for ten minutes. My heart was beating fast, but she understood everything.
+c What was the problem at first? ; Too many words ; +He couldn't speak. ; He had no books. = I couldn't say a word.
+c What advice did the friend give? ; Study more grammar ; Travel abroad ; +Speak every day = Speak every day, even to yourself.
+q They ___ been working since 6. ; has ; +have ; are = they have been.
+q How long ___ you been living here? ; are ; did ; +have = have you been living.
+q I ___ five pages. (natija) ; have been reading ; +have read ; am reading = Son/natija – oddiy perfect.
+q Your eyes are red. ___ crying? ; Did you ; Are you been ; +Have you been = Izi qolgan harakat: Have you been crying?
+q She has ___ a car since 2010. ; been having ; +had ; have = have (ega bo'lmoq) – holat fe'li.
+
+@ 31 | If it rains | Shart gaplar: real
+~ Real shart va uning natijasi haqida gapirasiz, muzokara qilasiz.
+w if=agar; unless=agar ... -masa; as soon as=-shi bilanoq; until=-guncha; offer=taklif; agree=rozi bo'lmoq|🤝; result=natija; cancel=bekor qilmoq|❌; heat=qizdirmoq|🔥; ice=muz|🧊; environment=atrof-muhit|🌱; waste=isrof qilmoq
+G Zero va First Conditional
+p Har doim to'g'ri bo'lgan qonuniyat uchun ikkala qismda ham oddiy hozirgi zamon. Bu *zero conditional*.
+f If + hozirgi zamon, hozirgi zamon
+x If you heat ice, it melts. = Muzni qizdirsangiz, eriydi.
+p Kelajakdagi real imkoniyat uchun *first conditional*. Shart qismida hozirgi zamon, natijada *will*.
+f If + hozirgi zamon, will + fe'l
+x If it rains, we will stay at home. = Yomg'ir yog'sa, uyda qolamiz.
+x If you don't hurry, you'll miss the train. = Shoshilmasangiz, poyezdga kechikasiz.
+p Eng muhim qoida: *if* dan keyin *will* qo'yilmaydi. *when*, *until*, *as soon as* bilan ham xuddi shunday.
+x I'll call you when I arrive. = Yetib borganimda qo'ng'iroq qilaman.
+p *unless* o'zi inkor ma'nosini beradi.
+x I won't go unless you come with me. = Men bilan bormasangiz, bormayman.
+e If it will rain, we will stay. > If it rains, we will stay. = *if* dan keyin *will* bo'lmaydi.
+e When I will come, I will call. > When I come, I will call. = *when* dan keyin ham hozirgi zamon.
+e Unless you don't study, you'll fail. > Unless you study, you'll fail. = *unless* o'zi inkor.
+d A: If we order a hundred, will you give us a discount? = Yuzta buyurtma qilsak, chegirma berasizmi?
+d B: If you order a hundred, I'll give you ten percent. = Yuzta buyurtma qilsangiz, o'n foiz beraman.
+d A: And if we pay today? = Bugun to'lasak-chi?
+d B: If you pay today, delivery will be free. = Bugun to'lasangiz, yetkazish bepul bo'ladi.
+d A: That sounds good. When will it arrive? = Yaxshi. Qachon yetib keladi?
+d B: As soon as we get the money, we'll send it. = Pulni olishimiz bilan jo'natamiz.
+s If it {rains}, we will stay at home. = Yomg'ir yog'sa, uyda qolamiz.
+s If you {study} every day, you will speak well. = Har kuni o'qisangiz, yaxshi gapirasiz.
+s I will call you when I {arrive}. = Yetib borganimda sizga qo'ng'iroq qilaman.
+s If you heat ice, it {melts}. = Muzni qizdirsangiz, u eriydi.
+s She won't come {unless} you invite her. = Taklif qilmasangiz, u kelmaydi.
+s Wait here {until} I come back. = Men qaytguncha shu yerda kuting.
+s If they {agree}, we will start tomorrow. = Ular rozi bo'lsa, ertaga boshlaymiz.
+s What {will} you do if they cancel the trip? = Sayohatni bekor qilishsa, nima qilasiz?
+t Our planet is getting warmer. If the ice in the north melts, the sea will rise and many cities will be under water. But small actions can help. If you turn off one lamp, you save a little energy. If a million people do it, the result will be huge. If we use less plastic, the rivers will be cleaner. Some people say, "One person can't change anything." But unless each of us starts today, nothing will change tomorrow.
+c What will happen if the ice melts? ; Winters will be longer. ; +The sea will rise. ; Rivers will be cleaner. = The sea will rise and many cities will be under water.
+c What is the main idea? ; One person can't help. ; +Everyone should start with small actions. ; We need more lamps. = Unless each of us starts today, nothing will change.
+q If she ___, I'll tell her. ; will call ; +calls ; called = if + hozirgi zamon.
+q If you mix blue and yellow, you ___ green. ; will getting ; got ; +get = Doimiy haqiqat – zero conditional.
+q I'll wait until you ___ ready. ; will be ; +are ; were = until dan keyin will yo'q.
+q You'll be late ___ you leave now. ; if ; +unless ; when = Hozir ketmasangiz: unless.
+q We ___ go if it's too expensive. ; +won't ; don't ; wouldn't = Natijada will/won't.
+
+@ 32 | If I were rich | Shart gaplar: xayoliy
+~ Xayoliy vaziyatlar va maslahat haqida gapirasiz.
+w rich=boy; poor=kambag'al; win=yutmoq|🏆; lottery=lotereya; dream=orzu|💭; imagine=tasavvur qilmoq; president=prezident; own=o'zining, egalik qilmoq; lend=qarz bermoq; borrow=qarz olmoq; truth=haqiqat; honest=halol, rostgo'y
+G Second Conditional
+p Hozir yoki kelajakda real bo'lmagan, xayoliy vaziyat uchun *second conditional*. Shart qismida o'tgan zamon, natijada *would*.
+f If + o'tgan zamon, would + fe'l
+x If I had a million dollars, I would travel. = Bir million dollarim bo'lsa edi, sayohat qilardim.
+x If she knew, she would tell us. = Bilganida, bizga aytardi.
+p Shakl o'tgan zamon, lekin ma'no hozir haqida. *to be* uchun hamma shaxsda *were* ishlatish to'g'ri hisoblanadi.
+x If I were you, I would accept it. = Sizning o'rningizda bo'lsam, qabul qilardim.
+p Oxirgi gap maslahat berishning eng chiroyli usuli.
+p Real imkoniyat bilan taqqoslang.
+f If I win, I'll buy… – balki yutaman | If I won, I would buy… – shunchaki xayol
+x What would you do if you won the lottery? = Lotereya yutsangiz nima qilardingiz?
+e If I would have money, I would buy it. > If I had money, I would buy it. = *if* qismida *would* bo'lmaydi.
+e If I was you, I will go. > If I were you, I would go. = Xayoliy maslahat: *were* va *would*.
+d A: What would you do if you won the lottery? = Lotereya yutsangiz nima qilardingiz?
+d B: I'd buy my parents a house. = Ota-onamga uy olib berardim.
+d A: Would you stop working? = Ishlashni to'xtatarmidingiz?
+d B: No, I'd open my own business. And you? = Yo'q, o'z biznesimni ochardim. Siz-chi?
+d A: If I had enough money, I'd travel around the world. = Yetarli pulim bo'lsa, dunyo bo'ylab sayohat qilardim.
+d B: If I were you, I'd start with Japan. = Sizning o'rningizda bo'lsam, Yaponiyadan boshlardim.
+s If I {had} more time, I would read more. = Ko'proq vaqtim bo'lsa, ko'proq o'qirdim.
+s If I {were} you, I would tell the truth. = Sizning o'rningizda bo'lsam, haqiqatni aytardim.
+s What {would} you do in my place? = Mening o'rnimda nima qilardingiz?
+s She would help if you {asked} her. = So'rasangiz, u yordam berardi.
+s We {wouldn't} live here if we were rich. = Boy bo'lganimizda bu yerda yashamas edik.
+s If he {knew} the answer, he would tell us. = Javobni bilganida, bizga aytardi.
+s Can I {borrow} your pen? = Ruchkangizni olib tursam maylimi?
+s {Would} you lend me some money? = Menga ozgina qarz berib turasizmi?
+t Imagine you found a bag with ten thousand dollars in the street. What would you do? We asked five people. Two said they would call the police immediately. "If I kept it, I wouldn't sleep at night," said one woman. A student said he would wait for an hour and look for the owner. One man smiled and said, "I would keep it if nobody saw me." The last person, a taxi driver, didn't need to imagine. He found such a bag last year and gave it back.
+c Why wouldn't the woman keep the money? ; She is rich. ; +She would feel bad. ; She is a police officer. = "If I kept it, I wouldn't sleep at night."
+c What is special about the taxi driver? ; He kept the money. ; +It really happened to him. ; He lost a bag. = He found such a bag last year and gave it back.
+q If I ___ a car, I'd drive to work. ; have ; +had ; would have = Xayoliy: if + past.
+q If he were here, he ___ help. ; will ; +would ; can = Natijada would.
+q If I ___ you, I'd take it. ; am ; would be ; +were = If I were you.
+q "Lend" va "borrow": Can you ___ me ten dollars? ; borrow ; +lend ; take = lend – qarz bermoq, borrow – qarz olmoq.
+q What would happen if we ___ no water? ; +had ; have ; would have = if + past.
+
+@ 33 | The man who helped me | Aniqlovchi gaplar
+~ Odam, narsa va joylarni bitta gapda aniq tasvirlaysiz.
+w who=qaysiki (odam); which=qaysiki (narsa); that=qaysiki; whose=kimningki; where=qayerdaki; person=odam; tool=asbob|🔧; machine=mashina, uskuna|⚙️; describe=tasvirlamoq; invent=ixtiro qilmoq|💡; useful=foydali; kind=mehribon, tur
+G Who, which, that, whose, where
+p O'zbekchada aniqlovchi otdan oldin turadi: menga yordam bergan odam. Inglizchada esa otdan keyin keladi.
+f odam + who / that | narsa + which / that | joy + where | kimniki + whose
+x The man who helped me is a doctor. = Menga yordam bergan odam shifokor.
+x This is the phone that I bought. = Bu men sotib olgan telefon.
+x This is the house where I was born. = Bu men tug'ilgan uy.
+x I know a girl whose father is a pilot. = Otasi uchuvchi bo'lgan qizni taniyman.
+p Agar *who* yoki *that* dan keyin boshqa ega kelsa, uni tushirib qoldirish mumkin.
+x The film (that) we saw was great. = Biz ko'rgan kino zo'r edi.
+p Qo'shimcha ma'lumot vergul bilan ajratiladi va u yerda *that* ishlatilmaydi.
+x My brother, who lives in Moscow, is an engineer. = Moskvada yashaydigan akam muhandis.
+e The man which called me… > The man who called me… = Odam uchun *who*.
+e This is the book that I bought it. > This is the book that I bought. = *it* ortiqcha, chunki *that* uning o'rnida.
+e I helped man lives here. > I helped the man who lives here. = *who* tushib qolgan.
+d A: Who is that woman? = Ana u ayol kim?
+d B: Which one? = Qaysi biri?
+d A: The one who is standing near the window. = Deraza yonida turgani.
+d B: That's Dr Karimova. She's the scientist whose book I gave you. = U doktor Karimova. Kitobini sizga bergan olima.
+d A: The book that won a prize? = Mukofot olgan kitobmi?
+d B: Exactly! Come, I'll introduce you. = Xuddi o'zi! Keling, tanishtiraman.
+s The man {who} called you is my boss. = Sizga qo'ng'iroq qilgan odam mening rahbarim.
+s This is the house {where} I was born. = Bu men tug'ilgan uy.
+s I lost the book {that} you gave me. = Siz bergan kitobni yo'qotib qo'ydim.
+s She is the woman {whose} son won the game. = U o'g'li o'yinda yutgan ayol.
+s This is a machine {which} makes paper. = Bu qog'oz ishlab chiqaradigan uskuna.
+s People {who} read a lot write well. = Ko'p o'qiydigan odamlar yaxshi yozadi.
+s The restaurant {where} we met is closed. = Biz uchrashgan restoran yopilgan.
+s Can you {describe} the person you saw? = Ko'rgan odamingizni tasvirlab bera olasizmi?
+t Have you ever thought about the people who invented everyday things? The zip, which we use every day, was invented by an engineer who was tired of long boots with many buttons. The microwave was discovered by a man whose chocolate melted in his pocket near a machine. And sticky notes come from a glue that was too weak. The scientist who made it wanted a strong glue! Sometimes a mistake that looks useless becomes a great idea.
+c How was the microwave discovered? ; By planning ; +Because some chocolate melted ; By a cook = A man whose chocolate melted in his pocket near a machine.
+c What kind of glue did the scientist want? ; +Strong ; Weak ; Sweet = The scientist who made it wanted a strong glue.
+q The boy ___ broke the window ran away. ; which ; +who ; whose = Odam: who.
+q This is the city ___ I grew up. ; which ; that ; +where = Joy: where.
+q That's the girl ___ brother is famous. ; who ; +whose ; which = Kimningki: whose.
+q The car ___ he drives is old. ; who ; where ; +that = Narsa: that/which.
+q Qaysi gap to'g'ri? ; The film that I saw it was good. ; +The film I saw was good. ; The film who I saw was good. = that tushishi mumkin, it ortiqcha.
+
+@ 34 | It was made in… | Majhul nisbat
+~ Narsa qanday yasalgani, qurilgani va ishlashi haqida gapirasiz.
+w produce=ishlab chiqarmoq|🏭; paper=qog'oz|📄; wood=yog'och|🪵; glass=shisha|🥛; gold=oltin; design=loyihalamoq, dizayn|📐; deliver=yetkazib bermoq|🚚; destroy=vayron qilmoq; discover=kashf qilmoq; century=asr; by=tomonidan; material=xomashyo, material
+G Passive: is made, was built
+p Harakatni kim bajargani muhim bo'lmasa yoki noma'lum bo'lsa, majhul nisbat ishlatamiz. *to be* va fe'lning uchinchi shakli.
+f hozir: am / is / are + V3 | o'tgan: was / were + V3 | kelasi: will be + V3
+x Paper is made from wood. = Qog'oz yog'ochdan yasaladi.
+x The Registan was built in the 15th century. = Registon o'n beshinchi asrda qurilgan.
+x Your order will be delivered tomorrow. = Buyurtmangiz ertaga yetkaziladi.
+p Kim tomonidan ekanini *by* bilan aytamiz.
+x The telephone was invented by Bell. = Telefon Bell tomonidan ixtiro qilingan.
+p Faol va majhulni taqqoslang.
+f They clean the room. → The room is cleaned.
+p *can*, *must*, *should* bilan ham ishlaydi.
+x It can be repaired. = Uni tuzatsa bo'ladi.
+e This house built in 1990. > This house was built in 1990. = *was* tushib qolgan.
+e The letter was wrote by him. > The letter was written by him. = Uchinchi shakl kerak: *written*.
+d A: What a beautiful building! When was it built? = Qanday chiroyli bino! Qachon qurilgan?
+d B: It was built in the 15th century. = U o'n beshinchi asrda qurilgan.
+d A: Who was it designed by? = Uni kim loyihalagan?
+d B: Nobody knows for sure. = Hech kim aniq bilmaydi.
+d A: Are these tiles made by hand? = Bu koshinlar qo'lda yasalganmi?
+d B: Yes, and many of them were repaired last century. = Ha, ko'plari o'tgan asrda ta'mirlangan.
+s Paper is {made} from wood. = Qog'oz yog'ochdan yasaladi.
+s This house {was} built in 1990. = Bu uy 1990-yilda qurilgan.
+s The letter was {written} by my father. = Xat otam tomonidan yozilgan.
+s These cars {are} produced in Uzbekistan. = Bu mashinalar O'zbekistonda ishlab chiqariladi.
+s The food will be {delivered} at six. = Ovqat oltida yetkaziladi.
+s English is {spoken} all over the world. = Ingliz tilida butun dunyoda gaplashiladi.
+s The phone can {be} repaired. = Telefonni tuzatsa bo'ladi.
+s The city was {destroyed} by a storm. = Shahar bo'ron tufayli vayron bo'lgan.
+t Paper was invented in China about two thousand years ago. For centuries the method was kept secret. In the eighth century, paper was first produced in Samarkand, and it became famous all over the East because of its quality. It was made from the bark of the mulberry tree. Books that were written on Samarkand paper are still kept in museums today. Now most paper is produced from wood by huge machines, but in a small village near Samarkand it is still made by hand.
+c What was Samarkand paper made from? ; Cotton ; +Mulberry bark ; Glass = It was made from the bark of the mulberry tree.
+c Where is paper still made by hand? ; In China only ; In museums ; +In a village near Samarkand = In a small village near Samarkand it is still made by hand.
+q The window ___ yesterday. ; broke by ; +was broken ; is broken = yesterday: was + V3.
+q Coffee ___ in Brazil. ; grows it ; +is grown ; is grew = is + V3 (grown).
+q This book was written ___ Qodiriy. ; from ; with ; +by = by = tomonidan.
+q The results will ___ published soon. ; +be ; are ; been = will be + V3.
+q "They built it in 1970" majhul: ; It is built in 1970. ; +It was built in 1970. ; It has built in 1970. = It was built.
+
+@ 35 | Doing or to do? | Gerund va infinitive
+~ Fe'ldan keyin -ing yoki to kelishini to'g'ri tanlaysiz.
+w avoid=qochmoq, saqlanmoq; suggest=taklif qilmoq; mind=qarshi bo'lmoq; keep=davom etmoq; give up=tashlamoq, taslim bo'lmoq; manage=uddalamoq; refuse=rad etmoq; afford=puli yetmoq; expect=kutmoq (umid bilan); look forward to=intiqlik bilan kutmoq; goal=maqsad|🎯; habit=odat
+G Fe'l + ing yoki to + fe'l
+p Ikkita fe'l yonma-yon kelsa, ikkinchisi yo *ing* oladi, yo oldiga *to* qo'yiladi. Bu birinchi fe'lga bog'liq.
+f enjoy, avoid, finish, mind, suggest, keep, give up + ing
+x I enjoy cooking. = Men ovqat pishirishdan zavqlanaman.
+x He gave up smoking. = U chekishni tashladi.
+f want, decide, hope, plan, agree, refuse, manage, afford + to
+x We decided to stay. = Biz qolishga qaror qildik.
+x I can't afford to buy it. = Uni sotib olishga pulim yetmaydi.
+p Predlogdan keyin har doim *ing* keladi.
+x I'm good at drawing. = Men rasm chizishga ustaman.
+x I'm looking forward to seeing you. = Siz bilan ko'rishishni intiqlik bilan kutyapman.
+p Maqsadni aytish uchun *to* ishlatamiz. Tarjimasi uchun yoki gani.
+x I came here to learn. = Men bu yerga o'rgangani keldim.
+p *stop* bilan ma'no o'zgaradi.
+x He stopped smoking. = U chekishni to'xtatdi.
+x He stopped to smoke. = U chekish uchun to'xtadi.
+e I enjoy to read. > I enjoy reading. = *enjoy* dan keyin *ing*.
+e I want learning English. > I want to learn English. = *want* dan keyin *to*.
+e I came for learn English. > I came to learn English. = Maqsad uchun *for* emas, *to*.
+d A: I want to get fit. What do you suggest? = Sog'lom bo'lmoqchiman. Nima taklif qilasiz?
+d B: I suggest walking every day. = Har kuni piyoda yurishni taklif qilaman.
+d A: I can't afford to join a gym anyway. = Baribir sport zaliga pulim yetmaydi.
+d B: You don't need to. Just keep moving. = Kerak ham emas. Shunchaki harakatda bo'ling.
+d A: I tried running, but I gave up after a week. = Yugurib ko'rdim, lekin bir haftadan keyin tashladim.
+d B: Don't give up! Would you mind walking with me? = Taslim bo'lmang! Men bilan yurishga qarshi emasmisiz?
+d A: Not at all! I'm looking forward to starting. = Aslo! Boshlashni intiqlik bilan kutyapman.
+s I enjoy {reading} in the evening. = Men kechqurun o'qishdan zavqlanaman.
+s She decided {to} change her job. = U ishini o'zgartirishga qaror qildi.
+s We can't afford to {buy} a car. = Mashina sotib olishga pulimiz yetmaydi.
+s He gave {up} smoking last year. = U o'tgan yili chekishni tashladi.
+s Do you mind {opening} the window? = Derazani ochishga qarshi emasmisiz?
+s I came here to {learn}. = Men bu yerga o'rgangani keldim.
+s I am looking forward to {seeing} you. = Siz bilan ko'rishishni intiqlik bilan kutyapman.
+s Keep {trying} and you will succeed. = Harakat qilishda davom eting va muvaffaqiyatga erishasiz.
+t Most people start learning a language and give up after two months. Why? They expect to speak perfectly very soon. If you want to succeed, choose a small goal. Don't plan to study for three hours; manage to study for fifteen minutes, but every day. Avoid translating every word. Practise thinking in English while you are cooking or walking. And don't be afraid of making mistakes. Children make thousands of them, and they never refuse to speak!
+c How long should you study, according to the text? ; Three hours a day ; +Fifteen minutes every day ; Two months = Fifteen minutes, but every day.
+c What should you avoid? ; Making mistakes ; +Translating every word ; Walking = Avoid translating every word.
+q She enjoys ___ tennis. ; to play ; play ; +playing = enjoy + ing.
+q I hope ___ you soon. ; seeing ; +to see ; see = hope + to.
+q Thank you for ___ me. ; help ; to help ; +helping = Predlogdan keyin -ing.
+q They refused ___. ; +to pay ; paying ; pay = refuse + to.
+q I went to the shop ___ bread. ; for buy ; +to buy ; buying = Maqsad: to + fe'l.
+q I look forward to ___ from you. ; hear ; +hearing ; heard = look forward to + ing.
+
+@ 36 | He said that… | O'zlashtirma gap
+~ Boshqa odamning gapini yetkazasiz.
+w say=demoq; tell=aytmoq (kimgadir); ask=so'ramoq; explain=tushuntirmoq; warn=ogohlantirmoq|⚠️; admit=tan olmoq; whether=-mi yoki yo'qmi; rumour=mish-mish; secret=sir|🤫; lie=yolg'on gapirmoq; following=keyingi; meeting=yig'ilish
+G Reported speech
+p Kimdir aytgan gapni yetkazganda, zamon bir qadam orqaga suriladi.
+f am / is → was | work → worked | will → would | can → could | have done → had done
+x "I am tired." → She said she was tired. = U charchaganini aytdi.
+x "I will call." → He said he would call. = U qo'ng'iroq qilishini aytdi.
+p *say* va *tell* farqi bor. *tell* dan keyin albatta kimga ekani aytiladi.
+f say (that)… | tell somebody (that)…
+x He told me he was busy. = U menga bandligini aytdi.
+p Savolni yetkazganda so'z tartibi oddiy gapdagidek bo'ladi. Ha yoki yo'q savolida *if* qo'shiladi.
+x She asked where I lived. = U qayerda yashashimni so'radi.
+x He asked if I spoke English. = U inglizcha gapirishimni so'radi.
+p Buyruq va iltimosni *to* bilan yetkazamiz.
+x He told me to wait. = U menga kutishimni aytdi.
+x She asked me not to be late. = U kechikmasligimni iltimos qildi.
+e She said me she was ill. > She told me she was ill. = Kimga aytilsa *told me*.
+e He asked where did I live. > He asked where I lived. = Bu endi savol emas, *did* kerak emas.
+e He told that he was busy. > He said that he was busy. = Kimgaligi yo'q bo'lsa *said*.
+d A: Did you talk to Malika? = Malika bilan gaplashdingizmi?
+d B: Yes. She said she was looking for a new job. = Ha. U yangi ish qidirayotganini aytdi.
+d A: Really? She told me she loved her job! = Rostdanmi? Menga ishini yaxshi ko'rishini aytgandi!
+d B: She asked if we had any vacancies. = U bizda bo'sh ish o'rni bormi deb so'radi.
+d A: What did you say? = Siz nima dedingiz?
+d B: I told her to send her CV. = Rezyumesini jo'natishini aytdim.
+s She said she {was} tired. = U charchaganini aytdi.
+s He {told} me he was busy. = U menga bandligini aytdi.
+s They asked where I {lived}. = Ular qayerda yashashimni so'rashdi.
+s He said he {would} help us. = U bizga yordam berishini aytdi.
+s She asked {if} I spoke English. = U inglizcha gapirishimni so'radi.
+s The doctor told me {to} rest. = Shifokor menga dam olishimni aytdi.
+s He asked me {not} to be late. = U kechikmasligimni so'radi.
+s She explained that she {couldn't} come. = U kela olmasligini tushuntirdi.
+t On Monday my boss told me he wanted to see me. I was sure he was going to fire me. All morning I asked my colleagues what they knew. One said that the company had money problems. Another told me not to worry. At three o'clock I went into his office. He asked me if I liked my job. I said that I loved it. Then he smiled and told me that I would be the new manager. I asked him to repeat it three times!
+c What did the writer expect? ; A new job ; +To lose his job ; A holiday = I was sure he was going to fire me.
+c What was the real news? ; The company would close. ; +He would be the new manager. ; His boss was leaving. = He told me that I would be the new manager.
+q She ___ me that she was happy. ; said ; +told ; asked = me bor: told.
+q "I can swim." → He said he ___ swim. ; can ; +could ; will = can → could.
+q He asked me what ___. ; did I want ; do I want ; +I wanted = Bilvosita savol – oddiy tartib.
+q She asked ___ I was married. ; that ; +if ; do = Ha/yo'q savol: if.
+q The teacher told us ___ quiet. ; be ; +to be ; being = told + kim + to.
+q "I'll come." → She said she ___. ; will come ; came ; +would come = will → would.
+
+@ 37 | I used to… | Avvallari
+~ Avvalgi odatlaringiz va ko'nikish haqida gapirasiz.
+w used to=avvallari -ardi; childhood=bolalik; village=qishloq; get used to=ko'nikmoq; be used to=o'rganib qolgan; anymore=endi (inkorda); nowadays=hozirgi kunda; traditional=an'anaviy; modern=zamonaviy; grow up=ulg'aymoq; toy=o'yinchoq|🧸; miss=sog'inmoq
+G Used to / be used to / get used to
+p Avval bo'lgan, hozir bo'lmagan odat yoki holat uchun *used to* va oddiy fe'l.
+f used to + fe'l | didn't use to + fe'l
+x I used to live in a village. = Men avvallari qishloqda yashardim.
+x She didn't use to like coffee. = U avvallari qahvani yoqtirmasdi.
+x Did you use to play football? = Avvallari futbol o'ynarmidingiz?
+p Endi e'tibor bering. *be used to* butunlay boshqa ma'no: o'rganib qolganman. Undan keyin ot yoki *ing* keladi.
+f be used to + ot / ing
+x I'm used to getting up early. = Men erta turishga o'rganib qolganman.
+p *get used to* esa ko'nikish jarayoni.
+x You will get used to it. = Bunga ko'nikib ketasiz.
+x I'm getting used to the new job. = Yangi ishga ko'nikyapman.
+e I use to smoke. > I used to smoke. = O'tmish odati har doim *used*.
+e I am used to get up early. > I am used to getting up early. = *be used to* dan keyin *ing*.
+e Did you used to live here? > Did you use to live here? = *did* bor joyda *use*.
+d A: You speak so quietly! = Juda sekin gapirasiz!
+d B: I grew up in a village. It used to be very quiet there. = Qishloqda ulg'ayganman. U yer juda tinch bo'lardi.
+d A: Do you like living in the city? = Shaharda yashash yoqadimi?
+d B: At first I hated it, but I'm getting used to it. = Avvaliga yomon ko'rardim, lekin ko'nikyapman.
+d A: What did you use to do in the evenings? = Kechqurunlari nima qilardingiz?
+d B: We used to sit outside and tell stories. I miss it. = Tashqarida o'tirib, ertak aytishardik. Sog'inaman.
+s I {used} to live in a village. = Men avvallari qishloqda yashardim.
+s She used to {work} in a school. = U avvallari maktabda ishlardi.
+s Did you {use} to play football? = Avvallari futbol o'ynarmidingiz?
+s I am used to {working} at night. = Men tunda ishlashga o'rganib qolganman.
+s You will {get} used to the weather. = Ob-havoga ko'nikib ketasiz.
+s We didn't {use} to have a car. = Avvallari mashinamiz yo'q edi.
+s He doesn't work here {anymore}. = U endi bu yerda ishlamaydi.
+s People {used} to write letters. = Avvallari odamlar xat yozishardi.
+t When my grandfather was a boy, life was very different. He used to walk five kilometres to school, even in winter. There didn't use to be any electricity in his village, so the family used to sit around one lamp in the evening. They didn't have many things, but they used to talk and sing a lot. Now he lives with us in the city. He isn't used to the noise and he will never get used to video calls. But he has learned to send voice messages!
+c How did he get to school? ; By bus ; +On foot ; By bicycle = He used to walk five kilometres to school.
+c What can he do now? ; Drive ; Make video calls easily ; +Send voice messages = He has learned to send voice messages.
+q I ___ have long hair. (avval) ; use to ; am used to ; +used to = O'tmish holati: used to.
+q She's used to ___ alone. ; live ; +living ; lived = be used to + ing.
+q There ___ to be a park here. ; +used ; use ; was used = There used to be.
+q Don't worry, you'll ___ used to it. ; be get ; +get ; got = get used to – ko'nikmoq.
+q He ___ to like fish, but now he loves it. ; didn't used ; +didn't use ; wasn't use = didn't use to.
+
+@ 38 | It must be true | Taxmin va ehtimol
+~ Ishonch darajangizga qarab taxmin qilasiz.
+w might=balki, ehtimol; possible=mumkin; impossible=mumkin emas; certain=aniq; guess=taxmin qilmoq|🤔; perhaps=ehtimol; seem=tuyulmoq; mystery=sir, jumboq|🔍; evidence=dalil; steal=o'g'irlamoq; empty=bo'sh; obvious=ayon
+G Must, might, could, can't
+p Taxmin qilganda ishonch darajasiga qarab turli modal fe'l ishlatamiz.
+f must – deyarli aniq | might / may / could – balki | can't – mumkin emas
+x He must be rich. = U boy bo'lsa kerak.
+x She might be at home. = U balki uydadir.
+x That can't be true. = Bu rost bo'lishi mumkin emas.
+p Diqqat: *must* ning taxmindagi inkori *mustn't* emas, *can't*.
+p Hozir bo'layotgan ish haqida taxmin uchun *be* va *ing*.
+x They must be sleeping. = Ular uxlayotgan bo'lsa kerak.
+p O'tmish haqida taxmin uchun *have* va uchinchi shakl.
+f must have / might have / can't have + V3
+x He must have forgotten. = U unutgan bo'lsa kerak.
+x She can't have seen us. = U bizni ko'rgan bo'lishi mumkin emas.
+e He must to be tired. > He must be tired. = Modaldan keyin *to* yo'q.
+e It mustn't be true. > It can't be true. = Mumkin emas degan taxmin: *can't*.
+e He must forgot. > He must have forgotten. = O'tmish: *must have* va uchinchi shakl.
+d A: The lights are off. They must be out. = Chiroqlar o'chiq. Ular uyda bo'lmasa kerak.
+d B: They can't be out. Their car is here. = Uyda bo'lmasligi mumkin emas. Mashinasi shu yerda.
+d A: Then they might be sleeping. = Unda balki uxlayotgandir.
+d B: At seven o'clock? = Soat yettidami?
+d A: They could be in the garden. = Bog'da bo'lishi mumkin.
+d B: Wait… it's my birthday. It must be a surprise! = To'xtang... bugun tug'ilgan kunim. Bu syurpriz bo'lsa kerak!
+s He {must} be very tired. = U juda charchagan bo'lsa kerak.
+s She {might} be at work. = U balki ishdadir.
+s That {can't} be true. = Bu rost bo'lishi mumkin emas.
+s They must {have} forgotten about us. = Ular biz haqimizda unutgan bo'lsa kerak.
+s It {might} rain this evening. = Bugun kechqurun yomg'ir yog'ishi mumkin.
+s You must {be} joking! = Hazillashayotgan bo'lsangiz kerak!
+s He can't have {seen} the message. = U xabarni ko'rgan bo'lishi mumkin emas.
+s It {seems} impossible, but it is true. = Bu imkonsizdek tuyuladi, lekin rost.
+t Last night a painting was stolen from the city museum. The door wasn't broken, so the thief must have had a key. The guard says he saw nothing. He might have been asleep. The director was in London, so she can't have done it. The cleaner left at nine, but his phone was found next to the empty wall. "It's too obvious," says Detective Aliyev. "Someone else could have put it there. The thief must be someone who hates the cleaner."
+c Why does the detective think there was a key? ; The guard saw it. ; +The door wasn't broken. ; It was found. = The door wasn't broken, so the thief must have had a key.
+c Why can't the director be the thief? ; She has no key. ; +She was in London. ; She hates paintings. = The director was in London, so she can't have done it.
+q She's got three cars. She ___ be rich. ; can't ; might not ; +must = Mantiqiy xulosa: must.
+q He ___ be at school. It's Sunday! ; must ; +can't ; mustn't = Mumkin emas: can't.
+q I'm not sure, but it ___ snow. ; must ; can't ; +might = Ishonchsiz: might.
+q The ground is wet. It must ___. ; rain ; +have rained ; to rain = O'tmish taxmini: must have + V3.
+q "You must be joking" ma'nosi: ; +Hazillashyapsiz, shekilli ; Hazillashishingiz shart ; Hazil mumkin emas = Bu yerda must – taxmin.
+
+@ 39 | A, the or nothing? | Artikllar chuqur
+~ Artiklni qachon qo'yish va qachon qo'ymaslikni tushunasiz.
+w article=artikl, maqola; general=umumiy; specific=aniq; nature=tabiat|🌿; society=jamiyat; education=ta'lim|🎓; government=hukumat; same=bir xil; only=yagona, faqat; internet=internet|🌐; capital=poytaxt; ocean=okean|🌊
+G A, the yoki artiklsiz
+p Birinchi marta tilga olsak *a*, ikkinchi marta yoki ikkalamizga ma'lum bo'lsa *the*.
+x I bought a book. The book is great. = Bitta kitob oldim. O'sha kitob zo'r.
+x Close the door, please. = Eshikni yoping (qaysi ekani ma'lum).
+p Dunyoda yagona narsalar, daraja va tartib sonlar bilan *the*.
+f the sun, the world | the best, the first | the same, the only
+x The sun is shining. = Quyosh charaqlayapti.
+p Umuman olib gapirsak, ko'plik va sanalmaydigan otlar artiklsiz keladi.
+x I love music. = Men musiqani yaxshi ko'raman.
+x Children need love. = Bolalarga mehr kerak.
+p Joy nomlarida qoida shunday.
+f artiklsiz: Uzbekistan, London, Lake Baikal | the bilan: the USA, the UK, the Nile, the Alps
+x He lives in the UK. = U Buyuk Britaniyada yashaydi.
+p Ba'zi iboralar artiklsiz yodlanadi.
+f go home, go to work, go to school, by bus, at night, have breakfast
+x I go to work by bus. = Men ishga avtobusda boraman.
+e The life is beautiful. > Life is beautiful. = Umuman hayot haqida gapirsak artikl kerak emas.
+e I go to the home. > I go home. = *home* bilan *to* ham, *the* ham kerak emas.
+e Sun is hot. > The sun is hot. = Quyosh yagona, shuning uchun *the*.
+d A: Did you have a good holiday? = Ta'til yaxshi o'tdimi?
+d B: Yes, we went to the USA. = Ha, AQShga bordik.
+d A: Wow! Where did you stay? = Voy! Qayerda turdingiz?
+d B: In a small hotel near the ocean. The hotel was old, but the view was amazing. = Okean yonidagi kichik mehmonxonada. Mehmonxona eski edi, lekin manzarasi ajoyib edi.
+d A: Did you go by car? = Mashinada yurdingizmi?
+d B: No, by bus. We saw the Grand Canyon. = Yo'q, avtobusda. Katta kanyonni ko'rdik.
+s {The} sun is very hot today. = Quyosh bugun juda issiq.
+s I bought {a} new phone yesterday. = Men kecha yangi telefon sotib oldim.
+s She is {the} only doctor in the village. = U qishloqdagi yagona shifokor.
+s I go to work {by} bus. = Men ishga avtobusda boraman.
+s He lives in {the} UK. = U Buyuk Britaniyada yashaydi.
+s Life {is} beautiful. = Hayot go'zal.
+s We have {the} same problem. = Bizda bir xil muammo bor.
+s {Education} is very important for society. = Ta'lim jamiyat uchun juda muhim.
+t A man walked into a café and ordered a coffee. The coffee was cold, so the man called the waiter. The waiter brought another cup. It was cold too. "What is the problem with this place?" shouted the man. The waiter smiled. "Sir, the sign on the door says: Iced Coffee House. We are the only café in the city that sells cold coffee." The man was silent for a moment. Then he said, "In that case, it's the best cold coffee in the world."
+c Why was the coffee cold? ; The machine was broken. ; +The café sells iced coffee. ; The waiter was slow. = The sign says: Iced Coffee House.
+c How did the man feel at the end? ; Angry ; +He accepted it with humour. ; Sad = "It's the best cold coffee in the world."
+q ___ moon is beautiful tonight. ; A ; — ; +The = Yagona: the moon.
+q I like ___ coffee. (umuman) ; the ; a ; +— = Umumiy ma'no – artiklsiz.
+q She lives in ___ Tashkent. ; the ; +— ; a = Shahar nomi artiklsiz.
+q We saw a film. ___ film was boring. ; A ; +The ; — = Ikkinchi marta: the.
+q Let's go ___. ; to home ; to the home ; +home = go home.
+q He's from ___ USA. ; +the ; a ; — = the USA.
+
+@ 40 | Phrasal verbs | Iborali fe'llar
+~ Kundalik nutqda juda ko'p ishlatiladigan iborali fe'llarni qo'llaysiz.
+w find out=bilib olmoq; turn on=yoqmoq|💡; turn off=o'chirmoq|📴; look after=g'amxo'rlik qilmoq; run out of=tugab qolmoq; put off=keyinga surmoq; carry on=davom etmoq; set up=tashkil qilmoq; get on with=chiqishmoq (yaxshi munosabat); pick up=ko'tarmoq, olib ketmoq; throw away=tashlab yubormoq|🗑️; come up with=o'ylab topmoq
+G Phrasal verbs
+p Fe'lga kichik so'z qo'shilsa, ma'no butunlay o'zgaradi. Shuning uchun ularni bitta so'z sifatida yodlang.
+f look – qaramoq | look for – qidirmoq | look after – g'amxo'rlik qilmoq
+x I'm looking after my little sister. = Kichik singlimga qarab turibman.
+p Ba'zilari ajraladi. Ot o'rtada ham, oxirida ham turishi mumkin.
+x Turn the light off. = Chiroqni o'chiring.
+x Turn off the light. = Chiroqni o'chiring.
+p Lekin olmosh bo'lsa, faqat o'rtada turadi.
+f turn it off ✓ | turn off it ✗
+x Pick me up at six. = Meni oltida olib keting.
+p Ba'zilari esa hech qachon ajralmaydi.
+x We ran out of milk. = Sutimiz tugab qoldi.
+x I get on with my neighbours. = Qo'shnilarim bilan yaxshi chiqishaman.
+e Turn off it. > Turn it off. = Olmosh o'rtaga qo'yiladi.
+e I look my children after. > I look after my children. = *look after* ajralmaydi.
+d A: We've run out of coffee again! = Yana qahvamiz tugabdi!
+d B: I'll pick some up on my way home. = Uyga qaytayotib olib kelaman.
+d A: Thanks. Did you find out about the meeting? = Rahmat. Yig'ilish haqida bildingizmi?
+d B: Yes, they've put it off until Friday. = Ha, uni jumaga surishibdi.
+d A: Good. We need to come up with a better plan. = Yaxshi. Yaxshiroq reja o'ylab topishimiz kerak.
+d B: Let's carry on after lunch. Can you turn off the computer? = Tushlikdan keyin davom etamiz. Kompyuterni o'chira olasizmi?
+s Please turn {off} the light. = Iltimos, chiroqni o'chiring.
+s We have run {out} of time. = Vaqtimiz tugadi.
+s She looks {after} her grandmother. = U buvisiga qaraydi.
+s I will pick you {up} at six. = Sizni oltida olib ketaman.
+s Don't {throw} it away. = Uni tashlab yubormang.
+s They put {off} the meeting. = Ular yig'ilishni keyinga surishdi.
+s He came up {with} a great idea. = U zo'r g'oya o'ylab topdi.
+s I get on {with} my boss. = Rahbarim bilan yaxshi chiqishaman.
+t Three years ago Sardor and Lola decided to set up a small bakery. They came up with a simple idea: fresh bread at six in the morning. In the first month everything went wrong. They ran out of flour twice, and the oven broke down. Their parents told them to give up, but they carried on. Lola found out how to repair the oven from videos. Now they get on with all their customers and never throw away bread. In the evening they give it to people who need it.
+c What did Lola learn from videos? ; How to bake ; +How to repair the oven ; How to sell = Lola found out how to repair the oven from videos.
+c What happens to extra bread? ; It is thrown away. ; It is sold the next day. ; +It is given to people. = In the evening they give it to people who need it.
+q The TV is loud. Please turn it ___. ; +off ; up ; on = o'chirmoq = turn off.
+q We've run out ___ sugar. ; from ; +of ; off = run out of.
+q Who's looking ___ the baby? ; +after ; for ; at = g'amxo'rlik: look after.
+q Don't ___ it off until tomorrow. ; take ; turn ; +put = put off – keyinga surmoq.
+q Qaysi biri to'g'ri? ; Pick up him. ; +Pick him up. ; Him pick up. = Olmosh o'rtada.
+q I need to ___ out the truth. ; look ; +find ; make = find out – bilib olmoq.

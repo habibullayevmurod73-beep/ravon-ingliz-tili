@@ -1,0 +1,655 @@
+@ 1 | Letters and sounds | Harflar va tovushlar
+~ Ingliz alifbosini o'qiysiz va o'zbek tilida yo'q tovushlarni to'g'ri aytasiz.
+w letter=harf|🔤; sound=tovush|🔊; word=so'z; book=kitob|📖; pen=ruchka|🖊️; water=suv|💧; window=deraza|🪟; three=uch|3️⃣; think=o'ylamoq|💭; this=bu; very=juda; name=ism; spell=harflab aytmoq; repeat=takrorlamoq|🔁
+G Alifbo va qiyin tovushlar
+p Ingliz alifbosida 26 ta harf bor. Harfning nomi va so'z ichidagi tovushi ko'pincha har xil bo'ladi. Shuning uchun har bir so'zni eshitib yodlang.
+f A B C D E F G | H I J K L M N O P | Q R S T U V W X Y Z
+p Birinchi qiyin tovush: *th*. Tilning uchini tishlar orasiga qo'ying va havo chiqaring. Bu s ham emas, z ham emas.
+x think = o'ylamoq
+x three = uch
+x this = bu
+p Ikkinchi qiyin tovush: *w*. Lablaringizni xuddi u degandek yumaloq qiling va tez oching. *v* tovushida esa yuqori tishlar pastki labga tegadi.
+x water = suv
+x window = deraza
+x very = juda
+p Unlilar cho'ziq yoki qisqa bo'ladi va bu ma'noni o'zgartiradi.
+x ship = kema
+x sheep = qo'y (hayvon)
+p Ismingizni harflab aytishni o'rganing. Telefonda va hujjatlarda bu juda kerak bo'ladi.
+x How do you spell your name? = Ismingiz qanday yoziladi?
+e I sink so. > I think so. = *sink* cho'kmoq degani, *think* esa o'ylamoq. Tilni tishlar orasiga qo'ying.
+d A: What is your name? = Ismingiz nima?
+d B: My name is Madina. = Ismim Madina.
+d A: How do you spell it? = U qanday yoziladi?
+d B: M, A, D, I, N, A. = M, A, D, I, N, A.
+d A: Thank you, Madina. = Rahmat, Madina.
+d B: You are welcome. = Arzimaydi.
+s This is a {book}. = Bu kitob.
+s This is {water}. = Bu suv.
+s My {name} is Ali. = Mening ismim Ali.
+s I {think} so. = Menimcha shunday.
+s Please {repeat} the word. = Iltimos, so'zni takrorlang.
+s How do you {spell} your name? = Ismingiz qanday yoziladi?
+s {Thank} you very much. = Sizga katta rahmat.
+q Ingliz alifbosida nechta harf bor? ; +26 ; 29 ; 33 = Ingliz alifbosida 26 ta harf bor: 5 ta unli va 21 ta undosh.
+q "th" tovushini aytishda til qayerda turadi? ; +Tishlar orasida ; Tomoqda ; Tanglayda = Til uchi tishlar orasida turadi: think, three, this.
+q Qaysi so'z "w" bilan boshlanadi va "suv" degani? ; +water ; very ; vater = water: lablar yumaloq bo'ladi.
+q "ship" va "sheep" farqi nimada? ; +Unli qisqa va cho'ziq ; Farqi yo'q ; Undoshi har xil = ship (kema) da qisqa, sheep (qo'y) da cho'ziq unli.
+q How do you ___ your name? ; +spell ; sound ; letter = spell: harflab aytmoq.
+
+@ 2 | Hello! | Salomlashish va tanishish
+~ Salomlashasiz, ismingizni aytasiz va o'zingizni tanishtirasiz.
+w hello=salom; goodbye=xayr; please=iltimos; thank you=rahmat; sorry=kechirasiz; yes=ha; no=yo'q; I=men; you=siz, sen; we=biz; student=talaba, o'quvchi; teacher=o'qituvchi; happy=xursand; tired=charchagan
+G To be: I am, you are
+p O'zbekchada men talabaman deymiz, alohida fe'l kerak emas. Ingliz tilida esa gapda albatta fe'l bo'lishi shart. Bu fe'l *to be* deb ataladi.
+f I + am | you + are | we + are
+p *I* bilan faqat *am* ishlatiladi.
+x I am a student. = Men talabaman.
+x I am happy. = Men xursandman.
+p *you* va *we* bilan *are* ishlatiladi.
+x You are a teacher. = Siz o'qituvchisiz.
+x We are tired. = Biz charchaganmiz.
+p Og'zaki nutqda qisqa shakl ishlatiladi.
+f I am → I'm | you are → you're | we are → we're
+x I'm Ali. = Men Aliman.
+p Inkor qilish uchun *not* qo'shamiz.
+x I'm not tired. = Men charchamaganman.
+e I student. > I am a student. = Fe'l tushib qolgan. Ingliz tilida *am* bo'lishi shart.
+e i am Ali. > I am Ali. = *I* (men) har doim katta harf bilan yoziladi.
+d A: Hello! I'm Sarah. = Salom! Men Saraman.
+d B: Hi, Sarah! My name is Bobur. = Salom, Sara! Ismim Bobur.
+d A: Nice to meet you, Bobur. = Tanishganimdan xursandman, Bobur.
+d B: Nice to meet you too. = Men ham xursandman.
+d A: Are you a student? = Siz talabamisiz?
+d B: Yes, I am. And you? = Ha. Siz-chi?
+d A: I'm a teacher. = Men o'qituvchiman.
+s I {am} a student. = Men talabaman.
+s You {are} a teacher. = Siz o'qituvchisiz.
+s We {are} happy. = Biz xursandmiz.
+s I {am} not tired. = Men charchamaganman.
+s Nice to {meet} you. = Tanishganimdan xursandman.
+s {Are} you a student? = Siz talabamisiz?
+s We are {not} teachers. = Biz o'qituvchi emasmiz.
+s Hello, my {name} is Sarah. = Salom, mening ismim Sara.
+q I ___ a teacher. ; +am ; is ; are = I bilan faqat am ishlatiladi.
+q We ___ students. ; am ; is ; +are = we bilan are ishlatiladi.
+q Qaysi gap to'g'ri? ; I happy. ; +I am happy. ; I are happy. = Gapda fe'l bo'lishi shart: I am happy.
+q "I'm" nimaning qisqasi? ; +I am ; I is ; I my = I'm = I am.
+q "Tanishganimdan xursandman" inglizcha: ; +Nice to meet you. ; Thank you. ; Goodbye. = Birinchi marta tanishganda Nice to meet you deymiz.
+q You ___ not tired. ; am ; +are ; is = you bilan are ishlatiladi.
+
+@ 3 | Where are you from? | Qayerdansiz?
+~ Odamlar haqida gapirasiz, savol berasiz, davlat va kasblarni aytasiz.
+w he=u (erkak); she=u (ayol); it=u (narsa); they=ular; doctor=shifokor|🩺; engineer=muhandis|🛠️; driver=haydovchi|🚗; country=davlat|🌍; city=shahar|🏙️; from=dan; where=qayerda; friend=do'st; married=turmush qurgan; Uzbekistan=O'zbekiston
+G He is, she is, they are va savollar
+p O'zbekchada bitta u bor. Ingliz tilida esa uchta: erkak uchun *he*, ayol uchun *she*, narsa uchun *it*.
+f he / she / it + is | they + are
+x He is a doctor. = U (erkak) shifokor.
+x She is an engineer. = U (ayol) muhandis.
+x They are friends. = Ular do'stlar.
+p Savol berish uchun fe'lni gapning boshiga olib chiqamiz.
+f He is a doctor. → Is he a doctor?
+x Is she from Tashkent? = U Toshkentdanmi?
+x Where are you from? = Siz qayerdansiz?
+p Qisqa javob shunday beriladi.
+x Yes, he is. = Ha.
+x No, she isn't. = Yo'q.
+p Inkorda *not* fe'ldan keyin turadi.
+f is not → isn't | are not → aren't
+x He isn't a driver. = U haydovchi emas.
+e She is doctor. > She is a doctor. = Kasb oldidan *a* yoki *an* qo'yiladi.
+e My sister is tired. He is at home. > My sister is tired. She is at home. = Opa haqida gapirsak *she* deymiz.
+d A: Where are you from? = Qayerdansiz?
+d B: I'm from Uzbekistan. = Men O'zbekistondanman.
+d A: Is your friend from Uzbekistan too? = Do'stingiz ham O'zbekistondanmi?
+d B: No, he isn't. He's from Turkey. = Yo'q. U Turkiyadan.
+d A: Is he a student? = U talabami?
+d B: No, he's an engineer. = Yo'q, u muhandis.
+s He {is} a doctor. = U (erkak) shifokor.
+s She {is} from Uzbekistan. = U (ayol) O'zbekistondan.
+s They {are} my friends. = Ular mening do'stlarim.
+s Where {are} you from? = Siz qayerdansiz?
+s {Is} he a driver? = U haydovchimi?
+s She {isn't} an engineer. = U muhandis emas.
+s They {aren't} from this city. = Ular bu shahardan emas.
+s {Are} they married? = Ular turmush qurishganmi?
+q She ___ an engineer. ; am ; +is ; are = he, she, it bilan is ishlatiladi.
+q ___ they students? ; Is ; +Are ; Am = they bilan are; savolda oldinga chiqadi.
+q "Kitob qayerda? U stolda." ikkinchi gapda "u" qanday bo'ladi? ; he ; she ; +it = Narsa uchun it ishlatiladi.
+q Is he a doctor? — No, he ___. ; +isn't ; aren't ; not = Qisqa inkor javob: No, he isn't.
+q Where ___ he from? ; +is ; are ; am = he bilan is ishlatiladi.
+q Qaysi gap to'g'ri? ; He is engineer. ; +He is an engineer. ; He an engineer. = Kasb oldida a/an kerak.
+
+@ 4 | A pen, an apple | Narsalar va ko'plik
+~ Atrofdagi narsalarni aytasiz, a va an artiklini hamda ko'plikni to'g'ri ishlatasiz.
+w apple=olma|🍎; phone=telefon|📱; key=kalit|🔑; bag=sumka|👜; umbrella=soyabon|☂️; box=quti|📦; watch=qo'l soati|⌚; table=stol; chair=stul|🪑; car=mashina|🚗; child=bola; old=eski, qari; new=yangi; big=katta
+G A / an va ko'plik
+p Bitta narsa haqida gapirganda oldiga *a* yoki *an* qo'yamiz. U bitta, qandaydir bir degan ma'noni beradi.
+f a + undosh tovush: a pen | an + unli tovush: an apple
+x It is a phone. = Bu telefon.
+x It is an umbrella. = Bu soyabon.
+p Yozuvga emas, tovushga qarang. *hour* so'zida h o'qilmaydi, shuning uchun *an hour* deymiz.
+x an hour = bir soat (vaqt)
+p Ko'plikda so'z oxiriga *s* qo'shamiz va *a* tushib qoladi.
+f pen → pens | box → boxes | baby → babies
+x They are keys. = Bular kalitlar.
+x two boxes = ikkita quti
+p Ba'zi so'zlar qoidasiz o'zgaradi. Ularni yodlab oling.
+f child → children | man → men | woman → women | person → people
+x The children are happy. = Bolalar xursand.
+p Sifat otdan oldin turadi va hech qachon ko'plik olmaydi.
+x new cars = yangi mashinalar
+e It is a apple. > It is an apple. = *apple* unli tovush bilan boshlanadi, shuning uchun *an*.
+e two book > two books = O'zbekchada ikkita kitob deymiz, inglizchada esa sondan keyin ham *s* kerak.
+e They are news cars. > They are new cars. = Sifatga *s* qo'shilmaydi.
+d A: What is this? = Bu nima?
+d B: It's an umbrella. = Bu soyabon.
+d A: Is it new? = U yangimi?
+d B: No, it's very old. = Yo'q, u juda eski.
+d A: And what are these? = Bular-chi?
+d B: They are my keys. = Bular mening kalitlarim.
+s It is {an} apple. = Bu olma.
+s This is {a} new phone. = Bu yangi telefon.
+s They are old {boxes}. = Ular eski qutilar.
+s I am {a} driver. = Men haydovchiman.
+s The {children} are tired. = Bolalar charchagan.
+s It is {an} old car. = Bu eski mashina.
+s The bags {are} big. = Sumkalar katta.
+s Two {keys} and a watch. = Ikkita kalit va bitta qo'l soati.
+q It is ___ umbrella. ; a ; +an ; — = umbrella unli tovush bilan boshlanadi: an umbrella.
+q three ___ ; box ; boxs ; +boxes = x bilan tugagan so'zga -es qo'shiladi.
+q one child, two ___ ; childs ; +children ; childrens = child – children: qoidasiz ko'plik.
+q They are ___ cars. ; news ; +new ; a new = Sifat ko'plikda o'zgarmaydi; ko'plikda a ham bo'lmaydi.
+q It takes ___ hour. ; a ; +an ; two = hour so'zida h o'qilmaydi: an hour.
+q Qaysi gap to'g'ri? ; They are a students. ; +They are students. ; They are student. = Ko'plikda a yo'q, -s bor.
+
+@ 5 | How much is this? | Bu qancha turadi?
+~ Narxini so'raysiz, sonlarni aytasiz, yaqin va uzoqdagi narsani ko'rsatasiz.
+w one=bir; ten=o'n; twenty=yigirma; fifty=ellik; hundred=yuz; price=narx|🏷️; money=pul|💵; shop=do'kon|🏪; cheap=arzon; expensive=qimmat; shirt=ko'ylak|👕; shoes=oyoq kiyim|👞; buy=sotib olmoq|🛒; these=bular
+G This, that, these, those
+p Yaqindagi narsaga *this*, uzoqdagiga *that* deymiz.
+f yaqin: this (bitta) → these (ko'p) | uzoq: that (bitta) → those (ko'p)
+x This is my bag. = Bu mening sumkam.
+x That is your car. = Ana u sizning mashinangiz.
+x These shoes are cheap. = Bu oyoq kiyim arzon.
+x Those shirts are expensive. = Ana u ko'ylaklar qimmat.
+p Narxni so'rash uchun *how much* ishlatamiz. Bitta narsa bo'lsa *is*, ko'p bo'lsa *are*.
+x How much is this shirt? = Bu ko'ylak qancha turadi?
+x How much are these shoes? = Bu oyoq kiyim qancha turadi?
+p Sonlarda o'n uch va o'ttizni adashtirmang. *thirteen* da urg'u oxirida, *thirty* da boshida.
+x thirteen = o'n uch
+x thirty = o'ttiz
+x twenty-five = yigirma besh
+e This shoes are new. > These shoes are new. = Ko'plik bilan *these* ishlatiladi.
+e How much this? > How much is this? = Savolda ham *is* fe'li kerak.
+d A: Excuse me, how much is this shirt? = Kechirasiz, bu ko'ylak qancha turadi?
+d B: It's twenty dollars. = Yigirma dollar.
+d A: And how much are those shoes? = Ana u oyoq kiyim-chi?
+d B: They're fifty dollars. = Ellik dollar.
+d A: Oh, that's expensive. = Voy, bu qimmat ekan.
+d B: These shoes are cheap. = Mana bu oyoq kiyim arzon.
+d A: OK, these, please. = Yaxshi, mana bularni bering.
+s How much {is} this shirt? = Bu ko'ylak qancha turadi?
+s How much {are} these shoes? = Bu oyoq kiyim qancha turadi?
+s {These} shoes are expensive. = Bu oyoq kiyim qimmat.
+s {That} is my car. = Ana u mening mashinam.
+s {Those} bags are cheap. = Ana u sumkalar arzon.
+s It is twenty {dollars}. = Yigirma dollar.
+s The {price} is good. = Narxi yaxshi.
+s {This} phone is new. = Bu telefon yangi.
+q ___ shoes are nice. (yaqinda) ; This ; +These ; That = Ko'plik va yaqin: these.
+q How much ___ those bags? ; is ; +are ; am = Ko'plik bilan are.
+q 30 inglizcha: ; thirteen ; +thirty ; three = thirty = 30, thirteen = 13.
+q ___ is my house over there. ; This ; These ; +That = Uzoqdagi bitta narsa: that.
+q "Arzon" inglizcha: ; +cheap ; expensive ; price = cheap = arzon, expensive = qimmat.
+q 45 inglizcha: ; four-five ; fourteen-five ; +forty-five = forty-five. E'tibor bering: forty, "u"siz yoziladi.
+
+@ 6 | My family | Mening oilam
+~ Oilangiz haqida gapirasiz va kimniki ekanini aytasiz.
+w family=oila; mother=ona; father=ota; parents=ota-ona; brother=aka, uka; sister=opa, singil; son=o'g'il; daughter=qiz (farzand); wife=xotin; husband=er; grandmother=buvi; have=bor, ega bo'lmoq; young=yosh; our=bizning
+G My, your, his, her va have / has
+p Kimniki ekanini ko'rsatish uchun ot oldiga egalik olmoshi qo'yamiz.
+f I → my | you → your | he → his | she → her | it → its | we → our | they → their
+x My father is a driver. = Otam haydovchi.
+x Her brother is young. = Uning (ayolning) ukasi yosh.
+x Their house is big. = Ularning uyi katta.
+p Ism bilan apostrof va *s* qo'shamiz. Bu o'zbekchadagi ning qo'shimchasiga o'xshaydi.
+x Ali's sister = Alining singlisi
+x my mother's phone = onamning telefoni
+p Menda bor deyish uchun *have* ishlatamiz. *he*, *she*, *it* bilan esa *has* bo'ladi.
+f I / you / we / they + have | he / she / it + has
+x I have two brothers. = Mening ikkita akam bor.
+x She has a son. = Uning bitta o'g'li bor.
+e She have a daughter. > She has a daughter. = *she* bilan *has* ishlatiladi.
+e In me have a car. > I have a car. = O'zbekchadan so'zma-so'z tarjima qilmang. Gap egadan boshlanadi.
+e Sister of Ali is a doctor. > Ali's sister is a doctor. = Odamlar uchun apostrof va *s* ishlatamiz.
+d A: Do you have a big family? = Oilangiz kattami?
+d B: Yes. I have two brothers and a sister. = Ha. Ikkita akam va bitta singlim bor.
+d A: What's your sister's name? = Singlingizning ismi nima?
+d B: Her name is Laylo. = Uning ismi Laylo.
+d A: Is she married? = U turmushga chiqqanmi?
+d B: Yes, and she has a daughter. = Ha, va uning bitta qizi bor.
+s I {have} a big family. = Mening katta oilam bor.
+s She {has} two sons. = Uning ikkita o'g'li bor.
+s {My} mother is a teacher. = Onam o'qituvchi.
+s {His} wife is a doctor. = Uning xotini shifokor.
+s Ali's {father} is an engineer. = Alining otasi muhandis.
+s {Our} parents are at home. = Ota-onamiz uyda.
+s They {have} a new car. = Ularning yangi mashinasi bor.
+s What is {your} brother's name? = Akangizning ismi nima?
+q He ___ a sister. ; have ; +has ; is = he bilan has.
+q This is Aziza. ___ husband is a driver. ; His ; +Her ; She = Aziza – ayol: her husband.
+q We love ___ parents. ; we ; us ; +our = we → our.
+q "Alining telefoni" inglizcha: ; +Ali's phone ; phone Ali ; Ali phone = Ism + 's.
+q My parents ___ a house. ; +have ; has ; is = parents = they: have.
+q ___ name is Bobur. He is my friend. ; Her ; +His ; He = Erkak kishi: his name.
+
+@ 7 | At home | Uyda
+~ Uyingizni tasvirlaysiz va narsalar qayerdaligini aytasiz.
+w house=uy|🏠; room=xona; kitchen=oshxona; bedroom=yotoqxona|🛏️; bathroom=hammom|🛁; door=eshik|🚪; wall=devor; floor=pol, qavat; lamp=chiroq|💡; fridge=muzlatgich; in=ichida; on=ustida; under=tagida; next to=yonida
+G There is / there are va joy predloglari
+p Biror joyda nimadir bor deyish uchun *there is* yoki *there are* ishlatamiz.
+f There is + bitta | There are + ko'p
+x There is a lamp in the room. = Xonada chiroq bor.
+x There are two chairs in the kitchen. = Oshxonada ikkita stul bor.
+p Savolda *is* yoki *are* oldinga chiqadi. Yo'q deyish uchun *isn't* yoki *aren't*.
+x Is there a fridge? = Muzlatgich bormi?
+x There isn't a table. = Stol yo'q.
+p Ingliz tilida joy so'zi otdan oldin turadi, o'zbekchada esa keyin.
+f in the box – quti ichida | on the table – stol ustida | under the chair – stul tagida
+x The keys are on the table. = Kalitlar stol ustida.
+x The bag is under the chair. = Sumka stul tagida.
+x The bathroom is next to the bedroom. = Hammom yotoqxona yonida.
+e In the room is a lamp. > There is a lamp in the room. = Gapni *there is* bilan boshlang.
+e There is two windows. > There are two windows. = Ko'plik bilan *are*.
+e The book is table on. > The book is on the table. = Predlog otdan oldin turadi.
+d A: Where are my keys? = Kalitlarim qayerda?
+d B: Are they on the table? = Ular stol ustidami?
+d A: No, they aren't. = Yo'q.
+d B: Look under the chair. = Stul tagiga qara.
+d A: There is a bag under the chair. = Stul tagida sumka bor.
+d B: And in the bag? = Sumkaning ichida-chi?
+d A: Yes! Here they are. = Ha! Mana ular.
+s There {is} a lamp in the bedroom. = Yotoqxonada chiroq bor.
+s There {are} four rooms in our house. = Uyimizda to'rtta xona bor.
+s The phone is {on} the table. = Telefon stol ustida.
+s The bag is {under} the chair. = Sumka stul tagida.
+s {Is} there a fridge in the kitchen? = Oshxonada muzlatgich bormi?
+s There {isn't} a window in the bathroom. = Hammomda deraza yo'q.
+s The kitchen is {next} to the door. = Oshxona eshik yonida.
+s The water is {in} the fridge. = Suv muzlatgichda.
+q There ___ three windows. ; is ; +are ; have = Ko'plik: there are.
+q The keys are ___ the bag. (ichida) ; on ; under ; +in = ichida = in.
+q ___ there a table? ; +Is ; Are ; Has = Bitta narsa haqida savol: Is there…?
+q "Stol ustida" inglizcha: ; in the table ; +on the table ; the table on = ustida = on, predlog oldinda turadi.
+q There ___ any chairs. ; isn't ; +aren't ; no = Ko'plik inkor: there aren't.
+q The bathroom is next ___ the kitchen. ; +to ; in ; from = next to = yonida.
+
+@ 8 | My day | Mening kunim
+~ Kundalik ishlaringiz va vaqt haqida gapirasiz.
+w wake up=uyg'onmoq|⏰; get up=o'rnidan turmoq; breakfast=nonushta|🍳; lunch=tushlik|🍲; dinner=kechki ovqat|🍽️; work=ishlamoq; go=bormoq; come=kelmoq; sleep=uxlamoq|😴; morning=ertalab|🌅; evening=kechqurun|🌆; every=har; early=erta; late=kech
+G Present Simple: I work
+p Har kuni bo'ladigan ishlar uchun oddiy hozirgi zamon ishlatiladi. Bu *present simple* deyiladi.
+f I / you / we / they + fe'l
+x I wake up at seven. = Men soat yettida uyg'onaman.
+x We work every day. = Biz har kuni ishlaymiz.
+p Inkor uchun fe'l oldiga *don't* qo'yamiz.
+f I don't + fe'l
+x I don't work on Sunday. = Men yakshanba kuni ishlamayman.
+p Vaqt oldiga uch xil so'z qo'yiladi. Soat bilan *at*, kun bilan *on*, ertalab va kechqurun bilan *in*.
+f at 7 o'clock | on Monday | in the morning
+x I have breakfast at eight. = Men sakkizda nonushta qilaman.
+x They come home in the evening. = Ular kechqurun uyga keladi.
+e I am work every day. > I work every day. = *am* bilan oddiy fe'l birga kelmaydi.
+e I every day go to work. > I go to work every day. = Vaqt odatda gapning oxirida turadi.
+e I no work on Sunday. > I don't work on Sunday. = Inkor *don't* bilan yasaladi.
+d A: When do you get up? = Qachon turasiz?
+d B: I get up at six o'clock. = Soat oltida turaman.
+d A: That's early! = Bu erta-ku!
+d B: Yes, I go to work at seven. = Ha, yettida ishga boraman.
+d A: When do you come home? = Uyga qachon kelasiz?
+d B: I come home at five and have dinner. = Beshda kelib, kechki ovqat yeyman.
+d A: And I sleep late! = Men esa kech uxlayman!
+s I {wake} up at seven o'clock. = Men soat yettida uyg'onaman.
+s We {have} breakfast at eight. = Biz sakkizda nonushta qilamiz.
+s I go to work {in} the morning. = Men ertalab ishga boraman.
+s They {don't} work on Sunday. = Ular yakshanba kuni ishlamaydi.
+s I come home {at} six. = Men oltida uyga kelaman.
+s We have dinner {in} the evening. = Biz kechqurun ovqatlanamiz.
+s I {don't} sleep early. = Men erta uxlamayman.
+s You {work} every day. = Siz har kuni ishlaysiz.
+q I ___ to work every day. ; am go ; +go ; going = Oddiy odat: I go.
+q We ___ eat meat. ; aren't ; no ; +don't = Present Simple inkori: don't + fe'l.
+q I wake up ___ 7 o'clock. ; in ; on ; +at = Aniq soat bilan at.
+q We rest ___ Sunday. ; in ; +on ; at = Hafta kuni bilan on.
+q I drink tea ___ the morning. ; +in ; on ; at = in the morning.
+q Qaysi gapda so'z tartibi to'g'ri? ; I every day work. ; +I work every day. ; Every day work I. = Ega + fe'l + vaqt.
+
+@ 9 | He works, she studies | U nima qiladi?
+~ Boshqa odamning kundalik hayoti va ishi haqida gapirasiz.
+w office=idora, ofis|🏢; factory=zavod|🏭; hospital=kasalxona|🏥; school=maktab|🏫; job=ish, kasb; study=o'qimoq, o'rganmoq; teach=o'qitmoq; live=yashamoq; start=boshlamoq; finish=tugatmoq; help=yordam bermoq; watch TV=televizor ko'rmoq|📺; read=o'qimoq|📖; week=hafta
+G Present Simple: he works, she doesn't work
+p *he*, *she*, *it* bilan fe'lga *s* qo'shiladi. Bu eng ko'p uchraydigan xato, shuning uchun diqqat qiling.
+f I work → he works | I live → she lives
+x He works in a factory. = U zavodda ishlaydi.
+x She lives in Tashkent. = U Toshkentda yashaydi.
+p Ba'zi fe'llarga *es* yoki *ies* qo'shiladi.
+f go → goes | watch → watches | study → studies | have → has
+x She studies English. = U ingliz tilini o'rganadi.
+x He watches TV in the evening. = U kechqurun televizor ko'radi.
+p Inkorda *doesn't* ishlatamiz. Undan keyin fe'lda *s* bo'lmaydi.
+f he / she / it + doesn't + fe'l
+x He doesn't work on Sunday. = U yakshanba kuni ishlamaydi.
+e My brother work in a hospital. > My brother works in a hospital. = Akam bu *he*. Fe'lga *s* kerak.
+e She doesn't works. > She doesn't work. = *doesn't* bor joyda fe'l oddiy shaklda turadi.
+e He studys English. > He studies English. = Undoshdan keyingi y harfi ies ga aylanadi.
+d A: What does your sister do? = Singlingiz nima ish qiladi?
+d B: She works in a hospital. She's a doctor. = Kasalxonada ishlaydi. U shifokor.
+d A: Does she work every day? = U har kuni ishlaydimi?
+d B: No, she doesn't work on Sunday. = Yo'q, yakshanba kuni ishlamaydi.
+d A: When does she start? = Ishni qachon boshlaydi?
+d B: She starts at eight and finishes at five. = Sakkizda boshlab, beshda tugatadi.
+s He {works} in a factory. = U zavodda ishlaydi.
+s She {lives} in a big city. = U katta shaharda yashaydi.
+s My father {doesn't} watch TV. = Otam televizor ko'rmaydi.
+s She {studies} English every day. = U har kuni ingliz tilini o'rganadi.
+s He {starts} work at eight. = U ishni sakkizda boshlaydi.
+s My brother {goes} to school. = Ukam maktabga boradi.
+s She {teaches} children. = U bolalarni o'qitadi.
+s He doesn't {help} his wife. = U xotiniga yordam bermaydi.
+q She ___ in a school. ; work ; +works ; working = she bilan fe'lga -s.
+q He ___ like coffee. ; don't ; +doesn't ; isn't = he bilan doesn't.
+q She doesn't ___ TV. ; watches ; +watch ; watching = doesn't dan keyin fe'l asl shaklida.
+q My mother ___ to bed early. ; go ; gos ; +goes = go → goes.
+q Aziz ___ a new job. ; have ; +has ; haves = have → has.
+q Qaysi gap to'g'ri? ; He study at night. ; He studys at night. ; +He studies at night. = study → studies.
+
+@ 10 | Questions | Savol berish
+~ Odamlarga savol berasiz va qanchalik tez-tez qilishini aytasiz.
+w what=nima; who=kim; when=qachon; why=nega; how=qanday; because=chunki; always=har doim; usually=odatda; often=tez-tez; sometimes=ba'zan; never=hech qachon; weekend=dam olish kunlari; free time=bo'sh vaqt; question=savol|❓
+G Do you…? Does he…?
+p Hozirgi zamonda savol berish uchun boshiga *do* yoki *does* qo'yamiz.
+f Do + I / you / we / they + fe'l? | Does + he / she / it + fe'l?
+x Do you speak English? = Siz inglizcha gapirasizmi?
+x Does she work here? = U shu yerda ishlaydimi?
+p Savol so'zi eng boshda turadi, undan keyin *do* yoki *does*.
+f savol so'zi + do / does + ega + fe'l?
+x Where do you live? = Qayerda yashaysiz?
+x What does he do? = U nima ish qiladi?
+x Why do you study English? = Nega ingliz tilini o'rganasiz?
+p Qanchalik tez-tez ekanini aytuvchi so'zlar fe'ldan oldin turadi, lekin *to be* dan keyin.
+f always 100% | usually 80% | often 60% | sometimes 40% | never 0%
+x I always get up early. = Men har doim erta turaman.
+x He is never late. = U hech qachon kechikmaydi.
+e You speak English? > Do you speak English? = Yozma va to'g'ri nutqda *do* kerak.
+e Where you live? > Where do you live? = *do* tushib qolgan.
+e I don't never eat meat. > I never eat meat. = *never* o'zi inkor. Ikki marta inkor qilmaymiz.
+d A: What do you do in your free time? = Bo'sh vaqtingizda nima qilasiz?
+d B: I usually read books. = Odatda kitob o'qiyman.
+d A: Do you watch TV? = Televizor ko'rasizmi?
+d B: Sometimes, but not often. = Ba'zan, lekin tez-tez emas.
+d A: And what does your brother do? = Akangiz-chi?
+d B: He always plays football at the weekend. = U dam olish kunlari doim futbol o'ynaydi.
+s {Do} you speak English? = Siz inglizcha gapirasizmi?
+s Where {does} she live? = U qayerda yashaydi?
+s What {do} you do? = Siz nima ish qilasiz?
+s I {always} get up early. = Men har doim erta turaman.
+s He is {never} late. = U hech qachon kechikmaydi.
+s Why {do} you study English? = Nega ingliz tilini o'rganasiz?
+s {Does} he work at the weekend? = U dam olish kunlari ishlaydimi?
+s We {sometimes} watch TV. = Biz ba'zan televizor ko'ramiz.
+q ___ she like tea? ; Do ; +Does ; Is = she bilan does.
+q Where ___ they work? ; does ; are ; +do = they bilan do.
+q Does he ___ English? ; speaks ; +speak ; speaking = does dan keyin fe'l asl shaklida.
+q I ___ late. ; never am ; +am never ; don't never = to be dan keyin: I am never late.
+q "Nega?" inglizcha: ; When ; Who ; +Why = why = nega, javobi because bilan.
+q Qaysi gap to'g'ri? ; He goes often there. ; +He often goes there. ; Often he goes always there. = often fe'ldan oldin turadi.
+
+@ 11 | I can do it! | Men qila olaman
+~ Nima qila olishingizni aytasiz, ruxsat va yordam so'raysiz.
+w can=qila olmoq; speak=gapirmoq; swim=suzmoq|🏊; drive=haydamoq|🚗; cook=ovqat pishirmoq|🍳; sing=qo'shiq aytmoq|🎤; write=yozmoq|✍️; fix=tuzatmoq|🔧; open=ochmoq; use=foydalanmoq; well=yaxshi (qanday?); a little=ozgina; language=til; quickly=tez
+G Can / can't
+p Biror narsani qila olaman deyish uchun *can* ishlatamiz. U hamma shaxs bilan bir xil, *s* qo'shilmaydi.
+f ega + can + fe'l
+x I can swim. = Men suza olaman.
+x She can speak three languages. = U uchta tilda gapira oladi.
+p Inkori *can't* yoki *cannot*. Savolda *can* oldinga chiqadi.
+x I can't drive. = Men mashina hayday olmayman.
+x Can you cook? = Siz ovqat pishira olasizmi?
+p *can* bilan iltimos qilamiz va ruxsat so'raymiz.
+x Can you help me? = Menga yordam bera olasizmi?
+x Can I open the window? = Derazani ochsam maylimi?
+p Fe'lni tasvirlash uchun *good* emas, *well* ishlatamiz.
+x He cooks well. = U yaxshi pishiradi.
+e She cans swim. > She can swim. = *can* ga hech qachon *s* qo'shilmaydi.
+e I can to drive. > I can drive. = *can* dan keyin *to* kerak emas.
+e I speak English good. > I speak English well. = Fe'l bilan *well* ishlatiladi.
+d A: Can you speak English? = Inglizcha gapira olasizmi?
+d B: Yes, a little. = Ha, ozgina.
+d A: Can you help me, please? = Menga yordam bera olasizmi?
+d B: Of course. What's the problem? = Albatta. Muammo nima?
+d A: I can't open this door. = Bu eshikni ocha olmayapman.
+d B: No problem. I can fix it. = Muammo emas. Men tuzata olaman.
+s I {can} speak English. = Men inglizcha gapira olaman.
+s She {can't} drive a car. = U mashina hayday olmaydi.
+s {Can} you help me? = Menga yordam bera olasizmi?
+s He can {fix} phones. = U telefonlarni tuzata oladi.
+s Can I {use} your phone? = Telefoningizdan foydalansam maylimi?
+s My mother cooks very {well}. = Onam juda yaxshi pishiradi.
+s They can't {swim}. = Ular suza olmaydi.
+s I can speak Russian a {little}. = Men ruscha ozgina gapira olaman.
+q He can ___ well. ; sings ; +sing ; to sing = can + asl fe'l.
+q ___ you drive? ; Do ; Are ; +Can = Qobiliyat haqida savol: Can you…?
+q She speaks English ___. ; good ; +well ; goodly = Fe'lni well tasvirlaydi.
+q I ___ hear you. Speak louder! ; can ; +can't ; don't can = can ning inkori can't.
+q Ruxsat so'rash: ; +Can I come in? ; I can come in. ; Do I can come in? = Can I + fe'l?
+q Qaysi biri xato? ; I can cook. ; +I can to cook. ; I can't cook. = can dan keyin to bo'lmaydi.
+
+@ 12 | At the café | Kafeda
+~ Ovqat buyurtma qilasiz, some, any va would like ni ishlatasiz.
+w tea=choy|🍵; coffee=qahva|☕; bread=non|🍞; rice=guruch|🍚; meat=go'sht|🥩; egg=tuxum|🥚; vegetable=sabzavot|🥕; fruit=meva|🍇; sugar=shakar; salt=tuz|🧂; cup=piyola, chashka; menu=menyu|📋; bill=hisob, chek|🧾; hungry=och (qorni)
+G Some, any va I would like
+p Ingliz tilida sanaladigan va sanalmaydigan narsalar bor. Suv, non, go'sht va pul sanalmaydi. Ularga *a* ham, ko'plik *s* ham qo'shilmaydi.
+f sanaladi: an egg, two eggs | sanalmaydi: bread, water, rice, meat
+p Ozgina yoki bir nechta deyish uchun *some*. Savol va inkorda *any*.
+x I have some bread. = Menda ozgina non bor.
+x There are some eggs. = Bir nechta tuxum bor.
+x We don't have any sugar. = Bizda shakar yo'q.
+x Is there any milk? = Sut bormi?
+p Biror narsani muloyim so'rash uchun *I want* emas, *I would like* deymiz. Qisqasi *I'd like*.
+x I'd like a cup of tea, please. = Bir piyola choy bersangiz.
+p Taklif qilganda ham *would you like* va *some* ishlatiladi.
+x Would you like some coffee? = Qahva ichasizmi?
+e I want a bread. > I'd like some bread. = *bread* sanalmaydi, muloyimroq shakl ham kerak.
+e I don't have some money. > I don't have any money. = Inkorda *any* ishlatiladi.
+e I like a coffee, please. > I'd like a coffee, please. = *I like* yoqtiraman degani, *I'd like* esa xohlayman degani.
+d A: Good evening. Are you ready to order? = Xayrli kech. Buyurtma berishga tayyormisiz?
+d B: Yes. I'd like some rice and meat, please. = Ha. Menga guruch va go'sht bering, iltimos.
+d A: Would you like a salad? = Salat olasizmi?
+d B: No, thank you. = Yo'q, rahmat.
+d A: And to drink? = Ichishga-chi?
+d B: A cup of green tea without sugar. = Shakarsiz ko'k choy.
+d A: Anything else? = Yana biror narsa?
+d B: No, that's all. Can I have the bill, please? = Yo'q, shu. Hisobni bersangiz.
+s I would {like} a cup of tea. = Men bir piyola choy istayman.
+s There is {some} bread on the table. = Stolda ozgina non bor.
+s We don't have {any} eggs. = Bizda tuxum yo'q.
+s Would you like {some} coffee? = Qahva ichasizmi?
+s Can I have the {bill}, please? = Hisobni bersangiz.
+s Is there {any} meat in the fridge? = Muzlatgichda go'sht bormi?
+s I am very {hungry}. = Qornim juda och.
+s I drink tea without {sugar}. = Men choyni shakarsiz ichaman.
+q There isn't ___ milk. ; some ; +any ; a = Inkorda any.
+q I'd like ___ water, please. ; a ; an ; +some = water sanalmaydi: some.
+q ___ you like some tea? ; Do ; +Would ; Are = Taklif: Would you like…?
+q Qaysi so'z sanalmaydi? ; egg ; apple ; +rice = rice sanalmaydi: some rice.
+q Muloyim buyurtma: ; Give me coffee. ; I want coffee. ; +I'd like a coffee, please. = I'd like… please.
+q We have ___ eggs. ; a ; any ; +some = Tasdiq gapda some.
+
+@ 13 | What are you doing? | Hozir nima qilyapsiz?
+~ Ayni paytda bo'layotgan ishlar haqida gapirasiz.
+w now=hozir; at the moment=ayni paytda; wait=kutmoq|⏳; listen=tinglamoq|🎧; talk=gaplashmoq|💬; wear=kiymoq|👕; run=yugurmoq; look for=qidirmoq|🔍; today=bugun; outside=tashqarida; busy=band; rain=yomg'ir yog'moq|🌧️; music=musiqa|🎵; stand=tik turmoq
+G Present Continuous: I am working
+p Hozir, shu daqiqada bo'layotgan ish uchun davomli zamon ishlatamiz. *to be* va fe'l oxirida *ing*.
+f am / is / are + fe'l + ing
+x I am working now. = Men hozir ishlayapman.
+x She is talking on the phone. = U telefonda gaplashyapti.
+x It is raining. = Yomg'ir yog'yapti.
+p Inkorda *not*, savolda esa *to be* oldinga chiqadi.
+x They aren't sleeping. = Ular uxlamayapti.
+x What are you doing? = Nima qilyapsiz?
+p Imloga e'tibor bering.
+f make → making | run → running | lie → lying
+p Taqqoslang. *I work* har doim, *I am working* esa ayni hozir.
+x I usually drink tea, but today I'm drinking coffee. = Odatda choy ichaman, lekin bugun qahva ichyapman.
+p Bilmoq, yoqtirmoq, istamoq kabi fe'llar *ing* olmaydi.
+x I know him. = Men uni taniyman.
+e I working now. > I am working now. = *am* tushib qolgan. Ikkala qism ham kerak.
+e I am understanding you. > I understand you. = *understand* holat fe'li, *ing* olmaydi.
+e What you are doing? > What are you doing? = Savolda *are* egadan oldin turadi.
+d A: Hi! Are you busy? = Salom! Bandmisiz?
+d B: Yes, I'm cooking dinner. = Ha, kechki ovqat pishiryapman.
+d A: What are the children doing? = Bolalar nima qilyapti?
+d B: They're listening to music. = Musiqa tinglashyapti.
+d A: Is it raining there? = U yerda yomg'ir yog'yaptimi?
+d B: No, it isn't. The sun is shining. = Yo'q. Quyosh charaqlayapti.
+s I am {working} now. = Men hozir ishlayapman.
+s She {is} talking on the phone. = U telefonda gaplashyapti.
+s What {are} you doing? = Nima qilyapsiz?
+s It is {raining} outside. = Tashqarida yomg'ir yog'yapti.
+s They {are} waiting for the bus. = Ular avtobusni kutishyapti.
+s He {isn't} sleeping. = U uxlamayapti.
+s I am {looking} for my keys. = Men kalitlarimni qidiryapman.
+s We are {listening} to music. = Biz musiqa tinglayapmiz.
+q Look! It ___. ; rains ; +is raining ; raining = Ayni hozir: is raining.
+q She ___ tea every morning. ; is drinking ; +drinks ; drink = Har kuni – Present Simple.
+q They ___ waiting outside. ; is ; +are ; do = they are waiting.
+q I ___ what you mean. ; am understanding ; +understand ; understanding = Holat fe'li – ing olmaydi.
+q "run" + ing: ; runing ; +running ; runeing = Qisqa unli + undosh: undosh ikkilanadi.
+q What ___ he doing? ; does ; +is ; are = Continuous savoli: is he doing.
+
+@ 14 | Where is the station? | Yo'l so'rash
+~ Yo'l so'raysiz, ko'rsatasiz va me, him, them kabi olmoshlarni ishlatasiz.
+w street=ko'cha; station=bekat, vokzal|🚉; bank=bank|🏦; pharmacy=dorixona|💊; left=chap|⬅️; right=o'ng|➡️; straight=to'g'ri|⬆️; turn=burilmoq|↪️; near=yaqin; far=uzoq; map=xarita|🗺️; bus=avtobus|🚌; corner=burchak; opposite=qarshisida
+G Buyruq gaplar va me, him, her, them
+p Yo'l ko'rsatganda gapni to'g'ridan to'g'ri fe'l bilan boshlaymiz. Ega kerak emas.
+f fe'l + … | Don't + fe'l + …
+x Go straight. = To'g'ri yuring.
+x Turn left at the corner. = Burchakda chapga buriling.
+x Don't turn right. = O'ngga burilmang.
+p Harakat kimga yo'nalganini ko'rsatish uchun olmoshning boshqa shakli kerak.
+f I → me | he → him | she → her | we → us | they → them
+x Help me, please. = Menga yordam bering.
+x I know him. = Men uni (erkakni) taniyman.
+x Call them. = Ularga qo'ng'iroq qiling.
+p Muloyim so'rash uchun *Excuse me* bilan boshlang.
+x Excuse me, where is the bank? = Kechirasiz, bank qayerda?
+x Is there a pharmacy near here? = Shu atrofda dorixona bormi?
+e Help I, please. > Help me, please. = Fe'ldan keyin *me* ishlatiladi.
+e I see she. > I see her. = Fe'ldan keyin *her* bo'ladi.
+e Go to straight. > Go straight. = *straight* oldidan *to* kerak emas.
+d A: Excuse me, can you help me? = Kechirasiz, yordam bera olasizmi?
+d B: Sure. = Albatta.
+d A: Where is the station? = Vokzal qayerda?
+d B: Go straight and turn left at the bank. = To'g'ri yurib, bank oldida chapga buriling.
+d A: Is it far? = Uzoqmi?
+d B: No, it's five minutes from here. = Yo'q, bu yerdan besh daqiqa.
+d A: Thank you very much! = Katta rahmat!
+s Go {straight} and turn left. = To'g'ri yuring va chapga buriling.
+s {Turn} right at the corner. = Burchakda o'ngga buriling.
+s Can you help {me}? = Menga yordam bera olasizmi?
+s I don't know {him}. = Men uni (erkakni) tanimayman.
+s Is there a pharmacy {near} here? = Shu atrofda dorixona bormi?
+s {Don't} open the door. = Eshikni ochmang.
+s The bank is {opposite} the station. = Bank vokzal qarshisida.
+s Please call {them}. = Iltimos, ularga qo'ng'iroq qiling.
+q This is my son. Do you know ___? ; he ; +him ; his = Fe'ldan keyin him.
+q ___ left at the corner. ; +Turn ; Turning ; To turn = Buyruq: fe'l asl shaklida.
+q Listen to ___! ; I ; my ; +me = Predlogdan keyin ham me.
+q "O'ngga burilmang": ; No turn right. ; +Don't turn right. ; Not turn right. = Inkor buyruq: Don't + fe'l.
+q Our teacher helps ___. ; we ; our ; +us = we → us.
+q Notanish odamga murojaat: ; +Excuse me ; Hey you ; Sorry you = Excuse me – muloyim murojaat.
+
+@ 15 | I love reading | Qiziqishlar
+~ Nimani yoqtirishingizni aytasiz va do'stingizni taklif qilasiz.
+w like=yoqtirmoq|👍; love=juda yaxshi ko'rmoq|❤️; hate=yomon ko'rmoq; hobby=qiziqish; football=futbol|⚽; film=kino, film|🎬; travel=sayohat qilmoq|✈️; game=o'yin|🎮; interesting=qiziqarli; boring=zerikarli; play=o'ynamoq; walk=piyoda yurmoq; together=birga; favourite=eng sevimli
+G Like + ing va Let's
+p Biror ishni qilishni yoqtirsangiz, *like*, *love*, *hate* dan keyin fe'lga *ing* qo'shing.
+f like / love / hate + fe'l + ing
+x I like reading. = Men o'qishni yoqtiraman.
+x She loves travelling. = U sayohat qilishni juda yaxshi ko'radi.
+x He hates waiting. = U kutishni yomon ko'radi.
+p Juda yoqtiraman desangiz, *very much* gap oxirida turadi.
+x I like football very much. = Men futbolni juda yoqtiraman.
+p Birga biror ish qilishni taklif qilish uchun *let's* va oddiy fe'l.
+x Let's watch a film. = Keling, kino ko'ramiz.
+x Let's go for a walk. = Keling, sayr qilamiz.
+p Taklifning yana bir usuli bor: *how about* va *ing*.
+x How about playing football? = Futbol o'ynasak-chi?
+e I very like music. > I like music very much. = *very* fe'l oldida turmaydi.
+e I like read books. > I like reading books. = *like* dan keyin fe'lga *ing* qo'shiladi.
+e Let's to go. > Let's go. = *let's* dan keyin *to* kerak emas.
+d A: What are your hobbies? = Qiziqishlaringiz nima?
+d B: I love reading and playing football. = O'qish va futbol o'ynashni yaxshi ko'raman.
+d A: Do you like watching films? = Kino ko'rishni yoqtirasizmi?
+d B: Yes, but I don't like boring films. = Ha, lekin zerikarli kinolarni yoqtirmayman.
+d A: Let's watch a film together tonight. = Keling, bugun kechqurun birga kino ko'ramiz.
+d B: Great idea! What time? = Zo'r fikr! Soat nechada?
+s I like {reading} books. = Men kitob o'qishni yoqtiraman.
+s She loves {travelling}. = U sayohat qilishni juda yaxshi ko'radi.
+s {Let's} watch a film. = Keling, kino ko'ramiz.
+s He doesn't like {waiting}. = U kutishni yoqtirmaydi.
+s I like this game very {much}. = Menga bu o'yin juda yoqadi.
+s This book is very {interesting}. = Bu kitob juda qiziqarli.
+s Do you like {playing} football? = Futbol o'ynashni yoqtirasizmi?
+s My {favourite} hobby is cooking. = Mening eng sevimli mashg'ulotim ovqat pishirish.
+q I love ___. ; cook ; +cooking ; cooks = love + ing.
+q Let's ___ home. ; to go ; going ; +go = Let's + asl fe'l.
+q Qaysi gap to'g'ri? ; I very like tea. ; +I like tea very much. ; I like very tea. = very much oxirida.
+q How about ___ a film? ; watch ; to watch ; +watching = How about + ing.
+q "Zerikarli" inglizcha: ; +boring ; interesting ; tired = boring = zerikarli.
+q She ___ swimming. ; like ; +likes ; liking = she likes.
+
+@ 16 | Yesterday | Kecha qayerda edingiz?
+~ O'tmishdagi holat haqida gapirasiz: was va were.
+w yesterday=kecha; last=o'tgan; ago=oldin; birthday=tug'ilgan kun|🎂; party=ziyofat, bazm|🎉; weather=ob-havo|🌤️; cold=sovuq|❄️; hot=issiq|☀️; ill=kasal|🤒; year=yil; month=oy; holiday=ta'til, bayram|🏖️; beautiful=chiroyli; born=tug'ilgan
+G Was / were
+p *am* va *is* ning o'tgan shakli *was*. *are* ning o'tgan shakli *were*.
+f I / he / she / it + was | you / we / they + were
+x I was at home yesterday. = Men kecha uyda edim.
+x They were tired. = Ular charchagan edi.
+p Inkor va savol xuddi *to be* dagidek yasaladi.
+f was not → wasn't | were not → weren't
+x She wasn't at work. = U ishda emas edi.
+x Were you ill? = Kasal edingizmi?
+x Where were you last night? = Kecha kechqurun qayerda edingiz?
+p Tug'ilgan yilni aytishda ham *was* ishlatamiz.
+x I was born in Tashkent. = Men Toshkentda tug'ilganman.
+p Bor edi deyish uchun *there was* yoki *there were*.
+x There was a party last week. = O'tgan hafta bazm bo'lgan edi.
+p *ago* so'zi vaqtdan keyin turadi.
+x two years ago = ikki yil oldin
+e I am born in 1995. > I was born in 1995. = Tug'ilish o'tmishda bo'lgan, shuning uchun *was*.
+e You was late. > You were late. = *you* bilan doim *were*.
+e ago two days > two days ago = *ago* oxirida turadi.
+d A: Where were you yesterday? = Kecha qayerda edingiz?
+d B: I was at home. I was ill. = Uyda edim. Kasal edim.
+d A: Oh, I'm sorry. Are you OK now? = Afsus. Hozir yaxshimisiz?
+d B: Yes, thanks. How was the party? = Ha, rahmat. Bazm qanday o'tdi?
+d A: It was great! There were twenty people. = Zo'r bo'ldi! Yigirma kishi bor edi.
+d B: Was the food good? = Ovqat yaxshi edimi?
+d A: Yes, it was delicious. = Ha, mazali edi.
+s I {was} at home yesterday. = Men kecha uyda edim.
+s They {were} on holiday last month. = Ular o'tgan oy ta'tilda edi.
+s {Were} you ill last week? = O'tgan hafta kasal edingizmi?
+s The weather {was} beautiful. = Ob-havo ajoyib edi.
+s She {wasn't} at work yesterday. = U kecha ishda emas edi.
+s I was {born} in Uzbekistan. = Men O'zbekistonda tug'ilganman.
+s There {were} many people at the party. = Bazmda odam ko'p edi.
+s We were here two years {ago}. = Biz ikki yil oldin shu yerda edik.
+q We ___ tired yesterday. ; was ; +were ; are = we were.
+q ___ she at school? ; Were ; +Was ; Did = she was → Was she…?
+q I ___ born in May. ; am ; +was ; were = I was born.
+q It ___ cold last night. ; is ; were ; +was = it was.
+q "Uch kun oldin": ; ago three days ; +three days ago ; before three days = ago oxirida turadi.
+q There ___ a lot of cars. ; was ; +were ; be = Ko'plik: there were.

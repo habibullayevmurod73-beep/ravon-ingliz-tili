@@ -1,0 +1,346 @@
+@ 41 | It had already started | Hikoya qilish san'ati
+~ Voqeani zamonlarni aralashtirib, jonli va aniq hikoya qilasiz.
+w by the time=-guncha; realise=anglamoq; immediately=darhol; eventually=oxir-oqibat; embarrassed=uyalgan; lock=qulflamoq|🔒; journey=safar|🧭; delay=kechikish; luggage=yuk, bagaj|🧳; relieved=yengil tortgan; stranger=notanish odam; meanwhile=shu orada
+G Past Perfect: had + V3
+p O'tmishdagi ikki voqeadan qaysi biri oldin bo'lganini ko'rsatish uchun *past perfect* ishlatamiz. *had* va uchinchi shakl.
+f had + V3 (avvalroq) | Past Simple (keyinroq)
+x When I arrived, the train had left. = Yetib borganimda, poyezd ketib bo'lgan edi.
+x She was sad because she had lost her ring. = Uzugini yo'qotib qo'ygani uchun xafa edi.
+p Farqni his qiling.
+x When I arrived, the train left. = Yetib borganimda, poyezd ketdi (shu payt).
+p Voqeadan oldin davom etib turgan ish uchun *had been* va *ing*.
+x They had been driving for ten hours. = Ular o'n soatdan beri yo'lda edi.
+p Yaxshi hikoyada uch zamon birga ishlaydi. Fon uchun davomli, voqealar uchun oddiy, oldingi voqea uchun *had*.
+x It was raining. I opened my bag and realised I had forgotten my umbrella. = Yomg'ir yog'ayotgan edi. Sumkamni ochdim va soyabonni unutganimni angladim.
+e When I came, he already left. > When I came, he had already left. = Oldinroq bo'lgan ish: *had left*.
+e I had went home. > I had gone home. = *had* dan keyin uchinchi shakl.
+d A: You won't believe what happened on my journey! = Safarimda nima bo'lganiga ishonmaysiz!
+d B: Go on, tell me. = Qani, ayting.
+d A: I got to the airport and realised I'd left my passport at home. = Aeroportga yetib, pasportimni uyda qoldirganimni angladim.
+d B: No way! What did you do? = Yo'g'-e! Nima qildingiz?
+d A: I called my brother, but he had already gone to work. = Akamga qo'ng'iroq qildim, lekin u ishga ketib bo'lgan ekan.
+d B: So you missed the flight? = Demak, reysdan qoldingizmi?
+d A: No! Luckily, it had been delayed by three hours. = Yo'q! Xayriyat, u uch soatga kechiktirilgan ekan.
+s The film {had} started when we arrived. = Biz yetib borganimizda kino boshlangan edi.
+s I realised I had {forgotten} my keys. = Kalitlarimni unutganimni angladim.
+s She {had} never flown before that day. = U o'sha kungacha hech qachon uchmagan edi.
+s By the time he called, I had {gone} to bed. = U qo'ng'iroq qilguncha men uxlashga yotgan edim.
+s They had {been} waiting for two hours. = Ular ikki soatdan beri kutayotgan edi.
+s He was tired because he hadn't {slept}. = U uxlamagani uchun charchagan edi.
+s {Eventually} we found the hotel. = Oxir-oqibat mehmonxonani topdik.
+s I was relieved because nobody had {noticed}. = Hech kim sezmagani uchun yengil tortdim.
+t I had been looking forward to the concert for months. When I finally got to the hall, I put my hand in my pocket and froze. The ticket wasn't there. I had put it in my other jacket! I was about to go home when a stranger came up to me. His friend had become ill, he explained, and he had an extra ticket. He didn't want any money. I sat next to him and we talked all evening. That was ten years ago. Last month he was a guest at my wedding.
+c Where was the ticket? ; It had been stolen. ; +In another jacket ; At the hall = I had put it in my other jacket!
+c Why did the stranger have an extra ticket? ; He sold tickets. ; +His friend had become ill. ; He had found it. = His friend had become ill.
+c What can we understand from the ending? ; They never met again. ; +They became friends. ; He bought another ticket. = Last month he was a guest at my wedding.
+q When we got there, the shop ___. ; has closed ; +had closed ; closes = Oldinroq yopilgan: had closed.
+q I didn't go because I ___ the film before. ; saw it ; +had seen ; have seen = O'tmishdan oldingi: had seen.
+q She had ___ all the food. ; ate ; eat ; +eaten = had + V3.
+q By the time I woke up, everybody ___. ; left ; has left ; +had left = by the time + past → had + V3.
+q "Eventually" ma'nosi: ; +oxir-oqibat ; ehtimol ; har doim = Adashtirmang: eventually ≠ "eventualno" (ehtimol).
+
+@ 42 | If I had known | Afsus va o'tmishdagi shart
+~ O'tmishdagi afsus, tanqid va orzularni ifodalaysiz.
+w regret=afsuslanmoq; wish=istamoq (afsus bilan); mistake=xato; opportunity=imkoniyat; blame=ayblamoq; warning=ogohlantirish; advice=maslahat; carefully=ehtiyotkorlik bilan; fail=yiqilmoq (imtihon), uddalay olmamoq; succeed=muvaffaqiyatga erishmoq; otherwise=aks holda; apologise=uzr so'ramoq
+G Third Conditional va wish
+p O'zgartirib bo'lmaydigan o'tmish haqida xayoliy gap uchun *third conditional*.
+f If + had + V3, would have + V3
+x If I had known, I would have come. = Bilganimda, kelgan bo'lardim.
+x If you had told me, I would have helped you. = Menga aytganingizda, yordam bergan bo'lardim.
+p O'tmishdagi sabab va hozirgi natija aralash bo'lishi ham mumkin.
+x If I had studied medicine, I would be a doctor now. = Tibbiyotni o'qiganimda, hozir shifokor bo'lardim.
+p Afsusni *I wish* bilan aytamiz. Hozir haqida bo'lsa o'tgan zamon, o'tmish haqida bo'lsa *had*.
+f I wish + past – hozir | I wish + had + V3 – o'tmish
+x I wish I had more time. = Qani endi vaqtim ko'proq bo'lsa.
+x I wish I had listened to you. = Qani endi sizga quloq solgan bo'lsam.
+p Qilinmagan to'g'ri ish uchun *should have*.
+x You should have called. = Qo'ng'iroq qilishingiz kerak edi.
+e If I would have known, I would have come. > If I had known, I would have come. = *if* qismida *would* bo'lmaydi.
+e I wish I know the answer. > I wish I knew the answer. = Hozirgi afsus uchun o'tgan zamon.
+d A: I failed the driving test again. = Haydovchilik imtihonidan yana yiqildim.
+d B: Oh no. What went wrong? = Voy. Nima xato bo'ldi?
+d A: I didn't see the red light. I should have been more careful. = Qizil chiroqni ko'rmadim. Ehtiyotkorroq bo'lishim kerak edi.
+d B: If you'd slept better, you would have passed. = Yaxshiroq uxlaganingizda, o'tgan bo'lardingiz.
+d A: I know. I wish I'd listened to you. = Bilaman. Qani endi sizga quloq solgan bo'lsam.
+d B: Don't blame yourself. You'll succeed next time. = O'zingizni ayblamang. Keyingi safar uddalaysiz.
+s If I had {known}, I would have come. = Bilganimda, kelgan bo'lardim.
+s I wish I {had} more time. = Qani endi vaqtim ko'proq bo'lsa.
+s You should have {told} me. = Menga aytishingiz kerak edi.
+s She would have {passed} if she had studied. = O'qiganida, imtihondan o'tgan bo'lardi.
+s I wish I {knew} the answer. = Qani endi javobni bilsam.
+s If we {had} left earlier, we wouldn't have been late. = Ertaroq chiqqanimizda, kechikmagan bo'lardik.
+s He {regrets} his mistake. = U xatosidan afsuslanadi.
+s I {shouldn't} have said that. = Men buni aytmasligim kerak edi.
+t In 1962 a music company listened to a young band and said no. "Guitar groups are on the way out," they explained. The band was the Beatles. If that company had signed them, it would have earned millions. But maybe the story is not so simple. If the Beatles hadn't been refused, they might never have met George Martin, the producer who helped them find their sound. Many successful people say the same thing: "I used to wish it had been easier. Now I'm glad it wasn't."
+c Why did the company refuse the band? ; They were too young. ; +It thought guitar groups weren't popular anymore. ; They were expensive. = "Guitar groups are on the way out."
+c What is the main idea? ; Companies are always wrong. ; +A failure can lead to something better. ; Music is easy. = "Now I'm glad it wasn't."
+q If she had asked, I ___ her. ; would help ; +would have helped ; had helped = O'tmish natijasi: would have + V3.
+q I wish I ___ taller. ; am ; +were ; will be = Hozirgi istak: wish + past.
+q If I ___ the bus, I would have been on time. ; didn't miss ; wouldn't miss ; +hadn't missed = if + had(n't) + V3.
+q You ___ have lied to her. ; +shouldn't ; mustn't ; don't = Tanqid: shouldn't have.
+q If I had saved money, I ___ rich now. ; would have been ; +would be ; will be = Aralash shart: hozirgi natija – would be.
+q I wish I ___ that car last year. ; didn't buy ; +hadn't bought ; don't buy = O'tmish afsusi: hadn't bought.
+
+@ 43 | I had my car repaired | Ishni birovga qildirish
+~ Xizmatlardan foydalanish va rasmiy majhul uslubda gapirasiz.
+w repair=ta'mirlamoq|🔧; service=xizmat; install=o'rnatmoq; replace=almashtirmoq; hairdresser=sartarosh; professional=mutaxassis; paint=bo'yamoq|🎨; expected=kutilgan; considered=hisoblanadi; reported=xabar qilingan; quality=sifat; charge=haq olmoq
+G Causative va passive reporting
+p Ishni o'zingiz emas, mutaxassis qilib bersa, *have* yoki *get* ishlatamiz.
+f have / get + narsa + V3
+x I had my car repaired. = Mashinamni ta'mirlatdim.
+x She is having her hair cut. = U sochini oldiryapti.
+x We need to get the roof fixed. = Tomni tuzattirishimiz kerak.
+p Farqini ko'ring. *I repaired my car* o'zim tuzatdim. *I had my car repaired* ustaga tuzattirdim.
+p Odamga qildirsangiz, ikki xil qurilma bor.
+f have + kishi + fe'l | get + kishi + to + fe'l
+x I'll have my assistant call you. = Yordamchimga aytaman, sizga qo'ng'iroq qiladi.
+x I got him to help me. = Uni menga yordam berishga ko'ndirdim.
+p Yangiliklarda rasmiy majhul uslub ko'p uchraydi.
+f It is said that… | He is said to… | It is expected that…
+x It is said that the city is 2,500 years old. = Aytishlaricha, shahar 2500 yoshda.
+x The project is expected to finish in May. = Loyiha mayda tugashi kutilmoqda.
+e I repaired my phone at the service centre. > I had my phone repaired at the service centre. = Usta tuzatgan bo'lsa *had … repaired*.
+e I had cut my hair at the salon. > I had my hair cut at the salon. = Narsa o'rtada, uchinchi shakl oxirida.
+d A: Your flat looks amazing! = Kvartirangiz ajoyib ko'rinyapti!
+d B: Thanks! We've just had it painted. = Rahmat! Hozirgina bo'yatdik.
+d A: Did you get the windows replaced too? = Derazalarni ham almashtirdingizmi?
+d B: Yes, and we're having a new kitchen installed next week. = Ha, kelasi hafta yangi oshxona o'rnattiramiz.
+d A: It must have cost a lot. = Ancha qimmatga tushgandir.
+d B: Not really. They didn't charge much, and the quality is excellent. = Unchalik emas. Ko'p pul olishmadi, sifati esa a'lo.
+s I had my car {repaired} yesterday. = Men kecha mashinamni ta'mirlatdim.
+s She {had} her hair cut. = U sochini oldirdi.
+s We are going to {have} the house painted. = Biz uyni bo'yatmoqchimiz.
+s Where did you get your phone {fixed}? = Telefoningizni qayerda tuzattirdingiz?
+s It is {said} that he is very rich. = Aytishlaricha, u juda boy.
+s The project is {expected} to finish in May. = Loyiha mayda tugashi kutilmoqda.
+s I got my brother {to} help me. = Akamni menga yordam berishga ko'ndirdim.
+s They had a new system {installed}. = Ular yangi tizim o'rnattirishdi.
+t Should you repair things yourself or have them repaired? It is often said that professionals are too expensive. However, a mistake can cost more. A friend of mine tried to fix his washing machine from a video. By evening his kitchen was under water, and he had to have the whole floor replaced. On the other hand, simple jobs, such as changing a lamp or painting a wall, are considered easy for anyone. My rule is this: if it is connected to water, gas or electricity, get it done by a professional.
+c What happened to the friend? ; He saved money. ; +He had to replace the floor. ; The machine was fixed. = He had to have the whole floor replaced.
+c Which job does the writer think you can do yourself? ; Gas repair ; Washing machine repair ; +Painting a wall = Simple jobs, such as … painting a wall.
+q I need to have my watch ___. ; repair ; repairing ; +repaired = have + narsa + V3.
+q She got her son ___ the room. ; clean ; +to clean ; cleaned = get + kishi + to.
+q He is ___ to be the best doctor. ; say ; +said ; told = He is said to be…
+q We ___ our photo taken. ; +had ; did ; were = have a photo taken.
+q I had the plumber ___ the sink. ; to fix ; fixed ; +fix = have + kishi + asl fe'l.
+
+@ 44 | Although, however, despite | Fikrlarni bog'lash
+~ Murakkab fikrni mantiqiy bog'lab, xat va insho yozasiz.
+w although=garchi; however=biroq; despite=qaramay; therefore=shuning uchun; moreover=bundan tashqari; whereas=holbuki, esa; in order to=uchun (maqsadda); due to=sababli; advantage=afzallik|➕; disadvantage=kamchilik|➖; argument=dalil, bahs; conclusion=xulosa
+G Linking words
+p Darajangizni B2 ga ko'taradigan narsa bu bog'lovchilar. Qarama-qarshilikdan boshlaymiz.
+f although + gap | despite / in spite of + ot / ing | however, + yangi gap
+x Although it was raining, we went out. = Yomg'ir yog'ayotgan bo'lsa ham, chiqdik.
+x Despite the rain, we went out. = Yomg'irga qaramay, chiqdik.
+x It was raining. However, we went out. = Yomg'ir yog'ayotgan edi. Biroq biz chiqdik.
+p Sabab va natija uchun bularni ishlating.
+f because + gap | because of / due to + ot | therefore, + natija
+x The flight was cancelled due to the storm. = Reys bo'ron sababli bekor qilindi.
+x He was ill; therefore, he stayed at home. = U kasal edi, shuning uchun uyda qoldi.
+p Maqsad uchun *in order to* yoki *so that*.
+x I spoke slowly so that everyone could understand. = Hamma tushunishi uchun sekin gapirdim.
+p Qo'shimcha fikr va taqqoslash uchun.
+f moreover, in addition – qo'shimcha | whereas – taqqoslash
+x I love tea, whereas my wife prefers coffee. = Men choyni yaxshi ko'raman, xotinim esa qahvani afzal ko'radi.
+e Although it was late, but we continued. > Although it was late, we continued. = *although* va *but* birga ishlatilmaydi.
+e Despite it was cold, we swam. > Despite the cold, we swam. = *despite* dan keyin ot yoki *ing*.
+e because of I was ill > because I was ill = *because of* dan keyin faqat ot.
+d A: What do you think about working from home? = Uydan ishlash haqida nima deb o'ylaysiz?
+d B: Although I like it, it has some disadvantages. = Yoqtirsam ham, kamchiliklari bor.
+d A: Such as? = Masalan?
+d B: Well, I feel lonely. However, I save two hours a day. = Yolg'izlik his qilaman. Biroq kuniga ikki soat tejayman.
+d A: I work better in the office, whereas my brother hates it. = Men ofisda yaxshiroq ishlayman, akam esa uni yomon ko'radi.
+d B: In conclusion, it depends on the person. = Xulosa shuki, bu odamga bog'liq.
+s {Although} he was tired, he continued working. = Charchagan bo'lsa ham, u ishlashda davom etdi.
+s {Despite} the rain, we went for a walk. = Yomg'irga qaramay, sayrga chiqdik.
+s The match was cancelled {due} to the weather. = O'yin ob-havo sababli bekor qilindi.
+s It is expensive. {However}, the quality is excellent. = Bu qimmat. Biroq sifati a'lo.
+s I study every day in {order} to speak fluently. = Ravon gapirish uchun har kuni o'qiyman.
+s She likes tea, {whereas} I prefer coffee. = U choyni yoqtiradi, men esa qahvani afzal ko'raman.
+s The main {advantage} is the price. = Asosiy afzalligi narxi.
+s He stayed at home {because} of his illness. = U kasalligi sababli uyda qoldi.
+t Should children have smartphones? On the one hand, phones have clear advantages. Parents can contact their children at any time, and moreover, there are thousands of educational apps. On the other hand, many teachers complain that pupils cannot concentrate. Although some schools have banned phones completely, others teach children how to use them wisely. In my opinion, the second way is better. Despite the risks, technology is part of modern life; therefore, children should learn to control it before it controls them.
+c Which argument supports phones? ; Children concentrate better. ; +Parents can contact their children. ; Schools ban them. = Parents can contact their children at any time.
+c What is the writer's opinion? ; Ban phones ; +Teach wise use ; Give no rules = "The second way is better."
+q ___ she studied hard, she failed. ; Despite ; However ; +Although = Orqasida gap bor: although.
+q ___ the traffic, we arrived on time. ; Although ; +Despite ; However = Orqasida ot: despite.
+q He was late ___ the snow. ; because ; +because of ; therefore = Ot bilan: because of.
+q It's cheap. ___, it's very good. ; Whereas ; +Moreover ; Despite = Qo'shimcha: moreover.
+q I wrote it down ___ I wouldn't forget. ; +so that ; in order to ; due to = so that + gap.
+q Qaysi gap to'g'ri? ; Although he's rich, but he's sad. ; +Although he's rich, he's sad. ; Despite he's rich, he's sad. = although + but birga bo'lmaydi.
+
+@ 45 | This time next year | Kelajakka nazar
+~ Kelajakdagi jarayon va tugallangan ish haqida gapirasiz.
+w by=gacha, -ga kelib; deadline=oxirgi muddat|⏰; retire=nafaqaga chiqmoq; graduate=universitetni bitirmoq|🎓; predict=bashorat qilmoq|🔮; increase=oshmoq|📈; decrease=kamaymoq|📉; population=aholi; energy=energiya|⚡; solution=yechim; research=tadqiqot|🔬; challenge=qiyin vazifa, sinov
+G Future Continuous va Future Perfect
+p Kelajakdagi ma'lum paytda davom etayotgan ish uchun *will be* va *ing*.
+f will be + ing
+x This time tomorrow I'll be flying to London. = Ertaga shu payt men Londonga uchayotgan bo'laman.
+x Don't call at eight. We'll be having dinner. = Sakkizda qo'ng'iroq qilmang. Ovqatlanayotgan bo'lamiz.
+p Kelajakdagi ma'lum paytgacha tugab bo'ladigan ish uchun *will have* va uchinchi shakl.
+f will have + V3
+x By Friday I'll have finished the report. = Jumagacha hisobotni tugatgan bo'laman.
+x By 2030 she will have graduated. = 2030-yilga kelib u universitetni bitirgan bo'ladi.
+p *by* gacha, *until* ham gacha, lekin farqi bor. *by* muddat, *until* esa davom etish.
+x Finish it by Monday. = Dushanbagacha tugating (muddat).
+x I'll be here until Monday. = Dushanbagacha shu yerda bo'laman (davomi).
+p Bandligini muloyim so'rash uchun ham *will you be* ishlatiladi.
+x Will you be using the car tonight? = Bugun kechqurun mashinadan foydalanasizmi?
+e By next year I will finish my studies already. > By next year I will have finished my studies. = *by* bilan ko'pincha *will have* va uchinchi shakl.
+e Finish it until Monday. > Finish it by Monday. = Muddat uchun *by*.
+d A: Where do you see yourself in five years? = Besh yildan keyin o'zingizni qayerda ko'rasiz?
+d B: I'll have finished my degree and I'll be working abroad. = Diplomni olgan va chet elda ishlayotgan bo'laman.
+d A: Won't you miss your family? = Oilangizni sog'inmaysizmi?
+d B: Of course, but I'll be calling them every day. = Albatta, lekin har kuni qo'ng'iroq qilib turaman.
+d A: By then I'll have retired! = Ungacha men nafaqaga chiqqan bo'laman!
+d B: Then you'll be travelling and visiting me! = Unda sayohat qilib, menikiga kelasiz!
+s This time tomorrow I will be {flying} to London. = Ertaga shu payt men Londonga uchayotgan bo'laman.
+s By Friday we will {have} finished the work. = Jumagacha ishni tugatgan bo'lamiz.
+s I will be {waiting} for you at the station. = Sizni vokzalda kutib turaman.
+s She will have {graduated} by June. = U iyungacha universitetni bitirgan bo'ladi.
+s Please finish it {by} Monday. = Iltimos, buni dushanbagacha tugating.
+s I will be here {until} Friday. = Men jumagacha shu yerda bo'laman.
+s Will you {be} using this computer? = Bu kompyuterdan foydalanasizmi?
+s The population will {increase} by ten percent. = Aholi o'n foizga oshadi.
+t What will the world look like in 2050? Researchers predict that the population will have reached almost ten billion. Most of us will be living in cities, and many will be working in jobs that do not exist yet. By then, scientists hope, we will have found cheaper ways to store energy from the sun. Still, there are challenges. Will everyone have enough clean water? Nobody can be certain. One thing is clear: the people who will be solving these problems are sitting in school today.
+c What do researchers say about 2050? ; There will be fewer people. ; +There will be almost ten billion people. ; Cities will be empty. = The population will have reached almost ten billion.
+c Who will solve the problems? ; Robots ; Nobody ; +Today's schoolchildren = The people … are sitting in school today.
+q At 9 pm I ___ TV. Don't call me. ; will have watched ; +will be watching ; watch = O'sha paytdagi jarayon.
+q By 2030 they ___ the bridge. ; will be building ; build ; +will have built = by 2030: tugallangan.
+q You must pay ___ Friday. (muddat) ; until ; +by ; since = Muddat: by.
+q This time next week we'll ___ on the beach. ; have lain ; +be lying ; lie = will be + ing (lie → lying).
+q She'll have ___ by then. ; leave ; leaving ; +left = will have + V3.
+
+@ 46 | Could you tell me…? | Muloyim va tabiiy so'rash
+~ Muloyim savol berasiz va suhbatni tabiiy davom ettirasiz.
+w wonder=qiziqib o'ylamoq; available=bo'sh, mavjud; complain=shikoyat qilmoq; refund=pulni qaytarish|💸; possible=mumkin; appreciate=qadrlamoq; bother=bezovta qilmoq; favour=iltimos, yaxshilik; reservation=band qilish (joy)|🛎️; exactly=aynan; actually=aslida; by the way=aytgancha
+G Indirect questions va question tags
+p To'g'ridan to'g'ri savol ba'zan qo'pol eshitiladi. Muloyim savol yumshoq kirish bilan boshlanadi.
+f Could you tell me… | Do you know… | I was wondering if…
+x Could you tell me where the bank is? = Bank qayerdaligini ayta olasizmi?
+x I was wondering if you could help me. = Menga yordam bera olarmikansiz?
+p Bunda ichki savolning tartibi oddiy gapdagidek bo'ladi va *do*, *does*, *did* tushib qoladi.
+f What time does it start? → Do you know what time it starts?
+x Do you know what time it starts? = Soat nechada boshlanishini bilasizmi?
+p Gapni tasdiqlatish uchun dumli savol ishlatamiz. Bu o'zbekchadagi shunday emasmi degani.
+f tasdiq gap + inkor dum | inkor gap + tasdiq dum
+x It's cold, isn't it? = Sovuq, shunday emasmi?
+x You don't smoke, do you? = Siz chekmaysiz, to'g'rimi?
+x She lives here, doesn't she? = U shu yerda yashaydi, shunday emasmi?
+p *actually* aslida degani, hozir degani emas. Bu ko'p adashtiriladi.
+x Actually, I don't agree. = Aslida, men rozi emasman.
+e Could you tell me where is the station? > Could you tell me where the station is? = Ichki savolda oddiy gap tartibi.
+e You are tired, isn't it? > You are tired, aren't you? = Dum gapdagi fe'l va egaga mos bo'ladi.
+d A: Good evening. I was wondering if you had a table for two. = Xayrli kech. Ikki kishilik joy bormikan?
+d B: Do you have a reservation? = Joy band qilganmisiz?
+d A: Actually, no. Is that a problem? = Aslida, yo'q. Muammomi?
+d B: Let me check. You don't mind sitting outside, do you? = Tekshirib ko'ray. Tashqarida o'tirishga qarshi emassiz, shundaymi?
+d A: Not at all. It's a lovely evening, isn't it? = Aslo. Ajoyib oqshom, shunday emasmi?
+d B: It is! Follow me, please. = Ha! Ortimdan yuring, marhamat.
+d A: By the way, could you tell me when the kitchen closes? = Aytgancha, oshxona qachon yopilishini ayta olasizmi?
+s Could you tell me where the station {is}? = Vokzal qayerdaligini ayta olasizmi?
+s Do you know what time it {starts}? = Soat nechada boshlanishini bilasizmi?
+s I was wondering {if} you could help me. = Menga yordam bera olarmikansiz?
+s You are from London, {aren't} you? = Siz Londondansiz, shunday emasmi?
+s She doesn't eat meat, {does} she? = U go'sht yemaydi, to'g'rimi?
+s Could you do me a {favour}? = Menga bir yaxshilik qila olasizmi?
+s I really {appreciate} your help. = Yordamingizni juda qadrlayman.
+s Sorry to {bother} you. = Bezovta qilganim uchun uzr.
+t To whom it may concern. I am writing to complain about my stay at your hotel last weekend. When I made the reservation, I was told that the room had a sea view. Actually, it was next to the car park. I asked the receptionist if another room was available, but he said he was too busy to check. I would appreciate it if you could explain what happened. I would also like to know whether it is possible to receive a refund. I look forward to hearing from you. Yours faithfully, D. Rahimov
+c What was the main problem? ; The price ; +The room was not as promised. ; The food = I was told that the room had a sea view. Actually, it was next to the car park.
+c What does he want? ; A new holiday ; Another room ; +An explanation and a refund = Explain what happened … receive a refund.
+q Do you know where ___? ; does he live ; +he lives ; he does live = Oddiy gap tartibi.
+q You can swim, ___? ; can you ; +can't you ; don't you = Tasdiq + inkor dum.
+q He didn't call, ___? ; didn't he ; does he ; +did he = Inkor + tasdiq dum.
+q "Actually" ma'nosi: ; hozir ; +aslida ; tez orada = actually = aslida; hozir = now, currently.
+q I'd like to know how much ___. ; does it cost ; +it costs ; costs it = Bilvosita savolda does yo'q.
+q They've arrived, ___ they? ; +haven't ; didn't ; aren't = have arrived → haven't they.
+
+@ 47 | Speak like a native | Tabiiy iboralar
+~ So'zlarni tabiiy birikmalarda ishlatasiz va so'z yasaysiz.
+w make a decision=qaror qabul qilmoq; do your best=qo'lidan kelgancha harakat qilmoq; pay attention=e'tibor bermoq; take part in=qatnashmoq; keep in touch=aloqada bo'lib turmoq; piece of cake=juppa-juda oson ish; once in a blue moon=juda kamdan-kam; under the weather=mazasi yo'q; success=muvaffaqiyat; successful=muvaffaqiyatli; careless=beparvo; unbelievable=ishonib bo'lmas
+G Collocations, idioms, word building
+p Ingliz tilida so'zlar do'st tanlaydi. O'zbekchada hammasi qilmoq bo'lsa, inglizchada *make*, *do*, *take* yoki *have* bo'ladi.
+f make: a mistake, a decision, money, friends | do: homework, business, your best | take: a photo, a break, part | have: a rest, a shower, fun
+x I made a mistake. = Men xato qildim.
+x Let's take a break. = Keling, tanaffus qilamiz.
+x Do your best! = Qo'lingizdan kelganini qiling!
+p Idiomalarni so'zma-so'z tarjima qilmang.
+x The exam was a piece of cake. = Imtihon juda oson bo'ldi.
+x I'm feeling a bit under the weather. = Bugun biroz mazam yo'q.
+p Qo'shimchalarni bilsangiz, bitta so'zdan bir nechta so'z yasaysiz.
+f care → careful, careless, carefully | believe → believable, unbelievable | success → successful, unsuccessful
+x She works carefully. = U ehtiyotkorlik bilan ishlaydi.
+p *un*, *in*, *im*, *dis* inkor yasaydi. *less* siz, *ful* li degani.
+x It's impossible to forget. = Unutib bo'lmaydi.
+e I did a mistake. > I made a mistake. = *mistake* bilan *make*.
+e I made a photo. > I took a photo. = *photo* bilan *take*.
+e I want to do friends. > I want to make friends. = *friends* bilan *make*.
+d A: How was the exam? = Imtihon qanday o'tdi?
+d B: A piece of cake! And yours? = Juda oson! Sizniki-chi?
+d A: I made a few careless mistakes. I was a bit under the weather. = Beparvolikdan bir nechta xato qildim. Biroz mazam yo'q edi.
+d B: Don't worry. You did your best. = Xavotir olmang. Qo'lingizdan kelganini qildingiz.
+d A: Shall we have a rest and get some coffee? = Dam olib, qahva ichamizmi?
+d B: Good idea. I only have free time once in a blue moon! = Yaxshi fikr. Bo'sh vaqtim juda kamdan-kam bo'ladi!
+s I {made} a big mistake. = Men katta xato qildim.
+s We have to {make} a decision today. = Bugun qaror qabul qilishimiz kerak.
+s Please pay {attention} to this. = Iltimos, bunga e'tibor bering.
+s Can you {take} a photo of us? = Bizni suratga olib bera olasizmi?
+s The test was a piece of {cake}. = Test juda oson bo'ldi.
+s Let's keep in {touch}. = Keling, aloqada bo'lib turamiz.
+s She is a very {successful} businesswoman. = U juda muvaffaqiyatli tadbirkor.
+s Just {do} your best. = Shunchaki qo'lingizdan kelganini qiling.
+t When I moved to Canada, my English was correct but strange. I used to say "I did a decision" and people smiled politely. One day my colleague said, "I'm under the weather today," and I looked out of the window! She laughed until she cried. After that we made a deal: every day she taught me one natural phrase, and I taught her one word in Uzbek. A year later I gave a presentation and nobody noticed that English was my second language. It wasn't a piece of cake, but it was worth it.
+c Why did the writer look out of the window? ; It was raining. ; +He didn't understand the idiom. ; He was bored. = "I'm under the weather" iborasini so'zma-so'z tushungan.
+c What was the deal? ; To speak only English ; +To exchange phrases every day ; To give presentations = She taught me one natural phrase, and I taught her one word in Uzbek.
+q ___ a decision ; do ; +make ; take a = make a decision.
+q ___ homework ; make ; take ; +do = do homework.
+q "Under the weather" ma'nosi: ; yomg'irda ; +mazasi yo'q ; sovuqda = Idioma: o'zini yomon his qilmoq.
+q care + "siz": ; careful ; uncare ; +careless = -less = -siz.
+q It's ___! I can't believe it. ; +unbelievable ; believable ; disbelieve = un- inkor.
+q take ___ in a competition ; +part ; place ; care = take part in = qatnashmoq.
+
+@ 48 | In my opinion | Fikr bildirish va bahs
+~ Istalgan mavzuda fikringizni bildirasiz, bahslashasiz va suhbatni ushlab turasiz.
+w opinion=fikr; point of view=nuqtai nazar; convince=ishontirmoq; disagree=rozi bo'lmaslik; fair=adolatli; depend on=bog'liq bo'lmoq; issue=masala; fluent=ravon; confidence=ishonch; to be honest=rostini aytsam; you know=bilasizmi; keep going=davom eting
+G Fluency: ravon suhbat vositalari
+p Ravon gapirish bu xatosiz gapirish emas, to'xtab qolmaslik. Buning uchun tayyor iboralar kerak. Avval fikr bildiramiz.
+f In my opinion… | As far as I know… | To be honest… | It seems to me that…
+x To be honest, I'm not sure. = Rostini aytsam, ishonchim komil emas.
+p Rozi bo'lish yoki muloyim rad etish.
+f I totally agree. | That's a good point, but… | I see what you mean, but… | I'm afraid I disagree.
+x That's a good point, but I see it differently. = Yaxshi fikr, lekin men boshqacha ko'raman.
+p O'ylash uchun vaqt yutish. Jim qolish o'rniga shularni ayting.
+f Well… | Let me think… | That's a good question. | How can I put it?
+x Let me think for a moment. = Bir daqiqa o'ylab ko'ray.
+p Tushunmasangiz yoki so'zni bilmasangiz, taslim bo'lmang.
+x Sorry, could you say that again? = Kechirasiz, qaytara olasizmi?
+x It's a thing that you use to open bottles. = Bu shisha ochish uchun ishlatiladigan narsa.
+p Suhbatni davom ettirish uchun savol bilan qaytaring.
+x What about you? What do you think? = Siz-chi? Nima deb o'ylaysiz?
+e I am agree with you. > I agree with you. = *agree* fe'l, *am* kerak emas.
+e According to me, it is true. > In my opinion, it is true. = O'z fikringiz uchun *in my opinion*.
+e It depends of the price. > It depends on the price. = *depend on* bo'ladi.
+d A: Do you think money makes people happy? = Sizningcha, pul odamni baxtli qiladimi?
+d B: That's a good question. Let me think. = Yaxshi savol. O'ylab ko'ray.
+d A: Take your time. = Shoshilmang.
+d B: Well, to be honest, I think it depends on the person. = Rostini aytsam, menimcha, bu odamga bog'liq.
+d A: I see what you mean, but poor people have more problems. = Tushundim, lekin kambag'allarning muammosi ko'proq.
+d B: That's a fair point. Still, rich people aren't always happy, are they? = Bu adolatli fikr. Baribir boylar ham har doim baxtli emas, shunday emasmi?
+d A: No, they aren't. You've convinced me! = Yo'q. Meni ishontirdingiz!
+s In my {opinion}, education is very important. = Mening fikrimcha, ta'lim juda muhim.
+s I {agree} with you. = Men sizga qo'shilaman.
+s It depends {on} the situation. = Bu vaziyatga bog'liq.
+s To be {honest}, I don't like it. = Rostini aytsam, menga yoqmaydi.
+s Could you say that {again}? = Buni qaytara olasizmi?
+s I see what you {mean}, but I disagree. = Nima demoqchiligingizni tushundim, lekin rozi emasman.
+s Let me {think} for a moment. = Bir daqiqa o'ylab ko'ray.
+s What do you {think} about this issue? = Bu masala haqida nima deb o'ylaysiz?
+t Congratulations! If you are reading this without a dictionary, you have come a long way. You can talk about the past, the future and your dreams. You can argue, joke and apologise. But, to be honest, no course can make you fluent on its own. Fluency comes from thousands of small conversations. So change the language of your phone, watch films without subtitles, find a partner and talk about everything. You will still make mistakes, and that's fine. Native speakers make them too. The most important thing is to keep going.
+c According to the text, where does fluency come from? ; From one good course ; From dictionaries ; +From many conversations = Fluency comes from thousands of small conversations.
+c What does the writer say about mistakes? ; Avoid them completely ; +They are normal. ; Only learners make them. = Native speakers make them too.
+q I ___ with you. ; am agree ; +agree ; agreeing = agree – fe'l.
+q It depends ___ the weather. ; of ; from ; +on = depend on.
+q Muloyim e'tiroz: ; You're wrong. ; +That's a good point, but… ; No! = Avval tan olib, keyin e'tiroz bildiramiz.
+q Vaqt yutish iborasi: ; +Let me think… ; I don't know. ; Goodbye. = Let me think…
+q "Rostini aytsam": ; to be true ; +to be honest ; being honest it = to be honest.

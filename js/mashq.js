@@ -1,0 +1,138 @@
+/* Mashq seansi: savol turlari, tekshirish, xatolar ustida ishlash */
+'use strict';
+const TURLAR = { artikl: ['Artikllar (a, an, the)', 39], tobe: ['To be feʼli (am, is, are, was)', 3], yordam: ['Yordamchi feʼllar (do, does, have…)', 10], predlog: ['Predloglar (in, on, at, to…)', 8], olmosh: ['Olmoshlar (he, him, his…)', 14], s: ['-s qoʻshimchasi', 9], zamon: ['Feʼl shakli (-ed, -ing)', 17], tartib: ['Soʻz tartibi', 10], imlo: ['Imlo', 1], tushgan: ['Tushib qolgan soʻzlar', 2], ortiqcha: ['Ortiqcha soʻzlar', 2], soz: ['Soʻz tanlash', 1], test: ['Grammatika testi', 1] };
+let LUGAT = new Set(), SOZLAR = [];
+function lugatTuz() {
+  SOZLAR = []; for (const d of KURS.darslar) { d.w.forEach(w => SOZLAR.push({ en: w[0], uz: w[1], em: w[2], id: dId(d.n), dar: d.dar })); [...d.s, ...d.d].forEach(s => TEKSHIR.sozlar(s.en).forEach(w => LUGAT.add(w))); }
+  for (const m of KURS.mavzular) m.w.forEach(w => SOZLAR.push({ en: w[0], uz: w[1], em: '', id: 'm' + String(m.id).padStart(2, '0'), dar: m.dar }));
+  FELLAR.forEach(f => f.slice(0, 3).join('/').split('/').forEach(x => LUGAT.add(x)));
+  SOZLAR.forEach(w => TEKSHIR.sozlar(w.en).forEach(x => LUGAT.add(x)));
+}
+const sozTop = en => SOZLAR.find(w => w.en === en);
+
+/* ---- savol yasovchilar ---- */
+const TOPLAM = [['am', 'is', 'are'], ['was', 'were', 'is'], ['do', 'does', 'did'], ['have', 'has', 'had'], ["don't", "doesn't", "didn't"], ['a', 'an', 'the'], ['in', 'on', 'at', 'by'], ['some', 'any', 'much'], ['much', 'many', 'few'], ['this', 'these', 'that', 'those'], ['me', 'him', 'them', 'her'], ['my', 'his', 'her', 'their'], ['for', 'since', 'ago'], ['will', 'would', 'have'], ['must', 'might', "can't"], ['who', 'which', 'whose', 'where'], ['than', 'as', 'that'], ['if', 'unless', 'until'], ["isn't", "aren't", "wasn't"], ['already', 'yet', 'just']];
+const Q = {
+  test: (q, n) => ({ k: 'tanla', n, savol: q.q, v: q.v, t: q.t, izoh: q.i, tur: 'test' }),
+  bosh: (s, n) => { const g = s.g.toLowerCase(), T = TOPLAM.find(t => t.includes(g)); const m = s.en.replace(new RegExp(`(^|[^A-Za-z])${s.g.replace(/[.*+?^$()|[\]\\]/g, '\\$&')}(?![A-Za-z])`), '$1___'); return T ? { k: 'tanla', n, savol: m, uz: s.uz, v: T, t: T.indexOf(g), izoh: `Toʻgʻrisi: ${s.en}`, toliq: s.en, tur: 'soz' } : { k: 'bosh', n, savol: m, uz: s.uz, togri: s.g, toliq: s.en }; },
+  tuz: (s, n) => ({ k: 'tuz', n, uz: s.uz, togri: s.en }), yoz: (s, n) => ({ k: 'yoz', n, uz: s.uz, togri: s.en }), eshit: (s, n) => ({ k: 'eshit', n, uz: s.uz, togri: s.en }), gapir: (s, n) => ({ k: 'gapir', n, uz: s.uz, togri: s.en }),
+  tuzat: (e, n) => ({ k: 'yoz', n, xatoGap: e.x, uz: '', togri: e.t, izoh: e.i }),
+  soz: (w, tomon, hammasi) => { // tomon: 0 en→uz, 1 uz→en, 2 eshitib tanlash
+    const b = aral((hammasi || SOZLAR).filter(x => x.uz !== w.uz && x.en !== w.en)).slice(0, 3), v = aral([w, ...b]);
+    return { k: 'tanla', soz: w.en, id: w.id, savol: tomon === 1 ? w.uz : tomon === 2 ? null : w.en, em: tomon ? '' : w.em, v: v.map(x => tomon === 1 ? x.en : x.uz), t: v.indexOf(w), izoh: `${w.en} — ${w.uz}`, aytsin: tomon !== 1, karta: w.en, tur: 'soz' };
+  },
+  sozyoz: w => ({ k: 'sozyoz', soz: w.en, id: w.id, uz: w.uz, togri: w.en, karta: w.en }),
+  juft: ws => ({ k: 'juft', ws })
+};
+function darsMashq(d) {
+  const s = aral(d.s), n = d.n, r = [...s.slice(0, 3).map(x => Q.bosh(x, n)), ...s.slice(2, 5).map(x => Q.tuz(x, n)), ...s.slice(4, 6).map(x => Q.eshit(x, n)), Q.tuzat(aral(d.e.filter(e => TEKSHIR.sozlar(e.x).join() !== TEKSHIR.sozlar(e.t).join()))[0], n), ...s.slice(5, 8).map(x => Q.yoz(x, n))];
+  if (Nutq.bor) r.push(...aral(d.s).slice(0, 2).map(x => Q.gapir(x, n)));
+  return r;
+}
+const darsTest = d => [...aral(d.q).map(q => Q.test(q, d.n)), ...aral(d.s).slice(0, 4).map((s, i) => i < 2 ? Q.yoz(s, d.n) : Q.eshit(s, d.n)), ...aral(d.w).slice(0, 3).map(w => Q.sozyoz(sozTop(w[0])))];
+function sozMashq(ws) { const r = []; for (let i = 0; i < ws.length; i += 5) { const g = ws.slice(i, i + 5); g.forEach((w, j) => r.push(Q.soz(w, j % 2 ? 2 : 0))); if (g.length > 2) r.push(Q.juft(g)); g.forEach(w => r.push(Q.sozyoz(w))); } return r; }
+
+/* ---- seans ---- */
+const Seans = {
+  /** o: {nom, savollar, imtihon:bool, tugadi(foiz, holat)} – imtihonda xatolar qayta so'ralmaydi */
+  och(o) {
+    Video.yop(); Ovoz.toxta(); const q = o.savollar.filter(Boolean).slice(); if (!q.length) return xabar('Hozircha savol yoʻq');
+    this.o = o; this.q = q; this.i = 0; this.jami = q.length; this.togri = 0; this.xatolar = []; this.faol = true;
+    let e = $('#seans'); if (!e) { e = document.createElement('div'); e.id = 'seans'; e.setAttribute('role', 'dialog'); document.body.append(e); }
+    e.innerHTML = `<header><button class="ikb" data-s="yop" aria-label="Yopish">${ik('x')}</button><div class="yol"><i></i></div><span class="san"></span></header><main></main><footer></footer>`;
+    document.body.classList.add('seansda'); history.pushState({ seans: 1 }, '');
+    e.onclick = ev => this.bos(ev); this.korsat();
+  },
+  yop(orqadan) { if (!this.faol) return; this.faol = false; Ovoz.toxta(); Nutq.bekor(); document.body.classList.remove('seansda'); $('#seans')?.remove(); if (!orqadan) history.back(); chizSahifa(); },
+  korsat() {
+    const x = this.x = this.q[this.i], e = $('#seans'); Ovoz.toxta(); Nutq.bekor(); this.bosildi = false; this.sana = [];
+    $('.yol i', e).style.width = this.i / this.q.length * 100 + '%'; $('.san', e).textContent = `${this.i + 1}/${this.q.length}`;
+    const M = $('main', e), F = $('footer', e), id = x.id || (x.n ? dId(x.n) : ''); F.className = ''; let t = '', b = '';
+    const tekshirT = `<button class="tug1" data-s="tek" disabled>Tekshirish</button>`;
+    const maydon = (ph, katta) => `<${katta ? 'textarea rows="2"' : 'input'} class="maydon" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" lang="en" placeholder="${ph}">${katta ? '</textarea>' : ''}`;
+    if (x.k === 'tanla') {
+      const tartib = x.soz ? x.v.map((_, i) => i) : aral(x.v.map((_, i) => i)); t = x.savol === null ? 'Eshiting va maʼnosini tanlang' : x.soz ? 'Tarjimasini tanlang' : 'Toʻgʻri javobni tanlang';
+      b = `${x.em ? `<div class="kem">${x.em}</div>` : ''}${x.savol === null ? `<div class="katov">${ovozT(x.soz, id, 1)}</div>` : `<div class="savol">${h(x.savol).replace('___', '<u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u>')}</div>`}${x.uz ? `<div class="uzq">${h(x.uz)}</div>` : ''}<div class="var">${tartib.map(i => `<button data-j="${i}">${h(x.v[i])}</button>`).join('')}</div>`; F.innerHTML = '';
+    } else if (x.k === 'bosh') { t = 'Boʻsh joyga kerakli soʻzni yozing'; b = `<div class="savol">${h(x.savol).replace('___', '<u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u>')}</div><div class="uzq">${h(x.uz)}</div>${maydon(`${x.togri[0]}… (${x.togri.length} harf)`)}`; }
+    else if (x.k === 'yoz') { t = x.xatoGap ? 'Gapdagi xatoni toping va toʻgʻrilab yozing' : 'Inglizchaga tarjima qiling'; b = `${x.xatoGap ? `<div class="savol xg">${h(x.xatoGap)}</div>` : `<div class="savol">${h(x.uz)}</div>`}${maydon('Inglizcha yozing', 1)}${x.xatoGap ? '' : '<button class="kich" data-s="yordam">Bitta soʻz ochish</button><div class="yord"></div>'}`; }
+    else if (x.k === 'eshit') { t = 'Eshitganingizni yozing'; b = `<div class="katov">${ovozT(x.togri, id, 1)}</div>${maydon('Inglizcha yozing', 1)}`; }
+    else if (x.k === 'sozyoz') { t = 'Inglizchasini yozing'; b = `<div class="savol">${h(x.uz)}</div>${maydon(x.togri.split(' ').map(w => w[0] + '·'.repeat(Math.max(w.length - 1, 0))).join(' '))}`; }
+    else if (x.k === 'tuz') { const w = x.togri.replace(/[.,!?]/g, '').split(' '), bor = new Set(w.map(a => a.toLowerCase())), ort = aral('is are do does the a not to have has was my at'.split(' ').filter(a => !bor.has(a))).slice(0, 2); this.plit = aral([...w.map((a, i) => i || /^(I$|I'|Ali)/.test(a) ? a : a.toLowerCase()), ...ort]); t = 'Soʻzlardan gap tuzing'; b = `<div class="savol">${h(x.uz)}</div><div class="tuzildi" aria-live="polite"></div><div class="plit"></div>`; }
+    else if (x.k === 'gapir') { t = 'Eshiting va ovoz chiqarib ayting'; b = `<div class="savol en">${h(x.togri)}</div><div class="uzq">${h(x.uz)}</div><div class="katov">${ovozT(x.togri, id, 1)}</div><button class="mikb" data-s="mik">${ik('mik')}<span>Bosing va gapiring</span></button><div class="jonli"></div>`; F.innerHTML = `<button class="tug2" data-s="otkaz">Hozir gapira olmayman</button>`; }
+    else if (x.k === 'juft') { t = 'Juftini toping'; this.jf = { a: null, n: 0, x: new Set() }; b = `<div class="jufts"><div>${aral(x.ws).map(w => `<button data-ju="${h(w.en)}">${h(w.uz)}</button>`).join('')}</div><div>${aral(x.ws).map(w => `<button data-je="${h(w.en)}">${h(w.en)}</button>`).join('')}</div></div>`; F.innerHTML = ''; }
+    if (['bosh', 'yoz', 'eshit', 'sozyoz', 'tuz'].includes(x.k)) F.innerHTML = tekshirT;
+    M.innerHTML = `<h2 class="vaz">${x.qayta ? '<span class="qay">Qayta urinish</span>' : ''}${t}</h2>${b}`; M.scrollTop = 0;
+    if (x.k === 'tuz') this.plitChiz();
+    const f = $('.maydon', M); if (f) { f.oninput = () => { $('[data-s=tek]', F).disabled = !f.value.trim(); }; f.onkeydown = ev => { if (ev.key === 'Enter') { ev.preventDefault(); if (f.value.trim()) this.bosildi ? this.keyingi() : this.tek(); } }; if (matchMedia('(pointer:fine)').matches || x.k !== 'eshit') f.focus({ preventScroll: true }); }
+    if (x.k === 'eshit') Ovoz.ayt(x.togri, id); if (x.k === 'gapir') Ovoz.ayt(x.togri, id); if (x.k === 'tanla' && x.aytsin) Ovoz.ayt(x.soz, id);
+  },
+  plitChiz() { const s = this.sana; $('.tuzildi').innerHTML = s.map((i, j) => `<button data-ol="${j}">${h(this.plit[i])}</button>`).join('') || '<span>Soʻzlarni ketma-ket bosing</span>'; $('.plit').innerHTML = this.plit.map((w, i) => `<button data-qo="${i}" ${s.includes(i) ? 'disabled' : ''}>${h(w)}</button>`).join(''); $('#seans [data-s=tek]').disabled = !s.length; },
+  async bos(ev) {
+    const b = ev.target.closest('button'); if (!b) return; const d = b.dataset;
+    if (d.s === 'yop') { if (this.i && this.i < this.q.length && !confirm('Mashqni toʻxtatasizmi? Bu mashq natijasi saqlanmaydi.')) return; return this.yop(); }
+    if (d.s === 'keyin') return this.keyingi(); if (d.s === 'tamom') return this.yop();
+    if (d.s === 'xatoq') { const x = this.xatolar.slice(), nom = this.o.nom; this.yop(); setTimeout(() => Seans.och({ nom, savollar: x }), 80); return; }
+    if (d.s === 'togri') { this.ozim(); return; }
+    if (this.bosildi) return;
+    if (d.j) { const i = +d.j, x = this.x, ok = i === x.t; $$('.var button').forEach(e => { if (+e.dataset.j === x.t) e.classList.add('ok'); else if (e === b) e.classList.add('no'); e.disabled = true; }); if (x.toliq) Ovoz.ayt(x.toliq, dId(x.n)); return this.natija(ok, { izoh: x.izoh, javob: x.v[i], togri: x.toliq || x.v[x.t], sabab: ok ? [] : [{ k: x.tur, m: '' }] }); }
+    if (d.qo) { this.sana.push(+d.qo); Ovoz.toxta(); return this.plitChiz(); } if (d.ol) { this.sana.splice(+d.ol, 1); return this.plitChiz(); }
+    if (d.s === 'tek') return this.tek();
+    if (d.s === 'yordam') { const w = this.x.togri.split(' '), n = this.yn = this.x._y = (this.x._y || 0) + 1; $('.yord').textContent = w.slice(0, n).join(' ') + (n < w.length ? ' …' : ''); if (n >= w.length) b.disabled = true; return; }
+    if (d.s === 'otkaz') { this.q.splice(this.i, 1); this.jami--; if (this.i >= this.q.length) return this.yakun(); return this.korsat(); }
+    if (d.s === 'mik') return this.mik(b);
+    if (d.ju || d.je) return this.juft(b, d);
+  },
+  async mik(b) {
+    if (Nutq.r) return Nutq.toxta(); const x = this.x; b.classList.add('yoz'); $('span', b).textContent = 'Tinglayapman…'; $('.jonli').textContent = '';
+    const r = await Nutq.tingla(t => { const j = $('.jonli'); if (j) j.textContent = t; }); if (this.x !== x || !this.faol) return; b.classList.remove('yoz'); $('span', b).textContent = 'Yana bir marta';
+    if (r.xato) { $('.jonli').textContent = Nutq.sabab(r.xato); return; }
+    const n = TEKSHIR.nutq(r.matnlar, x.togri), f = Math.round(n.ball * 100); this.gu = (x._g = (x._g || 0) + 1);
+    $('.jonli').innerHTML = `<div class="nut">${n.farq.filter(q => q.k !== '+').map(q => `<span class="${q.k === '=' ? 'ok' : 'no'}">${h(q.t)}</span>`).join(' ')}</div><small>Eshitildi: ${h(n.matn)} · ${f}%</small>`;
+    if (f >= 75) return this.natija(true, { izoh: f === 100 ? 'Talaffuzingiz aniq tushunildi.' : 'Tushunarli aytdingiz. Qizil soʻzlarni yana eshitib koʻring.', togri: x.togri });
+    if (x._g >= 3) return this.natija(false, { izoh: 'Qizil soʻzlarni sekin tinglab, alohida takrorlang. Keyin butun gapni ayting.', togri: x.togri, javob: n.matn, sabab: [{ k: 'soz', m: 'Bu soʻzlar tushunilmadi: ' + n.farq.filter(q => q.k === 'x' || q.k === '-').map(q => q.t).join(', ') }] });
+    $('.jonli').innerHTML += '<small>Qizil soʻzlarga eʼtibor berib, yana ayting.</small>';
+  },
+  juft(b, d) {
+    const j = this.jf, t = d.je ? 'e' : 'u', k = d.je || d.ju; if (t === 'e') Ovoz.ayt(k, sozTop(k)?.id);
+    if (!j.a || j.a.t === t) { $$('.jufts .tan').forEach(e => e.classList.remove('tan')); b.classList.add('tan'); j.a = { t, k, b }; return; }
+    const a = j.a; j.a = null; a.b.classList.remove('tan');
+    if (a.k === k) { [a.b, b].forEach(e => { e.classList.add('ok'); e.disabled = true; }); signal(true); if (++j.n === this.x.ws.length) this.natija(!j.x.size, { izoh: j.x.size ? 'Hammasi topildi, lekin adashganlaringiz bor: ' + [...j.x].join(', ') : 'Hammasi bir urinishda!', yumshoq: 1 }); }
+    else { j.x.add(a.t === 'e' ? a.k : k); [a.b, b].forEach(e => { e.classList.add('no'); setTimeout(() => e.classList.remove('no'), 450); }); signal(false); }
+  },
+  tek() {
+    const x = this.x, j = x.k === 'tuz' ? this.sana.map(i => this.plit[i]).join(' ') : $('.maydon').value; const r = TEKSHIR.tekshir(j, x.togri, { uz: x.k === 'eshit' ? '' : x.uz, lugat: LUGAT, qattiq: !!x.xatoGap });
+    $('.maydon')?.setAttribute('readonly', ''); $('.maydon')?.blur(); const yord = (x._y || 0) > 1;
+    this.natija(r.ok, { ...r, javob: j, izoh: r.deyarli ? r.sabab[0].m : x.izoh ? x.izoh : '', togri: x.toliq || r.togri, fragment: x.k === 'bosh', yord }); Ovoz.ayt(x.toliq || x.togri, x.id || dId(x.n));
+  },
+  natija(ok, r) {
+    this.bosildi = true; const x = this.x, F = $('#seans footer'); signal(ok); this.r = r;
+    if (x.karta && !x.qayta) { kartaQosh(x.karta); if (x.takror) kartaBaho(x.karta, ok); }
+    if (ok) { if (!x.qayta) this.togri++; if (x.xid !== undefined) this.xatoYech(x); }
+    else {
+      (r.sabab || []).forEach(s => { S.tur[s.k] = (S.tur[s.k] || 0) + 1; });
+      if (!r.yumshoq) { const toza = { ...x }; delete toza.qayta; delete toza._g; delete toza._y; if (!x.qayta) this.xatolar.push(toza); this.xatoYoz(toza, r); if (!this.o.imtihon && (x.qayta || 0) < 3) this.q.splice(Math.min(this.i + 4, this.q.length), 0, { ...toza, qayta: (x.qayta || 0) + 1 }); }
+    }
+    saqla(); const typed = ['bosh', 'yoz', 'eshit', 'sozyoz', 'tuz'].includes(x.k), id = x.id || (x.n ? dId(x.n) : '');
+    const farq = !ok && typed && r.farq ? `<div class="farq"><small>Sizniki</small><p>${r.farq.map(f => f.k === '=' ? `<span>${h(f.u)}</span>` : f.k === '-' ? '<span class="tush">▢</span>' : `<s>${h(f.u)}</s>`).join(' ') || '—'}</p><small>Toʻgʻrisi</small><p>${r.farq.filter(f => f.k !== '+').map(f => f.k === '=' ? `<span>${h(f.t)}</span>` : `<mark>${h(f.t)}</mark>`).join(' ')}</p></div>` : '';
+    F.className = ok ? 'yaxshi' : 'yomon';
+    F.innerHTML = `<div class="nat"><h3>${ik(ok ? 'ok' : 'x')} ${ok ? (r.deyarli ? (r.sabab[0].k === 'artikl' ? 'Toʻgʻri' : 'Deyarli toʻgʻri') : ['Toʻgʻri!', 'Barakalla!', 'Zoʻr!'][Math.random() * 3 | 0]) : 'Xato. Birga koʻramiz'}</h3>
+      ${farq}${!r.yumshoq && r.togri ? `<div class="tog"><b>${h(r.togri)}</b>${ovozT(x.soz && x.k === 'tanla' ? x.soz : x.toliq || x.togri || r.togri, id)}</div>` : ''}
+      ${!ok && r.sabab?.some(s => s.m) ? `<ul>${r.sabab.filter(s => s.m).map(s => `<li>${h(s.m)}</li>`).join('')}</ul>` : ''}${r.izoh ? `<p>${boyoq(r.izoh)}</p>` : ''}
+      ${!ok && typed && x.k === 'yoz' && !x.xatoGap ? '<button class="kich" data-s="togri">Mening javobim ham toʻgʻri edi</button>' : ''}</div><button class="tug1" data-s="keyin">Davom etish</button>`;
+    $('[data-s=keyin]', F).focus({ preventScroll: true });
+  },
+  ozim() { // tarjimaning boshqa to'g'ri varianti bo'lishi mumkin
+    const x = this.x; const i = this.q.findIndex((y, j) => j > this.i && y.qayta && y.togri === x.togri); if (i > 0) this.q.splice(i, 1);
+    this.xatolar = this.xatolar.filter(y => y.togri !== x.togri); S.xato = S.xato.filter(y => y.x.togri !== x.togri); (this.r.sabab || []).forEach(s => { if (S.tur[s.k]) S.tur[s.k]--; }); if (!x.qayta) this.togri++; saqla(); this.keyingi();
+  },
+  xatoYoz(x, r) { const kal = x.k + (x.togri || x.savol || x.soz), o = S.xato.find(y => y.kal === kal); const y = { kal, x: { ...x, xid: kal }, j: r.javob || '', s: (r.sabab || []).map(s => s.m).filter(Boolean), t: r.togri || '', b: 0, kun: kunRaqam() }; if (o) Object.assign(o, y); else S.xato.unshift(y); if (S.xato.length > 200) S.xato.length = 200; },
+  xatoYech(x) { const o = S.xato.find(y => y.kal === x.xid); if (o && !x.qayta) { o.b++; if (o.b >= 2) S.xato = S.xato.filter(y => y !== o); } },
+  keyingi() { this.i++; if (this.i >= this.q.length) this.yakun(); else this.korsat(); },
+  yakun() {
+    Ovoz.toxta(); const f = this.jami > 0 ? Math.round(this.togri / this.jami * 100) : 100, olg = Math.max(5, this.togri * 2 + (f === 100 ? 5 : 0)); xp(olg); const e = $('#seans'); const m = this.o.tugadi?.(f) || ''; saqla();
+    $('.yol i', e).style.width = '100%'; $('.san', e).textContent = '';
+    $('main', e).innerHTML = `<div class="yakun"><div class="yul katta">${f}%</div><h2>${f >= 90 ? 'Ajoyib natija!' : f >= 80 ? 'Yaxshi natija!' : f >= 50 ? 'Yomon emas, davom etamiz' : 'Boshlanishi qiyin, bu tabiiy'}</h2><p>${this.togri} / ${this.jami} birinchi urinishda toʻgʻri · +${olg} ball</p>${m ? `<p class="mm">${m}</p>` : ''}
+      ${this.xatolar.length ? `<h3>Xatolaringiz</h3><div class="xr">${this.xatolar.map(x => { const o = S.xato.find(y => y.kal === x.k + (x.togri || x.savol || x.soz)); return `<div><s>${h(o?.j || '')}</s><b>${h(o?.t || x.togri || '')}</b>${(o?.s || []).map(s => `<small>${h(s)}</small>`).join('')}${x.izoh && !(o?.s || []).length ? `<small>${boyoq(x.izoh)}</small>` : ''}</div>`; }).join('')}</div>` : ''}</div>`;
+    $('footer', e).className = ''; $('footer', e).innerHTML = `${this.xatolar.length ? '<button class="tug2" data-s="xatoq">Xatolarni qayta ishlash</button>' : ''}<button class="tug1" data-s="tamom">Tayyor</button>`; this.i = 0;
+  }
+};

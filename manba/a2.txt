@@ -1,0 +1,523 @@
+@ 17 | We walked in the park | O'tgan zamon: to'g'ri fe'llar
+~ Kecha va o'tgan hafta nima qilganingizni aytib berasiz.
+w visit=mehmonga bormoq, ziyorat qilmoq; stay=qolmoq; call=qo'ng'iroq qilmoq|📞; clean=tozalamoq|🧹; arrive=yetib kelmoq; stop=to'xtamoq|🛑; try=harakat qilmoq; enjoy=rohatlanmoq; decide=qaror qilmoq; miss=o'tkazib yubormoq, sog'inmoq; park=bog'|🌳; train=poyezd|🚆; then=keyin; suddenly=birdan
+G Past Simple: -ed
+p O'tmishda bo'lib tugagan ish uchun *past simple* ishlatamiz. Ko'p fe'llarga *ed* qo'shiladi va shakl hamma shaxs uchun bir xil.
+f work → worked | live → lived | stop → stopped | try → tried
+x I worked yesterday. = Men kecha ishladim.
+x She lived in London. = U Londonda yashagan.
+x The train stopped. = Poyezd to'xtadi.
+p *ed* uch xil o'qiladi. Jarangsizdan keyin t, jaranglidan keyin d, t va d dan keyin esa alohida bo'g'in.
+x walked = piyoda yurdi (t)
+x called = qo'ng'iroq qildi (d)
+x visited = mehmonga bordi (id)
+p O'tgan zamon belgilari shular.
+f yesterday | last week | two days ago | in 2020
+x We visited our grandmother last week. = Biz o'tgan hafta buvimiznikiga bordik.
+e Yesterday I work. > Yesterday I worked. = O'tgan zamonda *ed* kerak.
+e I am worked yesterday. > I worked yesterday. = *am* ortiqcha.
+e We stoped at the shop. > We stopped at the shop. = Qisqa unlidan keyin undosh ikkilanadi.
+d A: How was your weekend? = Dam olish kunlaringiz qanday o'tdi?
+d B: Great! We visited my parents. = Zo'r! Ota-onamnikiga bordik.
+d A: How long did you stay? = Qancha turdingiz?
+d B: We stayed for two days. = Ikki kun turdik.
+d A: What did you do there? = U yerda nima qildingiz?
+d B: We cooked together and walked in the park. = Birga ovqat pishirdik va bog'da sayr qildik.
+s I {called} my mother yesterday. = Men kecha onamga qo'ng'iroq qildim.
+s We {stayed} at home last night. = Biz kecha kechqurun uyda qoldik.
+s The train {arrived} at nine o'clock. = Poyezd soat to'qqizda yetib keldi.
+s She {cleaned} the kitchen. = U oshxonani tozaladi.
+s They {decided} to go home. = Ular uyga ketishga qaror qildi.
+s I {missed} the bus. = Men avtobusga kechikib qoldim.
+s The car suddenly {stopped}. = Mashina birdan to'xtadi.
+s We {enjoyed} the party. = Bazm bizga juda yoqdi.
+t On Saturday I visited my friend Jasur. He lives in Samarkand. I arrived at ten o'clock and he waited for me at the station. First we walked in the old city. The weather was beautiful. Then we cooked plov together and talked about our school days. In the evening I missed my train, so I stayed at his house. I enjoyed that day very much.
+c Where did Jasur wait? ; At home ; +At the station ; In the park = He waited for me at the station.
+c Why did he stay at Jasur's house? ; He was ill. ; It was cold. ; +He missed his train. = In the evening I missed my train, so I stayed.
+q She ___ me last night. ; call ; calls ; +called = last night – o'tgan zamon: called.
+q "try" o'tgan zamonda: ; tryed ; +tried ; trid = Undosh + y → ied.
+q We ___ in Bukhara in 2015. ; live ; +lived ; are lived = in 2015 – Past Simple.
+q Qaysi so'zda -ed alohida bo'g'in bo'lib o'qiladi? ; walked ; called ; +wanted = t va d dan keyin -ed "id" deb o'qiladi.
+q They ___ at the hotel two days ago. ; arrive ; +arrived ; arriving = ago – o'tgan zamon.
+
+@ 18 | I went, I saw | Noto'g'ri fe'llar
+~ Eng ko'p ishlatiladigan noto'g'ri fe'llar bilan voqea aytib berasiz.
+w went=bordi (go); saw=ko'rdi (see); had=ega edi (have); got=oldi (get); made=yasadi (make); took=oldi, olib ketdi (take); came=keldi (come); bought=sotib oldi (buy); ate=yedi (eat); told=aytdi (tell); found=topdi (find); lost=yo'qotdi (lose); left=ketdi (leave); knew=bilardi (know)
+G Past Simple: noto'g'ri fe'llar
+p Eng ko'p ishlatiladigan fe'llar *ed* olmaydi. Ular butunlay o'zgaradi va ularni yodlash kerak.
+f go → went | see → saw | have → had | get → got
+x I went to the market. = Men bozorga bordim.
+x We saw a good film. = Biz yaxshi kino ko'rdik.
+p Yodlashni osonlashtirish uchun o'xshashlarini guruhlang.
+f buy → bought, bring → brought, think → thought | know → knew, grow → grew
+x She bought a new phone. = U yangi telefon sotib oldi.
+x I thought about it. = Men bu haqda o'yladim.
+p Ba'zilari umuman o'zgarmaydi.
+f put → put | cut → cut | cost → cost
+x It cost ten dollars. = U o'n dollar turdi.
+p Voqeani ketma-ket aytish uchun bog'lovchilar yordam beradi.
+f first – avval | then – keyin | after that – undan so'ng | finally – nihoyat
+x First we ate, then we went home. = Avval ovqatlandik, keyin uyga ketdik.
+e I goed to school. > I went to school. = *go* noto'g'ri fe'l, o'tgan shakli *went*.
+e She buyed a car. > She bought a car. = *buy* ning o'tgan shakli *bought*.
+e I was went home. > I went home. = *was* ortiqcha.
+d A: You look tired. What happened? = Charchagan ko'rinasiz. Nima bo'ldi?
+d B: I lost my keys last night. = Kecha kechqurun kalitlarimni yo'qotib qo'ydim.
+d A: Oh no! Did you find them? = Voy! Topdingizmi?
+d B: Yes. I went back to the café and saw them on the table. = Ha. Kafega qaytib bordim va stol ustida ko'rdim.
+d A: Lucky you! = Omadingiz bor ekan!
+d B: I got home at midnight. = Uyga yarim tunda keldim.
+s I {went} to the market yesterday. = Men kecha bozorga bordim.
+s She {bought} a new car. = U yangi mashina sotib oldi.
+s We {saw} an interesting film. = Biz qiziqarli kino ko'rdik.
+s He {lost} his phone. = U telefonini yo'qotib qo'ydi.
+s They {came} home late. = Ular uyga kech keldi.
+s I {found} my keys under the table. = Men kalitlarimni stol tagidan topdim.
+s She {told} me about her job. = U menga ishi haqida aytib berdi.
+s We {had} lunch together. = Biz birga tushlik qildik.
+t Last summer my family went to the mountains. We left home early in the morning and took a lot of food. On the way we saw a beautiful river and stopped there. My father made tea and we ate bread and fruit. Then I lost my watch in the grass. We looked for it for an hour. Finally, my sister found it in her bag! We all laughed. We came home late, but we were happy.
+c What did they do at the river? ; They swam. ; +They had tea and food. ; They slept. = My father made tea and we ate bread and fruit.
+c Where was the watch? ; In the river ; In the grass ; +In the sister's bag = My sister found it in her bag.
+q "see" o'tgan zamonda: ; seed ; seen ; +saw = see – saw – seen.
+q He ___ me a story. ; telled ; +told ; tells = tell – told.
+q We ___ to Khiva last year. ; +went ; goed ; gone = go – went.
+q "bought" qaysi fe'ldan? ; bring ; +buy ; build = buy – bought; bring – brought.
+q I ___ breakfast at 8 this morning. ; have ; haved ; +had = have – had.
+q ___ we ate, then we left. ; +First ; Finally ; After = Avval = first.
+
+@ 19 | Did you sleep well? | O'tgan zamonda savol va inkor
+~ O'tmish haqida savol berasiz va qilmagan ishingizni aytasiz.
+w happen=yuz bermoq; answer=javob bermoq; remember=eslamoq; forget=unutmoq; meet=uchrashmoq; pay=to'lamoq|💳; break=sindirmoq; send=jo'natmoq|📤; message=xabar|💬; ticket=chipta|🎫; hotel=mehmonxona|🏨; trip=sayohat|🧳; problem=muammo; alone=yolg'iz
+G Did va didn't
+p O'tgan zamonda savol berish uchun *did*, inkor qilish uchun *didn't* ishlatamiz. Hamma shaxs uchun bir xil.
+f Did + ega + fe'l? | ega + didn't + fe'l
+x Did you call him? = Unga qo'ng'iroq qildingizmi?
+x I didn't see her. = Men uni ko'rmadim.
+p Eng muhimi: *did* bor joyda fe'l asl shakliga qaytadi.
+f I went → I didn't go | She bought → Did she buy?
+x She didn't come. = U kelmadi.
+x What did you buy? = Nima sotib oldingiz?
+p Savol so'zi boshda turadi.
+x Where did you go? = Qayerga bordingiz?
+x When did it happen? = Bu qachon yuz berdi?
+p Eslatma: *was* va *were* bilan *did* ishlatilmaydi.
+x Were you at home? = Uyda edingizmi?
+e Did you went there? > Did you go there? = *did* dan keyin fe'l asl shaklida bo'ladi.
+e I didn't saw him. > I didn't see him. = *didn't* o'tgan zamonni o'zi ko'rsatadi.
+e Why you didn't call? > Why didn't you call? = Savolda *didn't* egadan oldin turadi.
+d A: Did you have a good trip? = Sayohat yaxshi o'tdimi?
+d B: Yes, but we had a problem. = Ha, lekin bitta muammo bo'ldi.
+d A: What happened? = Nima bo'ldi?
+d B: I forgot the tickets at home. = Chiptalarni uyda unutibman.
+d A: Oh no! What did you do? = Voy! Nima qildingiz?
+d B: I went back in a taxi. We didn't miss the train. = Taksida qaytdim. Poyezddan qolmadik.
+s {Did} you send the message? = Xabarni jo'natdingizmi?
+s I {didn't} remember his name. = Men uning ismini eslay olmadim.
+s Where did you {meet} her? = Uni qayerda uchratdingiz?
+s She didn't {answer} the phone. = U telefonga javob bermadi.
+s What {did} you buy? = Nima sotib oldingiz?
+s We didn't {pay} for the hotel. = Biz mehmonxonaga pul to'lamadik.
+s When did it {happen}? = Bu qachon yuz berdi?
+s Did he {break} the window? = Derazani u sindirdimi?
+t Yesterday I had a bad morning. My phone didn't ring and I woke up late. I didn't have time for breakfast. I ran to the bus stop, but the bus didn't come. So I took a taxi. When I arrived at the office, the door was closed. I called my friend. "Why is nobody here?" I asked. He laughed. "Did you forget?" he said. "Today is Sunday!"
+c Why did the writer take a taxi? ; The taxi was cheap. ; +The bus didn't come. ; He liked taxis. = But the bus didn't come. So I took a taxi.
+c Why was the office closed? ; It was early. ; It was a holiday. ; +It was Sunday. = "Today is Sunday!"
+q Did you ___ him? ; saw ; seen ; +see = did + asl fe'l.
+q She ___ come to work. ; doesn't ; wasn't ; +didn't = O'tgan zamon inkori: didn't + fe'l.
+q Where ___ they stay? ; were ; +did ; do = Past Simple savoli: did.
+q ___ you tired yesterday? ; Did ; +Were ; Was = tired – sifat, to be kerak: Were you.
+q Why ___ me? ; you didn't tell ; +didn't you tell ; didn't you told = didn't + ega + asl fe'l.
+q I didn't ___ any money. ; +have ; had ; has = didn't + have.
+
+@ 20 | Plans | Rejalar: going to
+~ Rejalaringiz va niyatlaringiz haqida gapirasiz.
+w plan=reja|🗓️; tomorrow=ertaga; next=keyingi; soon=tez orada; move=ko'chmoq; learn=o'rganmoq; save=tejamoq, jamg'armoq|💰; build=qurmoq|🏗️; change=o'zgartirmoq; relax=dam olmoq; wedding=to'y|💍; course=kurs; abroad=chet elda; summer=yoz|☀️
+G Be going to
+p Oldindan o'ylab qo'yilgan reja uchun *be going to* ishlatamiz. Tarjimasi moqchi degani.
+f am / is / are + going to + fe'l
+x I'm going to learn English. = Men ingliz tilini o'rganmoqchiman.
+x She's going to buy a car. = U mashina sotib olmoqchi.
+p Savol va inkor *to be* orqali yasaladi.
+x Are you going to come? = Kelmoqchimisiz?
+x We aren't going to sell the house. = Biz uyni sotmoqchi emasmiz.
+p Ko'rinib turgan belgi bo'yicha bashorat qilsak ham shu shakl.
+x Look at the clouds! It's going to rain. = Bulutlarga qarang! Yomg'ir yog'adi.
+p Aniq kelishilgan uchrashuv uchun davomli hozirgi zamon ham ishlatiladi.
+x I'm meeting Aziz at six. = Men Aziz bilan soat oltida uchrashaman.
+p Tez nutqda *going to* ko'pincha qisqarib eshitiladi. Buni eshitib tushuning, lekin yozmang.
+e I going to buy a car. > I'm going to buy a car. = *am* tushib qolgan.
+e She is going to buys it. > She is going to buy it. = *to* dan keyin fe'l asl shaklida.
+e I will to go to London. > I'm going to go to London. = Reja uchun *going to* mosroq, *will* dan keyin esa *to* bo'lmaydi.
+d A: What are you going to do this summer? = Bu yoz nima qilmoqchisiz?
+d B: I'm going to take an English course. = Ingliz tili kursida o'qimoqchiman.
+d A: Really? Are you going to study abroad? = Rostdanmi? Chet elda o'qimoqchimisiz?
+d B: No, online. I'm saving money for a trip. = Yo'q, onlayn. Sayohat uchun pul yig'yapman.
+d A: Where are you going to go? = Qayerga bormoqchisiz?
+d B: To London, next year. = Londonga, kelasi yil.
+s I am going to {learn} English. = Men ingliz tilini o'rganmoqchiman.
+s She {is} going to buy a house. = U uy sotib olmoqchi.
+s {Are} you going to come tomorrow? = Ertaga kelmoqchimisiz?
+s We are {going} to move next month. = Biz kelasi oy ko'chmoqchimiz.
+s They {aren't} going to change the plan. = Ular rejani o'zgartirmoqchi emas.
+s It is going {to} rain soon. = Tez orada yomg'ir yog'adi.
+s What are you going to {do}? = Nima qilmoqchisiz?
+s I am going to {relax} this summer. = Men bu yoz dam olmoqchiman.
+t My brother Timur is going to get married in September. The whole family is busy now. My parents are going to paint the house. My sister is going to make a big cake. I am going to take the photos, so I bought a new camera. After the wedding Timur and his wife are going to live in Bukhara. They aren't going to have a long holiday, because Timur is going to start a new job.
+c Who is going to make the cake? ; The mother ; +The sister ; The wife = My sister is going to make a big cake.
+c Why won't they have a long holiday? ; No money ; Bad weather ; +A new job = Because Timur is going to start a new job.
+q They ___ going to get married. ; is ; +are ; will = they are going to.
+q I'm going to ___ a book. ; +write ; writing ; wrote = going to + asl fe'l.
+q Look! The box ___ fall! ; goes to ; +is going to ; going to = Belgi ko'rinib turibdi: is going to.
+q ___ she going to call? ; Does ; Will ; +Is = Is she going to…?
+q "Men kelmoqchi emasman": ; I don't going to come. ; +I'm not going to come. ; I going not to come. = am not going to.
+
+@ 21 | I'll help you | Kelasi zamon: will
+~ Va'da berasiz, tezkor qaror qilasiz va kelajakni bashorat qilasiz.
+w will=kelasi zamon yordamchisi; promise=va'da bermoq; probably=ehtimol; maybe=balki; hope=umid qilmoq; believe=ishonmoq; carry=ko'tarmoq, tashimoq; ready=tayyor; future=kelajak|🔮; snow=qor|❄️; cloud=bulut|☁️; winter=qish; later=keyinroq; sure=ishonchli, albatta
+G Will: va'da, qaror, bashorat
+p *will* kelasi zamonni bildiradi va hamma shaxs uchun bir xil. Qisqa shakli apostrof va ikkita l.
+f I will → I'll | she will → she'll | will not → won't
+x I'll call you later. = Sizga keyinroq qo'ng'iroq qilaman.
+p Uch holatda ishlatamiz. Birinchisi, shu zahoti qabul qilingan qaror.
+x The phone is ringing. I'll answer it. = Telefon jiringlayapti. Men javob beraman.
+p Ikkinchisi, va'da va yordam taklifi.
+x I won't tell anyone. = Hech kimga aytmayman.
+x I'll carry your bag. = Sumkangizni ko'tarib beraman.
+p Uchinchisi, fikr va bashorat. Ko'pincha *I think* yoki *probably* bilan keladi.
+x I think it will snow tomorrow. = Menimcha, ertaga qor yog'adi.
+x She will probably be late. = U ehtimol kechikadi.
+p Farqini eslab qoling. Oldindan reja bo'lsa *going to*, shu daqiqada qaror qilsangiz *will*.
+e I will to help you. > I will help you. = *will* dan keyin *to* bo'lmaydi.
+e He will comes. > He will come. = *will* dan keyin fe'l asl shaklida.
+e I don't will go. > I won't go. = Inkori *won't*.
+d A: These bags are very heavy. = Bu sumkalar juda og'ir.
+d B: I'll help you. = Men yordam beraman.
+d A: Thank you! Will you be free tomorrow? = Rahmat! Ertaga bo'shmisiz?
+d B: I think so. Why? = Menimcha, ha. Nega?
+d A: I'm moving to a new flat. = Yangi kvartiraga ko'chyapman.
+d B: No problem. I'll come at nine. I promise! = Muammo emas. To'qqizda kelaman. Va'da beraman!
+s I {will} help you tomorrow. = Men sizga ertaga yordam beraman.
+s She {won't} be late. = U kechikmaydi.
+s I think it will {rain}. = Menimcha, yomg'ir yog'adi.
+s {Will} you come to the party? = Bazmga kelasizmi?
+s I {promise} I will call you. = Sizga qo'ng'iroq qilishga va'da beraman.
+s They will {probably} arrive late. = Ular ehtimol kech keladi.
+s Everything will {be} fine. = Hammasi yaxshi bo'ladi.
+s I hope you will {like} it. = Umid qilamanki, sizga yoqadi.
+t What will life be like in fifty years? I think people will live longer. Cars will drive themselves, so we won't need drivers. Children will probably study at home with computers, but I hope they will still meet their friends. Robots will clean our houses. Some people are afraid of the future. I am not. I believe technology will help us, but we will always need good people.
+c What does the writer think about cars? ; There won't be cars. ; +They will drive themselves. ; They will be cheap. = Cars will drive themselves.
+c How does the writer feel about the future? ; Afraid ; Bored ; +Positive = "Some people are afraid… I am not."
+q It's cold. — I ___ close the window. ; am going ; +will ; do = Shu zahotiyoq qilingan qaror: I'll.
+q He will ___ here soon. ; is ; being ; +be = will + be.
+q "will not" qisqasi: ; willn't ; +won't ; wan't = will not = won't.
+q I ___ she will win. ; +think ; want ; am = Fikr/bashorat: I think… will.
+q Qaysi gap to'g'ri? ; She will goes. ; +She will go. ; She wills go. = will + asl fe'l.
+q Oldindan tuzilgan reja: "We ___ get married in May." ; +are going to ; will ; go to = Tayyor reja – going to.
+
+@ 22 | Bigger, better | Taqqoslash
+~ Narsa va odamlarni taqqoslaysiz.
+w small=kichik; tall=baland bo'yli; fast=tez; slow=sekin; heavy=og'ir; light=yengil; easy=oson; difficult=qiyin; strong=kuchli|💪; safe=xavfsiz; comfortable=qulay; than=dan (ko'ra); better=yaxshiroq; worse=yomonroq
+G Comparative: -er / more
+p Ikki narsani taqqoslaganda qisqa sifatga *er* qo'shamiz, uzun sifat oldiga *more* qo'yamiz.
+f small → smaller | big → bigger | easy → easier | expensive → more expensive
+x A car is faster than a bus. = Mashina avtobusdan tezroq.
+x This phone is more expensive than that one. = Bu telefon unisidan qimmatroq.
+p O'zbekchadagi dan qo'shimchasi o'rniga *than* ishlatiladi.
+p Ikki sifat qoidasiz o'zgaradi.
+f good → better | bad → worse | far → further
+x Your English is better than mine. = Ingliz tilingiz menikidan yaxshiroq.
+p Teng ekanini aytish uchun *as* va *as*.
+x He is as tall as his father. = U otasi bilan teng bo'yli.
+x It isn't as easy as you think. = Bu siz o'ylaganchalik oson emas.
+p Farqni kuchaytirish uchun *much* qo'shing.
+x This one is much better. = Mana bunisi ancha yaxshiroq.
+e This is more bigger. > This is bigger. = *more* va *er* birga ishlatilmaydi.
+e He is taller from me. > He is taller than me. = *dan* bu yerda *than*.
+e My car is gooder. > My car is better. = *good* → *better*.
+d A: Which phone is better? = Qaysi telefon yaxshiroq?
+d B: This one is faster, but it's more expensive. = Bunisi tezroq, lekin qimmatroq.
+d A: And that one? = Unisi-chi?
+d B: It's cheaper and lighter, but the camera is worse. = Arzonroq va yengilroq, lekin kamerasi yomonroq.
+d A: Is it much slower? = Ancha sekinroqmi?
+d B: No, it's almost as fast as this one. = Yo'q, deyarli bunisi bilan teng.
+d A: OK, I'll take the cheaper one. = Yaxshi, arzonrog'ini olaman.
+s My house is {bigger} than yours. = Mening uyim siznikidan kattaroq.
+s This book is {more} interesting. = Bu kitob qiziqarliroq.
+s English is {easier} than Chinese. = Ingliz tili xitoy tilidan osonroq.
+s He is taller {than} his brother. = U akasidan balandroq.
+s Today is {better} than yesterday. = Bugun kechagidan yaxshiroq.
+s She is as {strong} as you. = U siz bilan teng kuchli.
+s The train is {safer} than the car. = Poyezd mashinadan xavfsizroq.
+s This chair is {more} comfortable. = Bu stul qulayroq.
+t I live in a small town, but my cousin Dilshod lives in Tashkent. Life in the capital is faster and more interesting than here. There are more jobs and better schools. But it is also noisier and more expensive. My town is quieter and the air is cleaner. Our flat is bigger than Dilshod's, and it costs less. Dilshod says my life is boring. I say it is calmer!
+c What is better in the capital? ; The air ; +Schools and jobs ; The prices = There are more jobs and better schools.
+c Whose flat is bigger? ; Dilshod's ; They are the same. ; +The writer's = Our flat is bigger than Dilshod's.
+q This test is ___ than the last one. ; difficulter ; +more difficult ; most difficult = Uzun sifat: more difficult.
+q bad → ___ ; badder ; +worse ; more bad = bad – worse – worst.
+q She is younger ___ me. ; that ; from ; +than = than.
+q It's ___ hotter today. ; very ; +much ; more = Taqqoslashni much kuchaytiradi, very emas.
+q big → ___ ; biger ; +bigger ; more big = Undosh ikkilanadi: bigger.
+q He isn't as fast ___ you. ; than ; +as ; so = as … as.
+
+@ 23 | The best day of my life | Eng zo'ri
+~ Eng katta, eng yaxshi, eng qiziq narsalar haqida gapirasiz.
+w best=eng yaxshi; worst=eng yomon; world=dunyo|🌍; mountain=tog'|⛰️; river=daryo; sea=dengiz|🌊; high=baland; long=uzun; deep=chuqur; popular=mashhur; famous=taniqli; dangerous=xavfli|⚠️; place=joy|📍; most=eng, ko'pchilik
+G Superlative: the -est / the most
+p Bir guruh ichida eng zo'rini aytish uchun qisqa sifatga *est*, uzun sifatga *most*. Oldida albatta *the* turadi.
+f tall → the tallest | big → the biggest | easy → the easiest | popular → the most popular
+x It is the highest mountain in the world. = Bu dunyodagi eng baland tog'.
+x This is the most famous place in the city. = Bu shahardagi eng taniqli joy.
+p Qoidasiz shakllar shular.
+f good → the best | bad → the worst | far → the furthest
+x She is my best friend. = U mening eng yaxshi do'stim.
+p Joy oldidan ko'pincha *in*, vaqt va guruh oldidan *of* ishlatiladi.
+x the best day of my life = hayotimdagi eng yaxshi kun
+x the biggest city in the country = mamlakatdagi eng katta shahar
+p Eng yaxshilaridan biri deyish uchun *one of the* va ko'plik.
+x It is one of the oldest cities in Asia. = Bu Osiyodagi eng qadimiy shaharlardan biri.
+e He is tallest in the class. > He is the tallest in the class. = *the* tushib qolgan.
+e the most big house > the biggest house = Qisqa sifatga *est* qo'shiladi.
+e one of the best film > one of the best films = *one of* dan keyin ko'plik bo'ladi.
+d A: What's the most beautiful place in your country? = Mamlakatingizdagi eng chiroyli joy qaysi?
+d B: I think it's Samarkand. = Menimcha, Samarqand.
+d A: Is it the oldest city? = U eng qadimiy shaharmi?
+d B: It's one of the oldest cities in Asia. = U Osiyodagi eng qadimiy shaharlardan biri.
+d A: When is the best time to visit? = Borish uchun eng yaxshi vaqt qachon?
+d B: Spring. Summer is the hottest season. = Bahor. Yoz eng issiq fasl.
+s This is the {biggest} room in the house. = Bu uydagi eng katta xona.
+s She is my {best} friend. = U mening eng yaxshi do'stim.
+s It is the {most} popular game. = Bu eng mashhur o'yin.
+s It was the {worst} day of my life. = Bu hayotimdagi eng yomon kun edi.
+s He is {the} tallest in our family. = U oilamizda eng baland bo'yli.
+s What is the {longest} river in the world? = Dunyodagi eng uzun daryo qaysi?
+s This is the most {dangerous} road. = Bu eng xavfli yo'l.
+s It is one of the most famous {places}. = Bu eng taniqli joylardan biri.
+t Uzbekistan is a country with a long history. The most famous cities are Samarkand, Bukhara and Khiva. The Registan in Samarkand is one of the most beautiful squares in the world. Tashkent is the biggest city in Central Asia, and its metro was the first in the region. The hottest month is July, so the best time for tourists is April or October. Many visitors say that the kindest people live here!
+c What is the best time for tourists? ; July ; January ; +April or October = The best time for tourists is April or October.
+c What does the text say about Tashkent? ; It is the oldest city. ; +It is the biggest city in Central Asia. ; It has the best weather. = Tashkent is the biggest city in Central Asia.
+q It's ___ film of the year. ; the better ; +the best ; best = good – the best.
+q happy → ___ ; the most happy ; +the happiest ; the happyest = y → iest.
+q the longest river ___ the world ; of ; +in ; at = Joy bilan in.
+q one of the richest ___ ; man ; +men ; mans = one of + ko'plik.
+q It's the ___ expensive hotel. ; more ; +most ; much = the most expensive.
+
+@ 24 | How many, how much | Xarid va miqdor
+~ Miqdor haqida gapirasiz va bozorda erkin savdo qilasiz.
+w kilo=kilogramm|⚖️; bottle=shisha idish|🍾; packet=paket; piece=bo'lak, dona; customer=xaridor; cash=naqd pul|💵; card=karta|💳; size=o'lcham; try on=kiyib ko'rmoq; receipt=chek|🧾; discount=chegirma|🏷️; enough=yetarli; too=haddan tashqari; sell=sotmoq
+G Much, many, a lot of, a few, a little
+p Ko'p deyish uchun inglizchada uchta so'z bor. Sanaladigan bilan *many*, sanalmaydigan bilan *much*, ikkalasi bilan *a lot of*.
+f many + books | much + water | a lot of + ikkalasi
+x How many apples do you need? = Nechta olma kerak?
+x How much money do you have? = Qancha pulingiz bor?
+x We have a lot of time. = Vaqtimiz ko'p.
+p Oz deyishda ham farq bor. Sanaladigan bilan *a few*, sanalmaydigan bilan *a little*.
+x I have a few questions. = Bir nechta savolim bor.
+x Add a little salt. = Ozgina tuz qo'shing.
+p *too* haddan tashqari, *enough* yetarli degani. *enough* sifatdan keyin, otdan oldin turadi.
+x It's too expensive. = Bu juda qimmat (haddan tashqari).
+x It isn't big enough. = U yetarlicha katta emas.
+x I don't have enough money. = Menda yetarli pul yo'q.
+e How much books? > How many books? = Kitob sanaladi: *many*.
+e I have much friends. > I have a lot of friends. = Tasdiq gapda *a lot of* tabiiyroq.
+e It is enough big. > It is big enough. = *enough* sifatdan keyin turadi.
+d A: Can I help you? = Yordam kerakmi?
+d B: Yes, I'm looking for a jacket. = Ha, kurtka qidiryapman.
+d A: What size are you? = O'lchamingiz qanday?
+d B: Medium. Can I try this on? = M. Buni kiyib ko'rsam maylimi?
+d A: Of course. How is it? = Albatta. Qalay?
+d B: It's a little too small. Do you have a bigger one? = Biroz kichik. Kattarog'i bormi?
+d A: Yes, here you are. There's a ten percent discount. = Ha, marhamat. O'n foiz chegirma bor.
+d B: Perfect. Can I pay by card? = Ajoyib. Karta bilan to'lasam bo'ladimi?
+s How {many} bottles do you need? = Nechta shisha kerak?
+s How {much} money do you have? = Qancha pulingiz bor?
+s I have a {few} questions. = Mening bir nechta savolim bor.
+s There is a {little} milk in the fridge. = Muzlatgichda ozgina sut bor.
+s It is {too} expensive for me. = Bu men uchun juda qimmat.
+s We don't have {enough} time. = Bizda yetarli vaqt yo'q.
+s Can I try this {on}? = Buni kiyib ko'rsam maylimi?
+s Can I pay {by} card? = Karta bilan to'lasam bo'ladimi?
+t Every Sunday I go to the market with my mother. She buys a lot of vegetables, a few kilos of fruit and a little meat. She never pays the first price. "How much are the tomatoes?" she asks. "It's too much!" she says and starts to walk away. Then the seller calls her back and gives her a discount. I don't have enough patience for this game, but my mother loves it. She saves a lot of money.
+c What happens when the mother walks away? ; She goes home. ; +The seller gives a discount. ; She buys at another market. = The seller calls her back and gives her a discount.
+c Does the writer like this "game"? ; Yes, very much ; +No, not really = I don't have enough patience for this game.
+q How ___ sugar do you take? ; many ; +much ; few = sugar sanalmaydi.
+q There are only ___ people here. ; a little ; much ; +a few = people – sanaladi: a few.
+q She isn't old ___ to drive. ; +enough ; too ; much = Sifat + enough.
+q The soup is ___ hot. I can't eat it. ; enough ; +too ; much = Haddan tashqari: too.
+q We've got ___ of time. ; much ; many ; +a lot = a lot of.
+q ___ chairs do we need? ; How much ; +How many ; How long = Sanaladi: how many.
+
+@ 25 | You should see a doctor | Sog'liq va maslahat
+~ Sog'lig'ingiz haqida gapirasiz, maslahat berasiz, majburiyatni aytasiz.
+w head=bosh; stomach=qorin, oshqozon; back=bel, orqa; pain=og'riq; headache=bosh og'rig'i; temperature=harorat|🌡️; cough=yo'tal; medicine=dori|💊; rest=dam olmoq; healthy=sog'lom|🥗; exercise=jismoniy mashq|🏋️; appointment=qabul, uchrashuv vaqti|📅; must=shart, majbur; should=kerak (maslahat)
+G Should, must, have to
+p Maslahat berish uchun *should* ishlatamiz. Tarjimasi qilsangiz yaxshi bo'lardi.
+f should + fe'l | shouldn't + fe'l
+x You should drink more water. = Ko'proq suv ichishingiz kerak.
+x You shouldn't work so much. = Buncha ko'p ishlamasligingiz kerak.
+p Majburiyat uchun *must* yoki *have to*. *must* ichki talab, *have to* esa qoida yoki sharoit talabi.
+x I must call my mother. = Onamga albatta qo'ng'iroq qilishim kerak.
+x She has to work on Saturday. = U shanba kuni ishlashga majbur.
+p Inkorda ma'nosi butunlay farq qiladi. Bu juda muhim!
+f mustn't – mumkin emas! | don't have to – shart emas
+x You mustn't smoke here. = Bu yerda chekish mumkin emas.
+x You don't have to come. = Kelishingiz shart emas.
+p Qayeringiz og'riyotganini shunday aytasiz.
+x I have a headache. = Boshim og'riyapti.
+x My back hurts. = Belim og'riyapti.
+e You should to rest. > You should rest. = *should* dan keyin *to* bo'lmaydi.
+e She must goes. > She must go. = *must* dan keyin fe'l asl shaklida.
+e My head is hurting me pain. > I have a headache. = Tayyor ibora sifatida yodlang.
+d A: Good morning. What's the problem? = Xayrli tong. Nima bezovta qilyapti?
+d B: I have a headache and a temperature. = Boshim og'riyapti va isitmam bor.
+d A: How long have you been ill? = Qachondan beri kasalsiz?
+d B: Since Monday. = Dushanbadan beri.
+d A: You should rest and drink a lot of water. = Dam olib, ko'p suv ichishingiz kerak.
+d B: Do I have to take any medicine? = Dori ichishim shartmi?
+d A: Yes, take this twice a day after food. = Ha, buni kuniga ikki mahal ovqatdan keyin iching.
+s You {should} see a doctor. = Shifokorga ko'rinishingiz kerak.
+s I {have} a headache. = Boshim og'riyapti.
+s She {has} to work today. = U bugun ishlashga majbur.
+s You {shouldn't} eat so much sugar. = Buncha ko'p shakar yemasligingiz kerak.
+s You don't {have} to pay. = To'lashingiz shart emas.
+s We {must} finish this today. = Buni bugun tugatishimiz shart.
+s You {mustn't} use your phone here. = Bu yerda telefondan foydalanish mumkin emas.
+s My back {hurts}. = Belim og'riyapti.
+t Office workers often have back pain because they sit for many hours. Doctors say you should stand up every thirty minutes and walk a little. You don't have to go to an expensive gym. You can exercise at home for ten minutes a day. You should also sleep for seven or eight hours. And remember: if the pain is strong, you mustn't wait. You must see a doctor.
+c What should office workers do every thirty minutes? ; Drink coffee ; +Stand up and walk ; Go to the gym = You should stand up every thirty minutes and walk a little.
+c Is a gym necessary? ; Yes, it is. ; +No, it isn't. = You don't have to go to an expensive gym.
+q You look tired. You ___ go to bed. ; must to ; +should ; shouldn't = Maslahat: should.
+q It's Sunday. I ___ work today. (shart emas) ; mustn't ; +don't have to ; shouldn't to = Shart emas = don't have to.
+q You ___ touch that! It's dangerous! ; don't have to ; +mustn't ; must = Taqiq: mustn't.
+q He ___ to wear a uniform. ; must ; +has ; have = he has to.
+q "Boshim og'riyapti": ; My head is pain. ; +I have a headache. ; I am headache. = I have a headache.
+
+@ 26 | I was sleeping when… | Davomli o'tgan zamon
+~ Biror voqea paytida nima bo'layotganini tasvirlaysiz.
+w while=paytida, -yotganda; when=-ganda; accident=baxtsiz hodisa; fall=yiqilmoq; hear=eshitmoq|👂; noise=shovqin; dark=qorong'i|🌑; road=yo'l|🛣️; police=politsiya|🚓; hurt=jarohatlamoq; storm=bo'ron|⛈️; ring=jiringlamoq|🔔; drop=tushirib yubormoq; quiet=tinch
+G Past Continuous: I was working
+p O'tmishda ma'lum paytda davom etib turgan ish uchun *was* yoki *were* va *ing*.
+f I / he / she + was + ing | you / we / they + were + ing
+x I was working at six yesterday. = Kecha oltida men ishlayotgan edim.
+x They were sleeping. = Ular uxlayotgan edi.
+p Uzoq davom etayotgan ish paytida qisqa voqea sodir bo'lsa, ikkala zamon birga keladi.
+f uzoq ish: was / were + ing | qisqa voqea: Past Simple
+x I was driving when I heard a noise. = Mashina haydayotganimda shovqin eshitdim.
+x While we were eating, the phone rang. = Ovqatlanayotganimizda telefon jiringladi.
+p Eslab qoling. *while* dan keyin davomli, *when* dan keyin ko'pincha qisqa voqea.
+p Savolda *was* yoki *were* oldinga chiqadi.
+x What were you doing at nine? = Soat to'qqizda nima qilayotgan edingiz?
+e I was sleep when you called. > I was sleeping when you called. = *ing* tushib qolgan.
+e While I was cooking, he was arriving. > While I was cooking, he arrived. = Kelish qisqa voqea, shuning uchun *past simple*.
+e They was talking. > They were talking. = *they* bilan *were*.
+d A: I called you last night. What were you doing? = Kecha sizga qo'ng'iroq qildim. Nima qilayotgan edingiz?
+d B: Sorry, I was driving. = Kechirasiz, mashina haydayotgan edim.
+d A: Did you see the accident on the road? = Yo'ldagi avariyani ko'rdingizmi?
+d B: Yes! It was raining and a car hit a tree. = Ha! Yomg'ir yog'ayotgan edi va mashina daraxtga urildi.
+d A: Was anyone hurt? = Kimdir jarohat oldimi?
+d B: No, but the police were asking questions. = Yo'q, lekin politsiya savol berayotgan edi.
+s I {was} sleeping when you called. = Siz qo'ng'iroq qilganingizda men uxlayotgan edim.
+s They {were} waiting for us. = Ular bizni kutayotgan edi.
+s What were you {doing} at nine o'clock? = Soat to'qqizda nima qilayotgan edingiz?
+s It was {raining} when we left. = Biz ketganimizda yomg'ir yog'ayotgan edi.
+s {While} I was cooking, he arrived. = Men ovqat pishirayotganimda u yetib keldi.
+s She {dropped} her phone while she was running. = U yugurayotganda telefonini tushirib yubordi.
+s We {weren't} listening to the teacher. = Biz o'qituvchini tinglamayotgan edik.
+s He fell while he was {walking} home. = U uyga ketayotganda yiqilib tushdi.
+t It was a dark night. I was reading in bed and my family was sleeping. Suddenly I heard a strange noise. Something was moving in the kitchen! I took an umbrella and walked down quietly. My heart was beating fast. When I opened the door, I saw the window. It was open and the wind was playing with an old newspaper. I laughed, closed the window and went back to bed.
+c What was the writer doing when he heard the noise? ; Sleeping ; +Reading ; Cooking = I was reading in bed.
+c What made the noise? ; A person ; Rain ; +The wind and a newspaper = The wind was playing with an old newspaper.
+q I ___ TV when the lights went out. ; watched ; +was watching ; am watching = Davom etayotgan ish: was watching.
+q While she ___, the door opened. ; +was reading ; read ; is reading = while + davomli zamon.
+q What ___ you doing at 5? ; was ; did ; +were = you were.
+q He broke his arm while he ___ football. ; played ; +was playing ; plays = Uzoq ish – was playing.
+q When I arrived, everybody ___. (allaqachon raqsga tushayotgan edi) ; danced ; +was dancing ; were dance = everybody – birlik: was dancing.
+
+@ 27 | Have you ever…? | Hayotiy tajriba
+~ Hayotingizda qilgan ishlaringiz haqida so'raysiz va aytasiz.
+w ever=biror marta; once=bir marta; twice=ikki marta; many times=ko'p marta; experience=tajriba; plane=samolyot|✈️; been=bo'lgan (be); seen=ko'rgan (see); done=qilgan (do); eaten=yegan (eat); tried=sinab ko'rgan (try); desert=cho'l|🏜️; island=orol|🏝️; strange=g'alati
+G Present Perfect: have + V3
+p Hayotiy tajriba haqida, qachonligini aytmasdan gapirsak, *present perfect* ishlatamiz. *have* yoki *has* va fe'lning uchinchi shakli.
+f I / you / we / they + have + V3 | he / she / it + has + V3
+x I have been to London. = Men Londonda bo'lganman.
+x She has seen this film. = U bu kinoni ko'rgan.
+p To'g'ri fe'llarda uchinchi shakl ham *ed*. Noto'g'rilarini yodlaymiz.
+f go – went – gone | see – saw – seen | eat – ate – eaten | do – did – done
+p Savolda *ever*, inkorda *never* ishlatamiz.
+x Have you ever flown? = Biror marta uchganmisiz?
+x I have never eaten sushi. = Men hech qachon sushi yemaganman.
+p Vaqt aytilsa, darhol *past simple* ga o'tamiz.
+x I went to London in 2019. = Men 2019-yilda Londonga bordim.
+p *been to* borib qaytgan, *gone to* ketgan va hali o'sha yerda.
+x He has gone to the shop. = U do'konga ketgan (hali qaytmagan).
+e I have saw this film. > I have seen this film. = *have* dan keyin uchinchi shakl: *seen*.
+e I have been to Paris in 2018. > I went to Paris in 2018. = Aniq vaqt bilan *past simple*.
+e Did you ever been to Khiva? > Have you ever been to Khiva? = Tajriba haqida savol *have* bilan.
+d A: Have you ever been to London? = Londonda bo'lganmisiz?
+d B: No, I haven't. Have you? = Yo'q. Siz-chi?
+d A: Yes, twice. = Ha, ikki marta.
+d B: When did you go there? = Qachon borgansiz?
+d A: I went in 2019 and last spring. = 2019-yilda va o'tgan bahorda.
+d B: Have you tried fish and chips? = Fish and chips yeb ko'rganmisiz?
+d A: Of course! It was delicious. = Albatta! Mazali edi.
+s I have {never} been to London. = Men Londonda hech qachon bo'lmaganman.
+s {Have} you ever flown in a plane? = Biror marta samolyotda uchganmisiz?
+s She {has} seen this film twice. = U bu kinoni ikki marta ko'rgan.
+s We have {eaten} here many times. = Biz bu yerda ko'p marta ovqatlanganmiz.
+s He has never {done} this work. = U bu ishni hech qachon qilmagan.
+s Have you ever {tried} this game? = Bu o'yinni sinab ko'rganmisiz?
+s They have {been} to many countries. = Ular ko'p davlatlarda bo'lgan.
+s I {went} there in 2019. = Men u yerga 2019-yilda bordim.
+t My uncle Rustam is a pilot and he has had an interesting life. He has visited more than sixty countries. He has slept in the desert and has swum in three oceans. He has met presidents and football stars. "Have you ever been afraid?" I asked him once. "Only once," he said. "In 2008 we flew through a terrible storm. But I have never had an accident." I have never flown in a plane, but one day I will fly with him.
+c How many countries has Rustam visited? ; Sixteen ; Exactly sixty ; +More than sixty = He has visited more than sixty countries.
+c When was he afraid? ; +In 2008 ; Every time ; Never = "Only once… In 2008 we flew through a terrible storm."
+q She has ___ to Japan. ; went ; +been ; be = have been to = bo'lgan.
+q ___ he ever driven a truck? ; Have ; Did ; +Has = he has.
+q I ___ him yesterday. ; have met ; +met ; have meet = yesterday – Past Simple.
+q do – did – ___ ; did ; doed ; +done = do – did – done.
+q I have ___ seen snow. (hech qachon) ; ever ; +never ; not never = never = hech qachon.
+q Where is Ali? — He has ___ to the bank. ; been ; +gone ; went = Hali qaytmagan: gone.
+
+@ 28 | Already, yet, since | Allaqachon, hali, beri
+~ Yaqinda bo'lgan yangilik va hozirgacha davom etayotgan holatni aytasiz.
+w just=hozirgina; already=allaqachon; yet=hali; since=dan beri; for=davomida; still=hanuz; news=yangilik|📰; homework=uy vazifasi|📝; report=hisobot|📄; email=elektron xat|📧; arrive=yetib kelmoq; neighbour=qo'shni; flat=kvartira|🏢; long=uzoq
+G Present Perfect: just, already, yet, for, since
+p Natijasi hozir muhim bo'lgan ish uchun ham *present perfect* ishlatamiz.
+x I have lost my key. = Kalitimni yo'qotib qo'ydim (hozir yo'q).
+p *just* va *already* fe'ldan oldin turadi. *yet* esa savol va inkorda gap oxirida.
+f have just done | have already done | haven't done yet
+x She has just arrived. = U hozirgina yetib keldi.
+x I have already finished. = Men allaqachon tugatdim.
+x Have you eaten yet? = Ovqatlandingizmi (hali)?
+x I haven't called him yet. = Men unga hali qo'ng'iroq qilmadim.
+p O'tmishda boshlanib hozir ham davom etsa, *for* yoki *since*. *for* muddat bilan, *since* boshlangan payt bilan.
+f for two years | since 2020, since Monday
+x I have lived here for ten years. = Men bu yerda o'n yildan beri yashayman.
+x We have known each other since 2015. = Biz bir-birimizni 2015-yildan beri bilamiz.
+p Savoli *how long* bilan.
+x How long have you worked here? = Bu yerda qachondan beri ishlaysiz?
+e I live here since 2010. > I have lived here since 2010. = Beri bo'lsa, *have* va uchinchi shakl kerak.
+e I have worked here since five years. > I have worked here for five years. = Muddat bilan *for*.
+e I didn't finish yet. > I haven't finished yet. = *yet* bilan ko'pincha *present perfect*.
+d A: Have you finished the report yet? = Hisobotni tugatdingizmi?
+d B: Yes, I've just sent it to you. = Ha, hozirgina sizga jo'natdim.
+d A: Great! And have you called the customer? = Zo'r! Mijozga qo'ng'iroq qildingizmi?
+d B: I've already called him twice. = Allaqachon ikki marta qildim.
+d A: How long have you worked here? = Bu yerda qachondan beri ishlaysiz?
+d B: For six months. Since June. = Olti oydan beri. Iyundan beri.
+s I have {just} finished my homework. = Men uy vazifamni hozirgina tugatdim.
+s She has {already} sent the email. = U xatni allaqachon jo'natdi.
+s Have you eaten {yet}? = Ovqatlandingizmi?
+s We have lived here {for} ten years. = Biz bu yerda o'n yildan beri yashaymiz.
+s I have known him {since} 2015. = Men uni 2015-yildan beri bilaman.
+s They {haven't} arrived yet. = Ular hali yetib kelmadi.
+s How {long} have you worked here? = Bu yerda qachondan beri ishlaysiz?
+s He has {lost} his passport. = U pasportini yo'qotib qo'ydi.
+t Dear Anna, I'm sorry I haven't written for a long time. I have been very busy. We have just moved to a new flat! We have lived here since the first of March. I have already met the neighbours and they are very kind. We haven't bought a table yet, so we eat on the floor! My husband has started a new job. And you? Have you finished your course yet? Write soon! Love, Nilufar
+c Where do they eat? ; At a table ; +On the floor ; In a café = We haven't bought a table yet, so we eat on the floor!
+c Since when have they lived in the flat? ; +March the first ; May ; Last year = We have lived here since the first of March.
+q I have worked here ___ 2018. ; for ; +since ; from = Boshlangan payt: since.
+q She hasn't come ___. ; already ; just ; +yet = Inkor oxirida yet.
+q We've been friends ___ years. ; +for ; since ; ago = Muddat: for years.
+q He ___ just left. ; have ; is ; +has = he has just left.
+q How long ___ you known her? ; do ; +have ; did = Hozirgacha davom etadi: have known.
+q Qaysi gap to'g'ri? ; I know him since May. ; +I have known him since May. ; I am knowing him since May. = since bilan Present Perfect.
