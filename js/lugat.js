@@ -1,6 +1,6 @@
 /* Katta lug'at: qidiruv, so'z sahifasi, bosib tarjima qilish, shaxsiy so'zlar */
 'use strict';
-const VER = 6;
+const VER = 7;
 const Lugat = {
   p: null, S: [], M: new Map(), U: null,
   yukla() {
@@ -112,10 +112,12 @@ let qidMatn = '';
 Object.assign(SAHIFA, {
   lugat: () => {
     if (qidMatn) setTimeout(() => lugatChiz(qidMatn)); Lugat.yukla().then(() => { const e = $('#lsoni'); if (e) e.textContent = Lugat.S.length.toLocaleString('ru-RU').replace(/,/g, ' ') + ' ta soʻz va ibora'; }).catch(() => { });
-    const m = Object.keys(S.mening || {}).length;
+    const m = Object.keys(S.mening || {}).length, k0 = rejaHolat().k, [bm, bi] = kunBolak(k0) || kunBolak(k0 + 1), yod = SOZLAR.filter(w => S.srs[w.en]?.b >= 4).length;
     return `<h1 class="sar">Lugʻat</h1><label class="qid">${ik('qidir')}<input type="search" id="qid" value="${h(qidMatn)}" placeholder="Inglizcha yoki oʻzbekcha soʻz" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="search" aria-label="Soʻz qidirish">${Nutq.bor ? `<button class="qmik" data-b="qidmik" aria-label="Ovoz bilan qidirish">${ik('mik')}</button>` : ''}</label><p class="izoh" id="lsoni">Lugʻat ochilmoqda…</p><div id="qn"></div>
       <div id="mv">${(S.qid || []).length ? `<div class="tarx">${S.qid.slice(0, 12).map(w => `<a href="#/sozi/${encodeURIComponent(w)}">${h(w)}</a>`).join('')}</div>` : ''}<a class="qator" href="#/mening">${ik('lugat')}<div><b>Mening soʻzlarim</b><small>${m ? `${m} ta soʻz qoʻshgansiz` : 'Qidirib topgan soʻzlaringiz shu yerda yigʻiladi'}</small></div>${ik('ong')}</a>
-      ${Object.keys(DAR).map(D => `<section><h3>${D} · ${DAR[D][0]}</h3><div class="mvr">${KURS.mavzular.filter(m => m.dar === D).map(m => { const o = m.w.filter(w => S.srs[w[0]]?.b >= 4).length; return `<a href="#/mavzu/${m.id}"><i>${m.em}</i><b>${h(m.nom)}</b><small>${o ? `${o}/${m.w.length} yodlangan` : `${m.w.length} ta`}</small></a>`; }).join('')}</div></section>`).join('')}
+      <a class="qator" href="#/mavzu/${bm.id}/${bi}">${ik('soz')}<div><b>${k0 % 7 || k0 >= 336 ? 'Bugungi' : 'Ertangi'} yangi soʻzlar</b><small>${h(bm.nom)}</small></div>${ik('ong')}</a>
+      <p class="izoh">Kursda ${SOZLAR.length.toLocaleString('ru-RU').replace(/,/g, ' ')} ta soʻz bor, ${yod} tasini yodlagansiz. Reja har kuni 7–9 tasini beradi.</p>
+      ${Object.keys(DAR).map(D => `<details class="mvd" ${D === bm.dar ? 'open' : ''}><summary><b class="dbel ${D}">${D}</b> ${DAR[D][0]}<small>${KURS.mavzular.filter(m => m.dar === D).length} mavzu</small></summary><div class="mvr">${KURS.mavzular.filter(m => m.dar === D).map(m => { const o = m.w.filter(w => S.srs[w[0]]?.b >= 4).length; return `<a href="#/mavzu/${m.id}"><i>${m.em}</i><b>${h(m.nom)}</b><small>${o ? `${o}/${m.w.length} yodlangan` : `${m.w.length} ta`}</small></a>`; }).join('')}</div></details>`).join('')}
       <p class="izoh manba">«ochiq» belgili tarjimalar ochiq lugʻatlardan olingan: UzWordnet va Wiktionary (CC BY-SA), Princeton WordNet. Ular orasida noaniqlari uchraydi. Belgisiz soʻzlar shu kurs uchun yozilgan.</p></div>`;
   },
   sozi: s => {

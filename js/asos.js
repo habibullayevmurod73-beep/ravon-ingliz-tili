@@ -36,7 +36,7 @@ const darsFoiz = d => { const b = bosqichlar(d), x = S.dars[d.n] || {}; return b
 const tugagan = n => (S.dars[n]?.t || 0) >= 80;
 
 /* ---------- takrorlash (Leitner) ---------- */
-const ORALIQ = [0, 1, 2, 4, 8, 16, 35, 80];
+const ORALIQ = [0, 1, 3, 7, 16, 35, 80, 180];
 function kartaQosh(k, m) { if (!S.srs[k]) S.srs[k] = { b: 1, d: kunRaqam() + 1, ...m }; }
 function kartaBaho(k, ok) { const c = S.srs[k]; if (!c) return; c.b = ok ? Math.min(c.b + 1, 7) : 1; c.d = kunRaqam() + ORALIQ[c.b]; c.o = (c.o || 0) + 1; }
 const kartalar = () => { const b = kunRaqam(); return Object.entries(S.srs).filter(([, c]) => c.d <= b).map(([k]) => k); };

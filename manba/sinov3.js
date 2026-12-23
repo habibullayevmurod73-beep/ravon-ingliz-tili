@@ -102,7 +102,7 @@ me and my friend goes to gym every day|go to the gym
 my friend he has three childs|three children
 we discussed about our plans|discussed our
 i entered to the university in 2008|entered the|entered university
-he married with my cousin|married my
+he married with my cousin|married to my
 i spend much time for my phone|on my phone
 last year i have visited turkey|last year i visited
 every day i am waking up at six|i wake up
@@ -301,7 +301,6 @@ i prefer to stay at home than going out|to going out|rather than
 i am agree but i have one question|i agree
 yesterday i have seen your brother|i saw
 i will explain you everything|explain everything to you|explain to you
-which is your favourite food|what is
 i can't find nowhere my glasses|anywhere
 this work take a lot of time|takes
 she has more money that me|than

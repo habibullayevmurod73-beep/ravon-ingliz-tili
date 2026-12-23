@@ -2,14 +2,14 @@
 
 Oʻzbek tilida tushuntirilgan ingliz tili kursi: noldan B2 darajasigacha. Telefonga dastur kabi oʻrnatiladi, internetsiz ham ishlaydi.
 
-- 78 haftalik reja: dastur har kuni nima qilishni aytadi. Oddiy (kuniga oʻrtacha 22 daqiqa) va jadal (kuniga 1 soatcha) tartib bor
+- 78 haftalik reja: dastur har kuni nima qilishni aytadi. Oddiy (kuniga oʻrtacha 26 daqiqa) va jadal (kuniga 1 soatcha) tartib bor
 - 48 ta dars: ovozli video dars, soʻzlar, grammatika, mashqlar, rolli suhbat va test
 - «Temurning yoʻli»: 48 qismli ovozli hikoya, savollari va diktor bilan birga aytish mashqi bilan
 - 193 ta savol-javob, 30 ta hayotiy vaziyat, 20 ta talaffuz mavzusi, tezkor tarjima va erkin gapirish
 - Yozma va ogʻzaki xatoni topib, sababini oʻzbekcha tushuntiradi. Xatolar daftarga yoziladi va qayta soʻraladi
-- 1850 dan ortiq soʻz va ibora, oraliqli takrorlash bilan
+- 4200 dan ortiq soʻz va ibora, 158 mavzuda. Reja har kuni 7–9 ta yangi soʻz beradi, oldingilarini oraliqli takrorlatadi
 - 4 ta daraja imtihoni va boshlangʻich darajani aniqlash testi
-- Lugʻat: 37 600 dan ortiq soʻz va ibora, ikki tomonlama qidiruv (inglizcha–oʻzbekcha), oʻz soʻzlaringiz roʻyxati
+- Lugʻat: 34 800 dan ortiq soʻz va ibora, shundan 10 700 tasi shu kurs uchun yozilgan. Ikki tomonlama qidiruv (inglizcha–oʻzbekcha), oʻz soʻzlaringiz roʻyxati
 - Darajali 30 ta oʻqish matni va «Grammatika plus» (15 mavzu)
 - IELTS boʻlimi: imtihon qoidalari, 28 ta strategiya darsi, 2 ta toʻliq Listening va Reading testi, General Training Reading, 19 ta Writing topshirigʻi, 8 ta Speaking toʻplami, 12 haftalik reja va ball hisoblagich
 - Writing va Speaking uchun taxminiy ball: 4 mezon, sababi va keyingi qadam bilan. Hammasi telefonning oʻzida hisoblanadi
@@ -32,6 +32,8 @@ pip install edge-tts
 python manba/yasash.py
 node manba/sinov.js
 node manba/sinov2.js
+node manba/sinov5.js
+node manba/sinov6.js
 ```
 
 IELTS matnlari `manba/ielts/`, lugʻat `manba/lugat/` papkasida:
@@ -48,9 +50,11 @@ node manba/sinov_ball.js
 
 Belgi: `python manba/belgi.py`. Brauzerdagi sinovlar: `manba/ui_ielts.js`, `manba/ui_ball.js`, `manba/ui_sinov.js`.
 
+Mavzu soʻzlari: `manba/mavzular3.txt` da tarjimasiz yozilgan soʻzning tarjimasi `manba/lugat/asosiy*.txt` dan olinadi. Gaplarning boshqa toʻgʻri tarjimalari: `manba/variant1.txt`, `variant2.txt`.
+
 ## Ball qanday chiqadi
 
-**Writing.** `js/ball.js` matndan 50 ga yaqin belgini oʻlchaydi (hajm, xatolar, imlo, soʻz darajasi, gap tuzilishi, bogʻlovchilar). Vaznlar (`data/ball.json`) insonlar baholagan ochiq toʻplamlarda topilgan: ELLIPSE (3 911 insho) va IELTS insholari toʻplami (1 056 ta). Insholarning oʻzi bu yerga qoʻyilmagan. Oʻqitishda koʻrilmagan 113 ta IELTS inshosida: farq 0,5 balldan oshmagani 55%, 1 balldan oshmagani 80%. Task 2 da 65% va 79%, Task 1 da 37% va 80%. Xatlar toʻplamda boʻlmagan. Mazmun va dalil mantiqi baholanmaydi.
+**Writing.** `js/ball.js` matndan 50 ga yaqin belgini oʻlchaydi (hajm, xatolar, imlo, soʻz darajasi, gap tuzilishi, bogʻlovchilar). Vaznlar (`data/ball.json`) insonlar baholagan ochiq toʻplamlarda topilgan: ELLIPSE (3 911 insho) va IELTS insholari toʻplami (1 056 ta). Insholarning oʻzi bu yerga qoʻyilmagan. Oʻqitishda koʻrilmagan 113 ta IELTS inshosida: farq 0,5 balldan oshmagani 53%, 1 balldan oshmagani 81%. Task 2 da 64% va 79%, Task 1 da 34% va 83%. Xatlar toʻplamda boʻlmagan, shuning uchun ularga alohida tuzatish qoʻlda berilgan (`manba/sinov5.js` da toʻrtta xat bilan tekshiriladi). Mazmun va dalil mantiqi baholanmaydi.
 
 **Speaking.** Brauzer nutqni matnga aylantiradi, dastur tezlik, pauza, hajm, soʻz xilma-xilligi, xato va gap tuzilishini oʻlchaydi. Chegaralar IELTS tadqiqotlaridagi (Seedhouse 2014, Kang 2023) raqamlarga tayanadi. Haqiqiy imtihon yozuvlarida sinalmagan.
 

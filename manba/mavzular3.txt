@@ -1,0 +1,208 @@
+# Eng kerakli otlar 1 | 🔑 | A1
+time; life; man; woman; people; day; world; thing; way; place; home; hand; part; side; end; name; word; boy; girl; night; light; story; number; group; body; parent; kid; dad; mum; other=boshqa
+# Eng kerakli otlar 2 | 🧩 | A1
+idea; fact; case; point; reason; chance; result; example; kind=tur, xil; piece; bit; lot=ko'p narsa; amount; level; size; shape; form; type; line; list; card; ticket; address; date; age; middle; top; bottom; corner; edge
+# Eng kerakli sifatlar | ⭐ | A1
+good; great; nice; big; little; real; right; wrong; sure; ready; whole; full; empty; hard; soft; clear; simple; special; perfect; same; different; next; last; main; only; own; able; dead; alone; lucky; fine=yaxshi, zo'r; low; large; tiny; normal; personal; public; private; human; dear; mad; fun=qiziqarli, maroqli
+# Kichik, lekin muhim soʻzlar | 🧷 | A1
+some; any; many; much; few; several; both; each; every; all; none; nothing; something; anything; everything; someone; anyone; everyone; nobody; somewhere; anywhere; everywhere; nowhere; enough; quite; almost; really; also; again; away
+# Qayerda va qayoqqa | 🧭 | A1
+here; there; inside; outside; above; below; behind; beside; between; around; across; along; through; toward; near; far; ahead; back; forward; upstairs; downstairs; left=chap; straight; north; south; east; west; abroad; beyond; underneath
+# Harakat feʼllari 1 | 👟 | A2
+push; pull; throw; catch; hold; drop; pick; lift; carry; kick; hit; jump; climb; shake; touch; press; turn; roll; hang; lay; bend; stretch; slide; swing; spin; lean; crawl; dive; float; chase
+# Harakat feʼllari 2 | 🧤 | A2
+cut; tear=yirtmoq; break; fix; cover; hide; seek; fill; pour; mix; wrap; tie; lock; unlock; attach; remove; replace; collect; gather; spread; stick; squeeze; rub; scratch; dig; bury; burn; melt; freeze; blow
+# Kun tartibi | ⏰ | A2
+alarm; routine; daily; shower; bath; shave; brush; comb; dress; undress; nap; bedtime; midnight; noon; sunrise; sunset; overnight; tonight; anytime; meanwhile; hurry; rush; delay; skip; schedule; calendar; diary; reminder; errand; chore
+# Tana va harakat | 🦴 | A2
+chest; shoulder; elbow; wrist; waist; hip; ankle; heel; toe; thumb; nail; chin; cheek; jaw; forehead; eyebrow; eyelash; throat; tongue; lung; liver; kidney; brain; bone; muscle; skin; blood; nerve; spine; breath
+# Oshxona anjomlari | 🍴 | A2
+fork; spoon; knife; plate; bowl; pan; pot; kettle; lid; tray; jar; tin; mug; glass; bottle; oven; stove; grill; microwave; toaster; blender; dishwasher; freezer; napkin; tablecloth; recipe; ingredient; slice; portion; leftover
+# Taomlar va taʼmlar | 🍲 | A2
+steak; sausage; ham; bacon; beef; lamb; turkey=kurka; shrimp; salmon; tuna; noodle; pasta; curry; stew; roast; sauce; mustard; vinegar; honey; jam=murabbo; biscuit; pancake; pudding; cereal; spice; sour; bitter; spicy; juicy; crispy
+# Sabzavot, meva va donlar | 🥕 | A2
+garlic; pepper; cabbage; lettuce; spinach; pumpkin; eggplant; mushroom; corn; pea; bean; lentil; beetroot; radish; peach; apricot; plum; cherry; grape; fig; pomegranate; pineapple; coconut; mango; raspberry; peanut; walnut; almond; wheat; barley
+# Kiyim va mato | 🧵 | A2
+sleeve; collar; pocket; button; zip; belt; scarf; glove; sock; boot; slipper; sandal; heel=poshna; suit; vest; uniform; underwear; pyjamas; swimsuit; jewellery; necklace; bracelet; earring; ring=uzuk; wool; cotton; silk; leather; fabric; pattern
+# Uy ichi va jihozlar | 🛋️ | A2
+floor; ceiling; wall; roof; stairs; balcony; hall; basement; attic; fireplace; chimney; curtain; carpet; rug; pillow; blanket; mattress; drawer; wardrobe; shelf; cupboard; couch; armchair; lamp; candle; vase; mirror; doorbell; key; lock=qulf; bathtub; tap=jo'mrak; sink=rakovina; broom; mop=pol latta; vacuum cleaner=changyutgich; dustbin=axlat qutisi; cushion; doorstep; hallway; cellar; clock; vent=shamollatgich teshigi; key ring=kalit halqasi; bunk bed=ikki qavatli karavot
+# Xarid qilish | 🛍️ | A2
+customer; shopkeeper; cashier; price; discount; sale; bargain; receipt; refund; exchange; cash; coin; note=pul (qog'oz), qayd; change=qaytim; queue; trolley; basket; aisle; brand; label; quality; quantity; pair; dozen; bunch; pack; parcel; deliver; purchase; afford
+# Shaharda | 🏙️ | A2
+pavement; crossroads; traffic light; bridge; tunnel; square; fountain; statue; monument; tower; skyscraper; block; neighbourhood; suburb; district; downtown; market; mall; bakery; pharmacy; post office; library; museum; theatre; gallery; stadium; playground; parking; sign; bench
+# Yoʻl va mashina | 🚙 | A2
+wheel; tyre; brake; engine; steering wheel; seat belt; windscreen; headlight; fuel; petrol; diesel; vehicle; van; lorry; motorbike; lane; route; speed; limit; junction; roundabout; bump; crash; accident; fine=jarima; license; passenger; pedestrian; overtake; reverse; bumper=bamper; clutch=debriyaj (ilashish muftasi); accelerator; horn=signal (mashinada); boot=yukxona (mashinada), etik; petrol station=yoqilg'i shoxobchasi; breakdown; spare tyre=zaxira g'ildirak; dashboard=mashina paneli; wiper=oyna tozalagich; tow; highway; driveway; ride; motorcycle
+# Qishloq va dala | 🚜 | A2
+farm; field; barn; fence; gate; soil; seed; crop; harvest; hay; plough; tractor; orchard; vineyard; garden; lawn; hedge; path; pond; well=quduq; stream; valley; hill; cliff; cave; swamp; meadow; pasture; shepherd; peasant
+# Ob-havo va fasllar 2 | ⛅ | A2
+sunshine; breeze; storm; thunder; lightning; hail; frost; ice; fog; mist; drizzle; shower=qisqa yomg'ir; flood; drought; hurricane; tornado; rainbow; heat; warmth; chilly; freezing; mild; humid; damp; icy; cloudy; windy; foggy; stormy; forecast
+# His-tuygʻular 2 | 🎭 | A2
+glad; cheerful; calm; proud; grateful; curious; excited; surprised; amazed; confused; nervous; anxious; ashamed; jealous; lonely; bored; annoyed; angry; furious; upset; disappointed; frightened; scared; terrified; shocked; desperate; hopeful; relieved; embarrassed; miserable; delighted=juda xursand; pleased=mamnun; satisfied; exhausted=holdan toygan; homesick; impatient; moody; uncomfortable; stressed=asabi taranglashgan; emotional; touched=ta'sirlangan; thirsty; unhappy; hopeless; sleepy
+# Bolalik va oʻyinlar | 🧸 | A2
+childhood; toy; doll; ball; puzzle; kite; swing=arg'imchoq; slide=sirg'anchiq; hide-and-seek=bekinmachoq; dice; chess; cartoon; fairy tale; magic; monster; giant; prince; princess; king; queen; castle; treasure; adventure; trick; riddle; laugh; giggle; cheat; win; lose
+# Xarakter 2 | 💡 | B1
+honest; reliable; responsible; generous; polite; rude; patient; stubborn; selfish; modest; arrogant; ambitious; creative; sensible; sensitive; confident; shy; talkative; sociable; easygoing; strict; fair; loyal; mature; childish; cunning; greedy; lazy; hardworking; bossy
+# Kasblar 2 | 🧰 | B1
+plumber; electrician; carpenter; mechanic; technician; welder; builder; painter; architect; accountant; lawyer; judge; journalist; editor; photographer; translator; interpreter; librarian; hairdresser; barber; tailor; butcher; baker; waiter; receptionist; secretary; surgeon; dentist; vet; firefighter
+# Ish joyi va mehnat | 🏭 | B1
+employer; employee; colleague; supervisor; trainee; staff; crew; shift; overtime; workload; duty; task; deadline; position; vacancy; candidate; application; contract; promotion; resign; retire; dismiss; hire; earn; salary; wage; bonus; pension; workshop; warehouse; part-time=to'liqsiz ish kuni; full-time=to'liq ish kuni; self-employed=o'zi uchun ishlovchi; freelance; intern; internship=amaliyot (ishda); qualification; reference=tavsiyanoma; experienced=tajribali; commission; trade union=kasaba uyushmasi; go on strike=ish tashlamoq; profession; occupation; labour
+# Asboblar | 🔨 | B1
+hammer; screwdriver; screw; nail=mix; nut=gayka; bolt; wrench; pliers; drill; saw=arra; file=egov; tape; ruler; ladder; rope; chain; hook; wire; cable; plug; socket; switch; bulb; battery; torch; glue; needle; thread; scissors; blade; bucket=chelak; shovel; spade; axe; tape measure=ruletka (o'lchov tasmasi); spirit level=shayton (sath o'lchagich); clamp; sandpaper=jilvir qog'oz; toolbox=asboblar qutisi; crowbar; hose; lever; lighter=zajigalka; razor; magnifying glass=lupa
+# Zavod uskunalari | ⚙️ | B1
+gear; gearbox; shaft; bearing; coupling; pulley; conveyor; roller; pump; valve; pipe; tank; boiler; turbine; compressor; motor; sensor; relay; panel; gauge; pressure gauge; spare part; lubrication; leak; vibration; overheat; downtime; maintenance; troubleshooting; emergency stop
+# Materiallar | 🧱 | B1
+metal; steel; iron; copper; aluminium; brass; gold; silver; lead=qo'rg'oshin; tin=qalay; rust; stone; marble; brick; concrete; cement; clay; sand; gravel; wood; timber; plastic; rubber; foam; paper; cardboard; glass=shisha; wax; paint; powder
+# Oʻlchov va miqdor | 📏 | B1
+length; width; height; depth; weight; volume; area; distance; temperature; pressure; density; ton; gram; metre; mile; inch; acre; angle; average; maximum; minimum; double; triple; half; quarter; percentage; fraction; approximately; roughly; exactly
+# Matematika va hisob | ➗ | B1
+add; subtract; multiply; divide; equal; plus; minus; sum; total; count; calculate; figure; digit; even=juft; odd=toq; formula; equation; graph; chart; table=jadval; column; row; diagram; triangle; circle; square=kvadrat, maydon; cube; straight line=to'g'ri chiziq; ratio; proof
+# Kompyuter va internet | 💻 | B1
+screen; keyboard; mouse=sichqoncha; printer; laptop; device; software; hardware; file=fayl; folder; database; network; server; website; link; browser; password; username; account; upload; download; install; update; delete; backup; crash=ishdan chiqmoq (dastur); virus; attachment; search; scroll; screenshot=ekran surati; cursor=kursor; icon; tab=varaq (brauzerda); spreadsheet=elektron jadval; programmer=dasturchi; code; bug=dasturdagi xato, hasharot; spam=keraksiz xabarlar, spam; hacker=xaker; wi-fi=simsiz internet, vay-fay; video call=videoqo'ng'iroq; memory; click; log in=tizimga kirmoq; log out=tizimdan chiqmoq; online; tablet=planshet
+# Telefon va aloqa | 📞 | B1
+mobile; signal; ringtone; voicemail; text message; contact; dial; hang up; call back; answer; charge; charger; headphones; loudspeaker; microphone; antenna; satellite; broadcast; channel; media; subscriber; envelope; stamp; postcard; postman; telegram; reply; forward=yubormoq (xatni); block; mute
+# Maktab va oʻqish | 🏫 | B1
+pupil; classmate; headmaster; timetable; subject; lesson; homework; exercise; textbook; notebook; dictionary; blackboard; chalk; pencil; eraser; ruler=chizg'ich; mark=baho; grade; term; exam; certificate; diploma; degree; scholarship; essay; summary; paragraph; attendance; absent; graduate
+# Fanlar | 🔬 | B1
+mathematics; algebra; geometry; physics; chemistry; biology; geography; history; literature; economics; philosophy; psychology; politics; law; medicine; engineering; astronomy; geology; art; music; experiment; laboratory; theory; discovery; invention; formula=formula; evidence; research; scientist; professor
+# Tabiat manzaralari | 🏔️ | B1
+mountain; peak; slope; desert; jungle; rainforest; island; coast; shore; beach; bay; gulf; ocean; wave; tide; current=oqim; waterfall; lake; river bank=daryo qirg'og'i; glacier; volcano; canyon; plain=tekislik; horizon; continent; peninsula; oasis; cave; reef; wilderness
+# Hayvonot olami 2 | 🌲 | B1
+mammal; reptile; insect; predator; prey; herd; flock; nest; cage; tail; wing; feather; fur; claw; beak; horn; hoof; shell; web; tame; wild; breed; feed; hunt; endangered; extinct; species; habitat; bite=tishlamoq; sting
+# Oʻsimliklar | 🌿 | B1
+root; stem; branch; leaf; bud; bloom; petal; thorn; trunk; bark=po'stloq; bush; shrub; grass; weed; moss; oak; pine; maple; willow; palm=palma, kaft; rose; tulip; lily; sunflower; ivy; herb; mint; basil; pollen; ripe
+# Kasallik va davolash | 🌡️ | B1
+illness; symptom; fever; cough; sneeze; flu; sore throat; headache; toothache; stomach ache; rash; allergy; infection; injury; wound; bruise; burn=kuygan joy; sprain; fracture; swelling; dizzy; vomit; faint; recover; heal; prescription; pill; ointment; injection; vaccine
+# Shifoxonada | 🏥 | B1
+patient=bemor; surgeon=jarroh; nurse; ward; surgery; operation; appointment; check-up; treatment; therapy; diagnosis; blood test; blood pressure; heartbeat; pulse; x-ray; bandage; stitch; plaster; wheelchair; crutch; stretcher; ambulance; emergency; intensive care=reanimatsiya; oxygen; diabetes; asthma; heart attack; stroke=insult
+# Sogʻlom turmush | 🥗 | B1
+diet; calorie; vitamin; protein; carbohydrate; fibre; fat=yog', semiz; nutritious; overweight; obesity; slim; fit; workout; gym; stretch; jog; push-up; sit-up; strength; stamina; posture; relax; meditation; yoga; stress; sleep; habit; quit; smoke; alcohol
+# Sport 2 | 🏅 | B1
+coach; referee; opponent; champion; championship; tournament; league; score; goal; penalty; draw=durang; defeat; victory; medal; trophy; record; race; track; pitch=maydon (futbol); court=kort, sud; net; racket; helmet; wrestling; boxing; fencing; archery; gymnastics; cycling; rowing
+# Sayohat 2 | 🧳 | B1
+journey; voyage; trip; excursion; tour; guide; destination; luggage; suitcase; backpack; map; compass; visa; customs; border; embassy; insurance; booking; reservation; departure; arrival; gate=chiqish (aeroportda); boarding pass; aisle seat=yo'lak yonidagi joy; cabin; deck; ferry; cruise; souvenir; sightseeing; wander; explore; pack=yuk yig'moq; unpack; itinerary; landmark; brochure; jet lag=vaqt farqidan charchash; stopover=yo'lda to'xtab o'tish; hostel; expedition; tourist attraction=sayyohlar boradigan joy; traveller=sayohatchi; passport control=pasport nazorati; long-distance=uzoq masofali; round trip=borib-kelish safari
+# Mehmonxona va dam olish | 🏖️ | B1
+resort; lobby; lounge; reception; suite; single room=bir kishilik xona; double room=ikki kishilik xona; check in; check out; stay; campsite; tent; sleeping bag; campfire; picnic; barbecue; hike; trail; swimming pool; diving; surfing; sunbathe; sunburn; sunglasses; towel; hammock; leisure; holiday; relaxation; view
+# Pul va xarajat | 💰 | B1
+income; expense; budget; savings; debt; loan; credit; interest=foiz (bank), qiziqish; mortgage; rent; bill; fee; fare; tax; tip=choychaqa; charity; donation; wealth; poverty; bankrupt; currency; exchange rate; deposit; withdraw; transfer; owe; lend; borrow; waste; worth; wallet; purse; price tag=narx yorlig'i; invoice=hisob-faktura; lottery=lotereya; fortune; penny; cheque; pay off=to'lab bo'lmoq (qarz), o'zini oqlamoq; pocket money=cho'ntak puli; allowance; on credit=nasiyaga; costly; payment; repay; bribe=pora
+# Qonun va jinoyat | ⚖️ | B1
+crime; criminal; thief; robber; burglar; murder; fraud; bribe; victim; witness; suspect; detective; investigation; evidence=dalil; clue; arrest; trial; jury; judge=sudya; sentence=hukm, gap; guilty; innocent; prison; prisoner; fine=jarima; law=qonun; illegal; justice; confess; escape
+# Xavf va xavfsizlik | 🚨 | B1
+danger; risk; threat; warning; safety; security; hazard; explosion; fire; smoke=tutun; flame; spark; poison; toxic; radiation; electric shock; helmet=kaska; gloves=qo'lqop; protective; fire extinguisher; first aid; evacuate; rescue; survive; survivor; shelter; panic; careless; caution; precaution
+# Munosabat va oila 2 | 💞 | B1
+relationship; marriage; engagement; wedding; bride; groom; spouse; divorce; widow; orphan; twin; sibling; ancestor; descendant; generation; relative; nephew; niece; stepfather=o'gay ota; stepmother=o'gay ona; adopt; raise=tarbiyalamoq, ko'tarmoq; bring up; quarrel; forgive; trust; respect; care; hug; affection
+# Muloqot feʼllari | 💬 | B1
+mention; explain; describe; discuss; argue; agree; disagree; admit; deny; promise; refuse; accept; suggest; recommend; advise; warn; remind; complain; apologize; congratulate; invite; greet; introduce; interrupt; whisper; shout; scream; gossip; joke; persuade; chat; respond; yell; confirm; clarify; inform; assure; inquire; request; beg; blame; praise; tease; murmur=shivirlab gapirmoq; swear
+# Fikrlash feʼllari | 🧠 | B1
+realize; recognize; imagine; suppose; guess; assume; doubt; wonder; consider; decide; choose; prefer; expect; hope; plan; intend; remember; forget; remind=eslatmoq; notice; observe; understand; misunderstand; solve; compare; judge=baho bermoq; concentrate; memorize; predict; prove; reconsider; contemplate; reflect; conclude=xulosa qilmoq; presume; suspect; figure out; grasp; comprehend; speculate; visualize; foresee; analyse=tahlil qilmoq; estimate=taxminan hisoblamoq; evaluate; pretend; ignore; believe in=ishonmoq (borligiga, kuchiga)
+# Oʻzgarish feʼllari | 📈 | B1
+increase; decrease; grow; shrink; expand; improve; develop; change; transform; adapt; adjust; reduce; rise; fall; drop=pasaymoq, tomchi; double=ikki baravar oshmoq; extend; shorten; widen; strengthen; weaken; speed up; slow down; continue; pause; cease; begin; finish; complete; last=davom etmoq
+# Eng kerakli ravishlar | ⚡ | B1
+actually; probably; certainly; definitely; obviously; apparently; especially; particularly; generally; usually; rarely; hardly; barely; nearly; exactly; completely; totally; absolutely; extremely; fairly; slightly; suddenly; immediately; eventually; finally; recently; currently; previously; constantly; gradually
+# Eng kerakli sifatlar 2 | 🌟 | B1
+amazing; awful; brilliant; terrible; wonderful; horrible; excellent; ordinary; unusual; strange; weird; common; rare; popular; famous; familiar; unknown; available; necessary; useful; useless; convenient; suitable; proper; accurate; obvious; complicated; exciting; annoying; disgusting
+# Tashqi koʻrinish | 🪞 | B1
+appearance; beautiful; pretty; handsome; attractive; elegant; plain=oddiy, sodda; tall; short; slim=ozg'in; skinny; chubby; muscular; bald; curly; straight=to'g'ri; blond; beard; moustache; wrinkle; freckle; scar; mole=xol; tattoo; pale; tanned; young; middle-aged; elderly; well-dressed
+# Bayram va tadbirlar | 🎉 | B1
+celebrate; celebration; anniversary; festival; ceremony; parade; fireworks; invitation; guest; host; gift; present=sovg'a; surprise; decorate; balloon; toast=qadah so'zi, qizartirilgan non; feast; tradition; custom; costume; mask; tribute; reunion; graduation; funeral; memorial; honour; applause; audience; crowd
+# Sanʼat va musiqa | 🎨 | B1
+painting; drawing; sculpture; portrait; landscape; masterpiece; exhibition; canvas; artist; singer; composer; orchestra; choir; band; concert; melody; rhythm; lyrics; song; tune; instrument; violin; flute; drum; trumpet; guitar; perform; performance; stage; rehearsal
+# Kino, kitob, teatr | 🎬 | B1
+film; movie; plot; scene; script; actor; actress; director; producer; character; hero; villain; comedy; tragedy; drama; thriller; cartoon=multfilm; documentary; episode; season=mavsum (serial), fasl; subtitle; novel; poem; poetry; author; chapter; cover=muqova; fiction; biography; review
+# Phrasal verbs: harakat | 🚪 | B1
+sit down; stand up; lie down; go out; come back; go away; run away; walk away; come in; get in; get out; get off; pick up; put down; throw away; take away; bring back; give back; hand in; hand out; turn around; move on; go ahead; hold on; catch up; keep up; hurry up; slow down=sekinlamoq; fall over; turn up
+# Phrasal verbs: fikr va muloqot | 🗨️ | B2
+bring up=gap ochmoq, tarbiyalamoq; point out; find out; work out; figure out; think over; make up; look into; come across; come up with; get across; speak up; shut up; calm down; cheer up; let down; put up with; stand for; stand out; back up; go over; carry out; take over; give in; give up; fall apart; break up; make out; run into; look up to; settle for=rozi bo'lib qo'ya qolmoq; stick to=amal qilmoq, qaytmaslik; rule out=istisno qilmoq; turn out=bo'lib chiqmoq; end up=oxiri … bo'lib qolmoq; show off=maqtanmoq, ko'z-ko'z qilmoq; drop out=o'qishni tashlab ketmoq; hold back=o'zini tutmoq, ushlab turmoq; break into=bostirib kirmoq; bring about=keltirib chiqarmoq; get over=yengib o'tmoq; call off=bekor qilmoq; talk into=ko'ndirmoq; turn down=rad etmoq, pasaytirmoq
+# Hukumat va siyosat | 🏛️ | B2
+government; parliament; president; minister; mayor; ambassador; citizen; democracy; dictatorship; republic; monarchy; constitution; election; vote; candidate=nomzod; campaign; party=partiya, ziyofat; policy; reform; law and order=qonun va tartib; treaty; ally; opposition; majority; minority; protest; rebellion; revolution; independence; sovereignty
+# Urush va tinchlik | 🛡️ | B2
+army; soldier; officer; weapon; bullet; bomb; tank; battle; battlefield; enemy; invasion; attack; defend; defence; surrender; victory=g'alaba; casualty; refugee; hostage; ceasefire; truce; peace; peaceful; conflict; troops; navy; missile; veteran; memorial=yodgorlik; patriot
+# Iqtisodiyot | 📉 | B2
+economy; economic; industry; agriculture; trade; export; import; supply; demand; inflation; recession; unemployment; growth; decline; crisis; investment; investor; shareholder; stock=aksiya, zaxira; market=bozor; competition; monopoly; subsidy; revenue; expenditure; surplus; deficit; tariff; currency=valyuta; wealthy
+# Kompaniya va boshqaruv | 📊 | B2
+corporation; enterprise; headquarters; branch=filial, shox; department; executive; chairman; board=kengash, taxta; stakeholder; partnership; merger; strategy; objective; target; efficiency; productivity; negotiation; proposal; agreement; launch; advertise; campaign=kampaniya; consumer; retailer; wholesale; profit; loss; turnover; audit; outsource
+# Muvaffaqiyat va harakat | 🏆 | B2
+achieve; achievement; accomplish; succeed; success; failure; effort; attempt; struggle; overcome; obstacle; challenge; opportunity; potential; talent; skill; ability; capable; competent; determination; perseverance; motivation; ambition; dedication; discipline; persistence; outstanding; remarkable; milestone; breakthrough
+# Muammo va yechim | 🔧 | B2
+issue; difficulty; dilemma; complication; consequence; cause; effect; impact; influence; factor; solution; approach; method; alternative; compromise; tackle; address=hal qilishga kirishmoq, manzil; handle; cope; prevent; avoid; eliminate; resolve; mitigate; alleviate; worsen; aggravate; sustainable; effective; feasible
+# Ekologiya 2 | 🌍 | B2
+pollution; pollutant; emission; carbon dioxide; greenhouse gas=issiqxona gazi; global warming; climate change; ozone; deforestation; erosion; extinction; biodiversity; ecosystem; conservation; preserve; recycle; reuse; landfill; waste=chiqindi; renewable; solar; wind turbine; hydroelectric; fossil fuel; scarcity; drought=qurg'oqchilik; contamination; pesticide; organic; carbon footprint=uglerod izi
+# Ilm va tadqiqot | 🧪 | B2
+hypothesis; analysis; analyse; experiment=tajriba; data; sample; survey; questionnaire; variable; statistics; correlation; conclusion; findings; evidence=isbot; valid; reliable=ishonchli; accurate=aniq; estimate; measure; assess; evaluate; interpret; demonstrate; investigate; examine; contradict; phenomenon; criterion; concept; perspective
+# Grafik va oʻsish tili | 📶 | B2
+trend; figure=raqam, ko'rsatkich; proportion; peak=eng yuqori nuqta, cho'qqi; plateau; fluctuate; fluctuation; soar; surge; plunge; plummet; steady; sharp; dramatic; gradual; significant; slight; moderate; considerable; substantial; overtake=quvib o'tmoq; exceed; account for; remain; stable; double-digit=ikki xonali; respectively; compared to; whereas; approximately=taxminan
+# Bogʻlovchilar: yuqori daraja | 🔗 | B2
+furthermore; moreover; nevertheless; nonetheless; however; therefore; thus; hence; consequently; otherwise; meanwhile; likewise; similarly; conversely; alternatively; regardless; despite; although; whereas=holbuki; whilst; unless; provided that; in order to; due to; owing to; as well as; rather than; instead of; except for; apart from
+# Texnologiya 2 | 🛰️ | B2
+artificial intelligence; automation; robot; algorithm; innovation; innovative; prototype; patent; digital; virtual; wireless; portable; efficient; advanced; obsolete; upgrade; encryption; cybersecurity; privacy; surveillance; satellite=sun'iy yo'ldosh; drone; semiconductor; circuit; voltage; frequency; storage; data processing=ma'lumotlarga ishlov berish; user-friendly; compatible
+# Elektr va boshqaruv | 🔌 | B2
+current=tok, hozirgi; resistance; power supply; circuit breaker; fuse; transformer; generator; capacitor; resistor; wiring; insulation; grounding; short circuit; overload; controller; actuator; encoder; frequency converter; proximity sensor; control panel; interface; input; output; signal=signal; calibration; setpoint; alarm=avariya signali; reset; commissioning; blueprint
+# Ishlab chiqarish | 🏗️ | B2
+manufacture; manufacturer; assembly line; raw material; component; output=ishlab chiqarilgan mahsulot, chiqish; capacity; batch; inventory; quality control; inspection; defect; tolerance=ruxsat etilgan chetlanish, bag'rikenglik; specification; procedure; standard; compliance; certificate=sertifikat; packaging; shipment; pulp=sellyuloza massasi, meva eti; steam; vacuum; condensate; moisture; dryer; thickness; viscosity; filter; waste paper=makulatura
+# Shaxs va jamiyat | 🏘️ | B2
+society; community; culture; cultural; tradition=an'ana; identity; equality; inequality; discrimination; prejudice; stereotype; racism; tolerance=bag'rikenglik; diversity; immigrant; immigration; population; density=zichlik; urban; rural; welfare; homeless; volunteer; responsibility; right=huquq, o'ng; obligation; freedom; privilege; norm; behaviour
+# Taʼlim: yuqori daraja | 🎓 | B2
+curriculum; syllabus; lecture; seminar; tutorial; assignment; dissertation; thesis; undergraduate; postgraduate; faculty; campus; tuition; enrol; dropout; literacy; illiterate; assessment; coursework; vocational; compulsory; optional; academic; intellectual; knowledgeable; gifted; tutor; mentor; peer; plagiarism
+# Inson ruhiyati | 💭 | B2
+consciousness; subconscious; emotion; mood; temper; anxiety; depression; stress=zo'riqish, urg'u; trauma; addiction; phobia; obsession; self-esteem; self-confidence; empathy; sympathy; compassion; grief; guilt; regret; envy; resentment; frustration; loneliness; gratitude; optimism; pessimism; intuition; instinct; willpower
+# Kuchli sifatlar | 🔥 | B2
+enormous; tiny; massive; huge; immense; vast; intense; severe; extreme; profound; essential; crucial; vital; inevitable; unprecedented; exceptional; extraordinary; magnificent; splendid; gorgeous; hideous; dreadful; appalling; ridiculous; absurd; hilarious; tedious; exhausting; overwhelming; breathtaking
+# Nozik maʼnoli sifatlar | 🎚️ | B2
+subtle; vague; ambiguous; precise; explicit; implicit; genuine; artificial; authentic; fake; relevant; irrelevant; appropriate; inappropriate; adequate; inadequate; sufficient; insufficient; consistent; inconsistent; flexible; rigid; fragile; durable; temporary; permanent; voluntary; mandatory; superficial; thorough
+# Akademik feʼllar 1 | 📝 | B2
+acquire; allocate; clarify; comprise; conduct; constitute; contribute; convey; define; derive; determine; distinguish; emphasize; enable; encourage; enhance; ensure; establish; facilitate; generate; identify; illustrate; imply; indicate; justify; maintain; obtain; occur; perceive; require
+# Akademik feʼllar 2 | 📚 | B2
+abandon; accumulate; advocate; anticipate; appeal; assign; attribute; cease=to'xtamoq; coincide; collaborate; compensate; compile; conceal; confine; confront; consult; convert; cooperate; dominate; endure; exclude; exert; exploit; expose; foster; hinder; impose; initiate; integrate; restrict
+# Akademik otlar | 🏛 | B2
+aspect; assumption; benefit; capacity=sig'im, qobiliyat; category; circumstance; context; contrast; controversy; debate; decade; definition; dimension; element; emphasis; environment; feature; framework; function; implication; incentive; initiative; instance; insight; interaction; justification; mechanism; notion; outcome; principle
+# Nutq uslubi va til | 🖋️ | B2
+accent; dialect; slang; idiom; proverb; metaphor; irony; sarcasm; humour; fluent; fluency; pronunciation; intonation; vocabulary; grammar; punctuation; spelling; syllable; vowel; consonant; native speaker; bilingual; interpreter=tarjimon (og'zaki); phrase; expression; statement; argument; summary=xulosa; quotation; eloquent
+# Kundalik birikmalar | 🎁 | B2
+fall asleep; stay awake; keep quiet; feel sick; get lost; get married; get ready; get rid of; go wrong; go mad; lose weight; gain weight; lose temper=jahli chiqmoq; keep in touch; make sense; make sure; make a difference; pay attention; pay a visit; save time; waste time; spend time; tell the truth; tell a lie; take part; take place; take advantage of; take into account; come true; break a promise
+# Vaqt va davomiylik | ⏳ | B2
+century; decade=o'n yil; era; period; phase; stage=bosqich, sahna; interval; duration; moment; instant; deadline=oxirgi muddat; annual; monthly; weekly; temporary=vaqtincha; eternal; simultaneous; subsequent; prior; former; latter; previous; upcoming; long-term; short-term; ancient; medieval; modern; contemporary; outdated
+# Koʻcha tili va qisqa javoblar | 🕶️ | B2
+awesome; cool=zo'r, salqin; guy; buddy; folks; stuff; kinda; sort of; no way; no wonder; never mind; my bad; fair enough; good point; it depends; I guess; I bet; you bet; big deal; so what; hang on; hold your horses; what a shame; good for you; keep it up; take it easy; chill out; count me in; my treat; see you around
+# Eng kerakli feʼllar 3 | 🛠️ | A2
+act; wake; marry; ride=minmoq; spend; fight; dance; bet; knock; grab; cheer; punch; bark=hurmoq (it); sigh; chew; swallow; belong; create; exist; settle; release; serve; treat; strike=urmoq, ish tashlash; attract; react; comfort; impress; harm; ruin
+# Odamlar | 🏷️ | A2
+lady; gentleman; fellow; folk; stranger; roommate; boyfriend; girlfriend; grandma; grandpa; grandson; granddaughter; mankind; human being=inson; individual; teenager; elder; adult; brother-in-law; sister-in-law; mother-in-law; father-in-law; son-in-law; daughter-in-law; companion; celebrity; coward; liar; fool; genius
+# Dunyo davlatlari | 🌐 | A2
+England=Angliya; Britain=Buyuk Britaniya; America=Amerika; Canada=Kanada; France=Fransiya; Germany=Germaniya; Italy=Italiya; Spain=Ispaniya; Russia=Rossiya; China=Xitoy; Japan=Yaponiya; Korea=Koreya; India=Hindiston; Egypt=Misr; Greece=Gretsiya; Australia=Avstraliya; Europe=Yevropa; Asia=Osiyo; Africa=Afrika; Kazakhstan=Qozog'iston; Uzbekistan=O'zbekiston; Switzerland=Shveytsariya; Sweden=Shvetsiya; Poland=Polsha; Brazil=Braziliya; Mexico=Meksika; Iran=Eron; Saudi Arabia=Saudiya Arabistoni; nation; capital=poytaxt
+# Millatlar va tillar | 🗺️ | A2
+English=ingliz, inglizcha; British=britaniyalik; American=amerikalik; French=fransuz, fransuzcha; German=nemis, nemischa; Italian=italyan, italyancha; Spanish=ispan, ispancha; Russian=rus, ruscha; Chinese=xitoy, xitoycha; Japanese=yapon, yaponcha; Korean=koreys, koreyscha; Indian=hind, hindistonlik; Turkish=turk, turkcha; Arabic=arab tili, arabcha; Uzbek=o'zbek, o'zbekcha; European=yevropalik; Asian=osiyolik; African=afrikalik; Canadian=kanadalik; Australian=avstraliyalik; Greek=yunon, grekcha; Latin=lotin, lotincha; Kazakh=qozoq, qozoqcha; Persian=fors, forscha; Dutch=golland, gollandcha; Polish=polyak, polyakcha; nationality; foreign; foreigner; mother tongue=ona tili
+# Goʻzallik va parvarish | 💄 | A2
+haircut; hairstyle=soch turmagi; perfume; lipstick; makeup; shampoo; soap; toothpaste=tish pastasi; toothbrush=tish cho'tkasi; nail polish=lak (tirnoq uchun); dye; cream; lotion; curl=jingalak soch; wig; braid; ponytail=dum qilib bog'langan soch; hairdryer=fen; tissue; deodorant=dezodorant; tweezers=pinset, mo'ychinak; sunscreen=quyoshdan himoya kremi; bald=kal; dandruff=qazg'oq; neat; tidy; fresh; smell; smooth; glow
+# Hayvonlar 3 | 🏞️ | A2
+frog; turtle; spider; ant; butterfly=kapalak; mosquito=chivin; fly=pashsha; bug=hasharot; worm; eagle; hawk; owl; raven; swan; pigeon; goose; peacock; deer; squirrel; rat; bull; buffalo; pony; donkey=eshak; penguin; parrot; lizard; crocodile=timsoh; hedgehog; puppy
+# Koinot | 🪐 | B1
+planet; universe; galaxy; orbit; rocket; astronaut; spaceship; gravity=tortishish kuchi; moonlight; solar system=quyosh tizimi; comet; alien; atmosphere; telescope; space station=koinot stansiyasi; eclipse; meteor; star; black hole=qora tuynuk; light year=yorug'lik yili; cosmos; crater=krater; lunar=oyga oid; spacesuit=skafandr; crew member=ekipaj a'zosi; countdown=teskari sanoq; vacuum=vakuum; weightless=vaznsiz; expedition=ekspeditsiya; cosmic
+# Tovushlar | 🔊 | B1
+gasp; growl; buzz; beep; roar; whistle; snore=xurrak otmoq; clap; bang=gumburlash; click; crack=qarsillash, yoriq; echo; hum; moan; squeal; splash; thud; tick=chiqillash (soat); silence; noise; loud; silent; tone; mutter=g'udranmoq; howl=uvillamoq; hiss=vishillamoq; creak; rattle=taraqlamoq; murmur=shivir-shivir; volume=ovoz balandligi, hajm
+# Bino va maskanlar | 🏢 | B1
+institute; academy; bureau; agency; council; facility; temple; church; mosque=masjid; palace; castle; cottage; hut; cabin; villa; apartment; cellar=yerto'la; porch; backyard; garage; tomb; cemetery; inn; lodge; mansion; fortress; laboratory=laboratoriya; hangar; warehouse=ombor; entrance hall=kirish zali
+# Dengiz va havo transporti | ⚓ | B1
+sail; sailor; captain; admiral; dock; port; harbour=port, bandargoh; pier; anchor; yacht; vessel; submarine; aircraft; airplane; helicopter; jet; pilot; runway; cargo; shipment; crane; canal; lighthouse=mayoq; life jacket=qutqaruv jileti; oar=eshkak; shipwreck=kema halokati; shark; whale; dolphin=delfin; octopus
+# Iymon va maʼnaviyat | 🕌 | B1
+faith; prayer; pray; holy; sacred; soul; spirit; angel; devil; heaven; hell; paradise; priest; prophet; worship; bless; blessing; sin; miracle; destiny; fate; conscience; mercy; wisdom; virtue; ritual; pilgrimage; fasting=ro'za tutish; eternal; soulmate=qalb do'sti
+# Jonli suhbat soʻzlari | 🗯️ | B1
+whatever; somehow; someday; sometime; whenever; wherever; whoever; anyhow; besides; alright; welcome; oops=voy, vuy; cheers=rahmat, sog'liq uchun; pardon; congratulations=tabriklayman; honestly=rostini aytsam; basically; literally; technically; personally; frankly; seriously=jiddiy, rostdan; hopefully; luckily=baxtimizga, omadimizga; damn; dude; mate; gotta; wanna; gonna
+# Buyum va ashyolar | 📦 | B1
+trap; hint; shade; shadow; dust=chang; dirt; mud; ash; junk; garbage; trash; stain; pole; rod; stake; tube; barrel; sack; container; tag; badge; flag; banner=bayroq, shior yozuvi; crate=yog'och quti; string; knot; lid=qopqoq; handle=dasta; rack; stack
+# Sifatlar 3: buyum xossalari | 🧊 | B1
+tight; loose; rough=g'adir-budur; smooth=silliq; sharp=o'tkir; blunt; dull; solid; liquid; hollow; raw=xom; rotten; stale; filthy; dusty; sticky; slippery; steep; broad; shallow; deep; blank; bare; faint=xira, zaif; dim; harsh; tender; crude; brittle; transparent
+# Kuchli feʼllar | 💥 | B1
+bounce; rip; pierce; smash; shove; toss; hop; leap; crush; bleed; swell; starve; vanish; sneak; creep; hesitate; stumble=qoqilmoq; wander=daydib yurmoq; rush=shoshilmoq; dash; flee; chop; twist; stir; drag; tremble=titramoq; shiver=qaltiramoq; blink; stare=tikilib qaramoq; glance
+# Feʼllar: rasmiy uslub | ⚖️ | B2
+represent; reveal; resist; testify; capture; conquer; punish; torture; obey; offend; insult; disturb; interfere; pursue; tolerate; sue; accompany; coordinate; execute; fulfil=bajarmoq, ado etmoq; distract; disguise; accuse; explode; deprive; inherit; betray; deserve; undertake=zimmasiga olmoq; withstand
+# Tuygʻu va fazilat otlari | ❤️ | B2
+happiness; joy; delight; passion; pride; sorrow; misery; despair; horror; terror; rage; anger; hatred; excitement; curiosity; courage; kindness; forgiveness; honesty; dignity; loyalty; patience; jealousy; pity; shame; greed; generosity; sincerity; cruelty; boredom
+# Sifatlar 4: yuqori daraja | 💎 | B2
+aggressive; awkward; bold; brutal; classic; confidential; conscious; cruel; delicate; dynamic; faithful; fatal; formal; glorious; handy; harmless; hostile; humble; legendary; magical; mysterious; noble; pathetic; precious; principal=asosiy, maktab direktori; professional; royal; ruthless; vulnerable; worthy
+# Matbuot va eʼlon | 🗞️ | B2
+newspaper; magazine; journal; headline=sarlavha; article; column=rukn, ustun; announce; announcement; publish; publicity; press=matbuot, bosmoq; reporter=muxbir; edition; rumour=mish-mish; scandal; statement=bayonot; speech; spokesperson; version; source=manba; comment; commentary; caption=rasm osti yozuvi; propaganda; censorship; viewer=tomoshabin; coverage=yoritish (matbuotda), qamrov; copyright; publication; tabloid
+# Hujjat va shartnoma | 📜 | B2
+document; signature=imzo; draft; clause; legal; lawsuit; attorney; warrant; testimony; licence; permit=ruxsatnoma, ruxsat bermoq; permission; approval; consent; expire=muddati tugamoq; renew; terminate=bekor qilmoq, tugatmoq; guarantee=kafolat; warranty=kafolat (texnikaga); paperwork; registration; authority; official; beneficiary; heir; inheritance; confidentiality=maxfiylik; amendment; duplicate; verify
+# Ravishlar: yuqori daraja | 🎯 | B2
+directly; fully; entirely; merely; practically; deliberately; accidentally; originally; initially; ultimately; physically; mentally; legally; officially; automatically; rapidly; thoroughly; fortunately; unfortunately; surprisingly; desperately; sincerely; supposedly; utterly; essentially; virtually; purely; readily; greatly; simultaneously=bir vaqtning o'zida
+# Mavhum otlar | 🧿 | B2
+access; code=kod; essence; exception; incident; mode; motive; origin; possession; presence; absence; priority=ustuvor vazifa; purpose=maqsad; pursuit; quest; range; rate=daraja, sur'at; scope; sequence; series; structure; symbol; tendency=moyillik; tension; transition; version=talqin, versiya; significance; substance; status; symmetry=simmetriya

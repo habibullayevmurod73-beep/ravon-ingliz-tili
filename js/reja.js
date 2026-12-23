@@ -11,27 +11,32 @@ function rejaHolat() {
   return r;
 }
 const oxirgiDars = n => n === 48 || KURS.darslar[n].dar !== KURS.darslar[n - 1].dar;
-/** Shu darajadagi (yoki undan past) mavzular: joriy daraja oldinda */
-const mavzuR = dar => { const i = DARJ.indexOf(dar); return [...KURS.mavzular.filter(m => m.dar === dar), ...KURS.mavzular.filter(m => DARJ.indexOf(m.dar) < i).reverse()]; };
+/** Mavzu so'zlarini 9 tadan oshmaydigan teng bo'laklarga ajratadi: har kunga bittasi */
+const bolak = m => { const n = Math.ceil(m.w.length / 9); return Array.from({ length: n }, (_, i) => m.w.slice(Math.round(i * m.w.length / n), Math.round((i + 1) * m.w.length / n))); };
+/** k-kunning bo'lagi. Dars so'zlari o'tiladigan kunda (haftaning 1-kuni, 48-haftagacha) mavzu so'zi yo'q */
+const kunBolak = k => { const w = Math.min(Math.floor(k / 7) + 1, 49), B = bolakR(), jami = HAFTA * 7 - 48, i = k - Math.min(w, 48); return k % 7 === 0 && w <= 48 ? null : B[Math.floor(i * B.length / jami)]; };
+/** Hamma bo'laklar daraja tartibida: [mavzu, bo'lak raqami] */
+let _bol; const bolakR = () => _bol ||= DARJ.flatMap(D => KURS.mavzular.filter(m => m.dar === D)).flatMap(m => bolak(m).map((_, i) => [m, i + 1]));
 const matnR = w => w < 17 ? [] : KURS.matnlar.filter(m => m.dar === 'A2' || w >= 29 && m.dar === 'B1' || w >= 41);
 function rejaKun(k) {
   const w = Math.floor(k / 7) + 1, d = k % 7, T = [];
   const q = (id, nom, izoh, i, daq, href, b, bn) => T.push({ id, nom, izoh, i, daq, href, b, bn });
-  const mavzu = m => q('mavzu', 'Mavzu soʻzlari', m.nom, 'soz', 8, `#/mavzu/${m.id}`), matn = m => q('matn', 'Oʻqish va tinglash', m.uz, 'matn', 8, `#/matn/${m.id}`);
+  const matn = m => q('matn', 'Oʻqish va tinglash', m.uz, 'matn', 8, `#/matn/${m.id}`);
   if (k) q('takror', 'Soʻzlarni takrorlash', 'Bugun esga olinadigan soʻzlar', 'mashq', 6, '', 'takror');
+  const kb = kunBolak(k); if (kb) { const [bm, bi] = kb; q('mavzu', `${bolak(bm)[bi - 1].length} ta yangi soʻz`, `${bm.nom}${bolak(bm).length > 1 ? ` · ${bi}-qism` : ''}`, 'soz', 6, `#/mavzu/${bm.id}/${bi}`); }
   if (w <= 48) {
     const D = KURS.darslar[w - 1], dq = (kk, daq) => { const x = bosqichlar(D).find(y => y[0] === kk); if (x) q(`d:${w}:${kk}`, x[1], `${w}-dars · ${D.uz}`, x[2], daq, `#/dars/${w}/${kk}`); };
-    const tal = (w - 1) % KURS.talaffuz.length + 1, M = mavzuR(D.dar), mv = M[(w - darslarQ(D.dar)[0].n) % M.length];
+    const tal = (w - 1) % KURS.talaffuz.length + 1;
     if (d === 0) { dq('v', 5); dq('w', 9); }
     if (d === 1) { dq('g', 6); dq('m', 10); }
     if (d === 2) { dq('s', 6); q('tal', 'Talaffuz', KURS.talaffuz[tal - 1].nom, 'mik', 7, `#/tal/${tal}`); }
     if (d === 3) { q('film', 'Hikoya filmi', `${w}-qism · ${KURS.hikoyalar[w - 1].uz}`, 'video', 5, `#/hik/${w}`); q('hsoya', 'Diktor bilan birga ayting', 'Hikoya gaplarini takrorlash', 'mik', 6, '', 'hsoya', w); }
-    if (d === 4) { dq('r', 6); mavzu(mv); q('tezkor', 'Tezkor tarjima', 'Oʻylamasdan ovoz chiqarib ayting', 'mik', 5, '', 'tezkor'); }
+    if (d === 4) { dq('r', 6); q('tezkor', 'Tezkor tarjima', 'Oʻylamasdan ovoz chiqarib ayting', 'mik', 5, '', 'tezkor'); }
     if (d === 5) { q('sj', 'Savol-javob', `${w}-dars savollariga oʻzingizdan javob bering`, 'suhbat', 7, `#/sj/${w}`); q('hayta', 'Hikoyani aytib berish', 'Oʻz soʻzlaringiz bilan', 'yozuv', 5, `#/hik/${w}`); }
     if (d === 6) { dq('t', 8); const g = D.dar, gi = w % GAPLAR[g].length; if (w > 3) q('gap', 'Erkin gapirish', GAPLAR[g][gi][1], 'yozuv', 8, `#/gap/${g}/${gi}`); else q('tinglash', 'Tinglab yozish', '10 ta gap', 'ovoz', 6, '', 'tinglash'); if (oxirgiDars(w)) q('imt:' + g, `${g} imtihoni`, 'Daraja yakuni, 30 savol', 'test', 15, `#/imtihon/${g}`); }
   } else {
-    const i = w - 48, V = KURS.vaziyatlar[(i - 1) % 30], h2 = 18 + i, D = ['B1', 'B2'][i % 2], gi = (i >> 1) % 6, M = mavzuR('B2'), G = KURS.plus[(i - 1) % KURS.plus.length], A = KURS.matnlar[(i - 1) % KURS.matnlar.length];
-    if (d === 0) { q('vm', 'Vaziyat iboralari', V.nom, 'soz', 7, `#/vaz/${V.id}`); mavzu(M[(i - 1) % M.length]); }
+    const i = w - 48, V = KURS.vaziyatlar[(i - 1) % 30], h2 = 18 + i, D = ['B1', 'B2'][i % 2], gi = (i >> 1) % 6, G = KURS.plus[(i - 1) % KURS.plus.length], A = KURS.matnlar[(i - 1) % KURS.matnlar.length];
+    if (d === 0) { q('vm', 'Vaziyat iboralari', V.nom, 'soz', 7, `#/vaz/${V.id}`); }
     if (d === 1) { q('plus', 'Grammatika plus', G.uz, 'gram', 10, `#/gp/${G.id}`); q('hsoya', 'Diktor bilan birga ayting', KURS.hikoyalar[h2 - 1].uz, 'mik', 7, '', 'hsoya', h2); }
     if (d === 2) { q('vai', 'Jonli suhbat', `AI yoki odam bilan: ${V.nom}`, 'suhbat', 15, `#/vaz/${V.id}`); q('tal', 'Talaffuz', KURS.talaffuz[i % 20].nom, 'mik', 7, `#/tal/${i % 20 + 1}`); }
     if (d === 3) { matn(A); q('mhayta', 'Matnni aytib berish', A.uz, 'yozuv', 5, `#/matn/${A.id}`); q('tezkor', 'Tezkor tarjima', 'Oʻylamasdan ovoz chiqarib ayting', 'mik', 5, '', 'tezkor'); }
@@ -40,8 +45,8 @@ function rejaKun(k) {
     if (d === 6) { q('vai', 'Jonli suhbat, tayyorgarliksiz', V.nom, 'suhbat', 20, `#/vaz/${V.id}`); if (i % 10 === 0) q('imt:B2', 'B2 imtihoni', 'Bilimni tekshirish', 'test', 15, '#/imtihon/B2'); }
   }
   if (S.soz.jadal) { // jadal reja: yana 5 ta vazifa, faqat o'tilgan darajadan
-    const n = Math.min(w, 48), g = KURS.darslar[n - 1].dar, M = mavzuR(g), R = matnR(w), sj = (k * 7) % n + 1, hn = (k * 3) % n + 1, gi = k % 6;
-    const X = [['mavzu', () => mavzu(M[(k * 3 + 1) % M.length])], ['tezkor', () => q('tezkor', 'Tezkor tarjima', 'Oʻylamasdan ovoz chiqarib ayting', 'mik', 5, '', 'tezkor')], ['matn', () => R.length && matn(R[k % R.length])], ['hsoya', () => q('hsoya', 'Diktor bilan birga ayting', `Takror: ${KURS.hikoyalar[hn - 1].uz}`, 'mik', 6, '', 'hsoya', hn)], ['sj', () => q('sj', 'Savol-javob', `Takror: ${KURS.darslar[sj - 1].uz}`, 'suhbat', 7, `#/sj/${sj}`)], ['tinglash', () => q('tinglash', 'Tinglab yozish', '10 ta gap', 'ovoz', 6, '', 'tinglash')], ['gap', () => w > 3 && q('gap', 'Erkin gapirish', GAPLAR[g][gi][1], 'yozuv', 8, `#/gap/${g}/${gi}`)], ['aralash', () => q('aralash', 'Aralash mashq', 'Oʻtilgan darslardan 15 savol', 'mashq', 8, '', 'aralash')], ['soya', () => q('soya', 'Eshit va takrorla', '10 ta gap, bahosi bilan', 'mik', 6, '', 'soya')]];
+    const n = Math.min(w, 48), g = KURS.darslar[n - 1].dar, R = matnR(w), sj = (k * 7) % n + 1, hn = (k * 3) % n + 1, gi = k % 6;
+    const X = [['tezkor', () => q('tezkor', 'Tezkor tarjima', 'Oʻylamasdan ovoz chiqarib ayting', 'mik', 5, '', 'tezkor')], ['matn', () => R.length && matn(R[k % R.length])], ['hsoya', () => q('hsoya', 'Diktor bilan birga ayting', `Takror: ${KURS.hikoyalar[hn - 1].uz}`, 'mik', 6, '', 'hsoya', hn)], ['sj', () => q('sj', 'Savol-javob', `Takror: ${KURS.darslar[sj - 1].uz}`, 'suhbat', 7, `#/sj/${sj}`)], ['tinglash', () => q('tinglash', 'Tinglab yozish', '10 ta gap', 'ovoz', 6, '', 'tinglash')], ['gap', () => w > 3 && q('gap', 'Erkin gapirish', GAPLAR[g][gi][1], 'yozuv', 8, `#/gap/${g}/${gi}`)], ['aralash', () => q('aralash', 'Aralash mashq', 'Oʻtilgan darslardan 15 savol', 'mashq', 8, '', 'aralash')], ['soya', () => q('soya', 'Eshit va takrorla', '10 ta gap, bahosi bilan', 'mik', 6, '', 'soya')]];
     for (let i = 0, bor = T.length; i < X.length && T.length < bor + 5; i++) { const x = X[(k * 4 + i) % X.length]; if (!T.some(t => t.id === x[0])) x[1](); }
   }
   return T;
@@ -72,7 +77,7 @@ Object.assign(SAHIFA, {
     return `${orqa('#/', 'Darslar')}<h1 class="sar">Toʻliq yoʻl: 78 hafta</h1><p class="izoh">Taxminan bir yarim yil. Kun qoldirsangiz, reja sizni kutib turadi.</p><div class="tnl" role="group" aria-label="Kunlik vaqt"><button data-b="hajm" data-n="0" aria-pressed="${!S.soz.jadal}"><b>Oddiy</b><small>kuniga ~${o1} daqiqa</small></button><button data-b="hajm" data-n="1" aria-pressed="${!!S.soz.jadal}"><b>Jadal</b><small>kuniga ~${j1} daqiqa</small></button></div><p class="izoh">Oxirigacha jami: Oddiy ~${o2} soat, Jadal ~${j2} soat. Noldan B2 darajaga odatda 500–600 soat kerak boʻladi, shuning uchun ravon gapirish maqsadingiz boʻlsa, «Jadal»ni tanlang va ilovadan tashqari ham film koʻring, gaplashing.</p>
       ${BOSQ().map(([D, a, b, t]) => `<section class="bq2 ${D}"><div class="db ${hw > b ? 'otdi' : ''}"><b>${D}</b><div><h2>${a}–${b}-haftalar</h2><p>${t}</p></div></div><div class="hft">${Array.from({ length: b - a + 1 }, (_, i) => a + i).map(w => `<button data-b="haftaga" data-n="${w}" class="${w < hw ? 'ot' : w === hw ? 'hz' : ''}" aria-label="${w}-hafta">${w}</button>`).join('')}</div></section>`).join('')}
       <p class="izoh">Boshqa haftadan davom etish uchun raqamini bosing.</p>
-      <section><h3>Haftangiz shunday oʻtadi</h3><ol class="masl"><li>Video va yangi soʻzlar</li><li>Grammatika va mashqlar</li><li>Rolli suhbat va talaffuz</li><li>Hikoya filmi, diktorga ergashish</li><li>Oʻqish, mavzu soʻzlari, tezkor tarjima</li><li>Savol-javob, hikoyani aytib berish</li><li>Dars testi va erkin gapirish</li></ol></section>`;
+      <section><h3>Haftangiz shunday oʻtadi</h3><p class="izoh">Deyarli har kuni 7–9 ta yangi soʻz va oldingilarini takrorlash bor. Bundan tashqari:</p><ol class="masl"><li>Video va dars soʻzlari</li><li>Grammatika va mashqlar</li><li>Rolli suhbat va talaffuz</li><li>Hikoya filmi, diktorga ergashish</li><li>Oʻqish va tezkor tarjima</li><li>Savol-javob, hikoyani aytib berish</li><li>Dars testi va erkin gapirish</li></ol></section>`;
   },
   hikoyalar: () => `${orqa('#/gapirish', 'Gapirish')}<h1 class="sar">Temurning yoʻli</h1><p class="izoh">48 qismli hikoya. Samarqandlik elektrik ingliz tilini noldan oʻrganadi. Har qism oʻsha darsning grammatikasida yozilgan.</p><div class="roy">${KURS.hikoyalar.map(x => `<a href="#/hik/${x.n}">${halqa(S.hik?.[x.n] ? 1 : 0, S.hik?.[x.n] ? ik('ok') : x.n)}<div><b>${h(x.uz)}</b><span>${h(x.en)}</span></div></a>`).join('')}</div>`,
   hik: n => {
@@ -166,7 +171,7 @@ function savolJavob(x) {
 }
 
 /* ---------- tugmalar ---------- */
-const QT = { tez: (en, uz, id) => ({ k: 'tez', id, uz, togri: en }), ayt: (en, uz, id) => ({ k: 'gapir', id, uz, togri: en }) };
+const QT = { tez: (en, uz, id, v) => ({ k: 'tez', id, uz, togri: en, v }), ayt: (en, uz, id) => ({ k: 'gapir', id, uz, togri: en }) };
 Object.assign(BOS, {
   ertangi() { const r = rejaHolat(); r.k = Math.min(r.k + 1, HAFTA * 7 - 1); r.b = {}; delete r.tugadi; saqla(); chizSahifa(); scrollTo(0, 0); },
   hajm(b) { S.soz.jadal = +b.dataset.n; if (S.reja) delete S.reja.tugadi; saqla(); chizSahifa(); },
@@ -175,7 +180,7 @@ Object.assign(BOS, {
   hsoya(b) { const n = +b.dataset.n || 1, x = KURS.hikoyalar[n - 1]; if (!Nutq.bor) { location.hash = '#/hik/' + n; return xabar('Filmning «Ortidan takrorlang» qismidan foydalaning'); } Seans.och({ nom: 'Soya', savollar: x.g.map(g => QT.ayt(g[0], g[1], hId(n))), tugadi: () => bajar('hsoya') }); },
   taltest(b) { const t = KURS.talaffuz[b.dataset.n - 1]; Seans.och({ nom: 'Talaffuz', savollar: aral([...t.j, ...t.j]).slice(0, 12).map(j => { const i = Math.random() * 2 | 0; return { k: 'tanla', soz: j[i], id: tId(t.id), savol: null, sar: 'Qaysi soʻzni eshitdingiz?', em: '', v: j, t: i, izoh: `Eshitilgani: *${j[i]}*. Endi ikkalasini ketma-ket ayting.`, aytsin: 1, tur: 'soz' }; }), tugadi: f => { (S.tal = S.tal || {})[t.id] = Math.max(S.tal[t.id] || 0, f); bajar('tal'); } }); },
   talayt(b) { const t = KURS.talaffuz[b.dataset.n - 1]; if (!Nutq.bor) return xabar('Bu brauzer nutqni tanimaydi. Pastdagi yozib solishtirishdan foydalaning.'); Seans.och({ nom: 'Talaffuz', savollar: [...aral(t.j).slice(0, 4).flat().map(w => QT.ayt(w, 'Diktorga oʻxshatib ayting', tId(t.id))), ...t.g.map(g => QT.ayt(g[0], g[1], tId(t.id)))], tugadi: f => { (S.tal = S.tal || {})[t.id] = Math.max(S.tal[t.id] || 0, f); bajar('tal'); } }); },
-  tezkor() { const o = otilgan(); Seans.och({ nom: 'Tezkor', savollar: aral(o.flatMap(d => [...d.s.map(s => QT.tez(s.en, s.uz, dId(d.n))), ...KURS.savollar[d.n - 1].s.map(s => QT.tez(s[2], s[3], qId(d.n)))])).filter(q => q.togri.split(' ').length < 10).slice(0, 10), tugadi: () => bajar('tezkor') }); },
+  tezkor() { const o = otilgan(); Seans.och({ nom: 'Tezkor', savollar: aral(o.flatMap(d => [...d.s.map(s => QT.tez(s.en, s.uz, dId(d.n), s.v)), ...KURS.savollar[d.n - 1].s.map(s => QT.tez(s[2], s[3], qId(d.n)))])).filter(q => q.togri.split(' ').length < 10).slice(0, 10), tugadi: () => bajar('tezkor') }); },
   vazm(b) { const v = KURS.vaziyatlar[b.dataset.n - 1], g = v.g.filter(x => !/…/.test(x[0])); Seans.och({ nom: v.nom, savollar: [...g.map(x => ({ k: 'tuz', id: zId(v.id), uz: x[1], togri: x[0] })), ...g.map(x => QT.tez(x[0], x[1], zId(v.id)))], tugadi: () => bajar('vm') }); },
   vazai(b) { const v = KURS.vaziyatlar[b.dataset.n - 1]; (S.vaz = S.vaz || {})[v.id] = 1; bajar('vai'); nusxa(aiMatn(S.imt.B1 >= 80 ? 'B2' : KURS.darslar[(keyingiDars()?.n || 48) - 1].dar, v.ai, v.g.map(x => x[0]).join(' / '))); },
   ai(b) { const d = KURS.darslar[b.dataset.n - 1]; nusxa(aiMatn(d.dar, `Let's practise the topic "${d.en}" and this grammar: ${d.g.replace(/ʻ/g, "'")}.`, d.w.map(w => w[0]).join(', '))); }

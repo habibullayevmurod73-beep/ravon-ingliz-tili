@@ -61,6 +61,23 @@ def gap_qosh(d, s, qayer):
     d["s"].append({"en": re.sub(r"[{}]", "", a), "uz": uz(b), "g": m.group(1) if m else ""})
 
 
+def variant_qosh(darslar):
+    """variant1.txt, variant2.txt: har bir gapning boshqa to'g'ri tarjimalari (js/tekshir.js yoyadi)"""
+    d = None
+    for f in ("variant1.txt", "variant2.txt"):
+        for n, q in enumerate((BU / f).read_text("utf-8").splitlines(), 1):
+            if not q.strip() or q[0] == "#":
+                continue
+            if q[0] == "@":
+                d = darslar[int(q[1:]) - 1]
+                continue
+            i, a = q.split(" ", 1)
+            if q.count("{") != q.count("}") or int(i) >= len(d["s"]):
+                xatolar.append(f"{f}:{n}: {q[:60]}")
+                continue
+            d["s"][int(i)]["v"] = a.strip()
+
+
 def yangi_oqi():
     """Imtihon savollari, Grammatika plus, darajali matnlar."""
     imt, plus, matn = {}, [], []
@@ -171,18 +188,29 @@ def oqi():
         j = [x["en"] for x in d["s"]]
         for x in {x for x in j if j.count(x) > 1}:
             xatolar.append(f"{d['n']}-dars: gap takror: {x}")
+    variant_qosh(darslar)
+    asosiy = {}
+    for f in sorted((BU / "lugat").glob("asosiy*.txt"), key=lambda x: int(re.search(r"\d+", x.stem)[0])):
+        for x in f.read_text("utf-8").replace("\n", ";").split(";"):
+            if "=" in x and x.strip()[0] != "!":
+                a, b = x.split("=", 1)
+                asosiy[a.strip()] = b.strip()
     mavzu, bor = [], {w[0].lower() for d in darslar for w in d["w"]}
-    for n, q in enumerate(((BU / "mavzular.txt").read_text("utf-8") + "\n" + (BU / "mavzular2.txt").read_text("utf-8")).splitlines(), 1):
+    for n, q in enumerate(((BU / "mavzular.txt").read_text("utf-8") + "\n" + (BU / "mavzular2.txt").read_text("utf-8") + "\n" + (BU / "mavzular3.txt").read_text("utf-8")).splitlines(), 1):
         if q.startswith("#"):
             nom, em, dar = [x.strip() for x in q[1:].split("|")]
             mavzu.append({"id": len(mavzu) + 1, "nom": uz(nom), "em": em, "dar": dar, "w": []})
         elif q.strip():
             for w in q.split("; "):
+                if "=" not in w and w.strip().lower() in bor:
+                    continue
+                if "=" not in w and w.strip() in asosiy:  # mavzular3.txt: tarjima lug'atdan olinadi
+                    w = f"{w}={asosiy[w.strip()]}"
                 if "=" not in w:
                     xatolar.append(f"mavzular.txt:{n}: {w}")
                     continue
                 a, b = w.split("=", 1)
-                if a.strip().lower() in bor and mavzu[-1]["id"] > 30:
+                if a.strip().lower() in bor:
                     continue
                 bor.add(a.strip().lower())
                 mavzu[-1]["w"].append([a.strip(), uz(b.strip()), ""])

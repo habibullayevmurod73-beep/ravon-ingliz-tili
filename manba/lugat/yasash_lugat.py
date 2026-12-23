@@ -12,7 +12,7 @@ def oqi(f): return open(f,encoding='utf-8').read()
 
 # ---------- qo'lda yozilgan ro'yxat
 AS={}; TASH=set() # !so'z=tarjima: ochiq lug'atdagi xato tarjima olib tashlanadi
-for f in sorted(glob.glob(B+'/asosiy*.txt')):
+for f in sorted(glob.glob(B+'/asosiy*.txt'),key=lambda x:int(re.search(r'(\d+)\.txt',x)[1])): # keyingi fayl oldingisini to'g'rilaydi
     for x in oqi(f).replace('\n',';').split(';'):
         if '=' in x:
             a,b=x.split('=',1); a=a.strip(); b=toza(b)
@@ -87,7 +87,7 @@ for (l,p),o in ORD.items():
     r=[]
     for i,off in enumerate(o):
         for j,w in enumerate(U.get((off,p),[])):
-            for z in parcha(w): r.append((i+j*.4,z))
+            for z in parcha(w): r.append((i*10+min(j,9),z)) # o'nlik = WordNet ma'no raqami
     if r:
         u=[]
         for i,w in sorted(r,key=lambda x:x[0]):
@@ -137,6 +137,9 @@ SOZ=[]; soni=collections.Counter()
 QOLDA={x for v in AS.values() for x in re.split(r'[,;(] ?',v)}
 BOSHQA={'uzbekistan':'Uzbekistan','uzbek':'Uzbek','tashkent':'Tashkent','samarkand':'Samarkand','bukhara':'Bukhara','khiva':'Khiva','fergana':'Fergana','new york':'New York','central asia':'Central Asia','tv':'TV','atm':'ATM','cv':'CV','mr':'Mr','mrs':'Mrs','ms':'Ms','asap':'ASAP'}
 for w in 'turkey china japan monday tuesday wednesday thursday friday saturday sunday january february april june july august september october november december england english britain british america american russia russian germany german france french chinese japanese korea korean turkish india indian italy italian spain spanish europe european asia asian africa african australia australian canada canadian london'.split(): BOSHQA[w]=w.capitalize()
+def shakl(w): # qo'lda yozilgan so'zning oddiy shakli (-s, -ed, -ing, -er, -est, -ly)
+    for a,b in ((r'ies$','y'),(r'es$',''),(r's$',''),(r'ied$','y'),(r'ed$',''),(r'd$',''),(r'(.)\1ed$',r'\1'),(r'ing$',''),(r'ing$','e'),(r'(.)\1ing$',r'\1')):
+        if re.search(a,w) and re.sub(a,b,w) in AS: return True
 KL={}
 for w in KU: KL.setdefault(w.lower(),w)
 for w in sorted(set(E)|set(AS)|set(KL)|set(WK)):
@@ -151,11 +154,14 @@ for w in sorted(set(E)|set(AS)|set(KL)|set(WK)):
     for p in 'nvar':
         u=[]; zax=[]
         for i,y in [(-1,z) for z in WK.get(w,{}).get(p,[])]+E.get(w,{}).get(p,[]):
-            if y.lower() in bor or (w,toza(y).lower()) in TASH or not yaroqli(y) or (a and i>=2) or re.search('[a-z][A-Z]',y): continue
+            if y.lower() in bor or (w,toza(y).lower()) in TASH or not yaroqli(y) or i>=(0 if a else 20) or re.search('[a-z][A-Z]',y): continue
             bor.add(y.lower()); (u if i<0 or all(ish(t) for t in tok(y)) else zax).append(y)
-        u=(u or ([] if a else zax[:1]))[:3 if a else 6]
+        # ochiq manbadagi so'zda birinchi (asosiy) ma'no tarjimasi bo'lmasa, qolgan ma'nolar odamni adashtiradi
+        if not a and not any(i<10 for i,_ in [(-1,0) for z in WK.get(w,{}).get(p,[])]+E.get(w,{}).get(p,[])): continue
+        u=(u or ([] if a else zax[:1]))[:2 if a else 4]
         if u: q.append(p+':'+', '.join(u))
     if not a and not q: continue
+    if not a and shakl(w): soni['shakl']+=1; continue # words, wanted: dastur o'zi asosini (word, want) topadi
     soni['qolda' if a else 'ochiq']+=1
     nom=KL.get(w,w) if w in KL else BOSHQA.get(w) or (bosh(w) if w not in AS else w)
     SOZ.append((daraja(w),nom,uz(', '.join(a)),uz(';'.join(q))))

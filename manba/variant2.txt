@@ -1,0 +1,408 @@
+@25
+0 You {should|need to|have to|must|ought to} {see|visit|go to|go to see|consult} {a|the} doctor
+1 {I have|I've got} a headache ;; My head {hurts|aches|is aching|is hurting}
+2 {She|He} {has to|must|is forced to|is obliged to|needs to} work today
+3 You {should not|must not|ought not to} eat {so much|this much|that much|too much} sugar
+4 You {do not have to|do not need to|need not} pay ;; {It is not necessary|There is no need} to pay
+5 We {must|have to|need to} {finish|complete} {this|it} today
+6 You {must not|cannot|are not allowed to|may not} use {your|the|a} {phone|telephone} here ;; {Using phones|Using a phone|The use of phones} {is not allowed|is prohibited|is forbidden} here ;; {It is not allowed|It is forbidden|It is prohibited} to use {a phone|phones|your phone} here
+7 {My back|My lower back} {hurts|aches|is aching|is hurting} ;; I have {a |}backache ;; I have a pain in my back
+8 You {should|need to|have to|ought to|must} drink more water
+9 I {have to|must|need to|should} {get|wake} up early tomorrow
+10 {He|She} {should not|must not} work {so|this|that|too} late
+11 You {must|have to|need to} wear a {helmet|hard hat} here ;; {Wearing a helmet|A helmet} is {compulsory|obligatory|required|mandatory|necessary} here ;; It is {compulsory|obligatory|necessary} to wear a helmet here
+12 {Do I have to|Must I|Do I need to|Should I} come {on|this} Saturday
+13 You {must not|cannot|are not allowed to|may not} smoke in {the|a} hospital ;; {Smoking|It} {is not allowed|is prohibited|is forbidden} {in the hospital|to smoke in the hospital}
+14 We {should|need to|have to|must|ought to} {rest|have a rest|take a rest|relax} for {an|one} hour ;; We need an hour's rest
+15 {She|He} {does not have to|does not need to|need not} cook{| food| a meal} today
+@26
+0 I was {sleeping|asleep} when you {called|phoned|rang}{| me}
+1 They were waiting for us
+2 What were you doing at nine{| o'clock}
+3 It was raining when we {left|went out|were leaving}
+4 {While|When} I was cooking, {he|she} {arrived|came|came in}
+5 {She|He} dropped her phone {while|when} she was running ;; She dropped her phone while running
+6 We were not listening to the teacher
+7 {He|She} {fell|fell down|fell over} {while|when} {he|she} was {walking|going} home ;; {He|She} {fell|fell down} on {the|his|her} way home
+8 We were {having|eating} {dinner|supper} when the {lights|light} {went off|went out} ;; We were having dinner when the power went {off|out}
+9 What were they {talking|speaking} about
+10 I was driving home {at that time|at that moment|then}
+11 It was not raining in the morning
+12 The phone rang {while|when} I was {sleeping|asleep}
+13 {She|He} was reading{| a book} when I {came in|entered|walked in|came}
+14 They were working {all night|all night long|the whole night|through the night}
+15 {He|She} {hurt|injured} his back {while|when} he was moving {a|the} {table|desk} ;; He hurt his back moving a table
+@27
+0 I have never been {to|in} London
+1 Have you ever {flown|travelled} {in a plane|on a plane|by plane} ;; Have you ever been {in|on} a plane ;; Have you ever flown
+2 {She|He} has {seen|watched} this {film|movie} {twice|two times}
+3 We have eaten here {many times|a lot|often|several times}
+4 {He|She} has never done this {work|job}
+5 Have you {ever |}{tried|played} this game
+6 They have {been to|visited} {many|a lot of} countries
+7 I {went|travelled} there in 2019
+8 I have been here {many times|a lot|often}
+9 {She|He} has never driven a car ;; She has never driven
+10 Have you {ever |}{met|seen} {a famous person|any famous people|a celebrity|anyone famous|someone famous}
+11 We have {tried|tasted|eaten} this {food|dish|meal} before
+12 {He|She} has read this book {twice|two times}
+13 I have never seen {the|a} sea
+14 Has {she|he} ever worked {abroad|in another country|in a foreign country}
+15 {It|This} is the best {film|movie} {I have ever seen|that I have ever seen|I have seen}
+@28
+0 I have just {finished|done|completed} my homework ;; I just finished my homework
+1 {She|He} has already sent the {email|letter} ;; She has sent the {email|letter} already ;; She already sent the {email|letter}
+2 Have you {eaten|had a meal|had lunch|had your meal|had dinner}{| yet| already} ;; Did you eat{| yet}
+3 We have {lived|been living} here for ten years
+4 I have known {him|her} since 2015
+5 They have not {arrived|come|got here}{| yet} ;; They still have not {arrived|come}
+6 How long have you {worked|been working} here ;; Since when have you {worked|been working} here
+7 {He|She} {has lost|lost} his passport
+8 The train has just {left|gone|departed} ;; The train just left
+9 I have not {finished|completed} my report{| yet} ;; I still have not finished my report
+10 {He|She} has already paid the bill ;; He has paid the bill already ;; He already paid the bill
+11 We have been married for twelve years ;; We got married twelve years ago ;; {It has been|It is} twelve years since we got married
+12 {She|He} has {lived|been living} here since April
+13 Has the {news|message} {arrived|come}{| yet} ;; Did the {news|message} {arrive|come}{| yet} ;; Have you got the {news|message}{| yet}
+14 I have not seen my {neighbour|neighbor} today ;; I did not see my neighbour today
+15 They are still waiting for {an|the} {answer|reply|response}
+@29
+0 I have {worked|been working} here for six years
+1 {She|He} {left|quit} her job last month
+2 {He|She} is {responsible for|in charge of} {the|this} project
+3 I applied for {this|the} job yesterday
+4 The company {hired|employed|took on|recruited} ten people last year
+5 We have achieved {a lot|many things|much|a great deal|lots of things} this year
+6 When did you {start|begin} your career
+7 My {salary|pay|wage} has not changed since 2022
+8 I {started|began} this {job|work} in 2020
+9 {She|He} has {worked|been working} here since March
+10 {We had|I had} an interview last Monday ;; Our interview was last Monday
+11 The manager {has changed|changed} the plan {twice|two times}
+12 {He|She} {quit|left|resigned from} his job two months ago
+13 Have you ever {hired|employed|recruited} {a new employee|new employees|a new worker|new workers|new staff}
+14 My skills have {improved|got better|increased} {a lot|greatly|significantly|very much|considerably} this year
+15 When did {she|he} become {a|the} manager
+@30
+0 I have been waiting for {an|one} hour
+1 {She|He} has been working all day{| long} ;; She has been working the whole day
+2 How long have you been {learning|studying} English ;; Since when have you been {learning|studying} English
+3 It has been raining {since|all} {morning|the morning} ;; It has been raining since this morning
+4 We {have been|are} {looking|searching} for {a|an} {flat|apartment}
+5 {He|She} {has been|is} {practising|exercising|training} every day
+6 My English is {getting better|improving|becoming better} ;; My English has been {improving|getting better}
+7 I have known {her|him} for {years|many years|a long time}
+8 I have been learning {to drive|how to drive|driving} since May
+9 What have you been doing all day{| long} ;; What are you doing all day
+10 {She|He} is tired because {she|he} has been painting {the|} walls ;; She is tired from painting the walls
+11 They have been waiting for you for two hours
+12 {He|She} {has not been|is not} sleeping well {recently|lately|these days} ;; {Recently|Lately} he has not been sleeping well
+13 How long has it been snowing ;; Since when has it been snowing
+14 We have been working on this project for {a|one} month
+15 I have been {searching|looking} for my passport {all morning|since morning|since this morning}
+@31
+0 If it rains, {we will|we'll} stay {at home|home}
+1 If you {study|read|practise} every day, you will speak well
+2 I will {call|phone|ring} you when I {arrive|get there|get home} ;; I will call you {as soon as|once} I arrive
+3 If you heat ice, it {melts|will melt} ;; Ice melts if you heat it ;; {If|When} ice is heated, it melts
+4 {She|He} will not come {unless you invite|if you do not invite} {her|him}
+5 Wait here {until|till} I {come back|return|get back|am back}
+6 If they agree, we will {start|begin} tomorrow ;; If they agree, we'll start tomorrow
+7 What will you do if they cancel {the|their} {trip|journey|travel}
+8 If you are late, we will {start|begin} without you
+9 I will buy it if they {give|offer}{| me} a discount ;; If there is a discount, I will buy it
+10 {Call|Phone|Ring} me {as soon as|when|once} you {get|arrive|come|are} home
+11 If I {drink|have} coffee {at night|in the evening|late at night}, I {cannot|am not able to|will not be able to} sleep
+12 We will not {|be able to }finish {unless we|if we do not} hurry{| up} ;; We cannot finish {unless we|if we do not} hurry{| up}
+13 If the machine stops, {press|push} this button
+14 You can {stay|stand|wait} here {until|till} {the rain stops|it stops raining}
+15 What will happen if we waste water
+@32
+0 If I had more time, I would read more{| books}
+1 If I were {you|in your place|in your shoes}, I would tell the truth ;; In your place, I would tell the truth
+2 What would you do {in my place|if you were me|in my shoes|in my position}
+3 {She|He} would help{| you} if you asked{| her}
+4 {We would not|We wouldn't} live here if we were rich
+5 If {he|she} knew the answer, he would tell us
+6 {Can|Could|May} I {borrow|take|use} your pen
+7 {Would|Could|Can|Will} you lend me {some|a little} money ;; {Can|Could} I borrow {some|a little} money{| from you}
+8 If I won the lottery, I would {build a school|have a school built}
+9 If {she|he} lived here, we would {meet|see each other} every day
+10 {If I had more money, I would travel more|I would travel more if I had more money}
+11 If I {were|was} {|the }president, I would build more roads
+12 What would you buy if you were rich
+13 If it {weren't|wasn't|were not|was not} so cold, we {could|would} {walk|go on foot|go for a walk}
+14 {He|She} would help you if you {were honest with|told the truth to} {him|her} ;; He would help you if you told him the truth
+15 I would not lend {him|her} {any|} money ;; I would not lend {any |}money to {him|her}
+@33
+0 The {man|person} {who|that} called you is my {boss|manager}
+1 This is the house {where I was born|I was born in|in which I was born|that I was born in}
+2 I {lost|have lost} the book {that you|which you|you} gave me
+3 She is the woman whose son won the {game|match}
+4 This is {a|the} {machine|device} {which|that} {makes|produces} paper ;; It is a machine {which|that} {makes|produces} paper
+5 People who read a lot write well
+6 The restaurant {where we met|we met in|in which we met|that we met in} {is|has} closed ;; The restaurant where we met is shut
+7 {Can|Could} you describe the {person|man} {|that |who |whom }you saw
+8 The woman {who lives|that lives|living} {next door|in the next house|in the neighbouring house} is a nurse
+9 This is the phone {that|which|} I bought yesterday
+10 I know {a|the} {man|person} whose brother is a pilot ;; I know someone whose brother is a pilot
+11 {That|This} is the {factory|plant} {where my father worked|my father worked at|in which my father worked}
+12 A map is {a thing that helps|something that helps|a thing which helps} you {find|to find} {the|your|a} way
+13 The {film|movie} {which |that |}we {saw|watched} was boring
+14 People who travel a lot learn {quickly|fast}
+15 Do you remember the day {when |that |on which |}we met
+@34
+0 Paper is made {from|of|out of} wood ;; Paper is made from {trees|wood}
+1 {This|The} house was built in 1990
+2 {The|This} letter was written by my {father|dad}
+3 These cars are {produced|made|manufactured} in Uzbekistan
+4 {The |}food will be delivered at six{| o'clock} ;; The food is delivered at six
+5 English is spoken {all over|around|throughout|all around} the world
+6 {The|This|Your} phone can be {repaired|fixed|mended}
+7 The {city|town} was destroyed by {a|the} storm ;; The city was destroyed {because of|due to} the storm
+8 {This|The} bridge was designed by a young engineer
+9 Glass is made {from|of|out of} sand
+10 {The |}machines are {checked|inspected|tested} {every day|daily}
+11 My car was stolen last night
+12 The results will be sent {by|via|through} {email|e-mail}
+13 The office is cleaned {every|each} evening ;; They clean the office every evening
+14 Gold was {discovered|found} here {a|one} {century ago|hundred years ago}
+15 The door must be {closed|shut|locked} at night ;; The door {has to|should} be closed at night
+@35
+0 I {enjoy|like|love} reading{| books} in the evening{|s}
+1 {She|He} decided to change {her|his} {job|work}
+2 We {cannot afford|do not have enough money} to buy a car ;; We cannot afford a car
+3 {He|She} {gave up|stopped|quit} smoking last year
+4 Do you mind opening the window ;; Do you mind if I open the window ;; Would you mind opening the window
+5 I {came|have come} here {to|in order to} {learn|study}
+6 I {am looking|look} forward to {seeing|meeting} you
+7 {Keep|Continue|Keep on|Carry on} trying and you will succeed ;; Continue to try and you will succeed
+8 {She|He} suggested {taking|getting} a taxi ;; She suggested {that we take|we take} a taxi ;; She offered to take a taxi
+9 I {forgot|have forgotten} to lock the door
+10 {He|She} refused to answer my question
+11 {Would|Do} you mind waiting {|for }{a|one} {minute|moment|second} ;; {Can|Could} you wait {|for }a minute
+12 We managed to finish {on|in} time ;; We {succeeded in finishing|were able to finish} {on|in} time
+13 You should avoid driving at night
+14 My {goal|aim|purpose|target} is {to speak|speaking} fluently
+15 {Thank you|Thanks} for helping me {with the move|with moving|to move|move|move house}
+@36
+0 {She|He} said {|that }{she|he} was tired
+1 {He|She} told me {|that }{he|she} was busy ;; He said to me that he was busy
+2 They asked{| me} where I lived
+3 {He|She} said {|that }{he|she} would help us ;; He told us {|that }he would help us
+4 {She|He} asked{| me} {if|whether} I {spoke|could speak} English
+5 The doctor {told|advised|asked} me to {rest|have a rest|take a rest}
+6 {He|She} {asked|told} me not to be late
+7 {She|He} explained {|that }{she|he} {could not|was not able to|would not be able to} come
+8 {He|She} said {|that }{he|she} {had lost|lost} his keys
+9 {She|He} told me not to worry
+10 I asked {him|her} where {he|she} was going
+11 They said {|that }they would {come|arrive} the {following|next} day
+12 {He|She} admitted {|that }{he|she} {had made|made} a mistake ;; He admitted {making|having made} a mistake
+13 The police warned us about the road
+14 {She|He} asked {whether|if} the {shop|store} was open{| or not}
+15 My {boss|manager} {told|asked} me to {finish|complete} the report
+@37
+0 I used to live in a village ;; I lived in a village before
+1 {She|He} used to work {in|at} a school
+2 Did you use to play {football|soccer} ;; Did you play football before
+3 {I am|I have got|I got} used to working {at night|nights}
+4 You will {get used to|become used to|get accustomed to} the weather
+5 We {did not use to have|used not to have} a car ;; We never used to have a car ;; We did not have a car before
+6 {He|She} {does not work here {anymore|any longer|now}|no longer works here}
+7 People used to write letters
+8 There used to be a {cinema|movie theater} here
+9 I {did not use to like|used not to like|never used to like} coffee ;; I did not like coffee before
+10 {She|He} is used to {getting|waking} up early
+11 It took me {a|one} year to get used to living here
+12 My {father|dad} used to tell us {stories|fairy tales|tales}
+13 Where did you use to live ;; Where did you live before
+14 We are not used to {this|such|this kind of} weather
+15 I used to play here {in my childhood|as a child|when I was a child|when I was little|when I was a kid}
+@38
+0 {He|She} must be {very|really|so} tired
+1 {She|He} {might|may|could} be at work ;; {Maybe|Perhaps} {she|he} is at work ;; She is probably at work
+2 {That|This|It} {cannot|could not} be true
+3 They must have forgotten about us ;; They must have forgotten us
+4 It {might|may|could} rain {this evening|tonight}
+5 You must be {joking|kidding}
+6 {He|She} {cannot|could not} have seen the message
+7 {It|This} {seems|looks} impossible, but it is true ;; It seems impossible but true
+8 You must be hungry after {the|your} {journey|trip}
+9 They {might|may} not come {tonight|this evening}
+10 {He|She} {cannot|could not} be at home, the lights are off ;; He cannot be home, the lights are off
+11 {Someone|Somebody} must have taken my bag
+12 {She|He} {could|might|may} be right about {this|it|that}
+13 I {may|might|could} have left my phone in {the|a} taxi
+14 There must be {a mistake|an error|some mistake} here ;; This must be a mistake
+15 {It|That|This} {cannot|could not} have been easy for you
+@39
+0 The sun is {very|really|so} hot today
+1 I bought a new phone yesterday
+2 {She|He} is the only doctor in the village
+3 I {go to work by bus|take the bus to work|go to work on the bus}
+4 {He|She} lives in {the UK|Great Britain|Britain|the United Kingdom}
+5 Life is {beautiful|wonderful}
+6 We have the same problem
+7 Education is {very|really|so} important {for|to} {|the }society
+8 {He|She} plays {the |}piano {very|really} well
+9 {She|He} {goes to school by bus|takes the bus to school|goes to school on the bus}
+10 The book {|that |which }you gave me {is|was} {great|excellent|amazing|wonderful|fantastic}
+11 We live {near|close to|by|next to} {the|a} river
+12 {The |}{children|kids} need love and time
+13 My {|older |elder }brother is in {|the }hospital
+14 {It is|It takes} {an|one} hour from here to the airport ;; The airport is {an|one} hour from here ;; It takes {an|one} hour to get to the airport from here
+15 {The rich|Rich people} {should|must|have to|need to} help {the poor|poor people}
+@40
+0 {Please |}{turn|switch} off the {light|lights}{| please} ;; {Turn|Switch} the {light|lights} off, please
+1 {We have run|We ran|We are} out of time ;; Our time is {up|over}
+2 {She|He} {looks after|takes care of|cares for} her {grandmother|grandma}
+3 I will {pick you up|collect you} at six{| o'clock}
+4 Do not throw {it|that|this} {away|out}
+5 They {put off|postponed|delayed} the meeting ;; They put the meeting off
+6 {He|She} {came up with|thought of} {a great|a good|a brilliant|a wonderful|an excellent} idea
+7 I get {on|along} {|well }with my {boss|manager}
+8 {Can|Could|Will|Would} you {turn|switch} on the {light|lights}{| please} ;; {Can|Could} you turn the {light|lights} on{| please}
+9 I {need|have} to {find out|know} the price ;; I must {find out|know} the price
+10 {Carry on|Go on|Continue|Keep going}, I am listening{| to you}
+11 {He|She} {set up|started|opened|founded} his own {company|business}
+12 We {ran|have run} out of {petrol|gas|fuel} on the {road|way}
+13 Do not {put it off|leave it|postpone it} {until|till|for} tomorrow
+14 {She|He} {picked up|learned|learnt} English in {a|one} year
+15 I gave up {sugar|eating sugar} last month ;; I stopped eating sugar last month
+@41
+0 The {film|movie} had {|already }{started|begun} when we {arrived|got there|came}
+1 I {realised|understood} {|that }I had {forgotten|left} my keys
+2 {She|He} had never {flown|travelled by plane} before that day
+3 By the time {he|she} {called|phoned|rang}, I had {|already }gone to {bed|sleep}
+4 They had been waiting for two hours
+5 {He|She} was tired because {he|she} had not slept ;; He was tired because he did not sleep
+6 {Eventually|Finally|In the end|At last} we found {the|a} hotel ;; We {finally|eventually} found the hotel
+7 I was relieved because {nobody|no one} had noticed{| it} ;; I felt relieved because {nobody|no one} had noticed
+8 I had never seen snow {before that day|until that day|before then|before}
+9 When we {got there|arrived|came}, the {shop|store} had already closed ;; When we {got there|arrived}, the shop was already closed
+10 {She|He} had locked the door before {she|he} left ;; She had locked the door before leaving
+11 {He|She} {told us|said} {|that }{he|she} had lost his {luggage|baggage}
+12 We were late because we {had missed|missed} the train
+13 I had been driving for six hours when I stopped
+14 {Meanwhile|In the meantime}, my wife had called the police
+15 By the time I {arrived|got there|came}, {everyone|everybody} had {|already }{gone|left}
+@42
+0 If I had known, I would have come
+1 {I wish|If only} I had more time
+2 You should have told me ;; You {needed|had} to tell me
+3 {She|He} would have passed {|the exam }if {she|he} had studied
+4 {I wish|If only} I knew the answer
+5 If we had {left|gone out|set off} earlier, we would not have been late
+6 {He|She} regrets his mistake
+7 I should not have said {that|this|it}
+8 {I wish|If only} I could speak {English fluently|fluently in English|fluent English}
+9 If you had asked{| me}, I would have helped{| you}
+10 We should have taken a taxi ;; We should have got a taxi
+11 {I wish|If only} I had {listened to|taken|followed} your advice
+12 If {he|she} had driven {carefully|more carefully}, he would not have had an accident
+13 You should not have told {him|her} the secret ;; You should not have told the secret to {him|her}
+14 {I wish|If only} it {weren't|wasn't|were not|was not} {so|this|that} expensive
+15 They would have won if they had tried harder
+@43
+0 I had my car {repaired|fixed|serviced} yesterday ;; I got my car {repaired|fixed} yesterday
+1 {She|He} {had|got} her hair cut ;; She had a haircut
+2 We {are going to|want to|plan to|would like to} {have|get} the house painted
+3 Where did you {get|have} your phone {fixed|repaired|mended}
+4 {It is said that|They say|They say that|People say|People say that} {he|she} is {very|really} rich ;; {He|She} is said to be very rich
+5 The project is expected to {finish|be finished|end|be completed} in May ;; It is expected that the project will {finish|end} in May
+6 I {got|persuaded|convinced} my {|older |elder }brother to help me ;; I had my brother help me
+7 They {had|got} a new system installed
+8 I {need|have} to {have|get} my hair cut ;; I must {have|get} my hair cut ;; I {need|have to get|should get|need to get|need to have} a haircut
+9 We {had|got} {the|our} roof {repaired|fixed|mended} last summer
+10 {She|He} got her husband to paint the kitchen ;; She had her husband paint the kitchen ;; She made her husband paint the kitchen
+11 The road is expected to {open|be opened} in June ;; It is expected that the road will open in June
+12 {He|She} is considered {|to be }the best doctor in {the|this} {city|town}
+13 My {boss|manager} made me work on Saturday
+14 How often do you {have|get} your car serviced
+15 Ten people {were|have been} reported missing ;; It was reported that ten people were missing
+@44
+0 {Although|Even though|Though} {he|she} was tired, {he|she} {continued|kept|kept on|carried on|went on} working ;; Despite being tired, he {continued|kept|went on} working
+1 {Despite|In spite of} the rain, we went {for a walk|out for a walk|walking} ;; Although it was raining, we went for a walk
+2 The {match|game} was {cancelled|called off} {due to|because of|owing to} the weather
+3 It is expensive. {However|But}, {the|its} quality is {excellent|great|very good|perfect}
+4 I {study|read|practise} every day {in order to|to|so as to} speak fluently
+5 {She|He} likes tea, {whereas|while|but|and} I prefer coffee
+6 {The|Its} {main|biggest|major} advantage is {the|its} price
+7 {He|She} stayed {at home|home} {because of|due to|owing to} {his|her} {illness|sickness} ;; He stayed at home because he was {ill|sick}
+8 {Although|Even though|Though} it was late, {nobody|no one} wanted to go home
+9 {He|She} was {ill|sick}. {Therefore|So|That is why|For this reason}, {he|she} {could not|was not able to} come
+10 We were late {because of|due to|owing to} {|the }{traffic|traffic jam|traffic jams}
+11 {She|He} {works hard|is hard-working|is hardworking|is diligent}, {whereas|while|but} her {|older |elder }brother is lazy
+12 {Despite|In spite of} {his|her} age, {he|she} runs every day ;; Although he is old, he runs every day
+13 The {job|work} is interesting. {Moreover|Furthermore|In addition|Besides|What is more|Also}, {it is well paid|the salary is good|the pay is good|it pays well}
+14 I {took notes|wrote everything down|wrote it down|made notes|noted everything down} {in order to|to|so as to} remember everything ;; I took notes to remember it all
+15 The phone is cheap. {However|But}, {the|its} camera is {bad|poor|not good}
+@45
+0 {This time tomorrow|At this time tomorrow|Tomorrow at this time} I will be flying to London
+1 {By Friday we|We} will have {finished|completed} the work{| by Friday}
+2 I will be waiting for you at the {|train |railway }station ;; I will wait for you at the station
+3 {She|He} will have {graduated|finished university|graduated from university} by June
+4 {Please |}{finish|complete} {it|this} by Monday{| please}
+5 I will be here {until|till} Friday
+6 {Will you be using|Are you going to use|Will you use|Are you using} this computer
+7 The population will {increase|grow|rise} by ten {percent|per cent}
+8 I will be working when you {arrive|come|get here}
+9 They will have {built|finished building|completed} the bridge by 2030
+10 Will you have finished by five{| o'clock} ;; Will you finish by five{| o'clock}
+11 My {father|dad} {will retire|is going to retire|is retiring|retires} next year
+12 Prices {are likely to|may|might|could} {increase|rise|go up} this winter
+13 {In|After} ten years, we will be using more solar {energy|power}
+14 The deadline is {on |}Friday, not {on |}Monday ;; The deadline is not {on |}Monday, but {on |}Friday
+15 {She|He} will not have {read|finished reading} the {whole|entire|full} report by {then|that time}
+@46
+0 {Could|Can|Would} you tell me where the {|train |railway }station is ;; Do you know where the station is
+1 Do you know {what time|when|at what time} it {starts|begins}
+2 I was wondering if you could help me ;; I wonder if you could help me ;; {Could|Can|Would|Will} you {|possibly |please }help me{| please} ;; Would you be able to help me ;; Would you mind helping me
+3 {You are|You're} from London, {aren't you|are you not|right|is that right}
+4 {She|He} does not eat meat, {does she|does he|right|is that right}
+5 {Could|Can|Would|Will} you do me a favour
+6 I {really|truly|very much} appreciate your help ;; I appreciate your help {very much|a lot}
+7 {I am |}sorry {to bother|for bothering|to disturb|for disturbing} you
+8 {Can|Could} you tell me how much {this|it} {costs|is} ;; Do you know how much {this|it} {costs|is}
+9 I wonder {if|whether} this {seat|place} is {free|empty|available|vacant} ;; Is this {seat|place} {free|empty|taken}
+10 {It is|It's|What} a {lovely|beautiful|wonderful|great|nice} day, isn't it
+11 {You have met|You know|You met} my wife, {haven't you|don't you|didn't you|right}
+12 {I would like|I want|I'd like} to {make a complaint|complain}
+13 {Would|Is|Will} it {be |}possible to change my {reservation|booking} ;; {Can|Could|May} I change my {reservation|booking}
+14 Do you know where the manager is
+15 By the way, how is your {mother|mom}
+@47
+0 I {made|have made} a {big|huge|great|serious|terrible|major} mistake
+1 We {have to|must|need to|should} make a decision today ;; We {have to|must|need to|should} decide today
+2 {Please |}{pay attention to|note|take note of|notice} {this|it}{| please}
+3 {Can|Could|Will|Would} you take {a|our} {photo|picture}{| of us}{| please}
+4 The {test|exam} was {a piece of cake|very easy|really easy|so easy}
+5 Let's {keep|stay} in {touch|contact}
+6 She is a very successful {businesswoman|entrepreneur|business woman} ;; He is a very successful {businessman|entrepreneur}
+7 Just {do|try} your best ;; Just do {what you can|the best you can|everything you can}
+8 {She|He} {takes part|participates|competes} in {every|each} {competition|contest|tournament}
+9 {Do not worry|Don't worry}, {take your time|do not hurry|don't hurry|do not rush|there is no hurry|there is no rush|no rush}
+10 {He|She} {did|tried} {his|her} best, but {he|she} {failed|could not do it|did not succeed|did not manage}{| it}
+11 I {feel|am feeling|am} {a bit|a little|slightly} {under the weather|unwell|ill|sick} today ;; {I do not feel|I am not feeling} {very |so |}well today
+12 We {eat out|go out to eat} {once in a blue moon|very rarely|rarely|very seldom} ;; We {rarely|very rarely|seldom|hardly ever} eat out
+13 {His|Her} success was {unbelievable|incredible}
+14 {It|That|This} was a careless {mistake|error}
+15 {Can|Could|Would|Will} you do me a favour
+@48
+0 {In my opinion|I think|I believe|In my view}, education is {very|really} important
+1 I agree with you ;; I agree
+2 {It|This|That} depends on {the|this} situation ;; It depends
+3 {To be honest|Honestly|To tell the truth|Frankly|To tell you the truth}, I do not like {it|this}
+4 {Could|Can|Would|Will} you {say {that|it|this} again|repeat {that|it|this}|please repeat}{| please}
+5 I {see|understand|know|understood|get} what you {mean|are saying}, but I {disagree|do not agree|don't agree}
+6 Let me think {for |}a {moment|minute|second}
+7 What do you think {about|of} this {issue|matter|problem|question} ;; What is your opinion {on|about} this {issue|matter}
+8 {From my point of view|In my opinion|In my view|I think|I believe}, the plan is fair
+9 I {couldn't|could not} agree more ;; I {totally|completely|fully|absolutely|entirely} agree{| with you}
+10 {I am afraid|Unfortunately|Sorry|I am sorry|Unfortunately|I'm sorry, but} I {disagree|cannot agree|do not agree} with you
+11 You will gain confidence if you {keep|continue|go on|carry on} speaking ;; Your confidence will {increase|grow} if you {keep|continue|go on|carry on} speaking ;; You will become more confident if you {keep|continue} speaking
+12 {It|This|That} depends on how much time we have
+13 {What I mean is|I mean|What I want to say is|I want to say}{| that} we need more time
+14 You {convinced|persuaded} me to try {again|once more|one more time}
+15 {Mistakes are normal|Making mistakes is {normal|natural}|It is {normal|natural} to make mistakes}, so {keep going|continue|carry on|do not stop}

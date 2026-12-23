@@ -1,0 +1,408 @@
+# Har bir gapning boshqa to'g'ri tarjimalari. @dars, keyin «raqam andoza ;; andoza». {a|b|} – shu joyda a, b yoki hech narsa
+@1
+0 {This is|This|It is|That is} {a|the} book
+1 {This is|It is|That is} {the |}water
+2 {My name is|I am} Ali
+3 I {think|believe|guess|suppose} {so|that is right|that is so|it is so} ;; I think that way
+4 Please {repeat|say} {the|this|that} word{| again} ;; {Could|Can} you {repeat|say} the word{| again}{|, please} ;; Repeat the word{| please}
+5 How is your name {spelled|spelt|written} ;; How do you {write|spell} your name ;; {Can|Could} you spell your name
+6 {Thank you|Thanks} {so much|very much|a lot} ;; Many thanks {to you|}
+7 {This is|It is|That is} {a|the} pen
+8 {This is|It is|That is} my window ;; This window is mine
+9 {The |}water is {very|really|so} {good|nice}
+10 {This|The} word is new ;; {This|It} is a new word
+11 {My name is|I am} {Sarah|Sara}
+12 I {think|believe} {this|it|that} is {a|the} letter ;; {In my opinion|Maybe|To me} {this|it} is a letter
+13 {Three books|There are three books} and {a|one} pen
+14 Please spell {the|this|that} word{| out} ;; Spell the word{| please} ;; {Could|Can} you spell the word{|, please}
+@2
+0 I am {a|the} student ;; I am {a|} university student
+1 You are {a|the} teacher ;; You are teachers
+2 We are {happy|glad|pleased}
+3 I am not tired ;; I do not feel tired
+4 {It is |I am |}{nice|glad|pleased|happy|good} to {meet|know} you ;; Nice meeting you ;; {It is |}a pleasure to meet you ;; I am {glad|happy|pleased} that I met you
+5 Are you {a student|students|a university student}
+6 We are not teachers
+7 {Hello|Hi}, {my name is|I am} {Sarah|Sara}
+8 {Hello|Hi}, {my name is|I am} {Bobur|Babur}
+9 You are a {good|nice|great} student ;; You are good students
+10 {We are|We feel} tired today ;; Today {we are|we feel} tired
+11 I am not a teacher
+12 Are you {happy|glad|pleased}
+13 {I am |}sorry, {I am|I feel} tired ;; Excuse me, {I am|I feel} tired
+14 Yes, {I am|it is|that is right|that is so|we are|right|of course}
+15 {Goodbye|Bye}{| and} {thank you|thanks}
+@3
+0 He is {a|the} doctor ;; He works as a doctor
+1 She {is|comes} from Uzbekistan ;; She is Uzbek
+2 {They|These|Those} are my friends
+3 Where {are you|do you come} from
+4 {Is he|Is she} a driver ;; {Does he|Does she} work as a driver
+5 She is not an engineer
+6 They {are not|do not come} from {this|the} city
+7 {Are they|Did they get|Have they got} married
+8 She is {my friend|a friend of mine|my girlfriend}
+9 Ali is a driver ;; Ali works as a driver
+10 {Is he|Is she} from Samarkand ;; Does he come from Samarkand
+11 They {are|come} from {this|that} country
+12 {It|This|That} is a {big|large} city ;; {This|The} city is {big|large}
+13 {He is not married|He is single|He is unmarried|He has not got married|He did not get married|He has not married}
+14 Where {is your doctor from|does your doctor come from}
+15 Are they engineers
+@4
+0 {It|This|That} is an apple
+1 {This|It|That} is a new phone ;; This phone is new
+2 {They|These|Those} are old boxes ;; {These|Those} boxes are old
+3 I am a driver ;; I work as a driver
+4 The {children|kids} {are|feel|got} tired ;; Children are tired
+5 {It|This|That} is an old car ;; This car is old
+6 The bags are {big|large} ;; Bags are {big|large}
+7 Two keys and {a|one} {watch|wristwatch}
+8 {It|This|That} is an umbrella
+9 {These|They} are my keys ;; These keys are mine
+10 {He|She} is a doctor
+11 {The |}{watches|wristwatches} are new
+12 {It|This|That} is a {big|large} box ;; This box is {big|large}
+13 Two {children|kids} and three chairs
+14 {She|He} is an engineer
+15 {The |}{tables|desks} are old
+@5
+0 How much {is this|does this} {shirt|dress}{| cost} ;; What is the price of this shirt ;; {How much is|What is the price of} this {dress|shirt}
+1 How much {are these|do these} shoes{| cost} ;; How much {is this|does this} {footwear|pair of shoes}{| cost} ;; What is the price of these shoes
+2 These shoes are {expensive|pricey} ;; This {footwear|pair of shoes} is expensive
+3 That is my car ;; That car is mine
+4 Those bags are {cheap|inexpensive|not expensive}
+5 {It is|It costs|That is|That will be} twenty dollars ;; Twenty dollars
+6 {The|Its} price is {good|nice} ;; It is a good price ;; It has a good price
+7 {This|The} phone is new ;; {This|It} is a new phone
+8 {These|They} are my books ;; These books are mine
+9 How much {is that|does that} bag{| cost} ;; What is the price of that bag
+10 Those {shirts|dresses} are {very|too|so|really} expensive
+11 {The|Its} price is fifty dollars ;; It {costs|is} fifty dollars
+12 This {shop|store} is {cheap|not expensive} ;; {This|It} is a cheap shop
+13 {That|It} is not my phone ;; That phone is not mine
+14 How much {are those|do those} bags{| cost} ;; What is the price of those bags
+15 I {am here|came|came here|have come|have come here} {to|in order to} buy {shoes|some shoes|footwear|a pair of shoes} ;; I came for shoes
+@6
+0 I have a {big|large} family ;; My family is {big|large} ;; There is a {big|large} family
+1 {She|He} has two sons
+2 My {mother|mom} is a teacher ;; My mother works as a teacher
+3 His wife is a doctor ;; His wife works as a doctor
+4 Ali's {father|dad} is an engineer ;; {The |}father of Ali is an engineer
+5 Our parents are {at home|home|in the house}
+6 They have a new car ;; Their car is new
+7 What is your brother's name ;; What is the name of your brother ;; What is your {older|elder|big} brother's name ;; What is your {older|elder} brother called ;; What is your brother called
+8 My {father|dad} has {a car|his own car}
+9 We have two {children|kids}
+10 Her husband is an engineer
+11 My {|older |elder |big }brother's wife is young
+12 Their house is {very|really|so|too} old
+13 My {|older |elder |big }sister has three daughters
+14 Our {grandmother|grandma} is seventy{| years old}
+15 What is {his|her} job ;; What {does he|does she} do ;; What is his work
+@7
+0 There is a {lamp|light} in the bedroom ;; The bedroom has a {lamp|light}
+1 {There are|We have} four rooms in our {house|home} ;; Our {house|home} has four rooms ;; In our house there are four rooms
+2 {The|My} phone is on the {table|desk}
+3 {The|My} bag is {under|underneath|below} the chair
+4 {Is there|Do you have} a {fridge|refrigerator} in the kitchen ;; Does the kitchen have a {fridge|refrigerator}
+5 There {is not a|is no} window in the bathroom ;; There {are no|are not any} windows in the bathroom ;; The bathroom {does not have a window|has no window|has no windows}
+6 The kitchen is {next to|by|near|beside} the door
+7 {The |}water is in the {fridge|refrigerator}
+8 {There are|We have|It has} two bedrooms
+9 There is a table in the kitchen ;; In the kitchen there is a table ;; The kitchen has a table
+10 Is there a {lamp|light} on the wall
+11 {The|My} keys are on {|top of }the {fridge|refrigerator}
+12 There {are not any|are no} chairs in this room ;; There {is not a|is no} chair in this room ;; This room {has no chairs|does not have any chairs|does not have a chair|does not have chairs}
+13 My shoes are {under|underneath} the bed
+14 The bathroom is {next to|by|near|beside} the bedroom
+15 {There is|We have} a {big|large} window in our {house|home} ;; Our {house|home} has a {big|large} window
+@8
+0 I {wake up|get up} at seven{| o'clock}
+1 We {have|eat} breakfast at eight{| o'clock}
+2 I go to work in the morning
+3 They do not work on {Sunday|Sundays}
+4 I {come|get|go|arrive} home at six{| o'clock}
+5 We {have|eat} {dinner|supper} in the evening ;; We {eat|have a meal} in the evening
+6 I do not {sleep|go to bed|go to sleep} early
+7 You work {every day|each day|daily}
+8 I {get up|wake up} early {every day|every morning}
+9 We {go to work by bus|take the bus to work|take a bus to work|travel to work by bus|go to work on the bus}
+10 They {have|eat} lunch at one{| o'clock}
+11 I do not work in the {evening|evenings}
+12 You {sleep|go to bed|go to sleep} {very|too|so} late
+13 I {have|drink} tea every {morning|day in the morning}
+14 We do not {have|eat} breakfast at home
+15 My parents {come|get|arrive} here {every|each} week
+@9
+0 {He|She} works {in|at} {a|the} {factory|plant}
+1 {She|He} lives in a {big|large} city
+2 My {father|dad} does not watch {TV|television|the television}
+3 {She|He} {studies|learns} English every day
+4 {He|She} {starts|begins} {|his |to }work at eight{| o'clock}
+5 My {|younger |little }brother goes to school
+6 {She|He} teaches {|the }{children|kids}
+7 He does not help his wife
+8 My wife works {at|in} {a|the} school
+9 {He|She} {finishes|ends} {|his }work at five{| o'clock}
+10 {She|He} does not live in Tashkent
+11 My son reads {|a book |books }every evening ;; Every evening my son reads{| a book| books}
+12 The office opens at nine{| o'clock}
+13 {He|She} has a {good|nice} job ;; His {job|work} is good
+14 My {mother|mom} helps me every week
+15 Sardor does not {teach|give} English{| lessons}
+@10
+0 {Do|Can} you speak {English|in English}
+1 Where does {she|he} live
+2 What {do you do|do you do for a living|is your job|work do you do|is your occupation}
+3 I always {get up|wake up} early
+4 {He|She} is never late ;; He never {comes|arrives} late
+5 Why {do you study|do you learn|are you studying|are you learning} English
+6 Does {he|she} work {at|on} {the weekend|weekends}
+7 We sometimes watch {TV|television} ;; Sometimes we watch {TV|television}
+8 {Do you have|Have you got} {a question|any questions|questions|some questions} ;; {Are there any|Any} questions
+9 {What time|When} does {he|she} {get up|wake up}
+10 How often do you read{| a book| books}
+11 I never work {at|on} {the weekend|weekends}
+12 {She|He} is always busy
+13 Where do your parents live
+14 Does {she|he} have {|any |some }{free|spare} time
+15 We usually {have|eat} dinner at seven{| o'clock} ;; Usually we {have|eat} dinner at seven
+@11
+0 I {can|am able to} speak {English|in English} ;; I speak English
+1 {She|He} {cannot|is not able to|does not know how to} drive{| a car| the car}
+2 {Can|Could|Will|Would} you help me{| please}
+3 {He|She} {can|is able to|knows how to} {fix|repair|mend} {phones|telephones|cell phones|mobile phones}
+4 {Can|May|Could} I use your {phone|telephone}{| please}
+5 My {mother|mom} cooks {very|really|so} well ;; My mother is a very good cook
+6 They {cannot|do not know how to|are not able to} swim
+7 I {can speak|speak} {a little|a bit of|some|little} Russian ;; I {can speak|speak} Russian a {little|bit}
+8 My son {can|knows how to|is able to} swim
+9 I {cannot|am not able to} open this door
+10 {Can she|Can he|Is she able to} drive{| a car} ;; Does she {drive|drive a car|know how to drive}
+11 {He|She} can write {in English|English}
+12 You sing {very|really|so} well ;; You are a very good singer
+13 {She|He} {can speak|speaks} {|in }three languages
+14 {Can you|Do you know how to|Are you able to} {cook|make|prepare} {plov|pilaf|pilau|palov}
+15 {Now I can|I can now|I can} understand you{| now}
+@12
+0 {I would like|I want|I'd like} {a|one} cup of tea ;; {Can|Could} I have a cup of tea{| please}
+1 There is {some|a little|a bit of} bread on the {table|desk}
+2 We {do not have any|have no|do not have} eggs ;; There are no eggs
+3 {Would you like|Do you want|Will you have|Will you drink} {|some |a cup of |to drink |to have }coffee
+4 {Can|Could|May} {I|we} have the {bill|check}{| please} ;; The {bill|check}, please ;; {Give|Bring} me the {bill|check}, please ;; {Can|Could} you {give|bring} {me|us} the bill{| please}
+5 Is there {any|some} meat in the {fridge|refrigerator}
+6 I am {very|so|really} hungry
+7 I {drink|have} {|my }tea {without|with no} sugar
+8 {Would you like|Do you want|Will you have|Will you drink} {|some |a cup of |to drink |to have }tea
+9 We {do not have any|have no|do not have} bread ;; There is no bread
+10 {There are|We have} {some|} eggs in the {fridge|refrigerator} ;; There is an egg in the fridge
+11 {I would like|I want} {|some }fruit{| please} ;; {Give|Bring} me {some |}{fruit|fruits}, please ;; Please give me {some |}fruit ;; {Can|Could} I have some fruit{| please}
+12 {Can|Could|May} {we|I} have the menu{| please} ;; {Give|Bring} {me|us} the menu, please ;; The menu, please
+13 {Do you want|Do you need|Would you like} {any|some|} sugar
+14 This soup needs {|some |a little }salt
+15 {Two cups of coffee|Two coffees}{| please} ;; {Can|Could} {we|I} have two cups of coffee{| please} ;; Give {us|me} two cups of coffee, please
+@13
+0 I am working {now|right now|at the moment} ;; Now I am working
+1 {She|He} is {talking|speaking} on the phone
+2 What are you doing
+3 It is raining{| outside}
+4 They are waiting for {the|a} bus
+5 {He|She} is not {sleeping|asleep}
+6 I am {looking|searching} for my keys
+7 We are listening to {|the }music
+8 What is {he|she} doing
+9 My {children|kids} are playing {outside|outdoors}
+10 {She|He} is wearing a new {shirt|dress} ;; She has a new shirt on
+11 I am not listening to {|the }music
+12 Are you waiting for me
+13 We are {having|eating} lunch {now|right now|at the moment}
+14 The bus is coming ;; Here comes the bus
+15 Why are you running
+@14
+0 {Go|Walk} straight{| ahead| on} and turn {|to the }left
+1 Turn {|to the }right {at|on} the corner
+2 {Can|Could|Will|Would} you help me{| please}
+3 I do not know him
+4 Is there {a|any} {pharmacy|chemist's|chemist|drugstore} {near here|nearby|around here|close by|in this area|near by}
+5 {Do not|Don't} open the door
+6 The bank is {opposite|across from|in front of} the {|train |railway }station
+7 {Please|} {call|phone|ring} them{| please}
+8 {Go|Walk} straight{| ahead| on} for two minutes
+9 {Please|} help {her|him}{| please}
+10 The {|train |railway }station is on the left{| side}
+11 I see them {every day|each day}
+12 {Do not|Don't} turn {|to the }left here
+13 Is the bank far{| away} from here
+14 {Please|} look at the map{| please}
+15 {Can|Could|Will|Would} you {tell|show} me the way{| please}
+@15
+0 I {like|love} {reading|to read}{| books| a book} ;; I enjoy reading{| books}
+1 {She|He} {loves|likes|really likes} {travelling|to travel}{| very much| a lot} ;; She enjoys travelling
+2 Let's {watch|see} {a|the} {film|movie}
+3 {He|She} does not like {waiting|to wait}
+4 I {like|love|really like|enjoy} this game{| very much| a lot}
+5 This book is {very|really|so} interesting ;; {This|It} is a very interesting book
+6 Do you like {playing|to play} {football|soccer}
+7 My favourite {hobby|activity|pastime} is {cooking|to cook}
+8 I {love|like} {walking|to walk|going for a walk|going for walks|to go for a walk|taking a walk} in the {evening|evenings} ;; I enjoy {walking|going for a walk|taking a walk} in the {evening|evenings}
+9 Do you like {cooking|to cook}{| food} ;; Do you enjoy cooking
+10 Let's go to {the cinema|the movies|a cinema|the movie theater|a movie|see a film}
+11 My {|older |elder |big }brother hates {getting|to get|waking|to wake} up early
+12 Let's play together
+13 {This|The} game is boring ;; This is a boring game
+14 {What|Which} is your favourite {film|movie} ;; What film do you like {most|best}
+15 We {like|love} {listening|to listen} to music ;; We enjoy listening to music
+@16
+0 I was {at home|home} yesterday
+1 They were on {holiday|vacation} last month
+2 Were you {ill|sick} last week ;; Did you {feel|get} sick last week
+3 The weather was {beautiful|wonderful|great|lovely|amazing|excellent|nice|fantastic|perfect|gorgeous}
+4 {She|He} was not at work yesterday
+5 I was born in Uzbekistan
+6 There were {many|a lot of|lots of} {people|guests} at the party ;; The party was crowded ;; Many people were at the party
+7 We were here two years ago
+8 It was {very|really|so} cold last night ;; Last night was very cold
+9 {We were|We felt} tired after the party
+10 Was {he|she} at work yesterday
+11 My {father|dad} {was|used to be|worked as} a driver
+12 The {children|kids} were not {at|in} school
+13 Where were you last week
+14 My birthday was three days ago
+15 The {holiday|vacation} was {not long|short}
+@17
+0 I {called|phoned|rang} my {mother|mom} yesterday
+1 We stayed {at home|home} {last night|yesterday evening}
+2 The train {arrived|came|got there|got in} at nine{| o'clock}
+3 {She|He} {cleaned|tidied|cleaned up} the kitchen
+4 They decided to {go|leave for|return|get} home
+5 I {missed|was late for} {the|my} bus
+6 The car {suddenly stopped|stopped suddenly} ;; Suddenly the car stopped
+7 We {enjoyed|liked|loved|really liked|really enjoyed} the party{| very much| a lot}
+8 We {visited|went to see|went to visit} our {grandmother|grandma} last week
+9 {He|She} worked {until|till|up to} ten{| o'clock}
+10 I {watched|saw} a {film|movie} last night
+11 The rain {stopped suddenly|suddenly stopped} ;; {Suddenly|It suddenly} {the rain stopped|stopped raining}
+12 {She|He} tried to help me
+13 They played {football|soccer} after school
+14 I {studied|learned|learnt} English for two hours
+15 We {walked|went for a walk|took a walk|had a walk|strolled} in the park
+@18
+0 I went to the {market|bazaar} yesterday
+1 {She|He} {bought|got} a new car
+2 We {saw|watched} an interesting {film|movie}
+3 {He|She} lost {his|her} phone
+4 They {came|got|arrived|returned} home late
+5 I found my keys under the {table|desk}
+6 {She|He} told me about {her|his} {job|work}
+7 We {had|ate} lunch together
+8 I {ate|had} breakfast at seven{| o'clock}
+9 {He|She} took my umbrella
+10 We left {|the |our }{house|home} early
+11 {She|He} {made|baked|cooked|prepared} a cake for the party
+12 I knew the answer
+13 They {got married|married} last year
+14 My son {came|got|returned|arrived} home at three{| o'clock}
+15 I lost my keys yesterday
+@19
+0 {Did you send|Have you sent} {the|a} message
+1 I {did not|could not} remember {his|her} name
+2 Where did you {meet|see} {her|him}
+3 {She|He} did not answer {the|her} phone{| call} ;; She did not pick up{| the phone} ;; She did not answer the call
+4 What did you buy ;; What have you bought
+5 We did not pay {for the hotel|the hotel}{| bill}
+6 When did {it|this|that} {happen|take place}
+7 {Did he|Did she} break the window ;; {Has he|Has she} broken the window ;; Was it he who broke the window
+8 {Did you see|Have you seen} my phone
+9 I did not buy {the |}tickets ;; I have not bought the tickets
+10 What did they say ;; What have they said
+11 {She|He} {did not come to|was not at|did not go to} work yesterday
+12 Did you {sleep well|have a good sleep|have a good night's sleep}
+13 Why did {he|she} {leave|go} early
+14 We {did not have|had no|did not have any} problems ;; We {did not have a|had no} problem ;; There was no problem
+15 How did you find {this|the} place
+@20
+0 I {am going to|want to|would like to|plan to|am planning to} {learn|study} English
+1 {She|He} {is going to|wants to|plans to|is planning to} buy a house
+2 {Are you going to|Do you want to|Do you plan to|Are you planning to} come tomorrow ;; Are you coming tomorrow
+3 We {are going to|want to|plan to|are planning to} move {|house }next month ;; We are moving{| house} next month
+4 They {are not going to|do not want to|do not plan to} change {the|their} plan
+5 It {is going to|will} rain soon ;; Soon it {is going to|will} rain
+6 What {are you going to|do you want to|do you plan to|are you planning to} do
+7 I {am going to|want to|plan to|am planning to} {relax|rest|have a rest|have a holiday|take a rest} this summer
+8 {He|She} {is going to|wants to|plans to|is planning to} change {his|her} {job|work}
+9 We {are going to|want to|plan to|are planning to} build a new house
+10 I {am not going to|do not want to|do not plan to|am not planning to} sell my car
+11 {Are they going to|Do they want to|Are they planning to|Do they plan to} move {abroad|to another country|to a foreign country} ;; Are they moving abroad
+12 {She|He} {is going to|wants to|plans to|is planning to} {start|begin} a new course ;; She is starting a new course
+13 When {are you going to|do you want to|do you plan to|are you planning to} {call|phone|ring} {him|her}
+14 Look! {The|A} bus is {going|about} to stop
+15 We {are going to|want to|plan to|are planning to} save {some|a little|a bit of} money ;; We are going to save up {some|a little} money
+@21
+0 I {will|am going to} help you tomorrow
+1 {She|He} {will|is} not {|going to }be late ;; She won't come late
+2 I think it {will|is going to} rain
+3 {Will you|Are you going to} come to the party ;; Are you coming to the party
+4 I promise {I will|to|that I will} {call|phone|ring} you
+5 They will probably {arrive|come|be|get here} {late|late} ;; {Maybe|Perhaps} they will {come|arrive|be} late ;; They {may|might} {come|arrive|be} late ;; They are likely to {come|arrive|be} late
+6 {Everything|All|It} {will|is going to} be {fine|OK|good|all right|alright|well}
+7 I hope {|that }you {will like|like} it
+8 {Do not worry|Don't worry}, {I will|I'll} {carry|lift|take} it ;; Do not worry, I will pick it up
+9 {It|This|That} {will not|is not going to} be easy
+10 {Maybe|Perhaps} {we will|we'll} see them later ;; We {may|might} see them later ;; We will probably see them later
+11 I will open the window{| for you} ;; Let me open the window for you
+12 Will {he|she} be ready by six{| o'clock}
+13 I hope {|that }the weather {will be|is} {good|nice|fine} ;; I hope {|that }it will be good weather
+14 {She|He} {will never|is never going to} forget this day
+15 Who {will|is going to|can} help us
+@22
+0 My {house|home} is {bigger|larger} than yours ;; My house is bigger than your house
+1 {This|The} book is more interesting
+2 English is {easier|less difficult} than Chinese
+3 {He|She} is taller than {his|her} {|older |elder }brother
+4 Today is better than yesterday
+5 {She|He} is as strong as you{| are}
+6 {The train is|A train is|Trains are|Travelling by train is} safer than {the car|a car|cars|travelling by car}
+7 {This|The} chair is more comfortable
+8 My bag is heavier than yours ;; My bag is heavier than your bag
+9 This {road|way|street} is safer at night
+10 Your English is better than {mine|my English}
+11 Is your new {job|work} {easier|less difficult}
+12 {The |A }bus is slower than {the |a }train ;; Buses are slower than trains
+13 My room is smaller than my {|older |elder }brother's{| room}
+14 {This|The} {film|movie} is worse than {the|its|this} book
+15 {She|He} {is not|isn't} {as|so} tall as her {|older |elder }sister ;; She is shorter than her {|older }sister
+@23
+0 {This|It} is the {biggest|largest} room {in|of} {the|this} house
+1 {She|He} is my best friend
+2 {It|This} is the most {popular|famous} game
+3 {It|This|That} was the worst day {of|in} my life
+4 {He|She} is the tallest {in|of} {our|the} family
+5 {What|Which} is the longest river {in|on} {the world|earth} ;; Which river is the longest in the world
+6 {This|It} is the most dangerous {road|way}
+7 {It|This} is one of the most {famous|popular|well-known} places
+8 {This|It} is the cheapest {shop|store} in {the|this} {city|town}
+9 Who is the youngest {in|of} your family{| members}
+10 {It|This|That} was the best {film|movie} of the year
+11 {What|Which} is the {most difficult|hardest} language ;; Which language is the {most difficult|hardest}
+12 {He|She} is one of the strongest {men|people|guys} {here|in this place}
+13 January is the coldest month{| of the year}
+14 {It|This|That} was the happiest day {of|in} my life
+15 {This|It} is the worst coffee in {town|the town|the city|this city}
+@24
+0 How many bottles {do you need|are needed|do you want} ;; How many bottles are necessary
+1 How much money {do you have|have you got}
+2 I have {a few|some|several|a couple of} questions
+3 There is {a little|some|a bit of} milk in the {fridge|refrigerator}
+4 {It|This} is {too|very|so} expensive for me
+5 We {do not have|have not got} enough time ;; There is not enough time
+6 {Can|May|Could} I try {this|it} on
+7 {Can|May|Could} I pay {by|with} {|a |my }{card|credit card}
+8 {There are|There're} too many people here ;; {It is|This place is} too crowded{| here} ;; There is too much crowd here
+9 I {only have|have only} {a little|a bit of|little} time ;; I just have a little time
+10 How much sugar {do you want|would you like|do you need}
+11 {She|He} bought {a few|some|several|a couple of} apples
+12 We need {a lot of|lots of|much|plenty of} water
+13 This {shirt|dress} is not {big|large} enough ;; This shirt is too small
+14 Do you have this in a {bigger|larger} size ;; {Is there|Have you got|Do you have} a {bigger|larger} {size|one} ;; Do you have a bigger size of this
+15 {He|She} sells fruit{|s} {at|in} the {market|bazaar}

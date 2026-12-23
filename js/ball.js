@@ -55,11 +55,16 @@
     return w => { if (K.has(w)) return K.get(w); let r = 0; for (const y of w.replace(/'(s|re|ve|ll|d|m)?$/, '').split(/[-']/)) if (y.length > 1) { const i = top(y); if (i === undefined) { r = undefined; break; } r = Math.max(r, i); } K.set(w, r); return r; };
   }
   /** O'lchovlar → {p: umumiy, T: [til sifati, bog'liqlik, so'z, grammatika], z: yo'nalishlar} (vaznlar: J) */
-  function model(b, B, tur, J) {
+  // xatda bu belgilar inshodagidek jazolanmaydi: "I" tabiiy, xulosa va umumiy fikr shart emas, xat inshodan qisqa
+  const XATNEY = new Set(['i', 'umum', 'xul', 'fikr', 'mis', 'raq', 'boshl', 'soz', 'majh']), XATYARIM = new Set(['uzs', 'k2', 'k5', 'k9', 'h7', 'h10', 'nom', 'gap', 'dr']);
+  /** Xatning salomi va imzosi olib tashlanadi: ular gap emas */
+  const xatTana = m => String(m).split(/\n+/).map(x => x.trim()).filter((x, i, A) => x && !(i < 2 && /^(dear|hi|hello)\b.{0,40}$/i.test(x)) && !(i >= A.length - 5 && /^(yours|best|kind|warm|with|lots|love|sincerely|regards|many thanks|all the best|take care|see you|thanks|bye|goodbye)\b.{0,30}$/i.test(x)) && !(i >= A.length - 3 && !/[.!?]$/.test(x) && x.split(' ').length <= 3)).join('\n');
+  function model(b, B, tur, J, xat) {
+    const vz = k => !xat ? 1 : XATNEY.has(k) ? 0 : XATYARIM.has(k) ? .5 : 1;
     let z = 0; for (const v of B.values()) z += Math.log1p(v) ** 2; z = Math.sqrt(z) || 1; const T = [...J.mu];
-    J.F.forEach((k, i) => { const v = cheg((b[k] - J.m[i]) / J.s[i], -3.5, 3.5); for (let j = 0; j < 4; j++) T[j] += v * J.wd[i][j]; });
+    J.F.forEach((k, i) => { const v = cheg((b[k] - J.m[i]) / J.s[i], -3.5, 3.5) * vz(k); for (let j = 0; j < 4; j++) T[j] += v * J.wd[i][j]; });
     for (const [w, v] of B) { const a = Object.hasOwn(J.V, w) && J.V[w]; if (a) for (let j = 0; j < 4; j++) T[j] += Math.log1p(v) / z * a[j] / 1000; }
-    const X = [...J.FI.map(k => b[k]), ...T, +(tur === 't2')]; let p = 0; X.forEach((x, i) => { p += cheg((x - J.a[i]) / J.b[i], -3, 3) * J.w[i]; });
+    const X = [...J.FI.map(k => b[k]), ...T, +(tur === 't2')]; let p = 0; X.forEach((x, i) => { p += cheg((x - J.a[i]) / J.b[i], -3, 3) * J.w[i] * vz(J.FI[i]); });
     return { p: J.o + p * J.c, T, z: [0, 1, 2].map(j => cheg((T[j + 1] - J.B[0][j] * T[0] - J.B[1][j]) / J.q[j], -2, 2)) };
   }
   const egri = (x, N) => { if (x <= N[0][0]) return N[0][1]; for (let i = 1; i < N.length; i++) if (x <= N[i][0]) { const [a, b] = N[i - 1], [c, d] = N[i]; return b + (d - b) * (x - a) / (c - a); } return N.at(-1)[1]; };
@@ -73,11 +78,12 @@
 
   /** WRITING. y: {tur:'t2'|'t1'|'gt', savol}, qoida: {tr, cc, lr, gr} – topshiriqqa xos jarimalar (manfiy son), chek: TR uchun yuqori chegara */
   function yoz(matn, y, D, J, qoida = {}) {
-    const b = belgi(matn, y, D), B = birik(matn), n = b._n, t2 = y.tur === 't2', kerak = t2 ? 250 : 150, og = [];
+    const xat = y.tur === 'gt', tana = xat && xatTana(matn).length > 40 ? xatTana(matn) : matn, b = belgi(tana, y, D), B = birik(tana), n = bol(matn).W.length, t2 = y.tur === 't2', kerak = t2 ? 250 : 150, og = [];
+    if (tana !== matn) { const z = belgi(matn, y, { daraja: D.daraja, xato: () => [] }); for (const k of ['mav', 'kch', 'xatb', 'xat1', 'xatok', 'nisb', 'kam_', '_p', '_n', '_s']) b[k] = z[k]; }
     // takror ko'chirilgan gaplar so'z soniga kirmaydi
     const kor = new Set(); let nt = 0; for (const g of bol(matn).G) { const k = g.toLowerCase().replace(/[^a-z]/g, ''); if (kor.has(k) && k.length > 20) nt += (g.match(/\S+/g) || []).length; kor.add(k); } const n2 = n - nt, r = n2 / kerak;
     const q2 = [...B.keys()].filter(x => x.includes(' ') && !/[\^$,;:0]/.test(x)), tan = q2.filter(x => Object.hasOwn(J.V, x)).length / Math.max(1, q2.length), H = bol(matn).W, fun = H.filter(w => FUN.has(w)).length / Math.max(1, H.length);
-    const bemani = n2 > 20 && (b._gy > 2.6 && n2 > 40 || fun < .2 || b._noma.length / Math.max(1, n) > .2 || n2 > 80 && tan < (t2 ? .1 : .035)), xat = y.tur === 'gt', M = model(b, B, xat ? 't2' : y.tur, J); let p = M.p; const s = M.T[0];
+    const bemani = n2 > 20 && (b._gy > 2.6 && n2 > 40 || fun < .2 || b._noma.length / Math.max(1, n) > .2 || n2 > 80 && tan < (t2 ? .1 : .035)), M = model(b, B, xat ? 't2' : y.tur, J, xat); let p = M.p; const s = M.T[0];
     // o'rgatuvchi to'plamda xat yo'q edi: xatlar til sifati va xatolar soni bo'yicha baholanadi
     if (xat) p = p * .4 + egri(b.xato ** 2 * 1.5 + b.noma ** 2, [[0, 8], [.6, 7.2], [1.2, 6.6], [2.5, 5.9], [5, 5], [9, 4], [16, 3]]) * .6;
     // juda past daraja: o'rgatuvchi insholarda kam uchraydi, shuning uchun til sifati bo'yicha chegara
