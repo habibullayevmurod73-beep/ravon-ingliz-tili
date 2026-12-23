@@ -192,6 +192,6 @@ function chizma(n) {
 
 /* ---------- ishga tushirish ---------- */
 tema();
-fetch('data/kurs.json?v=3').then(r => { if (!r.ok) throw Error(r.status); return r.json(); }).then(k => { KURS = k; lugatTuz(); chizSahifa(); }).catch(e => { console.error(e); $('#app').innerHTML = '<div class="bosh0"><h1>Darslar yuklanmadi</h1><p>Internetni tekshirib, qayta urinib koʻring.</p><button class="tug1" onclick="location.reload()">Qayta yuklash</button></div>'; });
+fetch(`data/kurs.json?v=${VER}`).then(r => { if (!r.ok) throw Error(r.status); return r.json(); }).then(k => { KURS = k; lugatTuz(); chizSahifa(); }).catch(e => { console.error(e); $('#app').innerHTML = '<div class="bosh0"><h1>Darslar yuklanmadi</h1><p>Internetni tekshirib, qayta urinib koʻring.</p><button class="tug1" onclick="location.reload()">Qayta yuklash</button></div>'; });
 if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.search.includes('sw'))) navigator.serviceWorker.register('sw.js').catch(() => { });
 navigator.storage?.persist?.();

@@ -1,12 +1,12 @@
-/* Yangi versiya chiqarganda: QOBIQ raqamini, index.html va js/reja.js dagi ?v= ni birga oshiring.
+/* Yangi versiya chiqarganda: QOBIQ raqamini, index.html dagi ?v= ni va js/lugat.js dagi VER ni birga oshiring.
    Oflayn ishlash: dastur fayllari — avval tarmoq (3 s), bo'lmasa kesh; ovozlar — avval kesh. */
-const QOBIQ = 'ravon-qobiq-3', OVOZ = 'ravon-ovoz';
-const FAYL = ['./', 'index.html', 'css/app.css', 'js/tekshir.js', 'js/qoshimcha.js', 'js/asos.js', 'js/video.js', 'js/mashq.js', 'js/app.js', 'js/reja.js', 'js/erkin.js', 'data/kurs.json', 'manifest.webmanifest', 'img/icon-192.png', 'img/icon-512.png'];
+const QOBIQ = 'ravon-qobiq-4', OVOZ = 'ravon-ovoz';
+const FAYL = ['./', 'index.html', 'css/app.css', 'js/tekshir.js', 'js/qoshimcha.js', 'js/asos.js', 'js/video.js', 'js/mashq.js', 'js/app.js', 'js/lugat.js', 'js/reja.js', 'js/erkin.js', 'data/kurs.json', 'manifest.webmanifest', 'img/icon-192.png', 'img/icon-512.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(QOBIQ).then(c => c.addAll(FAYL.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x.startsWith('ravon-') && ![QOBIQ, OVOZ].includes(x)).map(x => caches.delete(x)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
   const u = new URL(e.request.url); if (e.request.method !== 'GET' || u.origin !== location.origin) return;
-  if (u.pathname.includes('/audio/')) return e.respondWith(ovoz(e.request, u, e));
+  if (/\/audio\/|\/data\/(lugat|ielts)/.test(u.pathname)) return e.respondWith(ovoz(e.request, u, e));
   e.respondWith(qobiq(e.request));
 });
 async function ovoz(r, u) {

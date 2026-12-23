@@ -13,7 +13,7 @@ const I = { // ikonkalar (24x24, chiziqli)
   ovoz: '<path d="M4 9v6h4l5 4V5L8 9zM16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/>', sekin: '<path d="M4 9v6h4l5 4V5L8 9zM17 9v6"/>', play: '<path d="M7 4v16l13-8z" fill="currentColor"/>', pauza: '<path d="M8 5v14M16 5v14" stroke-width="4"/>',
   orqa: '<path d="m14 5-7 7 7 7"/>', x: '<path d="M6 6l12 12M18 6 6 18"/>', ok: '<path d="m5 13 5 5 9-11"/>', ong: '<path d="m9 5 7 7-7 7"/>', katta: '<path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/>', qidir: '<circle cx="11" cy="11" r="6"/><path d="m16 16 5 5"/>',
   soz: '<path d="M4 6h16M4 12h10M4 18h7"/>', video: '<rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3z" fill="currentColor"/>', gram: '<path d="M5 4h14v16H5zM9 9h6M9 13h6"/>', suhbat: '<path d="M4 5h16v11H10l-5 4v-4H4z"/>', matn: '<path d="M6 3h9l4 4v14H6zM9 12h7M9 16h5"/>', test: '<path d="M4 7l2 2 3-4M4 16l2 2 3-4M13 7h7M13 17h7"/>',
-  yukla: '<path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/>', olov: '<path d="M12 3c1 4 5 5 5 10a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 1-3-1-5 1-9z"/>', yozuv: '<circle cx="12" cy="12" r="5" fill="currentColor"/><circle cx="12" cy="12" r="9"/>'
+  plus: '<path d="M12 5v14M5 12h14"/>', yukla: '<path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/>', olov: '<path d="M12 3c1 4 5 5 5 10a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 1-3-1-5 1-9z"/>', yozuv: '<circle cx="12" cy="12" r="5" fill="currentColor"/><circle cx="12" cy="12" r="9"/>'
 };
 const ik = (n, c = '') => `<svg class="ik ${c}" viewBox="0 0 24 24" aria-hidden="true">${I[n]}</svg>`;
 

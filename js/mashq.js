@@ -9,7 +9,7 @@ function lugatTuz() {
   FELLAR.forEach(f => f.slice(0, 3).join('/').split('/').forEach(x => LUGAT.add(x)));
   SOZLAR.forEach(w => TEKSHIR.sozlar(w.en).forEach(x => LUGAT.add(x)));
 }
-const sozTop = en => SOZLAR.find(w => w.en === en);
+const sozTop = en => SOZLAR.find(w => w.en === en) || (S.mening?.[en] ? { en, uz: S.mening[en], em: '', id: '' } : undefined);
 
 /* ---- savol yasovchilar ---- */
 const TOPLAM = [['am', 'is', 'are'], ['was', 'were', 'is'], ['do', 'does', 'did'], ['have', 'has', 'had'], ["don't", "doesn't", "didn't"], ['a', 'an', 'the'], ['in', 'on', 'at', 'by'], ['some', 'any', 'much'], ['much', 'many', 'few'], ['this', 'these', 'that', 'those'], ['me', 'him', 'them', 'her'], ['my', 'his', 'her', 'their'], ['for', 'since', 'ago'], ['will', 'would', 'have'], ['must', 'might', "can't"], ['who', 'which', 'whose', 'where'], ['than', 'as', 'that'], ['if', 'unless', 'until'], ["isn't", "aren't", "wasn't"], ['already', 'yet', 'just']];
