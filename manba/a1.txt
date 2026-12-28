@@ -342,7 +342,7 @@ f he / she / it + doesn't + fe'l
 x He doesn't work on Sunday. = U yakshanba kuni ishlamaydi.
 e My brother work in a hospital. > My brother works in a hospital. = Akam bu *he*. Fe'lga *s* kerak.
 e She doesn't works. > She doesn't work. = *doesn't* bor joyda fe'l oddiy shaklda turadi.
-e He studys English. > He studies English. = Undoshdan keyingi y harfi ies ga aylanadi.
+e He studys English. > He studies English. = Undoshdan keyingi *y* harfi *ies* ga aylanadi.
 d A: What does your sister do? = Singlingiz nima ish qiladi?
 d B: She works in a hospital. She's a doctor. = Kasalxonada ishlaydi. U shifokor.
 d A: Does she work every day? = U har kuni ishlaydimi?

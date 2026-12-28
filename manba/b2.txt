@@ -128,7 +128,7 @@ q I had the plumber ___ the sink. ; to fix ; fixed ; +fix = have + kishi + asl f
 ~ Murakkab fikrni mantiqiy bog'lab, xat va insho yozasiz.
 w although=garchi; however=biroq; despite=qaramay; therefore=shuning uchun; moreover=bundan tashqari; whereas=holbuki, esa; in order to=uchun (maqsadda); due to=sababli; advantage=afzallik|➕; disadvantage=kamchilik|➖; argument=dalil, bahs; conclusion=xulosa
 G Linking words
-p Darajangizni B2 ga ko'taradigan narsa bu bog'lovchilar. Qarama-qarshilikdan boshlaymiz.
+p Darajangizni *B2* ga ko'taradigan narsa bu bog'lovchilar. Qarama-qarshilikdan boshlaymiz.
 f although + gap | despite / in spite of + ot / ing | however, + yangi gap
 x Although it was raining, we went out. = Yomg'ir yog'ayotgan bo'lsa ham, chiqdik.
 x Despite the rain, we went out. = Yomg'irga qaramay, chiqdik.

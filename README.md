@@ -36,6 +36,8 @@ node manba/sinov5.js
 node manba/sinov6.js
 ```
 
+Oʻzbekcha matn oʻzgarsa, avval uning ovozi Gapiring bilan yasaladi (`manba/gapiring.py` boshidagi izohga qarang). `yasash.py` yetishmagan boʻlaklarni oʻzi aytadi.
+
 IELTS matnlari `manba/ielts/`, lugʻat `manba/lugat/` papkasida:
 
 ```
@@ -78,4 +80,4 @@ Ochiq lugʻatdan olingan tarjimalar bittalab tekshirilmagan, dasturda ular belgi
 
 Ball vaznlari quyidagi toʻplamlarda oʻrgatilgan: [ELLIPSE Corpus](https://github.com/scrosseye/ELLIPSE-Corpus) va [IELTS Writing Scored Essays](https://huggingface.co/datasets/nlpatunt/D_Ielts_Writing_Dataset).
 
-Ovozlar Microsoft Edge matnni oʻqish xizmati bilan yaratilgan. YouTube videolari oʻz egalariga tegishli va YouTube orqali koʻrsatiladi.
+Video darslar va hikoya filmlaridagi oʻzbekcha ovoz: Gapiring by Gapi (https://gapi.uz), an adaptation of Kyutai Pocket TTS, CC BY 4.0. Yozuvlar boʻlaklarga kesilgan, balandligi tenglashtirilgan va mp3 ga oʻtkazilgan. Inglizcha ovozlar Microsoft Edge matnni oʻqish xizmati bilan yaratilgan. YouTube videolari oʻz egalariga tegishli va YouTube orqali koʻrsatiladi.

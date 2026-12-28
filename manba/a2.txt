@@ -232,7 +232,7 @@ x It isn't as easy as you think. = Bu siz o'ylaganchalik oson emas.
 p Farqni kuchaytirish uchun *much* qo'shing.
 x This one is much better. = Mana bunisi ancha yaxshiroq.
 e This is more bigger. > This is bigger. = *more* va *er* birga ishlatilmaydi.
-e He is taller from me. > He is taller than me. = *dan* bu yerda *than*.
+e He is taller from me. > He is taller than me. = O'zbekcha «dan» bu yerda *than*.
 e My car is gooder. > My car is better. = *good* → *better*.
 d A: Which phone is better? = Qaysi telefon yaxshiroq?
 d B: This one is faster, but it's more expensive. = Bunisi tezroq, lekin qimmatroq.

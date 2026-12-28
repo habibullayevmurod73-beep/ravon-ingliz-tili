@@ -11,7 +11,8 @@ from pathlib import Path
 BU = Path(__file__).resolve().parent
 ILDIZ = BU.parent
 KESH = BU / "_kesh"
-UZ, ENA, ENB = "uz-UZ-MadinaNeural", "en-US-AvaNeural", "en-US-AndrewNeural"
+UZ, ENA, ENB = "gapiring-m1", "en-US-AvaNeural", "en-US-AndrewNeural"
+UZE = "uz-UZ-MadinaNeural"      # 8-versiyagacha oʻzbekcha ovoz; endi faqat Gapiring natijasini solishtirish uchun
 GBA, GBB = "en-GB-SoniaNeural", "en-GB-RyanNeural"
 KADR, MS = 144, 24            # 48 kbit/s, 24 kHz mono: har kadr 144 bayt = 24 ms
 JIM = bytes([0xFF, 0xF3, 0x64, 0xC4]) + bytes(140)
@@ -285,13 +286,13 @@ def film(x, quruq):
     L.yangi("bosh")
     L.jim(0.5)
     L.ayt(v, x["en"], "-10%", 0.3)
-    L.aralash(f"{x['n']}-qism. {x['uz']}.", 0.6)
+    L.aralash(f"{x['n']}-qism. {x['uz']}" + ("" if x["uz"][-1] in "?!" else "."), 0.6)
     L.yangi("bolim", nom="Hikoya", bob=1)
     L.aralash("Tinglang va tushunishga harakat qiling.", 0.4)
     for i, (a, b, _) in enumerate(x["g"]):
         sh = L.yangi("gap", i=i, c=[])
         sh["c"].append(L.ayt(v, en_oqish(a), tez, 0.35))
-        sh["c"].append(L.ayt(UZ, uz_oqish(b), "+6%", 0.45))
+        sh["c"].append(L.oqi(b, 0.45))
     L.yangi("bolim", nom="Ortidan takrorlang", bob=1)
     L.aralash("Endi har gapdan keyin ovoz chiqarib takrorlang. Ohangini ham takrorlang.", 0.4)
     for i, (a, _, _) in enumerate(x["g"]):
@@ -352,6 +353,8 @@ async def ovoz(v, t, r="+0%"):
     f = KESH / (kalit(v, t, r) + ".mp3")
     if f.exists():
         return
+    if v == UZ:
+        raise RuntimeError(f"Gapiring ovozi yoʻq (manba/gapiring.py ni ishga tushiring): {t!r}")
     async with yarim:
         for urinish in range(6):
             try:
@@ -394,13 +397,27 @@ def en_oqish(s):
     return re.sub(r"\s+", " ", re.sub(r"[()]", "", s).replace("→", ".").replace("…", ".").replace("..", ".").replace('."', '"')).strip()
 
 
+# Sarlavha va maqsadda belgilanmagan inglizcha soʻzlar: videoda ularni ingliz ovozi aytadi
+INGL = [("a va an artiklini", "*a* va *an* artiklini"), ("some, any va would like ni", "*some*, *any* va *would like* ni"),
+        ("me, him, them kabi", "*me*, *him*, *them* kabi"), ("was va were", "*was* va *were*"), ("Rejalar: going to", "Rejalar: *going to*"),
+        ("Kelasi zamon: will", "Kelasi zamon: *will*"), ("Gerund va infinitive", "*Gerund* va *infinitive*"), ("-ing yoki to kelishini", "*ing* yoki *to* kelishini")]
+# Qoʻshimcha va harflar: ingliz ovozi harflab aytadi
+HARFLAB = dict(ed="E, D.", es="E, S.", ies="I, E, S.", er="E, R.", est="E, S, T.", th="T, H.", s="S.", y="Y.", w="W.", v="V.")
+
+
+def ingl(s):
+    for a, b in INGL:
+        s = s.replace(a, b)
+    return s
+
+
 def bolak(s):
     """Aralash matn → [(ovoz, matn)]"""
     out = []
     for i, q in enumerate(uz_oqish(s).split("*")):
         q = q.strip()
         if re.search(r"\w", q):
-            out.append((ENA if i % 2 else UZ, q if i % 2 else q.lstrip(".,;: ")))
+            out.append((ENA, HARFLAB.get(q, q)) if i % 2 else (UZ, q.lstrip(".,;: ")))
     return out
 
 
@@ -408,12 +425,18 @@ class Lenta:
     """Video darsning ovoz yo'li va vaqt belgilari."""
     def __init__(s, quruq):
         s.b, s.kadr, s.sahna, s.sub, s.kerak, s.quruq = [], 0, [], [], set(), quruq
+        s.uz = {}               # oʻzbekcha boʻlaklar: {matn: inglizcha soʻz aralashganmi}
 
     @property
     def vaqt(s):
         return round(s.kadr * MS / 1000, 2)
 
-    def ayt(s, v, t, r="+0%", keyin=0.25):
+    def ayt(s, v, t, r="+0%", keyin=0.25, gap=None):
+        """gap: (aralash gap, boʻlak raqami) — Gapiring gapni butun oʻqigan, shu boʻlagi kesib olingan."""
+        if v == UZ:
+            r = "+0%"
+            s.uz[gap[0] if gap else t] = bool(gap)
+            t = f"{uz_oqish(gap[0])}#{gap[1]}" if gap else t
         s.kerak.add((v, t, r))
         t0 = s.vaqt
         if not s.quruq:
@@ -437,17 +460,21 @@ class Lenta:
 
     def aralash(s, matn, keyin=0.35):
         s.subt(matn)
-        q = bolak(matn)
+        return s.oqi(matn, keyin)
+
+    def oqi(s, matn, keyin):
+        t0, q = s.vaqt, bolak(matn)
         for i, (v, t) in enumerate(q):
-            s.ayt(v, t, "-8%" if v == ENA else "+0%", keyin if i == len(q) - 1 else 0.02)
+            s.ayt(v, t, "-8%" if v == ENA else "+0%", keyin if i == len(q) - 1 else 0.02, (matn, i) if len(q) > 1 else None)
+        return t0
 
 
 def video(d, quruq):
     L = Lenta(quruq)
     L.yangi("bosh")
     L.jim(0.6)
-    L.aralash(f"{d['n']}-dars. {d['uz']}.", 0.5)
-    L.aralash(d["maqsad"], 0.7)
+    L.aralash(ingl(f"{d['n']}-dars. {d['uz']}" + ("" if d["uz"][-1] in "?!" else ".")), 0.5)
+    L.aralash(ingl(d["maqsad"]), 0.7)
     L.yangi("bolim", nom="Yangi soʻzlar", bob=1)
     L.aralash("Avval yangi soʻzlar. Eshiting va ovoz chiqarib takrorlang.", 0.5)
     for i, (a, b, _) in enumerate(d["w"]):
